@@ -130,7 +130,8 @@
      "S1: no MA deposit rule in effect on 2026-05-10 for item 'ground'.",
      "S3: no MA deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no MA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MA: no per-interment deposit rule in the dataset."
+     "MA: no per-interment deposit rule in the dataset.",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "preneed": {
@@ -296,7 +297,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180 Sec. 26A)",
-     "rule": "ma-pc-report-nonprofit-annual-report-to-the-secretary@base",
+     "rule": "ma-pc-report-nonprofit-annual-report-to-the-secretary@unknown",
      "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A",
      "status": "upcoming",
      "verified": true

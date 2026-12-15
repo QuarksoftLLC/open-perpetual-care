@@ -367,7 +367,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5)",
-     "rule": "hi-pc-report-audited-financial-statement-of-perpetual@base",
+     "rule": "hi-pc-report-audited-financial-statement-of-perpetual@unknown",
      "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm",
      "status": "late",
      "verified": true

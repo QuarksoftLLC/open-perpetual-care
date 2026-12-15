@@ -297,7 +297,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04)",
-     "rule": "ne-pc-report-annual-cpa-audit-of-the-perpetual-care-t@base",
+     "rule": "ne-pc-report-annual-cpa-audit-of-the-perpetual-care-t@unknown",
      "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04",
      "status": "due_soon",
      "verified": true

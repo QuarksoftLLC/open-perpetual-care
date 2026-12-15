@@ -71,7 +71,7 @@
   // ------------------------------------------------------------ versions
   function inEffect(rule, on) {
     if (!on) return rule.effective_to == null;
-    const s = D(rule.effective_from), e = D(rule.effective_to);
+    const s = rule.effective_from === "unknown" ? null : D(rule.effective_from), e = D(rule.effective_to);
     return (!s || s <= on) && (!e || on < e);
   }
   const versionKey = (r) => `${r.id ?? "?"}@${r.effective_from || "base"}`;
@@ -151,6 +151,9 @@
       res.warnings.push("Some amounts use rules not yet checked against the statute (verified: false).");
     const dl = pickDeadline(section.deposit_deadline, on);
     if (dl && !dl.verified) res.warnings.push("The deposit deadline for this state is not verified.");
+    if (res.lines.some((l) => String(l.trace.rule || "").endsWith("@unknown")) || (dl && dl.effective_from === "unknown"))
+      res.warnings.push("Some rules used here have no confirmed start date (effective_from: unknown). "
+        + "Answers for past dates may not match the law then.");
   }
 
   // ------------------------------------------------------------ perpetual care

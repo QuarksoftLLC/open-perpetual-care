@@ -92,6 +92,8 @@ preneed:
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: ok-pn-outer-burial-container
     line: outer_burial_container
     percent: 65
@@ -100,6 +102,8 @@ preneed:
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   deposit_deadline:
     kind: days_after_receipt
     days: 10
@@ -109,6 +113,8 @@ preneed:
     id: ok-pn-deposit-deadline
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
   holders: Financial institution under a trust agreement. Cash bond, fidelity bond or letter of credit of $300,000 or
     15% of funds collected, whichever is less.

@@ -74,7 +74,10 @@
     return due;
   }
 
-  function src(r) { return { verified: !!(r && r.verified), source: (r && r.source) || null }; }
+  function src(r) {
+    return { verified: !!(r && r.verified), source: (r && r.source) || null,
+      start_unknown: !!(r && r.effective_from === "unknown"), as_of: (r && r.verified_as_of) || null };
+  }
 
   function deadlineItem(sec, label, asOf) {
     const dl = OPC.pickDeadline(sec.deposit_deadline, asOf);

@@ -163,7 +163,8 @@
             "string",
             "null"
           ],
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|unknown)$",
+          "description": "First day the rule applies. 'unknown' when we have the rule but haven't confirmed its start date: then verified_as_of says when we last read it in force."
         },
         "effective_to": {
           "type": [
@@ -195,6 +196,13 @@
             "null"
           ],
           "minimum": 1
+        },
+        "verified_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
     },
@@ -265,7 +273,8 @@
             "string",
             "null"
           ],
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|unknown)$",
+          "description": "First day the rule applies. 'unknown' when we have the rule but haven't confirmed its start date: then verified_as_of says when we last read it in force."
         },
         "effective_to": {
           "type": [
@@ -290,6 +299,13 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
+        },
+        "verified_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
     },
@@ -322,7 +338,8 @@
             "string",
             "null"
           ],
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|unknown)$",
+          "description": "First day the rule applies. 'unknown' when we have the rule but haven't confirmed its start date: then verified_as_of says when we last read it in force."
         },
         "effective_to": {
           "type": [
@@ -353,6 +370,13 @@
             "string",
             "null"
           ]
+        },
+        "verified_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
     },
@@ -447,7 +471,8 @@
             "string",
             "null"
           ],
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|unknown)$",
+          "description": "First day the rule applies. 'unknown' when we have the rule but haven't confirmed its start date: then verified_as_of says when we last read it in force."
         },
         "effective_to": {
           "type": [
@@ -478,6 +503,13 @@
         },
         "deposit_deadline": {
           "$ref": "#/$defs/deadline_or_list"
+        },
+        "verified_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
     },
@@ -530,7 +562,8 @@
             "string",
             "null"
           ],
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|unknown)$",
+          "description": "First day the rule applies. 'unknown' when we have the rule but haven't confirmed its start date: then verified_as_of says when we last read it in force."
         },
         "effective_to": {
           "type": [
@@ -588,6 +621,13 @@
               "maximum": 100
             }
           }
+        },
+        "verified_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
     },

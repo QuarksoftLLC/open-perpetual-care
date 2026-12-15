@@ -359,7 +359,8 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "reports": [
@@ -371,7 +372,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015)",
-     "rule": "ar-pc-report-trustee-annual-report-on-the-permanent-m@base",
+     "rule": "ar-pc-report-trustee-annual-report-on-the-permanent-m@unknown",
      "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/",
      "status": "late",
      "verified": true

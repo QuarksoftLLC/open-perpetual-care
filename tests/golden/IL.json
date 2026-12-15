@@ -98,7 +98,7 @@
       "status": "on_time",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -113,7 +113,7 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
        "retrieved": "2026-12-15",
-       "rule": "il-interment@base",
+       "rule": "il-interment@unknown",
        "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
        "statutes": [
         "760 ILCS 100 (Cemetery Care Act)",
@@ -135,7 +135,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,7 +150,7 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $25.00 = $25.00) = $1,200.00",
        "retrieved": "2026-12-15",
-       "rule": "il-entombment@base",
+       "rule": "il-entombment@unknown",
        "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
        "statutes": [
         "760 ILCS 100 (Cemetery Care Act)",
@@ -172,7 +172,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -187,7 +187,7 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $15.00 = $15.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-15",
-       "rule": "il-inurnment@base",
+       "rule": "il-inurnment@unknown",
        "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
        "statutes": [
         "760 ILCS 100 (Cemetery Care Act)",
@@ -206,7 +206,8 @@
     },
     "warnings": [
      "S4: no IL deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "IL: no per-interment deposit rule in the dataset."
+     "IL: no per-interment deposit rule in the dataset.",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "preneed": {
@@ -258,7 +259,8 @@
      "P3: no IL trust rule in effect on 2026-06-25 for line 'cash_advance'.",
      "P4: no IL trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
      "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "reports": [

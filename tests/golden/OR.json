@@ -368,7 +368,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment care fund statement to the DCBS director (ORS 97.810(4))",
-     "rule": "or-pc-report-annual-endowment-care-fund-statement-to@base",
+     "rule": "or-pc-report-annual-endowment-care-fund-statement-to@unknown",
      "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors097.html",
      "status": "late",
      "verified": true

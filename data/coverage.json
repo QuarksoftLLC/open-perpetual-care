@@ -1,12 +1,12 @@
 {
  "totals": {
-  "filled": 660,
-  "pending": 202,
+  "filled": 640,
+  "pending": 222,
   "not available": 17,
   "not researched": 323
  },
  "fields": 1202,
- "percent_filled": 55,
+ "percent_filled": 53,
  "states_ready": [
   "AL",
   "AZ",
@@ -19,7 +19,6 @@
   "ID",
   "KS",
   "KY",
-  "MA",
   "MD",
   "MI",
   "MN",
@@ -30,7 +29,6 @@
   "NH",
   "NY",
   "OH",
-  "OK",
   "OR",
   "PA",
   "SC",
@@ -113,18 +111,18 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "not available",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
     "perpetual_care.principal": "pending",
-    "perpetual_care.penalties": "filled",
+    "perpetual_care.penalties": "pending",
     "perpetual_care.audit_thresholds": "not researched",
     "perpetual_care.trustee": "not researched",
     "perpetual_care.minimum_fund": "not researched",
     "perpetual_care.unitrust": "not researched",
     "preneed.trust_rules": "pending",
-    "preneed.deposit_deadline": "filled",
+    "preneed.deposit_deadline": "pending",
     "preneed.reports": "not available",
     "preneed.statutes": "not available",
     "preneed.regulator": "filled",
@@ -137,8 +135,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 7,
-    "pending": 3,
+    "filled": 4,
+    "pending": 6,
     "not available": 3,
     "not researched": 11
    },
@@ -189,12 +187,12 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
     "perpetual_care.principal": "not researched",
-    "perpetual_care.penalties": "filled",
+    "perpetual_care.penalties": "pending",
     "perpetual_care.audit_thresholds": "not researched",
     "perpetual_care.trustee": "not researched",
     "perpetual_care.minimum_fund": "pending",
@@ -213,8 +211,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 9,
-    "pending": 6,
+    "filled": 7,
+    "pending": 8,
     "not available": 0,
     "not researched": 9
    },
@@ -368,7 +366,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
@@ -392,8 +390,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 13,
-    "pending": 3,
+    "filled": 12,
+    "pending": 4,
     "not available": 0,
     "not researched": 8
    },
@@ -444,7 +442,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
@@ -468,8 +466,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 9,
-    "pending": 6,
+    "filled": 8,
+    "pending": 7,
     "not available": 0,
     "not researched": 9
    },
@@ -556,8 +554,8 @@
   "IL": {
    "name": "Illinois",
    "fields": {
-    "perpetual_care.deposits": "filled",
-    "perpetual_care.deposit_deadline": "filled",
+    "perpetual_care.deposits": "pending",
+    "perpetual_care.deposit_deadline": "pending",
     "perpetual_care.reports": "filled",
     "perpetual_care.statutes": "pending",
     "perpetual_care.regulator": "filled",
@@ -582,8 +580,8 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 9,
-    "pending": 7,
+    "filled": 7,
+    "pending": 9,
     "not available": 0,
     "not researched": 8
    },
@@ -596,7 +594,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "pending",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
@@ -620,8 +618,8 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 11,
-    "pending": 10,
+    "filled": 10,
+    "pending": 11,
     "not available": 0,
     "not researched": 3
    },
@@ -747,8 +745,8 @@
    "name": "Massachusetts",
    "fields": {
     "perpetual_care.deposits": "filled",
-    "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.deposit_deadline": "pending",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "not researched",
     "perpetual_care.applies_to": "pending",
@@ -772,8 +770,8 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 7,
-    "pending": 7,
+    "filled": 5,
+    "pending": 9,
     "not available": 0,
     "not researched": 10
    },
@@ -1128,7 +1126,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "not researched",
     "perpetual_care.applies_to": "pending",
@@ -1152,8 +1150,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 14,
-    "pending": 3,
+    "filled": 13,
+    "pending": 4,
     "not available": 0,
     "not researched": 7
    },
@@ -1166,7 +1164,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "not researched",
     "perpetual_care.applies_to": "pending",
@@ -1190,8 +1188,8 @@
     "preneed.insurance_funding_allowed": "filled"
    },
    "counts": {
-    "filled": 12,
-    "pending": 2,
+    "filled": 11,
+    "pending": 3,
     "not available": 0,
     "not researched": 10
    },
@@ -1242,12 +1240,12 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "not available",
     "perpetual_care.regulator": "not researched",
     "perpetual_care.applies_to": "pending",
     "perpetual_care.principal": "pending",
-    "perpetual_care.penalties": "filled",
+    "perpetual_care.penalties": "pending",
     "perpetual_care.audit_thresholds": "not researched",
     "perpetual_care.trustee": "pending",
     "perpetual_care.minimum_fund": "pending",
@@ -1266,8 +1264,8 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 4,
-    "pending": 11,
+    "filled": 2,
+    "pending": 13,
     "not available": 1,
     "not researched": 8
    },
@@ -1404,8 +1402,8 @@
     "perpetual_care.trustee": "filled",
     "perpetual_care.minimum_fund": "not researched",
     "perpetual_care.unitrust": "not researched",
-    "preneed.trust_rules": "filled",
-    "preneed.deposit_deadline": "filled",
+    "preneed.trust_rules": "pending",
+    "preneed.deposit_deadline": "pending",
     "preneed.reports": "filled",
     "preneed.statutes": "filled",
     "preneed.regulator": "filled",
@@ -1418,8 +1416,8 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 13,
-    "pending": 2,
+    "filled": 11,
+    "pending": 4,
     "not available": 0,
     "not researched": 9
    },
@@ -1432,7 +1430,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
@@ -1456,8 +1454,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 9,
-    "pending": 4,
+    "filled": 8,
+    "pending": 5,
     "not available": 0,
     "not researched": 11
    },
@@ -1812,7 +1810,7 @@
    "fields": {
     "perpetual_care.deposits": "filled",
     "perpetual_care.deposit_deadline": "filled",
-    "perpetual_care.reports": "filled",
+    "perpetual_care.reports": "pending",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
     "perpetual_care.applies_to": "pending",
@@ -1836,8 +1834,8 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 10,
-    "pending": 2,
+    "filled": 9,
+    "pending": 3,
     "not available": 0,
     "not researched": 12
    },
@@ -2779,6 +2777,14 @@
   },
   {
    "state": "IL",
+   "field": "perpetual_care.deposits",
+   "label": "Deposit rates",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "IL",
    "field": "preneed.seller_retention",
    "label": "What the seller keeps",
    "status": "not researched",
@@ -3090,6 +3096,14 @@
    "score": 5.0
   },
   {
+   "state": "OK",
+   "field": "preneed.trust_rules",
+   "label": "Pre-need trust %",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
    "state": "OR",
    "field": "perpetual_care.audit_thresholds",
    "label": "Audit thresholds",
@@ -3434,6 +3448,14 @@
    "score": 4.8
   },
   {
+   "state": "AR",
+   "field": "preneed.deposit_deadline",
+   "label": "Pre-need deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
    "state": "CA",
    "field": "preneed.deposit_deadline",
    "label": "Pre-need deposit deadline",
@@ -3459,6 +3481,14 @@
   },
   {
    "state": "IL",
+   "field": "perpetual_care.deposit_deadline",
+   "label": "Deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "IL",
    "field": "preneed.deposit_deadline",
    "label": "Pre-need deposit deadline",
    "status": "pending",
@@ -3475,6 +3505,14 @@
   },
   {
    "state": "LA",
+   "field": "perpetual_care.deposit_deadline",
+   "label": "Deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "MA",
    "field": "perpetual_care.deposit_deadline",
    "label": "Deposit deadline",
    "status": "pending",
@@ -3507,6 +3545,14 @@
   },
   {
    "state": "NM",
+   "field": "preneed.deposit_deadline",
+   "label": "Pre-need deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "OK",
    "field": "preneed.deposit_deadline",
    "label": "Pre-need deposit deadline",
    "status": "pending",
@@ -3579,6 +3625,14 @@
   },
   {
    "state": "AR",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
+   "score": 4.0
+  },
+  {
+   "state": "AR",
    "field": "perpetual_care.trustee",
    "label": "Who holds the fund",
    "status": "not researched",
@@ -3647,6 +3701,14 @@
    "label": "Pre-need income",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "CA",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -3751,6 +3813,14 @@
    "label": "Minimum fund",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "FL",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -3807,6 +3877,14 @@
    "label": "Minimum fund",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "HI",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -3875,6 +3953,14 @@
   },
   {
    "state": "IN",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
+   "score": 4.0
+  },
+  {
+   "state": "IN",
    "field": "preneed.audit_thresholds",
    "label": "Pre-need audits",
    "status": "not researched",
@@ -3911,6 +3997,14 @@
    "label": "Minimum fund",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "MA",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -4075,6 +4169,14 @@
   },
   {
    "state": "NE",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
+   "score": 4.0
+  },
+  {
+   "state": "NE",
    "field": "preneed.audit_thresholds",
    "label": "Pre-need audits",
    "status": "not researched",
@@ -4099,6 +4201,14 @@
   },
   {
    "state": "NH",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
+   "score": 4.0
+  },
+  {
+   "state": "NH",
    "field": "preneed.audit_thresholds",
    "label": "Pre-need audits",
    "status": "not researched",
@@ -4119,6 +4229,14 @@
    "label": "Pre-need income",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "NM",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -4207,6 +4325,14 @@
    "label": "Minimum fund",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "OR",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -4391,6 +4517,14 @@
    "label": "Pre-need audits",
    "status": "not researched",
    "weight": 4,
+   "score": 4.0
+  },
+  {
+   "state": "WA",
+   "field": "perpetual_care.reports",
+   "label": "Report due dates",
+   "status": "pending",
+   "weight": 8,
    "score": 4.0
   },
   {
@@ -5602,9 +5736,25 @@
    "score": 2.5
   },
   {
+   "state": "AR",
+   "field": "perpetual_care.penalties",
+   "label": "Penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
    "state": "AZ",
    "field": "preneed.seller_retention",
    "label": "What the seller keeps",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "CA",
+   "field": "perpetual_care.penalties",
+   "label": "Penalties",
    "status": "pending",
    "weight": 5,
    "score": 2.5
@@ -5669,6 +5819,14 @@
    "state": "NJ",
    "field": "perpetual_care.audit_thresholds",
    "label": "Audit thresholds",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "NM",
+   "field": "perpetual_care.penalties",
+   "label": "Penalties",
    "status": "pending",
    "weight": 5,
    "score": 2.5

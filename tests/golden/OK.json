@@ -250,7 +250,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -265,7 +265,7 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-15",
-       "rule": "ok-pn-all@base",
+       "rule": "ok-pn-all@unknown",
        "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
        "statutes": [
         "36 O.S. Sections 6121 to 6136.18",
@@ -287,7 +287,7 @@
       "status": "on_time",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -302,7 +302,7 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-15",
-       "rule": "ok-pn-all@base",
+       "rule": "ok-pn-all@unknown",
        "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
        "statutes": [
         "36 O.S. Sections 6121 to 6136.18",
@@ -324,7 +324,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -339,7 +339,7 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-15",
-       "rule": "ok-pn-all@base",
+       "rule": "ok-pn-all@unknown",
        "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
        "statutes": [
         "36 O.S. Sections 6121 to 6136.18",
@@ -361,7 +361,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -376,7 +376,7 @@
        },
        "math": "65% x $1,500.00 = $975.00",
        "retrieved": "2026-12-15",
-       "rule": "ok-pn-outer-burial-container@base",
+       "rule": "ok-pn-outer-burial-container@unknown",
        "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
        "statutes": [
         "36 O.S. Sections 6121 to 6136.18",
@@ -393,7 +393,9 @@
     "totals": {
      "Pre-need trust": "11775.00"
     },
-    "warnings": []
+    "warnings": [
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+    ]
    },
    "reports": [
     {

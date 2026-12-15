@@ -97,6 +97,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       the Board's statute and rule book, 9.10.20 edition.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Knowing violation is a Class A misdemeanor. Misusing fund money is a Class C felony.

@@ -77,6 +77,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2024-03-28).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: A trustee who files late may have to pay an added contribution to the fund of up to $50 a day until the report
@@ -87,6 +89,8 @@ perpetual_care:
     id: ar-pc-penalty-late-report
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   verified: false
   notes: FindLaw notes its copy may not be current.
 preneed:
@@ -121,6 +125,8 @@ preneed:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
   holders: null
   income: null

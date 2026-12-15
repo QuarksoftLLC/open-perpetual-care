@@ -253,7 +253,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Copy of annual financial report to the Attorney General (RSA 289:12)",
-     "rule": "nh-pc-report-copy-of-annual-financial-report-to-the-a@base",
+     "rule": "nh-pc-report-copy-of-annual-financial-report-to-the-a@unknown",
      "source": "https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm",
      "status": "check",
      "verified": true

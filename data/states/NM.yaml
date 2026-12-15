@@ -77,6 +77,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2024-01-01).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Late filing fee of $10 a day, up to $300 (58-17-10).
@@ -86,6 +88,8 @@ perpetual_care:
     id: nm-pc-penalty-late-registration
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   verified: false
   notes: Regulator is the director under the Act, likely in the Regulation and Licensing Department, Financial Institutions
     Division (unverified).

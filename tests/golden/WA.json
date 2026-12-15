@@ -224,7 +224,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150)",
-     "rule": "wa-pc-report-annual-endowment-care-trust-fund-report@base",
+     "rule": "wa-pc-report-annual-endowment-care-trust-fund-report@unknown",
      "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150",
      "status": "late",
      "verified": true

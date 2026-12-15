@@ -55,6 +55,8 @@ perpetual_care:
     id: ma-pc-deposit-deadline
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   principal: null
   income: Mausoleum fund income goes to care, maintenance and improvement of the mausoleum.
   unitrust: null
@@ -76,6 +78,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. This is the
       general nonprofit report, not a financial report on the fund.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties: []
   verified: false

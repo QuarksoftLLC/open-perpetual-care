@@ -259,7 +259,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Care and maintenance trust fund financial report (Fla. Stat. 497.269)",
-     "rule": "fl-pc-report-care-and-maintenance-trust-fund-financia@base",
+     "rule": "fl-pc-report-care-and-maintenance-trust-fund-financia@unknown",
      "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.269",
      "status": "late",
      "verified": true

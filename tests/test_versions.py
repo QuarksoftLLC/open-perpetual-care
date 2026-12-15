@@ -58,3 +58,13 @@ def test_new_version_leaves_past_answers_alone():
     r24 = perpetual_care(st, [Sale("ground", "5000", received=date(2024, 3, 1))])
     assert str(r23.total) == "300.00" and r23.lines[0].trace["rule"] == "ca-grave@2023-01-01"
     assert str(r24.total) == "500.00" and r24.lines[0].trace["rule"] == "ca-grave@2024-01-01"
+
+
+def test_unknown_start_is_open_and_warned():
+    from datetime import date
+    from open_perpetual_care.calc import in_effect, perpetual_care, Sale
+    from open_perpetual_care.data import all_states
+    assert in_effect({"effective_from": "unknown"}, date(1990, 1, 1))
+    il = all_states()["IL"]
+    res = perpetual_care(il, [Sale(item="ground", price=5000, sqft=200, received=date(2026, 12, 1))], as_of=date(2026, 12, 15))
+    assert any("no confirmed start date" in w for w in res.warnings)

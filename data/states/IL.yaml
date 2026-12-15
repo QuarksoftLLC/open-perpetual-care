@@ -42,6 +42,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: il-entombment
     item: crypt
     fund: Care fund
@@ -57,6 +59,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: il-inurnment
     item: niche
     fund: Care fund
@@ -72,6 +76,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -82,6 +88,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   principal: null
   income: null
   unitrust: null
@@ -149,6 +157,8 @@ preneed:
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint. The funeral half is unverified.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
   holders: Corporate fiduciary or trustee with a written agreement with the licensee.
   income: null

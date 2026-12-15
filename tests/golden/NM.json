@@ -367,7 +367,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual registration statement to the Financial Institutions Division (58-17-10)",
-     "rule": "nm-pc-report-annual-registration-statement-to-the-fin@base",
+     "rule": "nm-pc-report-annual-registration-statement-to-the-fin@unknown",
      "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/",
      "status": "due_soon",
      "verified": true

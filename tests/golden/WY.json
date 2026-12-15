@@ -146,7 +146,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -161,7 +161,7 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-pn-all@base",
+       "rule": "wy-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
        "statutes": [
         "W.S. 26-32-101 (as amended 2025 HB0181)",
@@ -183,7 +183,7 @@
       "status": "on_time",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -198,7 +198,7 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-pn-all@base",
+       "rule": "wy-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
        "statutes": [
         "W.S. 26-32-101 (as amended 2025 HB0181)",
@@ -220,7 +220,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -235,7 +235,7 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-pn-all@base",
+       "rule": "wy-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
        "statutes": [
         "W.S. 26-32-101 (as amended 2025 HB0181)",
@@ -257,7 +257,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -272,7 +272,7 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-pn-all@base",
+       "rule": "wy-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
        "statutes": [
         "W.S. 26-32-101 (as amended 2025 HB0181)",
@@ -291,7 +291,8 @@
     },
     "warnings": [
      "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "reports": [

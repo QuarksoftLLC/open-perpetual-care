@@ -39,6 +39,8 @@ perpetual_care:
     id: nh-pc-report-copy-of-annual-financial-report-to-the-a
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties: []
   verified: false

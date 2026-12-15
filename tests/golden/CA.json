@@ -396,7 +396,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau",
-     "rule": "ca-pc-report-endowment-care-fund-and-special-care-fun@base",
+     "rule": "ca-pc-report-endowment-care-fund-and-special-care-fun@unknown",
      "source": "https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf",
      "status": "late",
      "verified": true

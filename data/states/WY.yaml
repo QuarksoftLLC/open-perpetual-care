@@ -101,6 +101,8 @@ preneed:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be
       outdated.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -112,6 +114,8 @@ preneed:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be
       outdated.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
   holders: Wyoming bank, trust company or federal savings and loan, or an irrevocable preneed trust invested under W.S.
     4-10-901 and 4-10-902.

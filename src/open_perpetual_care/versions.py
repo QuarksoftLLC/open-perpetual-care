@@ -71,4 +71,4 @@ def timeline(state: dict) -> list[dict]:
             "text": r.get("description") or r.get("text") or r.get("name"),
             "verified": bool(r.get("verified")), "source": r.get("source"),
         })
-    return sorted(rows, key=lambda x: (x["effective_from"] or "0000", x["key"]))
+    return sorted(rows, key=lambda x: (x["effective_from"] if x["effective_from"] not in (None, "unknown") else "0000", x["key"]))
