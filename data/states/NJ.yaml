@@ -122,7 +122,8 @@ perpetual_care:
   audit_thresholds: None in statute.
   penalties: []
   verified: false
-  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C. 13:44J-5.3 remain unverified.
+  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C.
+    13:44J-5.3 remain unverified.
 preneed:
   status: required
   program_name: Prepaid funeral agreements
@@ -170,13 +171,17 @@ sources_checked:
 - https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
 - https://pub.njleg.gov/bills/2002/PL03/261_.HTM
 - https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-12/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-16/
 unverified_items:
 - Religious and municipal exemptions from the Cemetery Act.
 - Penalties for late fund deposits or reports.
 - Text of N.J.S.A. 45:7-82 to 45:7-89 (only the regulation was read).
 - Pre-need cancellation and irrevocability rules.
-- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments;
-  excludes sales to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified because P.L.2015, c.61
-  later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
-- 'N.J.A.C. 13:44J-5.3: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments; excludes
+  sales to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified
+  because P.L.2015, c.61 later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
+- 'N.J.A.C. 13:44J-5.3: source not available (the cited site refused an automated request or has no text), 2026-12-15'
 notes: Sources re-verified from official NJ Legislature session laws on 2026-12-15; see unverified_items for gaps.

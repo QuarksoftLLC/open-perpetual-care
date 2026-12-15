@@ -9,7 +9,7 @@ perpetual_care:
   program_name: Endowment care fund
   regulator:
     name: Washington State Funeral and Cemetery Board, Department of Licensing
-    url: null
+    url: https://dol.wa.gov/
   statutes:
   - cite: RCW 68.40.010
     url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
@@ -69,7 +69,7 @@ preneed:
   program_name: Prearrangement trust (cemetery)
   regulator:
     name: Washington State Funeral and Cemetery Board, Department of Licensing
-    url: null
+    url: https://dol.wa.gov/
   statutes:
   - cite: RCW 68.46.030
     url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
@@ -115,4 +115,3 @@ sources_checked:
 unverified_items:
 - Funeral home pre-need trust rules under RCW 18.39.
 - Annual reports and penalties for both programs.
-- 'Washington State Funeral and Cemetery Board, Department of Licensing: source not available (official sites do not permit automated agents or have no text), 2026-12-15'

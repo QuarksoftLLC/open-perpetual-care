@@ -108,14 +108,14 @@
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
        "rule": "ar-ground@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "600.00",
@@ -144,14 +144,14 @@
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
        "rule": "ar-crypt@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "300.00",
@@ -180,14 +180,14 @@
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
        "rule": "ar-niche@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "AR",
@@ -197,9 +197,7 @@
     },
     "warnings": [
      "S4: no AR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AR: no per-interment deposit rule in the dataset.",
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "AR: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
