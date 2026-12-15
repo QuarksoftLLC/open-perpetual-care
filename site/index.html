@@ -38,7 +38,30 @@ Check the statute and your regulator before you rely on a number, and <a href="#
 
 <section id="calc">
   <h2>Calculator</h2>
-  <p class="muted">Enter your sales and pre-need payments. Each line is worked out under the rules in effect on the date it was received, with the math, rule version and source shown. Nothing you type leaves your browser.</p>
+  <p class="muted">Enter your sales and pre-need payments. Each line is worked out under the rules in effect on the date it was received, with the math, rule version and source shown. Nothing you type in the calculator leaves your browser.</p>
+  <form class="card gate" id="gate" novalidate>
+    <h3>Request access to the calculator</h3>
+    <p>It's free. Tell us who you are and the calculator opens right away. We use this to see who finds it useful and to tell you when your state's rules change. No spam, and we never sell your details.</p>
+    <div class="row">
+      <div><label for="a-name">Your name</label><input id="a-name" autocomplete="name" required></div>
+      <div><label for="a-email">Work email</label><input id="a-email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="row">
+      <div><label for="a-org">Organization</label><input id="a-org" autocomplete="organization" placeholder="Cemetery, funeral home or firm" required></div>
+      <div><label for="a-role">You are a</label><select id="a-role">
+        <option>Cemetery operator or manager</option><option>Funeral home</option><option>Accountant or auditor</option>
+        <option>Attorney</option><option>Trustee or bank</option><option>Regulator or board</option><option>Software vendor</option><option>Other</option></select></div>
+      <div><label for="a-states">State(s)</label><input id="a-states" placeholder="NY, NJ"></div>
+    </div>
+    <fieldset><legend>Also interested in (optional)</legend>
+      <label class="chk"><input type="checkbox" value="alerts"> Rule-change alerts</label>
+      <label class="chk"><input type="checkbox" value="calendar"> Deadline calendar</label>
+      <label class="chk"><input type="checkbox" value="worksheets"> Report and deposit worksheets</label>
+    </fieldset>
+    <input class="hp" id="a-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p><button class="btn" id="a-send" type="submit">Open the calculator</button> <span id="a-msg" role="status"></span></p>
+  </form>
+  <div id="calc-body" hidden>
   <div class="row">
     <div><label>State</label><select id="c-state"></select></div>
     <div><label>As of (today, or a past date)</label><input type="date" id="c-asof"></div>
@@ -56,6 +79,7 @@ Check the statute and your regulator before you rely on a number, and <a href="#
   <button class="btn ghost" id="add-pay">Add payment</button>
   <p><button class="btn" id="run">Calculate</button></p>
   <div id="out"></div>
+  </div>
 </section>
 
 <section id="history">
@@ -82,20 +106,14 @@ Check the statute and your regulator before you rely on a number, and <a href="#
 </section>
 
 <section id="help">
-  <h2>Compliance help, coming soon</h2>
-  <p>The data and calculator stay free. We're considering a small paid service for cemeteries and funeral homes that want the work done for them:</p>
+  <h2>Compliance help</h2>
+  <p>The rules and calculator stay free. We're building a small paid service for cemeteries and funeral homes that want the work done for them:</p>
   <div class="offer">
     <div class="card"><h3>Rule-change alerts</h3><p>We watch the statutes and regulator pages for your state and tell you in plain words when a rule, form or deadline changes.</p></div>
     <div class="card"><h3>Deadline calendar</h3><p>Your deposit and report due dates for the year, with reminders before each one.</p></div>
     <div class="card"><h3>Report worksheets</h3><p>Send your sales, interments and trustee statements. We prepare the deposit and annual report worksheets for your accountant to review.</p></div>
   </div>
-  <div class="card" style="max-width:560px">
-    <h3>Join the waitlist</h3>
-    <p class="muted">The waitlist isn't open yet. This form doesn't send anything.</p>
-    <div class="row"><div><label>Organization</label><input disabled placeholder="Cemetery or funeral home"></div><div><label>State</label><input disabled placeholder="NY"></div></div>
-    <div class="row"><div><label>Email</label><input disabled placeholder="you@example.org"></div></div>
-    <button class="btn" disabled>Not open yet</button>
-  </div>
+  <p><a class="btn" href="#calc" id="help-cta">Request access and tell us which you want</a></p>
 </section>
 
 <footer>

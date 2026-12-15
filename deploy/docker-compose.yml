@@ -1,0 +1,23 @@
+# Runs on LinuxHosting1 and LinuxHosting2, started by .github/workflows/deploy.yml on the
+# self-hosted runner. Bound to 127.0.0.1 only: nginx proxies /api/ to it on the same host.
+services:
+  opc-access:
+    build: ../server
+    image: opc-access:latest
+    container_name: opc-access
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8111:8080"
+    volumes:
+      # Named volume so the request log outlives every redeploy.
+      - opc-access-data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  opc-access-data:
+    name: opc-access-data

@@ -79,3 +79,11 @@ python3 scripts/changes.py      # rule versions added or closed since the last c
 
 Code and data: MIT. Copyright (c) 2026 Quarksoft, LLC. Statutes quoted are public law.
 Maintained by [Quarksoft](https://quarksoft.com).
+
+## Site and request access
+
+The site is at https://perpetualcare.quarksoft.com. The rules by state, rule history and the data are open
+to everyone. The calculator asks for a name, email and organization first, so we know who finds it useful.
+That form posts to `server/app.py`, a small stdlib endpoint that logs each request and emails it to us.
+Everything the calculator computes stays in the browser. The calculator code is in this repo, so you can
+also run it yourself with `opc calc` or by opening `site/index.html` locally.

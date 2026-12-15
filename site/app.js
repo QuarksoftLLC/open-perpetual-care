@@ -201,8 +201,9 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   refreshVariants();
   const hash = location.hash.replace("#", "").toUpperCase();
   select(d.states[hash] ? hash : "NY");
-  $("#c-asof").value = new Date().toISOString().slice(0, 10);
-  const ago = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
+  const iso = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
+  $("#c-asof").value = iso(Date.now());
+  const ago = (n) => iso(Date.now() - n * 86400000);
   rowSale({ item: "ground", price: 5000, sqft: 200, received: ago(75), deposited: ago(20) });
   rowSale({ item: "niche", price: 3000, received: ago(10) });
   rowPay({ line: "services", amount: 6000, received: ago(40) });
@@ -210,4 +211,41 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   $("#c-fye").value = `${new Date().getUTCFullYear() - 1}-12-31`;
   $("#add-sale").onclick = () => rowSale(); $("#add-pay").onclick = () => rowPay(); $("#run").onclick = run;
   run();
+  setupGate();
 });
+
+const ACCESS_KEY = "opc-access-v1";
+function unlock() {
+  $("#gate").hidden = true;
+  $("#calc-body").hidden = false;
+}
+function setupGate() {
+  let ok = false;
+  try { ok = !!localStorage.getItem(ACCESS_KEY); } catch (e) { ok = false; }
+  if (ok) return unlock();
+  const st = $("#c-state").value;
+  if (st && !$("#a-states").value) $("#a-states").value = st;
+  $("#gate").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const msg = $("#a-msg");
+    const body = {
+      name: $("#a-name").value.trim(), email: $("#a-email").value.trim(), organization: $("#a-org").value.trim(),
+      role: $("#a-role").value, states: $("#a-states").value.trim(),
+      interests: [...document.querySelectorAll("#gate fieldset input:checked")].map((x) => x.value).join(", "),
+      website: $("#a-website").value,
+    };
+    if (!body.name || !body.organization) { msg.textContent = "Please add your name and organization."; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { msg.textContent = "That email address looks incomplete."; return; }
+    $("#a-send").disabled = true; msg.textContent = "Sending...";
+    try {
+      const r = await fetch("api/access", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) throw new Error(j.error || "We couldn't save that. Please try again.");
+      try { localStorage.setItem(ACCESS_KEY, new Date().toISOString()); } catch (err) { /* private mode: still open it */ }
+      unlock();
+    } catch (err) {
+      msg.textContent = err.message && !/fetch|network|JSON/i.test(err.message) ? err.message : "We couldn't reach our server. Please try again in a minute.";
+      $("#a-send").disabled = false;
+    }
+  });
+}
