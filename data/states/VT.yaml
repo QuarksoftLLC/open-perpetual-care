@@ -1,9 +1,9 @@
 state: VT
 name: Vermont
 last_reviewed: '2026-12-14'
-summary: Cemetery associations formed after June 1, 1933 put at least 20% of each lot sale into a perpetual care
-  fund. Community mausoleums add $100 per crypt and 10% of rooms and niches. Prepaid funeral money goes to escrow
-  at a federally insured depository, backed by a $6 per funeral Funeral Services Trust Account.
+summary: Cemetery associations formed after June 1, 1933 put at least 20% of each lot sale into a perpetual care fund.
+  Community mausoleums add $100 per crypt and 10% of rooms and niches. Prepaid funeral money goes to escrow at a federally
+  insured depository, backed by a $6 per funeral Funeral Services Trust Account.
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -68,6 +68,12 @@ perpetual_care:
   penalties: []
   verified: false
   notes: Separate accounts required (18 V.S.A. 5438), not fetched.
+  confirmed_none:
+    reports:
+      text: No report in 18 V.S.A. 5436. The rest of chapter 121 and section 5578 were not checked.
+      source: https://legislature.vermont.gov/statutes/section/18/121/05436
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral contracts (26 V.S.A. chapter 21)
@@ -123,4 +129,5 @@ unverified_items:
 - Perpetual care regulator, deadline, reports and penalties.
 - Prepaid escrow percentage and deadline under OPR rules.
 - Prepaid funeral regulator URL.
-- 'Vermont Secretary of State, Office of Professional Regulation: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- 'Vermont Secretary of State, Office of Professional Regulation: source not available (the cited site refused an automated
+  request or has no text), 2026-12-15'

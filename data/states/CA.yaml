@@ -1,10 +1,9 @@
 state: CA
 name: California
 last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150
-  niche or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale
-  (rule operative 2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve
-  of up to 10%.
+summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150 niche
+  or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale (rule operative
+  2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve of up to 10%.
 perpetual_care:
   status: required
   program_name: Endowment care fund
@@ -137,9 +136,32 @@ perpetual_care:
   income: null
   unitrust: null
   trustee: null
-  reports: []
+  reports:
+  - name: Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau
+    due:
+      kind: fixed_date
+      days: null
+      date: 06-01
+      text: On or before June 1, or within five months after fiscal year end (BPC 7612.6, 7612.7). Filing fee $500, $750
+        if late.
+    form_url: https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf
+    cpa_audit: 'Every year: an audit report on the endowment and special care funds, signed by a California CPA or public
+      accountant.'
+    verified: true
+    source: https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf
+    id: ca-pc-report-endowment-care-fund-and-special-care-fun
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      the Bureau's own 2025 report form.
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: The Bureau may fine up to $400 a month, for up to five months, for a late report (BPC 7612.10).
+    per_day: null
+    verified: true
+    source: https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf
+    id: ca-pc-penalty-late-report
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
   verified: false
   notes: Official leginfo.legislature.ca.gov returned 403; text read on california.public.law.
 preneed:
@@ -170,8 +192,7 @@ preneed:
     source: null
     id: ca-pn-deposit-deadline
     retrieved: '2026-12-14'
-  seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions
-    or expenses.
+  seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions or expenses.
   holders: null
   income: Income may pay a reasonable annual administration fee and taxes on earnings. The rest accumulates in trust.
   cancellation: Revocable, less a revocation reserve of up to 10% of corpus.

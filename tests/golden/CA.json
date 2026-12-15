@@ -76,6 +76,8 @@
     "Deposit: Greater of 10% of net price or $250 per crypt, capped at $10,000.",
     "Deposit: Greater of 10% of net price or $150 for scattering in a garden or open area. No cap stated.",
     "Deposit timing: At the time of or not later than completion of the initial sale.",
+    "File: Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau, On or before June 1, or within five months after fiscal year end (BPC 7612.6, 7612.7). Filing fee $500, $750 if late. (for FYE 2025-12-31: 2026-06-01) CPA: Every year: an audit report on the endowment and special care funds, signed by a California CPA or public accountant.",
+    "Penalty: The Bureau may fine up to $400 a month, for up to five months, for a late report (BPC 7612.10).",
     "Pre-need (some rules unverified): regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
     "Trust: All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
     "Deposit timing: Deposit deadline not captured in this pass.",
@@ -385,7 +387,21 @@
      "The deposit deadline for this state is not verified."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 29,
+     "due": "2026-06-01",
+     "due_text": "On or before June 1, or within five months after fiscal year end (BPC 7612.6, 7612.7). Filing fee $500, $750 if late.",
+     "form_url": "https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf",
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau",
+     "rule": "ca-pc-report-endowment-care-fund-and-special-care-fun@base",
+     "source": "https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  },
  {

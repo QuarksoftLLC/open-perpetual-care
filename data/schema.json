@@ -747,6 +747,36 @@
             "string",
             "null"
           ]
+        },
+        "confirmed_none": {
+          "type": "object",
+          "description": "Fields we researched and found the law doesn't set. Keyed by field name.",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "text",
+              "verified"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "#/$defs/url"
+              },
+              "verified": {
+                "type": "boolean"
+              },
+              "retrieved": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            }
+          }
         }
       }
     },
@@ -853,6 +883,36 @@
             "string",
             "null"
           ]
+        },
+        "confirmed_none": {
+          "type": "object",
+          "description": "Fields we researched and found the law doesn't set. Keyed by field name.",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "text",
+              "verified"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "#/$defs/url"
+              },
+              "verified": {
+                "type": "boolean"
+              },
+              "retrieved": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            }
+          }
         }
       }
     },

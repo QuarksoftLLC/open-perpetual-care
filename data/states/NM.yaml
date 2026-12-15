@@ -1,9 +1,9 @@
 state: NM
 name: New Mexico
 last_reviewed: '2026-12-14'
-summary: Endowed care cemeteries deposit 25% of each grave sale and 10% of each crypt or niche sale within 30 days
-  after the month of payment, after a $25,000 initial deposit. Prearranged funeral plan money is held in trust at
-  a New Mexico bank or savings and loan under the Insurance Code.
+summary: Endowed care cemeteries deposit 25% of each grave sale and 10% of each crypt or niche sale within 30 days after
+  the month of payment, after a $25,000 initial deposit. Prearranged funeral plan money is held in trust at a New Mexico
+  bank or savings and loan under the Insurance Code.
 perpetual_care:
   status: required
   program_name: Endowed Care Cemetery Act
@@ -15,6 +15,9 @@ perpetual_care:
   - cite: NMSA 1978 Section 58-17-11
     url: null
     verified: false
+  - cite: NMSA 58-17-10 (annual registration)
+    url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
+    verified: true
   applies_to: Endowed care cemeteries.
   exemptions: []
   minimum_fund:
@@ -59,9 +62,30 @@ perpetual_care:
   income: Only income is used for endowed care (58-17-9, unverified).
   unitrust: null
   trustee: State or federally chartered institution (unverified).
-  reports: []
+  reports:
+  - name: Annual registration statement to the Financial Institutions Division (58-17-10)
+    due:
+      kind: fixed_date
+      days: null
+      date: 06-30
+      text: On or before June 30 each year, under oath, with a $50 fee.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
+    id: nm-pc-report-annual-registration-statement-to-the-fin
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2024-01-01).
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: Late filing fee of $10 a day, up to $300 (58-17-10).
+    per_day: null
+    verified: true
+    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
+    id: nm-pc-penalty-late-registration
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
   verified: false
   notes: Regulator is the director under the Act, likely in the Regulation and Licensing Department, Financial Institutions
     Division (unverified).
@@ -100,14 +124,22 @@ preneed:
     retrieved: '2026-12-14'
   verified: false
   notes: GAO 2011 table reported no trust rule for NM, which conflicts with 59A-49-6 excerpts.
+  confirmed_none:
+    deposit_deadline:
+      text: NMSA 59A-49-6(B) says funds go into trust but sets no time limit. 13.4.2 NMAC may set one and was not readable
+        (403).
+      source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
+- https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
+- https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
 unverified_items:
 - Perpetual care regulator name.
 - $25,000 initial deposit (58-17-11).
 - Income-only rule and trustee type (58-17-9).
 - Perpetual care reports.
 - Pre-need trust percentage, deadline and penalties (59A-49-6).
-- 'NMSA 1978 Section 58-17-11: source not available (the cited site refused an automated request or has no text),
-  2026-12-15'
+- 'NMSA 1978 Section 58-17-11: source not available (the cited site refused an automated request or has no text), 2026-12-15'
 - 'minimum_fund: source not available (the cited site refused an automated request or has no text), 2026-12-15'

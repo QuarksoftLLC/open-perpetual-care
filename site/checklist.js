@@ -87,6 +87,9 @@
   }
 
   function reportItems(sec, asOf, fyeMd, withAudit) {
+    const none = sec.confirmed_none && sec.confirmed_none.reports;
+    if (!(sec.reports || []).length && none)
+      return [{ kind: "text", label: "No annual report found in the law", text: none.text, verified: !!none.verified, source: none.source || null }];
     return (sec.reports || []).filter((r) => OPC.inEffect(r, asOf)).map((r) => {
       const due = nextReportDue(r, asOf, fyeMd);
       return {

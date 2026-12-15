@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "File: Copy of annual financial report to the Attorney General (RSA 289:12), Yearly. No due date in the statute. Not needed if the same report is already filed with a town, city, county or state agency.",
     "Pre-need: regulator is Board of Registration of Funeral Directors and Embalmers, Office of Professional Licensure and Certification.",
     "Trust: All money paid is deposited in a separate account held as mortuary trustee.",
     "Deposit timing: Within 30 days after receipt.",
@@ -243,7 +244,21 @@
     },
     "warnings": []
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Yearly. No due date in the statute. Not needed if the same report is already filed with a town, city, county or state agency.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Copy of annual financial report to the Attorney General (RSA 289:12)",
+     "rule": "nh-pc-report-copy-of-annual-financial-report-to-the-a@base",
+     "source": "https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm",
+     "status": "check",
+     "verified": true
+    }
+   ]
   }
  }
 ]

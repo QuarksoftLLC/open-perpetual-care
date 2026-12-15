@@ -1,9 +1,9 @@
 state: NH
 name: New Hampshire
 last_reviewed: '2026-12-14'
-summary: No state percentage for cemetery perpetual care was found. RSA 289:9 only lets cemetery corporations and
-  town trustees hold care funds in trust. Prepaid funeral money is deposited within 30 days in a separate account
-  held as mortuary trustee (RSA 325:45).
+summary: No state percentage for cemetery perpetual care was found. RSA 289:9 only lets cemetery corporations and town
+  trustees hold care funds in trust. Prepaid funeral money is deposited within 30 days in a separate account held as mortuary
+  trustee (RSA 325:45).
 perpetual_care:
   status: partial
   program_name: Cemetery trust funds (permissive)
@@ -11,6 +11,9 @@ perpetual_care:
   statutes:
   - cite: RSA 289:9
     url: https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
+    verified: true
+  - cite: RSA 289:12 (annual report)
+    url: https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
     verified: true
   applies_to: Cemetery corporations and municipal trustees of trust funds.
   exemptions: []
@@ -21,11 +24,37 @@ perpetual_care:
   income: Trust income may be used for care, improvement or embellishment of the cemetery or a lot.
   unitrust: null
   trustee: Cemetery corporation or town trustees of trust funds.
-  reports: []
+  reports:
+  - name: Copy of annual financial report to the Attorney General (RSA 289:12)
+    due:
+      kind: other
+      days: null
+      date: null
+      text: Yearly. No due date in the statute. Not needed if the same report is already filed with a town, city, county
+        or state agency.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
+    id: nh-pc-report-copy-of-annual-financial-report-to-the-a
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
   audit_thresholds: null
   penalties: []
   verified: false
   notes: RSA 289:9 sets no deposit amount. Other parts of RSA 289 and charitable trust rules were not checked.
+  confirmed_none:
+    deposits:
+      text: RSA 289 sets no required share of lot sales for perpetual care. Any amount comes from the lot deed or local
+        bylaws.
+      source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    deposit_deadline:
+      text: No required deposit, so no deadline (RSA 289).
+      source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral funds (RSA 325:39 to 325:48)
@@ -75,6 +104,8 @@ preneed:
 sources_checked:
 - https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
 - https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+- https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+- https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
 unverified_items:
 - Whether any NH statute mandates a perpetual care deposit percentage.
 - Exact regulator name for prepaid funeral oversight.

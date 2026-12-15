@@ -1,9 +1,9 @@
 state: HI
 name: Hawaii
 last_reviewed: '2026-12-14'
-summary: Hawaii cemetery authorities selling perpetual care transfer at least $1 per square foot of interment space,
-  $50 per crypt and $15 per niche to a trustee within 30 days of final payment. Pre-need sellers trust all payments
-  after acquisition costs (at most 30% of price) within 30 days. Licensed by the DCCA director.
+summary: Hawaii cemetery authorities selling perpetual care transfer at least $1 per square foot of interment space, $50
+  per crypt and $15 per niche to a trustee within 30 days of final payment. Pre-need sellers trust all payments after
+  acquisition costs (at most 30% of price) within 30 days. Licensed by the DCCA director.
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -16,6 +16,9 @@ perpetual_care:
     verified: true
   - cite: HRS 441-37 and 441-39
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0037.htm
+    verified: true
+  - cite: HRS 441-24.5 (audited statement)
+    url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
     verified: true
   applies_to: Cemetery authorities selling perpetual care.
   exemptions: []
@@ -54,7 +57,20 @@ perpetual_care:
   income: Paid to the cemetery on vouchers for reasonable care costs; reserves allowed; surplus becomes principal.
   unitrust: null
   trustee: Bank or trust company authorized in Hawaii, or an unaffiliated board of trustees with a $100,000 bond.
-  reports: []
+  reports:
+  - name: Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Within 90 days after the close of the books, fiscal or calendar year, to the DCCA director.
+    form_url: null
+    cpa_audit: An audited financial statement every year.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
+    id: hi-pc-report-audited-financial-statement-of-perpetual
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
   audit_thresholds: null
   penalties: []
   verified: false
@@ -76,8 +92,8 @@ preneed:
   trust_rules:
   - line: all
     percent: 70
-    description: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus
-      cost. At least 70% of price is trusted.
+    description: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost.
+      At least 70% of price is trusted.
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     id: hi-pn-all
@@ -105,6 +121,7 @@ sources_checked:
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0037.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
 unverified_items:
 - Annual report requirements and due dates (perpetual care and pre-need).
 - Penalties under HRS 441.

@@ -1,9 +1,9 @@
 state: ME
 name: Maine
 last_reviewed: '2026-12-14'
-summary: Cemeteries that sell lots put at least 30% of lot and plot sale proceeds into a perpetual care fund (13
-  MRSA 1306). Prepaid funeral money is deposited in full within 10 days in a separate account held as mortuary trustee
-  (32 MRSA 1401).
+summary: Cemeteries that sell lots put at least 30% of lot and plot sale proceeds into a perpetual care fund (13 MRSA
+  1306). Prepaid funeral money is deposited in full within 10 days in a separate account held as mortuary trustee (32
+  MRSA 1401).
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -43,6 +43,12 @@ perpetual_care:
   penalties: []
   verified: false
   notes: Section 1306 names no regulator, report or penalty. Other sections were not checked.
+  confirmed_none:
+    reports:
+      text: No report in 13 MRSA 1306. Sections 1264 and 1348-1349 were not read yet.
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearranged funeral agreements

@@ -2,9 +2,9 @@ state: WY
 name: Wyoming
 last_reviewed: '2026-12-14'
 summary: Privately owned cemeteries keep an irrevocable perpetual care trust in a Wyoming bank, start it with $10,000,
-  deposit within 30 days after month end, and file an annual report with the Department of Insurance by March 1.
-  The per-sale deposit amount is in statute and was not confirmed. Preneed funeral funds are supervised by the Department
-  of Insurance; the trust percentage was not found.
+  deposit within 30 days after month end, and file an annual report with the Department of Insurance by March 1. The per-sale
+  deposit amount is in statute and was not confirmed. Preneed funeral funds are supervised by the Department of Insurance;
+  the trust percentage was not found.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund (privately owned cemeteries)
@@ -86,16 +86,38 @@ preneed:
   - cite: W.S. 26-32-102 (funds held as a trust)
     url: null
     verified: false
-  applies_to: Anyone selling caskets, vaults, monuments, burial supplies or funeral services before death for later
-    delivery.
-  trust_rules: []
-  deposit_deadline: null
+  - cite: Wyoming Insurance Department Rules, Chapter 2, Section 3
+    url: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    verified: false
+  applies_to: Anyone selling caskets, vaults, monuments, burial supplies or funeral services before death for later delivery.
+  trust_rules:
+  - id: wy-pn-all
+    line: all
+    percent: 100
+    description: At least 100% of all funds received, deposited with an approved depository or invested under the rules.
+    verified: false
+    source: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be
+      outdated.
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt.
+    verified: false
+    source: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    id: wy-pn-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be
+      outdated.
   seller_retention: null
-  holders: Wyoming bank, trust company or federal savings and loan, or an irrevocable preneed trust invested under
-    W.S. 4-10-901 and 4-10-902.
+  holders: Wyoming bank, trust company or federal savings and loan, or an irrevocable preneed trust invested under W.S.
+    4-10-901 and 4-10-902.
   income: Earnings on an irrevocable trust may go to the seller, but only when corpus is withdrawn.
-  cancellation: No cancellation or refund demand after funds go into an irrevocable preneed trust. Buyers get notice
-    of cancellation rights.
+  cancellation: No cancellation or refund demand after funds go into an irrevocable preneed trust. Buyers get notice of
+    cancellation rights.
   insurance_funding_allowed: null
   reports:
   - name: Preneed annual trust report and license renewal
@@ -112,18 +134,20 @@ preneed:
   audit_thresholds: Department supervises and audits the funds.
   penalties: []
   verified: false
-  notes: Trust percentage and deadline are set by department rule, not found. GAO-12-91SP (2011) lists 100% for
-    funeral goods and services, unverified.
+  notes: Trust percentage and deadline are set by department rule, not found. GAO-12-91SP (2011) lists 100% for funeral
+    goods and services, unverified.
 sources_checked:
 - https://wyoleg.gov/arules/2012/rules/ARR23-010.PDF
 - https://doi.wyo.gov/companies/cemeteries
 - https://doi.wyo.gov/companies/pre-need-funeral
 - https://www.wyoleg.gov/2025/Enroll/HB0181.pdf
 - https://wyoleg.gov/statutes/compress/title35.pdf
+- https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
 unverified_items:
 - Per-sale perpetual care deposit (90 cents per square foot, W.S. 35-8-103) and any crypt or mausoleum amount.
 - W.S. 35-8-404 mausoleum trust terms.
 - Preneed trust percentage and deposit deadline (GAO 2011 says 100%).
 - W.S. 26-1-107 penalty text.
 - Insurance-funded preneed.
+- 'Pre-need trust share and deadline: check Insurance Department rules adopted after 2025 HB0181 (W.S. 26-32-101).'
 notes: Some sources are pending re-verification (2026-12-15). See unverified items.

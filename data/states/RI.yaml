@@ -1,9 +1,8 @@
 state: RI
 name: Rhode Island
 last_reviewed: '2026-12-14'
-summary: Cemeteries put at least 20% of the sale price of each lot, crypt or niche sold with perpetual care into
-  a separate perpetual care fund (R.I. Gen. Laws 23-18-8.1). Funeral service contract money goes into escrow within
-  15 days (5-33.1-4).
+summary: Cemeteries put at least 20% of the sale price of each lot, crypt or niche sold with perpetual care into a separate
+  perpetual care fund (R.I. Gen. Laws 23-18-8.1). Funeral service contract money goes into escrow within 15 days (5-33.1-4).
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -60,6 +59,13 @@ perpetual_care:
   penalties: []
   verified: false
   notes: null
+  confirmed_none:
+    reports:
+      text: No report section in R.I. Gen. Laws ch. 23-18. A proposed annual report to the Attorney General (23-18-8.4,
+        2021 and 2022 bills) does not appear in the current code. Sections 8.2 and 8.3 were not read in full.
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Funeral service contracts (R.I. Gen. Laws chapter 5-33.1)
@@ -113,6 +119,7 @@ preneed:
 sources_checked:
 - https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
 - https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
 unverified_items:
 - Perpetual care regulator, deadline, reports and penalties.
 - Section 23-18-8.3 principal rule.

@@ -70,29 +70,143 @@
   "expect": {
    "checklist": [
     "Perpetual care (some rules unverified): regulator is Illinois Office of the Comptroller.",
-    "Deposit timing: Not captured. Statute site unreachable.",
+    "Deposit: Greater of $1 per square foot or 15% of the sales price or imputed value, at least $25 per interment right.",
+    "Deposit: At least 10% of the sales price or imputed value, at least $25 per entombment right.",
+    "Deposit: At least 10% of the sales price or imputed value, at least $15 per inurnment right.",
+    "Deposit timing: Within 30 days after the close of the month the final payment was received (or the right was given away).",
     "File: Illinois Cemetery Care Act Annual Report PLUS Bank Confirmation, 75 days after fiscal year end. 60 day extension on written request. $10 fee. (for FYE 2025-12-31: 2026-03-16)",
     "Penalty: $5 for each day the annual report is late (760 ILCS 100/12).",
     "Pre-need (some rules unverified): regulator is Illinois Office of the Comptroller.",
     "Trust: Funeral contracts, 85% per GAO-12-91SP (2011). Not confirmed in statute.",
     "Trust: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.",
+    "Deposit timing: Cemetery pre-need: within 30 days after the end of the month of receipt (815 ILCS 390/15(b)). Funeral pre-need: probably within 30 days of receipt (225 ILCS 45/2(a)), not checked yet.",
     "File: Funeral or Burial Funds Act Annual Report PLUS Bank Confirmation, 75 days after fiscal year end, 60 day extension on request. (for FYE 2025-12-31: 2026-03-16)",
     "File: Illinois Pre-Need Cemetery Sales Act Annual Report PLUS Bank Confirmation, 75 days after fiscal year end, 60 day extension on request. (for FYE 2025-12-31: 2026-03-16)",
     "Penalty: Late report. $5 per day for days 1 to 15, $10 for 16 to 30, $15 for 31 to 45, $20 from day 46 (225 ILCS 45/3, 815 ILCS 390/20).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
-    "lines": [],
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "Greater of $1 per square foot or 15% of the sales price or imputed value, at least $25 per interment right.",
+      "due": "2026-06-30",
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "il-interment",
+      "status": "on_time",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "paid_in_full": null,
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200,
+        "variant": null
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "il-interment@base",
+       "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
+       "statutes": [
+        "760 ILCS 100 (Cemetery Care Act)",
+        "760 ILCS 100/12",
+        "760 ILCS 100/4 (care fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "At least 10% of the sales price or imputed value, at least $25 per entombment right.",
+      "due": "2026-06-30",
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "il-entombment",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "paid_in_full": null,
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $25.00 = $25.00) = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "il-entombment@base",
+       "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
+       "statutes": [
+        "760 ILCS 100 (Cemetery Care Act)",
+        "760 ILCS 100/12",
+        "760 ILCS 100/4 (care fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "At least 10% of the sales price or imputed value, at least $15 per inurnment right.",
+      "due": "2026-07-30",
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "il-inurnment",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "paid_in_full": null,
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "greater of (10% x $3,000.00 = $300.00, minimum $15.00 = $15.00) = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "il-inurnment@base",
+       "source": "https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/",
+       "statutes": [
+        "760 ILCS 100 (Cemetery Care Act)",
+        "760 ILCS 100/12",
+        "760 ILCS 100/4 (care fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
     "state": "IL",
-    "total": "0.00",
-    "totals": {},
+    "total": "2550.00",
+    "totals": {
+     "Care fund": "2550.00"
+    },
     "warnings": [
-     "S1: no IL deposit rule in effect on 2026-05-10 for item 'ground'.",
-     "S2: no IL deposit rule in effect on 2026-05-10 for item 'crypt'.",
-     "S3: no IL deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no IL deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "IL: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "IL: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -143,7 +257,8 @@
      "P2: no IL trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no IL trust rule in effect on 2026-06-25 for line 'cash_advance'.",
      "P4: no IL trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
     ]
    },
    "reports": [

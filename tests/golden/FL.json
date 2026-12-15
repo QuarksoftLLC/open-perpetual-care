@@ -73,6 +73,7 @@
     "Deposit: 10% of the price of each burial right, at least $25 per burial right (sales after 1993-09-30). Deposited as payments come in.",
     "Deposit: General endowments for care of the cemetery are deposited in full when received.",
     "Deposit timing: No later than 30 days after the close of the month the payment was received.",
+    "File: Care and maintenance trust fund financial report (Fla. Stat. 497.269), On or before April 1 each year. The trustee files on forms set by rule. (for FYE 2025-12-31: 2026-04-01)",
     "Pre-need: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services.",
     "Trust: 70% of the price collected for services sold and facilities rented.",
     "Trust: 100% of the price collected for cash advance items.",
@@ -112,7 +113,8 @@
        "rule": "fl-burial-right@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
-        "Fla. Stat. 497.268"
+        "Fla. Stat. 497.268",
+        "Fla. Stat. 497.269 (trust fund reports)"
        ],
        "verified": true
       },
@@ -252,6 +254,19 @@
     {
      "days_late": 90,
      "due": "2026-04-01",
+     "due_text": "On or before April 1 each year. The trustee files on forms set by rule.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Care and maintenance trust fund financial report (Fla. Stat. 497.269)",
+     "rule": "fl-pc-report-care-and-maintenance-trust-fund-financia@base",
+     "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.269",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 90,
+     "due": "2026-04-01",
      "due_text": "On or before April 1 each year for the prior calendar year.",
      "form_url": null,
      "penalty_estimate": null,
@@ -310,7 +325,8 @@
        "rule": "fl-burial-right@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
-        "Fla. Stat. 497.268"
+        "Fla. Stat. 497.268",
+        "Fla. Stat. 497.269 (trust fund reports)"
        ],
        "verified": true
       },

@@ -1,10 +1,10 @@
 state: IL
 name: Illinois
 last_reviewed: '2026-12-14'
-summary: The Comptroller licenses privately operated cemeteries holding care funds under the Cemetery Care Act.
-  Annual reports are due 75 days after fiscal year end, with a $5 per day late penalty. Deposit percentages could
-  not be read because the ILGA statute site was unreachable. Pre-need funeral and cemetery trusts are also Comptroller
-  licensed; trust percentages are unverified.
+summary: The Comptroller licenses privately operated cemeteries holding care funds under the Cemetery Care Act. Annual
+  reports are due 75 days after fiscal year end, with a $5 per day late penalty. Deposit percentages could not be read
+  because the ILGA statute site was unreachable. Pre-need funeral and cemetery trusts are also Comptroller licensed; trust
+  percentages are unverified.
 perpetual_care:
   status: required
   program_name: Cemetery care fund (Cemetery Care Act)
@@ -18,24 +18,75 @@ perpetual_care:
   - cite: 760 ILCS 100/12
     url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     verified: true
+  - cite: 760 ILCS 100/4 (care fund deposits)
+    url: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
+    verified: true
   applies_to: Licensed cemeteries that accept care funds.
   exemptions:
   - Licensees holding under $15,000 in care funds are excused from the bond (760 ILCS 100/9(c)).
   minimum_fund: null
-  deposits: []
+  deposits:
+  - id: il-interment
+    item: ground
+    fund: Care fund
+    description: Greater of $1 per square foot or 15% of the sales price or imputed value, at least $25 per interment
+      right.
+    percent: 15
+    basis: gross_price
+    min_amount: 25
+    per_sqft: 1
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+  - id: il-entombment
+    item: crypt
+    fund: Care fund
+    description: At least 10% of the sales price or imputed value, at least $25 per entombment right.
+    percent: 10
+    basis: gross_price
+    min_amount: 25
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+  - id: il-inurnment
+    item: niche
+    fund: Care fund
+    description: At least 10% of the sales price or imputed value, at least $15 per inurnment right.
+    percent: 10
+    basis: gross_price
+    min_amount: 15
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
   deposit_deadline:
-    kind: other
-    days: null
-    text: Not captured. Statute site unreachable.
-    verified: false
-    source: null
+    kind: days_after_month_paid_in_full
+    days: 30
+    text: Within 30 days after the close of the month the final payment was received (or the right was given away).
+    verified: true
+    source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     id: il-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
   principal: null
   income: null
   unitrust: null
-  trustee: Funds over $500,000 must be held by independent trustee(s) (760 ILCS 100/3). Fidelity bond or letter
-    of credit of the greater of 10% of care funds (excluding the first $15,000) or $1,000.
+  trustee: Funds over $500,000 must be held by independent trustee(s) (760 ILCS 100/3). Fidelity bond or letter of credit
+    of the greater of 10% of care funds (excluding the first $15,000) or $1,000.
   reports:
   - name: Illinois Cemetery Care Act Annual Report PLUS Bank Confirmation
     due:
@@ -87,7 +138,17 @@ preneed:
     source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
     id: il-pn-cemetery-merchandise
     retrieved: '2026-12-14'
-  deposit_deadline: null
+  deposit_deadline:
+    kind: other
+    days: null
+    text: 'Cemetery pre-need: within 30 days after the end of the month of receipt (815 ILCS 390/15(b)). Funeral pre-need:
+      probably within 30 days of receipt (225 ILCS 45/2(a)), not checked yet.'
+    verified: false
+    source: https://codes.findlaw.com/il/chapter-815-business-transactions/il-st-sect-815-390-15/
+    id: il-pn-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint. The funeral half is unverified.
   seller_retention: null
   holders: Corporate fiduciary or trustee with a written agreement with the licensee.
   income: null
@@ -118,8 +179,8 @@ preneed:
     retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
-  - text: Late report. $5 per day for days 1 to 15, $10 for 16 to 30, $15 for 31 to 45, $20 from day 46 (225 ILCS
-      45/3, 815 ILCS 390/20).
+  - text: Late report. $5 per day for days 1 to 15, $10 for 16 to 30, $15 for 31 to 45, $20 from day 46 (225 ILCS 45/3,
+      815 ILCS 390/20).
     per_day: 5
     verified: true
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
@@ -132,10 +193,10 @@ sources_checked:
 - https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
 - https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
 - https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1057&ChapterID=61 (unreachable, TLS and connect failure)
+- https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
 unverified_items:
-- Care fund deposit amounts per grave, crypt and niche (760 ILCS 100).
-- Care fund deposit deadline.
 - Funeral pre-need trust percentage (85% per GAO 2011).
 - Pre-need cemetery trust percentage (50% per GAO 2011).
-- Pre-need deposit deadlines.
 - Cancellation and seller retention rules.
+- Funeral pre-need deposit deadline under 225 ILCS 45/2(a) (Funeral or Burial Funds Act).
+- Check the Cemetery Care Act deposit amounts against the official ilga.gov text.

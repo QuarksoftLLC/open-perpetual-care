@@ -1,9 +1,9 @@
 state: DE
 name: Delaware
 last_reviewed: '2026-12-14'
-summary: For-profit sellers of burial lots with perpetual care must put at least one tenth of each lot's gross price
-  into a permanent lot care fund held by a bank trustee. There is no state trust regulator or annual report for
-  it. Preneed funeral payments are 100% trust funds deposited within 30 days and supervised by the State Bank Commissioner.
+summary: For-profit sellers of burial lots with perpetual care must put at least one tenth of each lot's gross price into
+  a permanent lot care fund held by a bank trustee. There is no state trust regulator or annual report for it. Preneed
+  funeral payments are 100% trust funds deposited within 30 days and supervised by the State Bank Commissioner.
 perpetual_care:
   status: partial
   program_name: Permanent lot care fund
@@ -44,8 +44,15 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: true
-  notes: Sale records must be open to the Attorney General. All cemeteries register with the Cemetery Board every
-    5 years (29 Del. C. 7906A). Counties may set maintenance rules for for-profit cemeteries (9 Del. C. 1003).
+  notes: Sale records must be open to the Attorney General. All cemeteries register with the Cemetery Board every 5 years
+    (29 Del. C. 7906A). Counties may set maintenance rules for for-profit cemeteries (9 Del. C. 1003).
+  confirmed_none:
+    reports:
+      text: No annual report. 12 Del. C. 3554(b) requires sales records open to the Attorney General for inspection. 29
+        Del. C. ch. 79A has no report either.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral contract trust accounts
@@ -66,8 +73,7 @@ preneed:
   trust_rules:
   - line: all
     percent: 100
-    description: All payments are trust funds deposited in an insured institution. Burial insurance policies are
-      excluded.
+    description: All payments are trust funds deposited in an insured institution. Burial insurance policies are excluded.
     verified: true
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-all
@@ -83,8 +89,8 @@ preneed:
   seller_retention: None.
   holders: Insured depository institution or insured credit union. Licensee files a $50,000 to $200,000 surety bond.
   income: All earnings stay with principal.
-  cancellation: Revocable accounts refund all payments plus earnings on 15 days notice. Optional irrevocable trust
-    capped at $15,000.
+  cancellation: Revocable accounts refund all payments plus earnings on 15 days notice. Optional irrevocable trust capped
+    at $15,000.
   insurance_funding_allowed: true
   reports:
   - name: Periodic reports to the State Bank Commissioner

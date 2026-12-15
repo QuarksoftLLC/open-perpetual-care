@@ -76,6 +76,8 @@
     "File: Privately Owned Cemetery Annual Report, On or before March 1 each year. 30-day extension on written request. $60 renewal fee. (for FYE 2025-12-31: 2026-03-01)",
     "Penalty: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).",
     "Pre-need (some rules unverified): regulator is Wyoming Department of Insurance.",
+    "Trust: At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+    "Deposit timing: Within 30 days after receipt.",
     "File: Preneed annual trust report and license renewal, No later than March 1 each year. 30-day extension on written request. (for FYE 2025-12-31: 2026-03-01)",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
@@ -132,15 +134,164 @@
     ]
    },
    "preneed": {
-    "lines": [],
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "wy-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "contract_price": null,
+        "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "Wyoming Insurance Department Rules, Chapter 2, Section 3"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "4000.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "wy-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "contract_price": null,
+        "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "Wyoming Insurance Department Rules, Chapter 2, Section 3"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "800.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "wy-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "contract_price": null,
+        "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-25",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "Wyoming Insurance Department Rules, Chapter 2, Section 3"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "1500.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "wy-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is Cornell LII, an unofficial copy with no date. 2025 HB0181 told the department to adopt new rules, so this may be outdated.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "contract_price": null,
+        "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-20",
+        "variant": null,
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "Wyoming Insurance Department Rules, Chapter 2, Section 3"
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
     "state": "WY",
-    "total": "0.00",
-    "totals": {},
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
     "warnings": [
-     "P1: no WY trust rule in effect on 2026-05-10 for line 'services'.",
-     "P2: no WY trust rule in effect on 2026-05-10 for line 'merchandise'.",
-     "P3: no WY trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no WY trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
     ]
    },
    "reports": [

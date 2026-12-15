@@ -75,6 +75,7 @@
     "Deposit: Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.",
     "Deposit: Community columbarium, at least $20 per niche sold or transferred.",
     "Deposit timing: Paid in proportion from each payment on the sale price. Timing not confirmed.",
+    "File: Perpetual care fund accounting and report to the State Board (IC 23-14-48-7), The trustee files with the State Board of Funeral and Cemetery Service within 105 days after fiscal year end (and with the cemetery owner within 90 days). (for FYE 2025-12-31: 2026-04-15) CPA: No routine CPA audit. The Board may order one, at the cemetery's cost, if the trustee doesn't comply.",
     "Penalty: Knowing violation is a Class A misdemeanor. Misusing fund money is a Class C felony.",
     "Pre-need (some rules unverified): regulator is Indiana State Board of Funeral and Cemetery Service.",
     "Trust: The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
@@ -364,7 +365,21 @@
     },
     "warnings": []
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 76,
+     "due": "2026-04-15",
+     "due_text": "The trustee files with the State Board of Funeral and Cemetery Service within 105 days after fiscal year end (and with the cemetery owner within 90 days).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Perpetual care fund accounting and report to the State Board (IC 23-14-48-7)",
+     "rule": "in-pc-report-perpetual-care-fund-accounting-and-repor@base",
+     "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  }
 ]

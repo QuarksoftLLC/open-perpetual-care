@@ -1,9 +1,9 @@
 state: MA
 name: Massachusetts
 last_reviewed: '2026-12-14'
-summary: No fixed share of ordinary lot sales is required for perpetual care. Community mausoleums built since 1936
-  put at least 30% of crypt sales into a separate fund. Pre-need funeral money goes into a trust or insurance within
-  5 business days after the cooling-off period.
+summary: No fixed share of ordinary lot sales is required for perpetual care. Community mausoleums built since 1936 put
+  at least 30% of crypt sales into a separate fund. Pre-need funeral money goes into a trust or insurance within 5 business
+  days after the cooling-off period.
 perpetual_care:
   status: partial
   program_name: Permanent care and improvement fund
@@ -18,8 +18,11 @@ perpetual_care:
   - cite: M.G.L. c. 114, Sec. 25 (town cemeteries)
     url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section25
     verified: true
-  applies_to: Private cemeteries established on or after July 1, 1936. Community mausoleums established on or after
-    July 1, 1936.
+  - cite: M.G.L. c. 180 Sec. 26A (annual report)
+    url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A
+    verified: true
+  applies_to: Private cemeteries established on or after July 1, 1936. Community mausoleums established on or after July
+    1, 1936.
   exemptions:
   - Cemeteries established before July 1, 1936 (Sec. 43C).
   - Cemeteries owned and operated by a church or religious society (Sec. 43C).
@@ -37,17 +40,42 @@ perpetual_care:
     retrieved: '2026-12-14'
   - id: ma-lot
     item: other
-    description: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt
-      is paid goes to the permanent care and improvement fund.
+    description: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt is
+      paid goes to the permanent care and improvement fund.
     verified: true
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
     retrieved: '2026-12-14'
-  deposit_deadline: null
+  deposit_deadline:
+    kind: other
+    days: null
+    text: No day count is set. Lot money left after land debt goes into the fund (c. 114 Sec. 43C). For crypts, at least
+      30% of proceeds as received, in full or in installments (Sec. 43J).
+    verified: true
+    source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
+    id: ma-pc-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
   principal: null
   income: Mausoleum fund income goes to care, maintenance and improvement of the mausoleum.
   unitrust: null
   trustee: null
-  reports: []
+  reports:
+  - name: Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180
+      Sec. 26A)
+    due:
+      kind: fixed_date
+      days: null
+      date: 11-01
+      text: On or before November 1 each year. A cemetery corporation certifies that it holds perpetual care funds in
+        trust and attaches the trust agreement. $15 fee.
+    form_url: https://www.sec.state.ma.us/divisions/corporations/download/180npcar.pdf
+    cpa_audit: null
+    verified: true
+    source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A
+    id: ma-pc-report-nonprofit-annual-report-to-the-secretary
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. This is the
+      general nonprofit report, not a financial report on the fund.
   audit_thresholds: null
   penalties: []
   verified: false
@@ -79,15 +107,14 @@ preneed:
   deposit_deadline:
     kind: other
     days: null
-    text: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14
-      days.
+    text: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14 days.
     verified: true
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
     id: ma-pn-deposit-deadline
     retrieved: '2026-12-14'
   seller_retention: None found. Surplus kept by the firm only for cost-protected categories.
-  holders: A federal or state chartered bank with trust powers, or a trust company, in Massachusetts. Managed under
-    M.G.L. c. 203C.
+  holders: A federal or state chartered bank with trust powers, or a trust company, in Massachusetts. Managed under M.G.L.
+    c. 203C.
   income: null
   cancellation: Refund on written cancellation to the extent 239 CMR 4.07 allows (not read).
   insurance_funding_allowed: true
@@ -111,6 +138,7 @@ sources_checked:
 - https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
 - https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
 - https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
+- https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A
 unverified_items:
 - Length of the pre-need cooling-off period (239 CMR 4.07).
 - Pre-need contract report due date and content.

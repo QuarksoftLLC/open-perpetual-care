@@ -4,6 +4,16 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Coverage pass 1, from official legislature and regulator sources where they let us read them, and
+  labeled unofficial reprints (FindLaw, Cornell LII) where not. Each new rule's change_note says which. These fill
+  gaps in existing law, so they're dated from the start (no effective_from). Report due dates added: AR, CA, FL,
+  HI, IN, MA, NE, NH, NM, OR, WA. Late-filing penalties: AR, CA, NM. IL Cemetery Care Act deposit amounts and
+  deadline. MA perpetual care deposit timing. Pre-need trust share and deadline: OK (official), WY (unofficial,
+  unverified, may be outdated after 2025 HB0181). Pre-need deadline: AR (20 business days), IL (partly checked).
+  New `confirmed_none` field records where we read the law and it sets nothing: DE reports, NH deposits and
+  deadline (verified), plus AZ, ME, RI, VT, WV reports and NM pre-need deadline (still pending a full read).
+  Coverage goes from 53% to 55% of fields filled and checked, and from 30 to 33 states with the core numbers.
+  Goldens rebased for the 14 states whose answers changed.
 - 2026-12-15 State-first page (redesign option A): the page now opens on "What does your state require?". Pick a
   state, say whether you run a cemetery or a funeral home or you're a CPA, and see what goes into the trust, the
   deposit deadline with a worked example, the next report date, penalties and the regulator. A Timeline switch shows
@@ -49,9 +59,24 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-15 CORRECTION IL/perpetual_care/deposit_deadline/il-pc-deposit-deadline@base: Filled a gap: the record said 'Not captured'. 760 ILCS 100/4 sets 30 days after the close of the month of final payment.
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 WA: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 OR: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 OK: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 NM: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 NH: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 NE: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 MA: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 IN: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 IL: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 HI: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 FL: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 CA: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
+- 2026-12-15 AR: Coverage pass 1 (2026-12-15): filled gaps from the statute (reports, deposits or pre-need rules). See CHANGELOG.
 - 2026-12-15 PA: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
 - 2026-12-15 NM: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
 - 2026-12-15 IL: Restored citations re-fetched 2026-12-15 (traces only: source, verified)

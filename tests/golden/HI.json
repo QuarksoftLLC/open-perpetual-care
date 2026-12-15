@@ -74,6 +74,7 @@
     "Deposit: Not less than $50 per mausoleum crypt.",
     "Deposit: Not less than $15 per niche.",
     "Deposit timing: Not later than 30 days after receipt of final payment of the purchase price.",
+    "File: Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5), Within 90 days after the close of the books, fiscal or calendar year, to the DCCA director. (for FYE 2025-12-31: 2026-03-31) CPA: An audited financial statement every year.",
     "Pre-need (some rules unverified): regulator is Director of Commerce and Consumer Affairs (DCCA).",
     "Trust: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
     "Deposit timing: Not later than 30 days after receipt of payment.",
@@ -111,7 +112,8 @@
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
-        "HRS 441-37 and 441-39"
+        "HRS 441-37 and 441-39",
+        "HRS 441-24.5 (audited statement)"
        ],
        "verified": true
       },
@@ -147,7 +149,8 @@
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
-        "HRS 441-37 and 441-39"
+        "HRS 441-37 and 441-39",
+        "HRS 441-24.5 (audited statement)"
        ],
        "verified": true
       },
@@ -183,7 +186,8 @@
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
-        "HRS 441-37 and 441-39"
+        "HRS 441-37 and 441-39",
+        "HRS 441-24.5 (audited statement)"
        ],
        "verified": true
       },
@@ -354,7 +358,21 @@
     },
     "warnings": []
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "Within 90 days after the close of the books, fiscal or calendar year, to the DCCA director.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5)",
+     "rule": "hi-pc-report-audited-financial-statement-of-perpetual@base",
+     "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  }
 ]
