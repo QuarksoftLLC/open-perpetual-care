@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-rights-15pct@base",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
@@ -146,7 +146,7 @@
         "sqft": null
        },
        "math": "greater of (15% x $12,000.00 = $1,800.00, minimum $20.00 = $20.00) = $1,800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-rights-15pct@base",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
@@ -181,7 +181,7 @@
         "sqft": null
        },
        "math": "greater of (15% x $3,000.00 = $450.00, minimum $20.00 = $20.00) = $450.00, x 2 units = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-rights-15pct@base",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
@@ -216,7 +216,7 @@
         "sqft": null
        },
        "math": "greater of (15% x $500.00 = $75.00, minimum $20.00 = $20.00) = $75.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-rights-15pct@base",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
@@ -261,7 +261,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-pn-all@base",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
@@ -294,7 +294,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-pn-all@base",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
@@ -327,7 +327,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-pn-all@base",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
@@ -360,7 +360,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mi-pn-all@base",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [

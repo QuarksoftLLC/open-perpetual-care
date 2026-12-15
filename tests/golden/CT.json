@@ -108,7 +108,7 @@
         "sqft": null
        },
        "math": "$100.00 flat = $100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-crypt@base",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
@@ -142,7 +142,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-niche@base",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
@@ -188,7 +188,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-pn-all@base",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
@@ -219,7 +219,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-pn-all@base",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
@@ -250,7 +250,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-pn-all@base",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
@@ -281,7 +281,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ct-pn-all@base",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [

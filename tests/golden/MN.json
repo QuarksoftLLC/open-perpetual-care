@@ -109,7 +109,7 @@
         "sqft": 200
        },
        "math": "20% x $5,000.00 = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-lot@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-mausoleum@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
@@ -181,7 +181,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-mausoleum-niche@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
@@ -228,7 +228,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-pn-all@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
@@ -259,7 +259,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-pn-all@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
@@ -290,7 +290,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-pn-all@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
@@ -321,7 +321,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mn-pn-all@base",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [

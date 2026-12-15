@@ -1,6 +1,6 @@
 state: AK
 name: Alaska
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Alaska has no cemetery perpetual care deposit law found in AS 10.30 (cemetery associations). Pre-need funeral
   money must be placed in a separate insured trust within 5 days under the Unfair Trade Practices Act, AS 45.50.471(b)(24).
   Cemetery lots and markers are excluded.
@@ -44,7 +44,7 @@ preneed:
     verified: true
     source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
     id: ak-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 5
@@ -52,7 +52,7 @@ preneed:
     verified: true
     source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
     id: ak-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None, but a separate disclosed fee for consultation or arrangement is allowed.
   holders: Federally insured financial institution as trustee.
   income: Interest accrues to the trust.

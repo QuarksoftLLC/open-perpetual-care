@@ -1,6 +1,6 @@
 state: GA
 name: Georgia
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Perpetual care cemeteries deposit 15% of burial right price (CPI-indexed minimum, reported $75) and 7.5%
   of mausoleum, niche and crypt sales. Preneed dealers trust 100% of funeral services, cash advances and caskets,
   35% of monuments and burial services. Figures come from an older code mirror and are not verified against the
@@ -39,7 +39,7 @@ perpetual_care:
     cap: null
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ga-crypt
     item: crypt
     fund: null
@@ -52,7 +52,7 @@ perpetual_care:
     cap: null
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ga-niche
     item: niche
     fund: null
@@ -65,7 +65,7 @@ perpetual_care:
     cap: null
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -74,7 +74,7 @@ perpetual_care:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-6.html
     id: ga-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Irrevocable trust. Sales after 2000-07-01 go to a separate fund (rule 590-3-3-.05).
   income: An owner that has sold over 50% of available lots may withdraw 95% of trust income (rule 590-3-3-.05).
   unitrust: null
@@ -91,7 +91,7 @@ perpetual_care:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-6.html
     id: ga-pc-report-trustee-annual-financial-report-to-the-s
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -115,7 +115,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cash_advance
     percent: 100
     wholesale_multiple: null
@@ -123,7 +123,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-cash-advance
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: merchandise
     percent: 100
     wholesale_multiple: 1.1
@@ -131,7 +131,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 35
     wholesale_multiple: 1.2
@@ -140,7 +140,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     percent: 35
     wholesale_multiple: null
@@ -148,7 +148,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -156,7 +156,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: null
   holders: null
   income: null
@@ -174,7 +174,7 @@ preneed:
     verified: false
     source: https://law.onecle.com/georgia/title-10/10-14-7.html
     id: ga-pn-report-trustee-annual-financial-report-to-the-s
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

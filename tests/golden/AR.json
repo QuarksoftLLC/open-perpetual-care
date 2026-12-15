@@ -104,7 +104,7 @@
         "sqft": 200
        },
        "math": "20% x $5,000.00 = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-ground@base",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
@@ -138,7 +138,7 @@
         "sqft": null
        },
        "math": "5% x $12,000.00 = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-crypt@base",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
@@ -172,7 +172,7 @@
         "sqft": null
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-niche@base",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
@@ -217,7 +217,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
@@ -248,7 +248,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
@@ -279,7 +279,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
@@ -310,7 +310,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [

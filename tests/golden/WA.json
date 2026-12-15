@@ -106,7 +106,7 @@
         "sqft": 200
        },
        "math": "10% x $5,000.00 = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wa-grave@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
@@ -139,7 +139,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wa-crypt@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
@@ -172,7 +172,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wa-niche@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [

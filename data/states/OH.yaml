@@ -1,6 +1,6 @@
 state: OH
 name: Ohio
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Ohio cemetery operators keep an endowment care trust. New cemeteries (after 1970-07-01) start with $50,000,
   and every operator deposits at least 10% of gross sales proceeds from lots and rights within 30 days after the
   month the full price is received. Pre-need funeral payments go to a trustee within 30 days, less an initial service
@@ -43,7 +43,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.21
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -51,7 +51,7 @@ perpetual_care:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.21
     id: oh-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: All principal and capital gains, less taxes on gains, stay in the trust. The trust may not secure loans.
   income: Cemetery elects net ordinary income or a unitrust payout. Distributions pay trust costs and care of grounds
     and buildings.
@@ -74,7 +74,7 @@ perpetual_care:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.21
     id: oh-pc-report-annual-endowment-care-trust-affidavit-to
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Annual report of trust assets and investments, kept for inspection by interment right owners
     due:
       kind: other
@@ -82,7 +82,7 @@ perpetual_care:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.21
     id: oh-pc-report-annual-report-of-trust-assets-and-invest
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Violating ORC 1721.21 or 1721.211 is punishable by a fine of up to $5,000, up to 1 year in prison, or
@@ -90,7 +90,7 @@ perpetual_care:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.99
     id: oh-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Ohio reported 3,528 regulated cemeteries to GAO in 2011 (GAO-12-91SP, secondary).
 preneed:
@@ -124,7 +124,7 @@ preneed:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
     id: oh-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 30
     wholesale_multiple: 1.1
@@ -132,7 +132,7 @@ preneed:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     id: oh-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     percent: 70
     wholesale_multiple: null
@@ -140,7 +140,7 @@ preneed:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     id: oh-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -149,7 +149,7 @@ preneed:
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
     id: oh-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Initial service fee up to 10% of payments on guaranteed-price funeral contracts, collected only
     after installments are paid.
   holders: Ohio-licensed trust company, national bank or federal savings bank or association pledging securities,
@@ -169,14 +169,14 @@ preneed:
     verified: true
     source: https://codes.ohio.gov/ohio-administrative-code/rule-4717-10-01
     id: oh-pn-report-annual-preneed-funeral-contract-report-t
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Violating ORC 1721.211 is punishable by a fine up to $5,000, up to 1 year in prison, or both.
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.99
     id: oh-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Insurance and annuity funded contracts are outside ORC 4717.36.
 sources_checked:

@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-grave@base",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": null
        },
        "math": "5% x $12,000.00 = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-crypt@base",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
@@ -179,7 +179,7 @@
         "sqft": null
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-niche@base",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
@@ -224,7 +224,7 @@
         "wholesale_cost": null
        },
        "math": "75% x $6,000.00 = $4,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-pn-services@base",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
@@ -256,7 +256,7 @@
         "wholesale_cost": "1500"
        },
        "math": "75% x $4,000.00 = $3,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-pn-merchandise@base",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
@@ -288,7 +288,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-pn-cash-advance@base",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
@@ -320,7 +320,7 @@
         "wholesale_cost": "700"
        },
        "math": "60% x $1,500.00 = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "al-pn-outer-burial-container@base",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [

@@ -1,6 +1,6 @@
 state: KS
 name: Kansas
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Kansas cemetery corporations put 15% of each lot price (min $25), 10% of each community mausoleum crypt
   (min $100) and 5% of each garden crypt or niche (min $50) into a permanent maintenance fund within 30 days after
   month end, with quarterly reports to the Secretary of State. Pre-need funeral money is 100% deposited. Cemetery
@@ -44,7 +44,7 @@ perpetual_care:
     min_amount: 25
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ks-community-crypt
     item: crypt
     description: 10% of the purchase price of a community mausoleum crypt, not less than $100.
@@ -53,7 +53,7 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ks-garden-crypt
     item: crypt
     description: 5% of the purchase price of a garden mausoleum crypt, not less than $50.
@@ -62,7 +62,7 @@ perpetual_care:
     min_amount: 50
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ks-niche
     item: niche
     description: 5% of the purchase price of a niche, not less than $50.
@@ -71,7 +71,7 @@ perpetual_care:
     min_amount: 50
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -79,7 +79,7 @@ perpetual_care:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011.html
     id: ks-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: No part of principal may be used except for investment.
   income: Trustee pays net income to the cemetery at least annually and reports the calculation within 30 days.
   unitrust: null
@@ -95,7 +95,7 @@ perpetual_care:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
     id: ks-pc-report-quarterly-report-of-burial-space-sales-c
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Quarterly trustee report of deposits and distributions
     due:
       kind: other
@@ -103,24 +103,24 @@ perpetual_care:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
     id: ks-pc-report-quarterly-trustee-report-of-deposits-and
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Secretary of State may audit any cemetery at the cemetery's expense.
   penalties:
   - text: Misuse of the permanent maintenance fund is a severity level 7, nonperson felony.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011a.html
     id: ks-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Failure to register with the Secretary of State, civil penalty up to $1,000.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
     id: ks-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Failure to keep the fund 60 days after demand forfeits the cemetery corporation.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012d.html
     id: ks-pc-penalty-3
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Secretary of State may charge a fee up to $30 per interment sold (K.S.A. 17-1312a(g)).
 preneed:
@@ -144,28 +144,28 @@ preneed:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html
     id: ks-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: merchandise
     percent: 100
     description: All money paid for funeral merchandise such as caskets and vaults is deposited.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html
     id: ks-pn-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 50
     description: 50% of retail price of preneed cemetery merchandise (markers, vaults, urns, undeveloped crypts).
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
     id: ks-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     percent: 100
     description: 100% of retail price of preneed burial products or services.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
     id: ks-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 7
@@ -174,7 +174,7 @@ preneed:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0002.html
     id: ks-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Cemetery installment contracts may keep payments until 25% of the merchandise price is received.
   holders: Bank, credit union or savings and loan in a separate account; cemetery merchandise with a trustee.
   income: Earnings stay with the funeral account until death or refund.
@@ -189,19 +189,19 @@ preneed:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0021.html
     id: ks-pn-report-quarterly-cemetery-merchandise-report-to
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Violations are misdemeanors fined $100 to $500; misappropriation of $25,000 or more is a level 7 felony.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0005.html
     id: ks-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Misuse of the cemetery merchandise trust fund is a severity level 7, nonperson felony.
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0023.html
     id: ks-pn-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: null
 sources_checked:

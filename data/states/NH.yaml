@@ -1,6 +1,6 @@
 state: NH
 name: New Hampshire
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: No state percentage for cemetery perpetual care was found. RSA 289:9 only lets cemetery corporations and
   town trustees hold care funds in trust. Prepaid funeral money is deposited within 30 days in a separate account
   held as mortuary trustee (RSA 325:45).
@@ -47,7 +47,7 @@ preneed:
     verified: true
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -55,7 +55,7 @@ preneed:
     verified: true
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: null
   holders: NH bank, trust company, credit union, savings institution, licensed insurer, or bonded registered broker-dealer.
   income: null
@@ -69,7 +69,7 @@ preneed:
     verified: true
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Trustee gives the payor proof of deposit within 30 days. Excess at death is refunded to the estate.
 sources_checked:

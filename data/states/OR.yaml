@@ -1,6 +1,6 @@
 state: OR
 name: Oregon
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowment care cemeteries deposit 15% of each grave sale (minimum $5), 9% if sold with a grave liner, and
   5% for niches, crypts and private mausoleums, within 30 days of each payment. Pre-need sellers trust 90% of guaranteed
   contracts and 100% of nonguaranteed contracts within five business days.
@@ -29,7 +29,7 @@ perpetual_care:
     min_amount: 5
     verified: true
     source: https://oregon.public.law/statutes/ors_97.810
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: or-grave-liner
     item: other
     description: At least 9% of gross sales price for a grave sold with a grave liner installed at the time of sale.
@@ -37,7 +37,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://oregon.public.law/statutes/ors_97.810
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: or-niche
     item: niche
     description: At least 5% of gross sales price per niche.
@@ -45,7 +45,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://oregon.public.law/statutes/ors_97.810
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: or-crypt
     item: crypt
     description: At least 5% of gross sales price per crypt or private mausoleum.
@@ -53,7 +53,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://oregon.public.law/statutes/ors_97.810
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -61,7 +61,7 @@ perpetual_care:
     verified: true
     source: https://oregon.public.law/statutes/ors_97.810
     id: or-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -92,7 +92,7 @@ preneed:
     verified: true
     source: https://oregon.public.law/statutes/ors_97.941
     id: or-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -100,7 +100,7 @@ preneed:
     verified: true
     source: https://oregon.public.law/statutes/ors_97.941
     id: or-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: 10% on guaranteed contracts. None on nonguaranteed contracts, which trust 100% of amounts received.
   holders: Master trustee or depository.
   income: null

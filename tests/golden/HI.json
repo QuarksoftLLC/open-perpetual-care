@@ -104,7 +104,7 @@
         "sqft": 200
        },
        "math": "$1.00/sq ft x 200 sq ft = $200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-ground@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -138,7 +138,7 @@
         "sqft": null
        },
        "math": "minimum $50.00 = $50.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-crypt@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -172,7 +172,7 @@
         "sqft": null
        },
        "math": "minimum $15.00 = $15.00, x 2 units = $30.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-niche@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -217,7 +217,7 @@
         "wholesale_cost": null
        },
        "math": "70% x $6,000.00 = $4,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-pn-all@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -249,7 +249,7 @@
         "wholesale_cost": "1500"
        },
        "math": "70% x $4,000.00 = $2,800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-pn-all@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -281,7 +281,7 @@
         "wholesale_cost": null
        },
        "math": "70% x $800.00 = $560.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-pn-all@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
@@ -313,7 +313,7 @@
         "wholesale_cost": "700"
        },
        "math": "70% x $1,500.00 = $1,050.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "hi-pn-all@base",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [

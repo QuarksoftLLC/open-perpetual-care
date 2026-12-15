@@ -1,6 +1,6 @@
 state: LA
 name: Louisiana
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Perpetual or endowed care cemeteries need a $50,000 trust fund and deposit at least 10% of each interment
   space price. The cemetery reports within 90 days of business year end. Cemetery pre-need sales trust 70% of services
   and merchandise within 20 days after month end. Funeral pre-need money is trusted or sent to an insurer.
@@ -39,7 +39,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -47,7 +47,7 @@ perpetual_care:
     verified: false
     source: null
     id: la-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Principal is preserved. The fund or its income is never used for development.
   income: Net income, or a board-approved total return method.
   unitrust:
@@ -68,7 +68,7 @@ perpetual_care:
     verified: true
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-report-cemetery-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Trustee annual report
     due:
       kind: other
@@ -78,7 +78,7 @@ perpetual_care:
     verified: true
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-report-trustee-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -105,14 +105,14 @@ preneed:
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     percent: 70
     description: 70% of the price charged for each service.
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 20
@@ -121,7 +121,7 @@ preneed:
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: null
   holders: Funeral funds in individual accounts or CDs naming the establishment and recipient.
   income: Funeral trust interest stays for the recipient's benefit.
@@ -137,7 +137,7 @@ preneed:
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=631302
     id: la-pn-report-funeral-trust-accounts-annual-report-swo
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

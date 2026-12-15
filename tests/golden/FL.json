@@ -106,7 +106,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $25.00 = $25.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "fl-burial-right@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
@@ -152,7 +152,7 @@
         "wholesale_cost": null
        },
        "math": "70% x $6,000.00 = $4,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "fl-pn-services@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
@@ -183,7 +183,7 @@
         "wholesale_cost": "1500"
        },
        "math": "greater of (30% x $4,000.00 = $1,200.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $1,650.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "fl-pn-merchandise@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
@@ -214,7 +214,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "fl-pn-cash-advance@base",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [

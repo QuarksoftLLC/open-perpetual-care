@@ -113,7 +113,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-lot@base",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
@@ -146,7 +146,7 @@
         "sqft": null
        },
        "math": "greater of (15% x $7,000.00 = $1,050.00, minimum $50.00 = $50.00) = $1,050.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-crypt@base",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
@@ -179,7 +179,7 @@
         "sqft": null
        },
        "math": "minimum $25.00 = $25.00, x 2 units = $50.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-niche@base",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
@@ -224,7 +224,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
@@ -257,7 +257,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
@@ -290,7 +290,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
@@ -323,7 +323,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "pa-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [

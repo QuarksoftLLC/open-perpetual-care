@@ -108,7 +108,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wi-lot@base",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.11",
        "statutes": [
@@ -144,7 +144,7 @@
         "sqft": null
        },
        "math": "25% x $12,000.00 = $3,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wi-mausoleum@base",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
        "statutes": [
@@ -180,7 +180,7 @@
         "sqft": null
        },
        "math": "25% x $3,000.00 = $750.00, x 2 units = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wi-church-columbarium@base",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
        "statutes": [
@@ -227,7 +227,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wi-pn-services@base",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
        "statutes": [
@@ -259,7 +259,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wi-pn-merchandise@base",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
        "statutes": [

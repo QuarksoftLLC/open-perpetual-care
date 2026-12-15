@@ -1,6 +1,6 @@
 state: CA
 name: California
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150
   niche or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale
   (rule operative 2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve
@@ -30,7 +30,7 @@ perpetual_care:
     cap: 10000
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-niche
     effective_from: '2024-01-01'
     change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
@@ -42,7 +42,7 @@ perpetual_care:
     cap: 10000
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-crypt
     effective_from: '2024-01-01'
     change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
@@ -54,7 +54,7 @@ perpetual_care:
     cap: 10000
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-scattering
     effective_from: '2024-01-01'
     change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
@@ -65,7 +65,7 @@ perpetual_care:
     min_amount: 150
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-grave
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
@@ -78,7 +78,7 @@ perpetual_care:
     cap: 6000
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-niche
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
@@ -91,7 +91,7 @@ perpetual_care:
     cap: 6000
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-crypt
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
@@ -104,7 +104,7 @@ perpetual_care:
     cap: 6000
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ca-scattering
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
@@ -116,7 +116,7 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -124,7 +124,7 @@ perpetual_care:
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
     id: ca-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -153,7 +153,7 @@ preneed:
     verified: true
     source: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
     id: ca-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -161,7 +161,7 @@ preneed:
     verified: false
     source: null
     id: ca-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions
     or expenses.
   holders: null

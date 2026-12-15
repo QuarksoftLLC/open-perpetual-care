@@ -1,6 +1,6 @@
 state: WV
 name: West Virginia
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: 'West Virginia perpetual care cemeteries keep a permanent endowment care fund: the greater of $10 or 10%
   of each burial right or lot sale, and at least 5% of entombment and columbarium rights, within 30 days after the
   month the full price is received. Preneed funeral funds are deposited within 30 days, less up to 10% the seller
@@ -43,7 +43,7 @@ perpetual_care:
     min_amount: 10
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: wv-crypt
     item: crypt
     description: At least 5% of gross sales proceeds of any entombment right.
@@ -51,7 +51,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: wv-niche
     item: niche
     description: At least 5% of gross sales proceeds of any columbarium right.
@@ -59,7 +59,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -67,7 +67,7 @@ perpetual_care:
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
     id: wv-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Invested by the trustee to produce income.
   income: Used for maintenance, improvement and preservation of the grounds, lots, buildings and equipment.
   unitrust: null
@@ -79,7 +79,7 @@ perpetual_care:
     verified: true
     source: https://code.wvlegislature.gov/35-5A-8/
     id: wv-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: Article 35-5A names no state regulator or report. Section left unverified because no report rule was found.
 preneed:
@@ -108,7 +108,7 @@ preneed:
     verified: true
     source: https://code.wvlegislature.gov/47-14-5/
     id: wv-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -116,7 +116,7 @@ preneed:
     verified: true
     source: https://code.wvlegislature.gov/47-14-5/
     id: wv-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 10% of the total original contract amount, exempt from trust and refund.
   holders: Insured bank, savings institution, building and loan or credit union in WV, or a WV bank or trust company
     under a trust instrument.
@@ -130,12 +130,12 @@ preneed:
     verified: true
     source: https://code.wvlegislature.gov/47-14-13/
     id: wv-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Other violations are misdemeanors, $500 to $5,000 per occurrence, up to 1 year, or both.
     verified: true
     source: https://code.wvlegislature.gov/47-14-13/
     id: wv-pn-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: Annual report duties likely sit in Division legislative rules, not read this pass.
 sources_checked:

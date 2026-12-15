@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $50.00 = $50.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-burial-right@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": null
        },
        "math": "7.5% x $12,000.00 = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-crypt@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
@@ -179,7 +179,7 @@
         "sqft": null
        },
        "math": "7.5% x $3,000.00 = $225.00, x 2 units = $450.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-niche@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
@@ -226,7 +226,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-pn-services@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [
@@ -257,7 +257,7 @@
         "wholesale_cost": "1500"
        },
        "math": "greater of (100% x $4,000.00 = $4,000.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-pn-merchandise@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [
@@ -288,7 +288,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ga-pn-cash-advance@base",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [

@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $10.00 = $10.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-adult-grave@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
@@ -147,7 +147,7 @@
         "sqft": null
        },
        "math": "$25.00 flat = $25.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-crypt@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
@@ -183,7 +183,7 @@
         "sqft": null
        },
        "math": "$5.00 flat = $5.00, x 2 units = $10.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-niche@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
@@ -230,7 +230,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $6,000.00 = $5,100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-pn-services@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
@@ -261,7 +261,7 @@
         "wholesale_cost": "1500"
        },
        "math": "85% x $4,000.00 = $3,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-pn-merchandise@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
@@ -292,7 +292,7 @@
         "wholesale_cost": "700"
        },
        "math": "50% x $1,500.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "id-pn-outer-burial-container@base",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [

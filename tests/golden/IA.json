@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $50.00 = $50.00) = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-interment-rights@base",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
@@ -146,7 +146,7 @@
         "sqft": null
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $50.00 = $50.00) = $2,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-interment-rights@base",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
@@ -181,7 +181,7 @@
         "sqft": null
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00, x 2 units = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-interment-rights@base",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
@@ -216,7 +216,7 @@
         "sqft": null
        },
        "math": "greater of (20% x $500.00 = $100.00, minimum $50.00 = $50.00) = $100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-interment-rights@base",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
@@ -261,7 +261,7 @@
         "wholesale_cost": null
        },
        "math": "80% x $6,000.00 = $4,800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-pn-all-guaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
@@ -294,7 +294,7 @@
         "wholesale_cost": "1500"
        },
        "math": "80% x $4,000.00 = $3,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-pn-all-guaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
@@ -327,7 +327,7 @@
         "wholesale_cost": null
        },
        "math": "80% x $800.00 = $640.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-pn-all-guaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
@@ -360,7 +360,7 @@
         "wholesale_cost": "700"
        },
        "math": "80% x $1,500.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ia-pn-all-guaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [

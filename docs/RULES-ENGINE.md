@@ -29,7 +29,7 @@ hundred lines, and the same logic runs in the browser.
   flat_amount: null            # added last
   effective_from: "2024-01-01" # first day in force (null = start not researched)
   effective_to: null           # first day NOT in force (null = still in force)
-  retrieved: "2026-12-15"      # date we read the source
+  retrieved: "2026-12-14"      # date we read the source
   source: https://...          # statute or regulator page
   verified: true
   change_note: Stats. 2021 ch. 442 replaced the per-square-foot table.
@@ -54,7 +54,7 @@ Every result line carries:
 {"rule": "tx-ground@base", "effective_from": null, "effective_to": null, "evaluated_on": "2026-05-10",
  "inputs": {"item": "ground", "price": "5000", "sqft": 200, ...},
  "math": "greater of (15% x $5,000.00 = $750.00, $1.75/sq ft x 200 sq ft = $350.00) = $750.00",
- "source": "https://...", "retrieved": "2026-12-15", "verified": true,
+ "source": "https://...", "retrieved": "2026-12-14", "verified": true,
  "statutes": ["Tex. Health & Safety Code 712.028"], "change_note": null}
 ```
 

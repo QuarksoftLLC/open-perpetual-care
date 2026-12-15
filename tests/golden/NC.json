@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $100.00 = $100.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-grave@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
@@ -148,7 +148,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-crypt@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
@@ -185,7 +185,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $100.00 = $100.00) = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-niche@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
@@ -233,7 +233,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $6,000.00 = $5,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-pn-all@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
@@ -266,7 +266,7 @@
         "wholesale_cost": "1500"
        },
        "math": "90% x $4,000.00 = $3,600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-pn-all@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
@@ -299,7 +299,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $800.00 = $720.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-pn-all@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
@@ -332,7 +332,7 @@
         "wholesale_cost": "700"
        },
        "math": "90% x $1,500.00 = $1,350.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nc-pn-all@base",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [

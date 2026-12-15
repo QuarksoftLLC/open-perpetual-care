@@ -104,7 +104,7 @@
         "sqft": 200
        },
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "wy-lot-sqft@base",
        "source": "https://law.counselstack.com/statute/wy/8/35-8-103",
        "statutes": [

@@ -1,6 +1,6 @@
 state: ID
 name: Idaho
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowed care cemeteries start with a $50,000 trust, then deposit 10% of each adult grave sale (at least
   $10), $5 per niche and $25 per crypt within 30 days of final payment. They file a CPA-prepared annual statement
   with the Department of Finance. Preneed sellers trust 85% of most payments and 50% for markers and outer containers.
@@ -43,21 +43,21 @@ perpetual_care:
     min_amount: 10
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: id-niche
     item: niche
     description: $5 for each niche sold.
     flat_amount: 5
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: id-crypt
     item: crypt
     description: $25 for each crypt sold.
     flat_amount: 25
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 30
@@ -65,7 +65,7 @@ perpetual_care:
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
     id: id-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Remains permanently intact. Only income is spent.
   income: Used solely for care of lots sold with endowed care and related cemetery areas.
   unitrust: null
@@ -82,7 +82,7 @@ perpetual_care:
     verified: true
     source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
     id: id-pc-report-annual-registration-statement-to-the-adm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Every cemetery, every year (CPA-prepared).
   penalties:
   - text: Misdemeanor, each violation separate. Fine $100 to $300, or up to 6 months jail for a person, or both.
@@ -90,14 +90,14 @@ perpetual_care:
     verified: true
     source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
     id: id-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: After 30 days notice of a missed report, the attorney general may seek an injunction or receiver. The
       administrator may freeze the fund.
     per_day: null
     verified: true
     source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
     id: id-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Text read from the official Title 27 Chapter 4 PDF on the legislature site.
 preneed:
@@ -119,21 +119,21 @@ preneed:
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
     id: id-pn-outer-burial-container
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: services
     percent: 85
     description: 85% of amounts received for all other funeral or cemetery merchandise or services.
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
     id: id-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: merchandise
     percent: 85
     description: 85% of amounts received for other funeral merchandise.
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
     id: id-pn-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 10
@@ -141,7 +141,7 @@ preneed:
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
     id: id-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: 15% of most payments. 50% for markers, monuments and secondary containers.
   holders: A trustee that tracks each deposit by purchaser and beneficiary. May commingle for investment.
   income: Interest allocated to each contract.
@@ -157,7 +157,7 @@ preneed:
     verified: true
     source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
     id: id-pn-report-certified-audit-report-per-seller
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Every seller, at least annually.
   penalties: []
   verified: true

@@ -116,7 +116,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $0.40/sq ft x 200 sq ft = $80.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ms-ground@base",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
@@ -150,7 +150,7 @@
         "sqft": null
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ms-crypt@base",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
@@ -184,7 +184,7 @@
         "sqft": null
        },
        "math": "greater of (5% x $3,000.00 = $150.00, minimum $10.00 = $10.00) = $150.00, x 2 units = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ms-niche@base",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
@@ -229,7 +229,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $6,000.00 = $5,100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ms-pn-services@base",
        "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
        "statutes": [
@@ -261,7 +261,7 @@
         "wholesale_cost": "1500"
        },
        "math": "85% x $4,000.00 = $3,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ms-pn-merchandise@base",
        "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
        "statutes": [

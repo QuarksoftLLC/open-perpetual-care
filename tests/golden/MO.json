@@ -110,7 +110,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-grave@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -146,7 +146,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-crypt-community@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -182,7 +182,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-crypt-garden@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -218,7 +218,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $75.00 = $75.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-lawn-crypt@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -254,7 +254,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $50.00 = $50.00) = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-niche-community@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -290,7 +290,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $25.00 = $25.00) = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-niche-garden@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
@@ -337,7 +337,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-pn-all@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
@@ -369,7 +369,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-pn-all@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
@@ -401,7 +401,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-pn-all@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
@@ -433,7 +433,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mo-pn-all@base",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [

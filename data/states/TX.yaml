@@ -1,6 +1,6 @@
 state: TX
 name: Texas
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Perpetual care cemeteries deposit the greater of $1.75 per sq ft or 15% for ground, $105 or 7% per crypt,
   and $35 or 15% per niche, within 20 days after the month the sale is paid in full. Prepaid funeral sellers may
   retain up to 10% of the contract price and trust the rest within 30 days of collection.
@@ -37,7 +37,7 @@ perpetual_care:
     per_sqft: 1.75
     verified: true
     source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tx-crypt
     item: crypt
     description: Greater of $105 per crypt interment right or 7% of its price. $60 minimum for a crypt reached only
@@ -47,7 +47,7 @@ perpetual_care:
     min_amount: 105
     verified: true
     source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tx-niche
     item: niche
     description: Greater of $35 per niche interment right or 15% of its price.
@@ -56,7 +56,7 @@ perpetual_care:
     min_amount: 35
     verified: true
     source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
@@ -64,7 +64,7 @@ perpetual_care:
     verified: true
     source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
     id: tx-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Principal is held in trust. Only income is used for care (unverified detail).
   income: null
   unitrust: null
@@ -79,7 +79,7 @@ perpetual_care:
     verified: false
     source: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf
     id: tx-pc-report-annual-statement-of-perpetual-care-fund-
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -109,7 +109,7 @@ preneed:
     verified: true
     source: https://texas.public.law/statutes/tex._fin._code_section_154.252
     id: tx-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -117,7 +117,7 @@ preneed:
     verified: true
     source: https://texas.public.law/statutes/tex._fin._code_section_154.253
     id: tx-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 10% of the contract price, taken at no more than half of each payment.
   holders: Federally insured interest-earning restricted account at a Texas institution, or a trust with a Texas
     fiduciary.
@@ -135,7 +135,7 @@ preneed:
     verified: false
     source: https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm
     id: tx-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

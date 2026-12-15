@@ -104,7 +104,7 @@
         "sqft": 200
        },
        "math": "$2.75/sq ft x 200 sq ft = $550.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-grave@base",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
@@ -138,7 +138,7 @@
         "sqft": null
        },
        "math": "$120.00 flat = $120.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-crypt@base",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
@@ -172,7 +172,7 @@
         "sqft": null
        },
        "math": "$36.00 flat = $36.00, x 2 units = $72.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-niche@base",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
@@ -217,7 +217,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-pn-all@base",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
@@ -249,7 +249,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-pn-all@base",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
@@ -281,7 +281,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-pn-all@base",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
@@ -313,7 +313,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "az-pn-all@base",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [

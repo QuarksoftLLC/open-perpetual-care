@@ -1,6 +1,6 @@
 state: WI
 name: Wisconsin
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Cemetery authorities selling lots put 15% of each principal payment (at least $25 total) into a care fund
   within 30 business days after month end. Mausoleums fund 15% or 25% until a cap. Cemetery preneed merchandise
   trusts 40% or the wholesale cost ratio. Funeral burial agreements trust all payments.
@@ -37,7 +37,7 @@ perpetual_care:
     min_amount: 25
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/157.11
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: wi-mausoleum
     item: crypt
     description: Public mausoleum space. At least 25% of each principal payment until the fund equals 25% of construction
@@ -46,7 +46,7 @@ perpetual_care:
     basis: payment
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/157.12
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: wi-church-columbarium
     item: niche
     description: Religious association columbarium. At least 25% of each niche payment within 30 days, until 25%
@@ -55,7 +55,7 @@ perpetual_care:
     basis: payment
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/157.12
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -63,7 +63,7 @@ perpetual_care:
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/157.11
     id: wi-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Trustee may not release principal without written Cemetery Board approval.
   income: null
   unitrust: null
@@ -79,7 +79,7 @@ perpetual_care:
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/157.62
     id: wi-pc-report-cemetery-authority-annual-report-to-the-
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
@@ -106,21 +106,21 @@ preneed:
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/440.92
     id: wi-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: services
     percent: 100
     description: Funeral burial agreements. All payments are trust funds until death.
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/445.125
     id: wi-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: merchandise
     percent: 100
     description: Caskets and outer burial containers under funeral burial agreements. All payments trusted.
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/445.125
     id: wi-pn-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -128,7 +128,7 @@ preneed:
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/440.92
     id: wi-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Cemetery merchandise keeps up to 60% subject to the wholesale ratio.
   holders: Wisconsin financial institution as trustee (157.19). Funeral funds in insured Wisconsin bank, S&L or
     credit union.
@@ -147,7 +147,7 @@ preneed:
     verified: true
     source: https://docs.legis.wisconsin.gov/document/statutes/440.92
     id: wi-pn-report-preneed-seller-annual-report-to-the-ceme
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

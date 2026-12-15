@@ -109,7 +109,7 @@
         "sqft": 200
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-grave@base",
        "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-crypt@base",
        "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
        "statutes": [
@@ -181,7 +181,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-niche@base",
        "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
        "statutes": [
@@ -213,7 +213,7 @@
         "interments": 25
        },
        "math": "greater of (3% x $1,500.00 = $45.00, minimum $20.00 = $20.00) = $45.00, x 25 interments = $1,125.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-interment@base",
        "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
        "statutes": [
@@ -259,7 +259,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
@@ -291,7 +291,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
@@ -323,7 +323,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
@@ -355,7 +355,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nj-pn-all@base",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [

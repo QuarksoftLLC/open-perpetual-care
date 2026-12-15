@@ -1,6 +1,6 @@
 state: SC
 name: South Carolina
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Perpetual care cemeteries deposit the greater of 10% or $40 per grave or niche, the greater of 5% or $100
   per crypt, and 8 cents per square inch of marker base, within 60 days of final payment. Preneed funeral payments
   are 100% trust funds deposited within 30 days.
@@ -38,7 +38,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sc-niche
     item: niche
     fund: null
@@ -51,7 +51,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sc-crypt
     item: crypt
     fund: null
@@ -64,7 +64,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sc-marker
     item: other
     fund: null
@@ -77,7 +77,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 60
@@ -85,7 +85,7 @@ perpetual_care:
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
     id: sc-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Corpus may not be transferred without Board consent.
   income: Net income used only for care and maintenance and administration. Fees may be paid from corpus.
   unitrust: null
@@ -102,7 +102,7 @@ perpetual_care:
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
     id: sc-pc-report-trustee-annual-financial-report-to-the-b
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: 'Operating a cemetery in violation of the chapter is a misdemeanor: fine $250 to $10,000, or 30 days to
@@ -111,7 +111,7 @@ perpetual_care:
     verified: true
     source: https://www.scstatehouse.gov/code/t40c008.php
     id: sc-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: 'Preneed cemetery merchandise: 100% of seller''s actual cost into a merchandise account within 60 days
     after contract completion (40-8-110(F)).'
@@ -139,7 +139,7 @@ preneed:
     verified: true
     source: https://www.scstatehouse.gov/code/t32c007.php
     id: sc-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -147,7 +147,7 @@ preneed:
     verified: true
     source: https://www.scstatehouse.gov/code/t32c007.php
     id: sc-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: null
   holders: Financial institution, in the name of the trustee.
   income: Interest and accretions stay with principal.

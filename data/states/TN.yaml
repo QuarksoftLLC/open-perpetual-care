@@ -1,6 +1,6 @@
 state: TN
 name: Tennessee
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Cemetery companies keep an improvement care trust fund. Land deposits are the greater of 20% or $1 per
   square foot, crypts and niches 10%, within 30 days after the month of final payment. Cemetery preneed sellers
   trust 120% of procurement cost by the 20th of the next month. Trust-funded funeral preneed contracts trust 100%
@@ -32,7 +32,7 @@ perpetual_care:
     per_sqft: 1
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tn-lawn-crypt
     item: other
     description: Lawn crypt. Greater of 20% of the land amount excluding the lawn crypt, or $50.
@@ -41,7 +41,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tn-crypt
     item: crypt
     description: Mausoleum or crypt. At least 10% of the transaction amount.
@@ -49,7 +49,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tn-niche
     item: niche
     description: Niche. At least 10% of the transaction amount.
@@ -57,7 +57,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: tn-special-care
     item: other
     description: Special care of a lot, grave, crypt, niche, mausoleum or memorial, and memorial care of a commodity.
@@ -66,7 +66,7 @@ perpetual_care:
     basis: payment
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -74,7 +74,7 @@ perpetual_care:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Held in trust and perpetuity. Deposits are cash only.
   income: Net earnings go only to improvement care of the cemetery.
   unitrust:
@@ -95,19 +95,19 @@ perpetual_care:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pc-report-annual-report-of-condition-to-the-commis
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late report penalty up to $100 for each month or part of a month late.
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Willful failure to file a required report is a Class A misdemeanor.
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Text read from the Official Code of Tennessee Annotated release 76 (2021), public domain copy by Public.Resource.Org.
 preneed:
@@ -141,21 +141,21 @@ preneed:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     wholesale_multiple: 1.2
     description: Procurement cost plus 20%.
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: all
     percent: 100
     description: Funeral pre-need contracts funded by trust. All funds deposited with the trustee.
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
     id: tn-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -163,7 +163,7 @@ preneed:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Cemetery seller keeps the price above 120% of procurement cost.
   holders: State or national bank with trust powers (cemetery). Savings and loan, bank, savings bank, credit union
     or trust company (funeral).
@@ -182,7 +182,7 @@ preneed:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pn-report-cemetery-pre-need-trust-account-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Funeral pre-need seller and trustee annual report
     due:
       kind: days_after_fiscal_year_end
@@ -193,14 +193,14 @@ preneed:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
     id: tn-pn-report-funeral-pre-need-seller-and-trustee-annu
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Failing to deposit or keep cemetery preneed money on deposit is a Class E felony.
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     id: tn-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Text read from the 2021 code release. Later amendments not checked.
 sources_checked:

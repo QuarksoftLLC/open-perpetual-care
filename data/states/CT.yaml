@@ -1,6 +1,6 @@
 state: CT
 name: Connecticut
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: No general state rule found that sets a share of ordinary lot sales for perpetual care. Mausoleums and
   columbaria must fund perpetual care with at least $100 per crypt and 10% of room and niche sales. Pre-need funeral
   money goes into an escrow account within 15 days.
@@ -25,7 +25,7 @@ perpetual_care:
     flat_amount: 100
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ct-room
     item: other
     description: 10% of the proceeds of each mausoleum room sale.
@@ -33,7 +33,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ct-niche
     item: niche
     description: 10% of the sale price of each niche in a mausoleum or columbarium.
@@ -41,7 +41,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -49,7 +49,7 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Perpetual funds are invested under the statutes on investment of trust funds.
   income: Income of a cemetery association perpetual fund is spent on management, care and maintenance of the cemetery.
   unitrust: null
@@ -64,7 +64,7 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-report-treasurer-report-on-the-perpetual-fund-c
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Any interested party may petition the probate court for an accounting.
   penalties:
   - text: A treasurer who fails to file the report with the probate court is fined not more than $50.
@@ -72,7 +72,7 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: The ground lot rule is missing, so the section is not verified as complete. No state cemetery regulator
     was found.
@@ -96,7 +96,7 @@ preneed:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 15
@@ -105,7 +105,7 @@ preneed:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: On default or non-use, the firm may keep an origination fee and costs, capped together at 5%
     of the escrow balance.
   holders: Escrow agent that is a national bank, state bank and trust company, savings bank, savings and loan, licensed
@@ -121,7 +121,7 @@ preneed:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-report-annual-statement-to-each-contract-party
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: A violation of Secs. 42-200 to 42-205 is an unfair or deceptive trade practice under chapter 735a (CUTPA).
@@ -129,7 +129,7 @@ preneed:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Transfer of escrow funds to an insurance contract needs disclosure of fees and the purchaser's written
     consent.

@@ -1,6 +1,6 @@
 state: IN
 name: Indiana
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Indiana cemeteries keep an irrevocable perpetual care fund. Earth burial plots pay the greater of 15% of
   price or $0.80 per square foot, mausoleum crypts the greater of 8% or $100, and niches $20. New cemeteries start
   with $100,000 (after 1997-06-30). Prepaid funeral and merchandise contracts are funded 100% in trust, escrow or
@@ -46,7 +46,7 @@ perpetual_care:
     per_sqft: 0.8
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: in-crypt
     item: crypt
     description: Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.
@@ -55,14 +55,14 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: in-niche
     item: niche
     description: Community columbarium, at least $20 per niche sold or transferred.
     flat_amount: 20
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -70,7 +70,7 @@ perpetual_care:
     verified: false
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Irrevocable fund. Income and appreciation withdrawals go to perpetual care, including immediate maintenance
     needs.
   income: Withdrawals of income or appreciation are devoted to perpetual care of the cemetery.
@@ -88,7 +88,7 @@ perpetual_care:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: A consumer protection fund for cemetery maintenance exists under IC 23-14-48.5 (up to $50,000 per application).
 preneed:
@@ -114,7 +114,7 @@ preneed:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 30
@@ -123,7 +123,7 @@ preneed:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None found in the statute text read.
   holders: Trust or escrow under IC 30-2-10 or IC 23-14-49-1. Insurance policies assigned irrevocably to a trustee.
   income: Not captured.
@@ -137,7 +137,7 @@ preneed:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: Annual reporting duties not captured this pass.
 sources_checked:

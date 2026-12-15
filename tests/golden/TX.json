@@ -107,7 +107,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.75/sq ft x 200 sq ft = $350.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-ground@base",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
@@ -142,7 +142,7 @@
         "sqft": null
        },
        "math": "greater of (7% x $12,000.00 = $840.00, minimum $105.00 = $105.00) = $840.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-crypt@base",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
@@ -177,7 +177,7 @@
         "sqft": null
        },
        "math": "greater of (15% x $3,000.00 = $450.00, minimum $35.00 = $35.00) = $450.00, x 2 units = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-niche@base",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
@@ -223,7 +223,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $6,000.00 = $5,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-pn-all@base",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
@@ -256,7 +256,7 @@
         "wholesale_cost": "1500"
        },
        "math": "90% x $4,000.00 = $3,600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-pn-all@base",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
@@ -289,7 +289,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $800.00 = $720.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-pn-all@base",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
@@ -322,7 +322,7 @@
         "wholesale_cost": "700"
        },
        "math": "90% x $1,500.00 = $1,350.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-pn-all@base",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
@@ -413,7 +413,7 @@
         "sqft": 400
        },
        "math": "greater of (15% x $1,000.00 = $150.00, $1.75/sq ft x 400 sq ft = $700.00) = $700.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "tx-ground@base",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [

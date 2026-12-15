@@ -103,7 +103,7 @@
         "sqft": 200
        },
        "math": "30% x $5,000.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "me-lot@base",
        "source": "https://www.legislature.maine.gov/statutes/13/title13sec1306.html",
        "statutes": [
@@ -150,7 +150,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "me-pn-all@base",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
@@ -182,7 +182,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "me-pn-all@base",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
@@ -214,7 +214,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "me-pn-all@base",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
@@ -246,7 +246,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "me-pn-all@base",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [

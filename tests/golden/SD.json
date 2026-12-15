@@ -111,7 +111,7 @@
         "sqft": 200
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $20.00 = $20.00) = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-adult@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": 200
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $5.00 = $5.00) = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-child@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
@@ -179,7 +179,7 @@
         "sqft": null
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $100.00 = $100.00) = $2,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-crypt@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
@@ -213,7 +213,7 @@
         "sqft": null
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $10.00 = $10.00) = $600.00, x 2 units = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-niche@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
@@ -259,7 +259,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $6,000.00 = $5,100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-pn-all@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
@@ -292,7 +292,7 @@
         "wholesale_cost": "1500"
        },
        "math": "85% x $4,000.00 = $3,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-pn-all@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
@@ -325,7 +325,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $800.00 = $680.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-pn-all@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
@@ -358,7 +358,7 @@
         "wholesale_cost": "700"
        },
        "math": "85% x $1,500.00 = $1,275.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "sd-pn-all@base",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [

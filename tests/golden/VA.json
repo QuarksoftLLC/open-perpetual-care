@@ -109,7 +109,7 @@
         "sqft": 200
        },
        "math": "10% x $5,000.00 = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-grave@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
@@ -145,7 +145,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-crypt@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
@@ -181,7 +181,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-niche@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
@@ -228,7 +228,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $6,000.00 = $5,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-pn-all@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
@@ -262,7 +262,7 @@
         "wholesale_cost": "1500"
        },
        "math": "90% x $4,000.00 = $3,600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-pn-all@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
@@ -296,7 +296,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $800.00 = $720.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-pn-all@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
@@ -330,7 +330,7 @@
         "wholesale_cost": "700"
        },
        "math": "90% x $1,500.00 = $1,350.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "va-pn-all@base",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [

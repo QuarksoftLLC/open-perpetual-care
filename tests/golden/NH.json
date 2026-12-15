@@ -112,7 +112,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nh-pn-all@base",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
@@ -144,7 +144,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nh-pn-all@base",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
@@ -176,7 +176,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nh-pn-all@base",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
@@ -208,7 +208,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nh-pn-all@base",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [

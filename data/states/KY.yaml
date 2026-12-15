@@ -1,6 +1,6 @@
 state: KY
 name: Kentucky
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: 'Kentucky cemetery sellers fund an irrevocable perpetual care and maintenance fund within 30 days after
   each calendar quarter: 20% of grave spaces (min $20), 5% of underground crypts (min $25), 5% of mausoleum crypts
   (min $50) and 10% of niches (min $15). Preneed funeral payments are 100% trust funds deposited within 30 days,
@@ -41,7 +41,7 @@ perpetual_care:
     min_amount: 20
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ky-underground-crypt
     item: crypt
     description: Underground crypt, 5% of gross selling price, minimum $25.
@@ -50,7 +50,7 @@ perpetual_care:
     min_amount: 25
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ky-mausoleum-crypt
     item: crypt
     description: Mausoleum crypt, 5% of gross selling price, minimum $50.
@@ -59,7 +59,7 @@ perpetual_care:
     min_amount: 50
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ky-niche
     item: niche
     description: Columbarium niche, 10% of gross selling price, minimum $15.
@@ -68,7 +68,7 @@ perpetual_care:
     min_amount: 15
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 30
@@ -76,7 +76,7 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     id: ky-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Irrevocable trust. Defaulted contract deposits may be released to the depositor by sworn affidavit.
   income: Used solely for general care, maintenance and embellishment of the cemetery.
   unitrust: null
@@ -92,14 +92,14 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35120
     id: ky-pc-report-annual-registrant-report-to-the-attorney
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Attorney General may hire a special auditor (KRS 367.950).
   penalties:
   - text: Willful violation of a trust provision is a Class C felony. Each violation is a separate offense.
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35159
     id: ky-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: null
 preneed:
@@ -135,7 +135,7 @@ preneed:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554
     id: ky-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 40
     wholesale_multiple: null
@@ -144,7 +144,7 @@ preneed:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
     id: ky-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -152,7 +152,7 @@ preneed:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35116
     id: ky-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Since 2026-07-15, a guaranteed-price agent may collect an administrative fee up to 15% of total
     payments, once, after installments are complete.
   holders: Bank, trust company, savings and loan association or federally chartered credit union, as trustee.
@@ -170,14 +170,14 @@ preneed:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35117
     id: ky-pn-report-annual-agent-report-to-the-attorney-gene
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Willful violation of a trust provision is a Class C felony.
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35159
     id: ky-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: $5 per-contract service charge is paid to the Attorney General. A bond may replace the cemetery merchandise
     trust.

@@ -1,6 +1,6 @@
 state: SD
 name: South Dakota
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: South Dakota perpetual care cemeteries deposit at least 20% of the gross price of each space into a cemetery
   principal fund, with per-item minimums, and file an annual report with the Secretary of State. Pre-need funeral
   money is at least 85% trusted within 10 days. Older cemeteries trust 70% of burial contracts.
@@ -37,7 +37,7 @@ perpetual_care:
     min_amount: 20
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sd-child
     item: ground
     description: 20% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).
@@ -46,7 +46,7 @@ perpetual_care:
     min_amount: 5
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sd-crypt
     item: crypt
     description: 20% of gross price, at least $100 per public mausoleum crypt.
@@ -55,7 +55,7 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: sd-niche
     item: niche
     description: 20% of gross price, at least $10 per columbarium niche.
@@ -64,7 +64,7 @@ perpetual_care:
     min_amount: 10
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -72,7 +72,7 @@ perpetual_care:
     verified: false
     source: null
     id: sd-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: No principal may be withdrawn or transferred out of the cemetery principal fund.
   income: Income moves to an earnings fund for permitted uses (55-12-8, 55-12-8.1).
   unitrust: null
@@ -88,14 +88,14 @@ perpetual_care:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-17.html
     id: sd-pc-report-annual-financial-report-to-the-secretary
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Report required at 100 or more burials.
   penalties:
   - text: Violations are petty offenses; each day is a separate offense.
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-15.html
     id: sd-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: Status partial because perpetual care is optional; nonperpetual cemeteries must disclose it.
 preneed:
@@ -122,14 +122,14 @@ preneed:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-11-1.html
     id: sd-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 70
     description: Cemeteries operating before July 1, 1986 keep at least 70% of prearranged burial contract money.
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-11-15.html
     id: sd-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 10
@@ -137,7 +137,7 @@ preneed:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-11-2.html
     id: sd-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 15%.
   holders: Insured bank, savings and loan or federal credit union domiciled in South Dakota.
   income: null
@@ -150,12 +150,12 @@ preneed:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-11-2.html
     id: sd-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Failure to register annually with the State Board of Funeral Service is a Class 2 misdemeanor.
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-11-7.html
     id: sd-pn-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Sellers register annually with the State Board of Funeral Service (55-11-7).
 sources_checked:

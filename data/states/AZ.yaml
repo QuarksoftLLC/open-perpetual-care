@@ -1,6 +1,6 @@
 state: AZ
 name: Arizona
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowed-care cemeteries deposit $2.75 per square foot of grave, $36 per niche and $120 per crypt within
   30 days after the contract is paid in full, and may add up to 15% voluntarily. Prearranged funeral money funded
   by trust is deposited within five business days.
@@ -27,21 +27,21 @@ perpetual_care:
     per_sqft: 2.75
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: az-niche
     item: niche
     description: $36 per niche.
     flat_amount: 36
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: az-crypt
     item: crypt
     description: $120 per crypt.
     flat_amount: 120
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 30
@@ -49,7 +49,7 @@ perpetual_care:
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
     id: az-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Trust stays permanently intact. Only income is spent on care (A.R.S. 32-2194.27, unverified).
   income: null
   unitrust: null
@@ -81,7 +81,7 @@ preneed:
     verified: true
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -90,7 +90,7 @@ preneed:
     verified: true
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Initial service fee up to 15% of total (A.R.S. 32-1391.06, unverified).
   holders: Federally insured accounts up to the insurance limit, or direct US government obligations.
   income: null

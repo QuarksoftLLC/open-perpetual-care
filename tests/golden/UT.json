@@ -108,7 +108,7 @@
         "sqft": 200
        },
        "math": "$1.50/sq ft x 200 sq ft = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-grave@base",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
@@ -143,7 +143,7 @@
         "sqft": null
        },
        "math": "minimum $60.00 = $60.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-crypt@base",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
@@ -178,7 +178,7 @@
         "sqft": null
        },
        "math": "minimum $15.00 = $15.00, x 2 units = $30.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-niche@base",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
@@ -224,7 +224,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-pn-all@base",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
@@ -255,7 +255,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-pn-all@base",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
@@ -286,7 +286,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-pn-all@base",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
@@ -317,7 +317,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ut-pn-all@base",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [

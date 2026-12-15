@@ -105,7 +105,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $5.00 = $5.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-grave@base",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
@@ -139,7 +139,7 @@
         "sqft": null
        },
        "math": "5% x $12,000.00 = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-crypt@base",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
@@ -173,7 +173,7 @@
         "sqft": null
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-niche@base",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
@@ -218,7 +218,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $6,000.00 = $5,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-pn-all@base",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
@@ -250,7 +250,7 @@
         "wholesale_cost": "1500"
        },
        "math": "90% x $4,000.00 = $3,600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-pn-all@base",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
@@ -282,7 +282,7 @@
         "wholesale_cost": null
        },
        "math": "90% x $800.00 = $720.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-pn-all@base",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
@@ -314,7 +314,7 @@
         "wholesale_cost": "700"
        },
        "math": "90% x $1,500.00 = $1,350.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "or-pn-all@base",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [

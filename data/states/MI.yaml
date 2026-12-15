@@ -1,6 +1,6 @@
 state: MI
 name: Michigan
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Michigan cemeteries keep an irrevocable endowment and perpetual care trust fund. They start it with $50,000
   and deposit at least 15% of burial, entombment and columbarium right sales monthly, minimum $20 per sale. Prepaid
   funeral and cemetery contract funds are held 100% in escrow (80% for cemetery merchandise), with an optional commission
@@ -42,7 +42,7 @@ perpetual_care:
     min_amount: 20
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -50,7 +50,7 @@ perpetual_care:
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Held in perpetuity. Paid to the cemetery only by court order on the commissioner's petition. Trustee
     fees may come from principal.
   income: Used only for endowment and perpetual care. Not for salaries of officers, directors, partners, members
@@ -68,25 +68,25 @@ perpetual_care:
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-report-annual-endowment-and-perpetual-care-trus
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: CPA certification for every cemetery report.
   penalties:
   - text: Administrative fine up to $5,000 per violation.
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Misdemeanor, fine up to $10,000. Individuals also face up to 1 year imprisonment.
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Late registration filing fee of $10 per day after June 1.
     per_day: 10
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-3
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Cemetery merchandise trusts also exist under MCL 456.536(9)-(10). Vaults need the greater of $100 or 130%
     of cost. The Clayton Smart case (about $70 million in trust losses, 2004 to 2007) drove the 2008 reforms (secondary).
@@ -116,7 +116,7 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 80
     wholesale_multiple: null
@@ -124,7 +124,7 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -132,7 +132,7 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Optional commission up to 10% of contract price, outside escrow.
   holders: Seller (non-guaranteed contracts only), a depository, a trust company, or a qualifying Michigan nonprofit
     owned by 250+ funeral homes or 30+ cemeteries.
@@ -150,19 +150,19 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-report-annual-cpa-report-on-escrowed-funds
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Every registrant holding or depositing escrow funds.
   penalties:
   - text: Converting funds or failing to escrow is a felony, $5,000 fine or up to 5 years, or both, per violation.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Other violations are misdemeanors, fine up to $1,000 or up to 1 year.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Insurance-funded contracts reference assignment under MCL 500.2080. LARA guide pages returned HTTP 403.
 sources_checked:

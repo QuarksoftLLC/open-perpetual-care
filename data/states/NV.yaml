@@ -1,6 +1,6 @@
 state: NV
 name: Nevada
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowment care cemeteries hold a permit from the Commissioner of Insurance and deposit $5 per square foot
   of grave, $40 per niche and $125 per adult crypt within 30 days after the month of final payment. Pre-need funeral
   and cemetery trusts must hold 125% of trust liabilities, with deposits due 15 days after month end.
@@ -38,28 +38,28 @@ perpetual_care:
     per_sqft: 5
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nv-niche
     item: niche
     description: $40 per single niche in a columbarium or mausoleum.
     flat_amount: 40
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nv-lawn-niche
     item: other
     description: $10 per square foot per lawn space niche.
     per_sqft: 10
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nv-crypt
     item: crypt
     description: $125 per single adult crypt. Tandem crypts $125 first, $100 each added. Small crypts $60.
     flat_amount: 125
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nv-private-mausoleum
     item: other
     description: 20% of the cost of each privately built mausoleum crypt.
@@ -67,13 +67,13 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nv-marker
     item: other
     description: 12 cents per square inch of top face for markers and monument foundations.
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -81,7 +81,7 @@ perpetual_care:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     id: nv-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Fund may not be reduced below $50,000 once reached.
   income: Trustee compensation may not exceed 5% of annual fund income.
   unitrust:
@@ -102,14 +102,14 @@ perpetual_care:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     id: nv-pc-report-annual-financial-statement-to-the-admini
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Certificate of authority may be revoked after 10 days notice if the annual statement is not received.
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     id: nv-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Pet cemeteries have separate rules under NRS 452.685 to 452.720.
 preneed:
@@ -133,7 +133,7 @@ preneed:
     verified: false
     source: https://www.leg.state.nv.us/nrs/nrs-689.html
     id: nv-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 15
@@ -141,7 +141,7 @@ preneed:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-689.html
     id: nv-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Sales commission up to 25% of price (funeral). Up to 75% (funeral) or 60% (cemetery) of earnings
     may go to the seller.
   holders: null
@@ -159,7 +159,7 @@ preneed:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-689.html
     id: nv-pn-report-quarterly-trust-financial-statement
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

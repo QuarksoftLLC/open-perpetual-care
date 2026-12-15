@@ -104,7 +104,7 @@
         "sqft": 200
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-any-sale@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
@@ -139,7 +139,7 @@
         "sqft": null
        },
        "math": "15% x $12,000.00 = $1,800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-any-sale@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
@@ -174,7 +174,7 @@
         "sqft": null
        },
        "math": "15% x $3,000.00 = $450.00, x 2 units = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-any-sale@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
@@ -209,7 +209,7 @@
         "sqft": null
        },
        "math": "15% x $500.00 = $75.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-any-sale@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
@@ -255,7 +255,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-pn-all@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
@@ -288,7 +288,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-pn-all@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
@@ -321,7 +321,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-pn-all@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
@@ -354,7 +354,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "mt-pn-all@base",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [

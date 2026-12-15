@@ -1,6 +1,6 @@
 state: NM
 name: New Mexico
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowed care cemeteries deposit 25% of each grave sale and 10% of each crypt or niche sale within 30 days
   after the month of payment, after a $25,000 initial deposit. Prearranged funeral plan money is held in trust at
   a New Mexico bank or savings and loan under the Insurance Code.
@@ -30,7 +30,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nm-crypt
     item: crypt
     description: 10% of the crypt sales price.
@@ -38,7 +38,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nm-niche
     item: niche
     description: 10% of the niche sales price.
@@ -46,7 +46,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -54,7 +54,7 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     id: nm-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Held in trust in perpetuity.
   income: Only income is used for endowed care (58-17-9, unverified).
   unitrust: null
@@ -83,7 +83,7 @@ preneed:
     verified: false
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
     id: nm-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline: null
   seller_retention: null
   holders: Bank or savings and loan in New Mexico with federally insured deposits (unverified).
@@ -97,7 +97,7 @@ preneed:
     verified: false
     source: null
     id: nm-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: false
   notes: GAO 2011 table reported no trust rule for NM, which conflicts with 59A-49-6 excerpts.
 sources_checked:

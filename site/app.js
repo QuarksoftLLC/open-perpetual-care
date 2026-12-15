@@ -35,7 +35,7 @@ function renderTiles() {
   const pn = sts.filter((s) => ["required", "partial"].includes(s.preneed.status)).length;
   $("#tiles").innerHTML = [
     [sts.length, "states and DC covered"], [pc, "with a perpetual care trust rule"], [pn, "with a pre-need trust rule"],
-    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of rules verified against the statute"],
+    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of individual rules checked against a primary source"],
   ].map(([n, l]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
 }
 
@@ -150,8 +150,9 @@ function run() {
   if (fye) {
     const rs = OPC.reportStatus(st, fye, asOf || new Date().toISOString().slice(0, 10), {});
     const cls = { late: "bad", filed_late: "bad", due_soon: "warn", upcoming: "mut", filed: "ok", check: "mut" };
-    html += `<h3>Reports for fiscal year ending ${esc(fye)}</h3><table><thead><tr><th>Report</th><th>Due</th><th>Status</th><th>Est. penalty</th><th>Check</th></tr></thead><tbody>${rs.map((r) =>
-      `<tr><td>${esc(r.report)}<br><small class="muted">${esc(r.due_text)}</small></td><td>${r.due || "see text"}</td><td><span class="pill ${cls[r.status]}">${esc(r.status.replace("_", " "))}${r.days_late ? `, ${r.days_late} days` : ""}</span></td><td class="num">${r.penalty_estimate ? "$" + r.penalty_estimate : ""}</td><td>${vpill(r.verified)}</td></tr>`).join("")}</tbody></table>`;
+    html += rs.length ? `<h3>Reports for fiscal year ending ${esc(fye)}</h3><table><thead><tr><th>Report</th><th>Due</th><th>Status</th><th>Est. penalty</th><th>Check</th></tr></thead><tbody>${rs.map((r) =>
+      `<tr><td>${esc(r.report)}<br><small class="muted">${esc(r.due_text)}</small></td><td>${r.due || "see text"}</td><td><span class="pill ${cls[r.status]}">${esc(r.status.replace("_", " "))}${r.days_late ? `, ${r.days_late} days` : ""}</span></td><td class="num">${r.penalty_estimate ? "$" + r.penalty_estimate : ""}</td><td>${vpill(r.verified)}</td></tr>`).join("")}</tbody></table>`
+      : `<h3>Reports for fiscal year ending ${esc(fye)}</h3><p class="muted">No state report with a set due date is on file for ${esc(st.name)}. See the checklist and the state's page.</p>`;
   }
   html += `<h3>Checklist</h3><ul class="check">${OPC.checklist(st, fye, asOf).map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`;
   $("#out").innerHTML = html;
@@ -180,8 +181,12 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   const hash = location.hash.replace("#", "").toUpperCase();
   select(d.states[hash] ? hash : "NY");
   $("#c-asof").value = new Date().toISOString().slice(0, 10);
-  rowSale({ item: "ground", price: 5000, sqft: 200 }); rowSale({ item: "niche", price: 3000 });
-  rowPay({ line: "services", amount: 6000 }); rowPay({ line: "merchandise", amount: 4000, wholesale_cost: 1500 });
+  const ago = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
+  rowSale({ item: "ground", price: 5000, sqft: 200, received: ago(75), deposited: ago(20) });
+  rowSale({ item: "niche", price: 3000, received: ago(10) });
+  rowPay({ line: "services", amount: 6000, received: ago(40) });
+  rowPay({ line: "merchandise", amount: 4000, wholesale_cost: 1500, received: ago(5) });
+  $("#c-fye").value = `${new Date().getUTCFullYear() - 1}-12-31`;
   $("#add-sale").onclick = () => rowSale(); $("#add-pay").onclick = () => rowPay(); $("#run").onclick = run;
   run();
 });

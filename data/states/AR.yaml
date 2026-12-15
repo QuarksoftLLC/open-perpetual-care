@@ -1,6 +1,6 @@
 state: AR
 name: Arkansas
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Cemetery companies deposit 20% of each lot or grave sale and 5% of each crypt or niche sale into a permanent
   maintenance fund within 45 days after final payment. Prepaid funeral contracts are regulated by the Arkansas Insurance
   Department, with an annual report due March 15. The prepaid trust percentage was not confirmed.
@@ -28,7 +28,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ar-crypt
     item: crypt
     description: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.
@@ -36,7 +36,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ar-niche
     item: niche
     description: 5% of gross proceeds of each niche sale.
@@ -44,7 +44,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 45
@@ -53,7 +53,7 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     id: ar-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Preserved. Withdrawal for infrastructure no more than once every 10 years with board approval (unverified).
   income: null
   unitrust: null
@@ -81,7 +81,7 @@ preneed:
     verified: false
     source: null
     id: ar-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline: null
   seller_retention: null
   holders: null
@@ -99,7 +99,7 @@ preneed:
     verified: false
     source: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
     id: ar-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

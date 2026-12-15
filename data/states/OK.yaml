@@ -1,6 +1,6 @@
 state: OK
 name: Oklahoma
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: For-profit perpetual care cemeteries trust at least 10% of each burial space price within 30 days after
   the month of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid
   funeral benefits are also permitted by the Department, but the trust percentage was not confirmed.
@@ -32,7 +32,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 30
@@ -40,7 +40,7 @@ perpetual_care:
     verified: true
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
     id: ok-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -56,14 +56,14 @@ perpetual_care:
     verified: true
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
     id: ok-pc-report-perpetual-care-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Fines up to $1,000 per occurrence after a hearing (36 O.S. 7112(B)).
     verified: true
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
     id: ok-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Formerly 8 O.S. 161 et seq., renumbered to Title 36 in 2010.
 preneed:
@@ -98,7 +98,7 @@ preneed:
     verified: true
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
     id: ok-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

@@ -1,6 +1,6 @@
 state: MT
 name: Montana
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Cemetery companies deposit at least 15% of gross proceeds of each lot, grave, crypt, niche or burial right
   sale into a perpetual care and maintenance trust fund. All money paid on a prearranged funeral contract is held
   in trust and deposited within 10 business days. Both fall under the Board of Funeral Service.
@@ -36,7 +36,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -44,7 +44,7 @@ perpetual_care:
     verified: false
     source: null
     id: mt-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Must remain intact and inviolate.
   income: Net income used only for care and maintenance of the cemetery.
   unitrust: null
@@ -59,7 +59,7 @@ perpetual_care:
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
     id: mt-pc-report-accounting-or-audit-on-board-request
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -90,7 +90,7 @@ preneed:
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html
     id: mt-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 10
@@ -98,7 +98,7 @@ preneed:
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0280/0370-0190-0080-0280.html
     id: mt-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None.
   holders: Banking institution, savings or building and loan association, or credit union, in a separate account
     with the depositor as trustee.
@@ -116,7 +116,7 @@ preneed:
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html
     id: mt-pn-report-depository-annual-report-to-the-departme
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true

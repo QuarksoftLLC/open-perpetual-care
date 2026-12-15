@@ -1,6 +1,6 @@
 state: NC
 name: North Carolina
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Licensed cemeteries keep a care and maintenance trust; perpetual care may be advertised only if at least
   the greater of $100 or 10% per grave, niche or crypt is deposited, by the end of the month after final payment.
   Preneed funeral funds go to trust within 5 business days, with up to 10% retained. Cemetery preneed merchandise
@@ -46,7 +46,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nc-niche
     item: niche
     fund: null
@@ -59,7 +59,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: nc-crypt
     item: crypt
     fund: null
@@ -72,7 +72,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -81,7 +81,7 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-64.html
     id: nc-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Corpus may not be withdrawn without written Commission consent. Converting cemeteries deposit the greater
     of $50 per sold space or $50,000.
   income: Fees and expenses paid from net income, not corpus; cemetery pays any shortfall.
@@ -99,7 +99,7 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-65.html
     id: nc-pc-report-trustee-financial-report-to-the-commissi
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Cemetery care and maintenance work report
     due:
       kind: days_after_fiscal_year_end
@@ -111,7 +111,7 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-62.html
     id: nc-pc-report-cemetery-care-and-maintenance-work-repor
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late deposit fee of $1 per day per grave space, niche or crypt sold.
@@ -119,14 +119,14 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-64.html
     id: nc-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Violation is a Class 1 misdemeanor; each missed deposit is a separate offense; delinquent deposits of
       $20,000 or more are a Class I felony.
     per_day: null
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-71.html
     id: nc-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: G.S. 65-63 frames the amount as the minimum for advertising perpetual care.
 preneed:
@@ -156,7 +156,7 @@ preneed:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html
     id: nc-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 60
     wholesale_multiple: null
@@ -164,7 +164,7 @@ preneed:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-66.html
     id: nc-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_services
     percent: 60
     wholesale_multiple: null
@@ -172,7 +172,7 @@ preneed:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-66.html
     id: nc-pn-cemetery-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -180,7 +180,7 @@ preneed:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html
     id: nc-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 10% of payments, disclosed in writing in advance.
   holders: Insured account at a financial institution, in trust, in the licensee's name as trustee.
   income: Interest and accretions stay with principal; taxes and fiduciary return costs may be charged.
@@ -198,7 +198,7 @@ preneed:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.68.html
     id: nc-pn-report-preneed-licensee-annual-report-to-the-bo
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true

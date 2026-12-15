@@ -103,7 +103,7 @@
         "sqft": 200
        },
        "math": "10% x $5,000.00 = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ok-burial-space@base",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
@@ -137,7 +137,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ok-burial-space@base",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
@@ -171,7 +171,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ok-burial-space@base",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
@@ -205,7 +205,7 @@
         "sqft": null
        },
        "math": "10% x $500.00 = $50.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ok-burial-space@base",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [

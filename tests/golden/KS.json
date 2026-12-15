@@ -117,7 +117,7 @@
         "sqft": 200
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-lot@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
@@ -153,7 +153,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-community-crypt@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
@@ -189,7 +189,7 @@
         "sqft": null
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-garden-crypt@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
@@ -225,7 +225,7 @@
         "sqft": null
        },
        "math": "greater of (5% x $3,000.00 = $150.00, minimum $50.00 = $50.00) = $150.00, x 2 units = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-niche@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
@@ -272,7 +272,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-pn-services@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
        "statutes": [
@@ -304,7 +304,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ks-pn-merchandise@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
        "statutes": [

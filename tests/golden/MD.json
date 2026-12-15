@@ -114,7 +114,7 @@
         "sqft": 200
        },
        "math": "10% x $5,000.00 = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "md-lot@base",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
@@ -150,7 +150,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "md-crypt@base",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
@@ -186,7 +186,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "md-niche@base",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
@@ -233,7 +233,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "md-pn-services@base",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
        "statutes": [
@@ -267,7 +267,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "md-pn-merchandise@base",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
        "statutes": [

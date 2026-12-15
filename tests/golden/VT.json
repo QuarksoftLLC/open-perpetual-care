@@ -106,7 +106,7 @@
         "sqft": 200
        },
        "math": "20% x $5,000.00 = $1,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-lot@base",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05436",
        "statutes": [
@@ -140,7 +140,7 @@
         "sqft": null
        },
        "math": "minimum $100.00 = $100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-crypt@base",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
@@ -174,7 +174,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-niche@base",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
@@ -220,7 +220,7 @@
         "wholesale_cost": null
        },
        "math": "",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-pn-all@base",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
@@ -251,7 +251,7 @@
         "wholesale_cost": "1500"
        },
        "math": "",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-pn-all@base",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
@@ -282,7 +282,7 @@
         "wholesale_cost": null
        },
        "math": "",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-pn-all@base",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
@@ -313,7 +313,7 @@
         "wholesale_cost": "700"
        },
        "math": "",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "vt-pn-all@base",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [

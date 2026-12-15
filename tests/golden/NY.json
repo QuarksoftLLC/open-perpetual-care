@@ -108,7 +108,7 @@
         "sqft": 200
        },
        "math": "10% x $5,000.00 = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-pmf@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -143,7 +143,7 @@
         "sqft": 200
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-current@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -178,7 +178,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-pmf@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -213,7 +213,7 @@
         "sqft": null
        },
        "math": "15% x $12,000.00 = $1,800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-current@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -248,7 +248,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-pmf@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -283,7 +283,7 @@
         "sqft": null
        },
        "math": "15% x $3,000.00 = $450.00, x 2 units = $900.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-current@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -318,7 +318,7 @@
         "sqft": null
        },
        "math": "10% x $500.00 = $50.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-pmf@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -353,7 +353,7 @@
         "sqft": null
        },
        "math": "15% x $500.00 = $75.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-lot-current@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -384,7 +384,7 @@
         "interments": 25
        },
        "math": "$35.00 flat = $35.00, x 25 interments = $875.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-interment@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
@@ -428,7 +428,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-pn-all@base",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
@@ -459,7 +459,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-pn-all@base",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
@@ -490,7 +490,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-pn-all@base",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
@@ -521,7 +521,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-pn-all@base",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
@@ -614,7 +614,7 @@
         "interments": 40
        },
        "math": "$35.00 flat = $35.00, x 40 interments = $1,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ny-interment@base",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [

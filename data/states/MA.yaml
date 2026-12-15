@@ -1,6 +1,6 @@
 state: MA
 name: Massachusetts
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: No fixed share of ordinary lot sales is required for perpetual care. Community mausoleums built since 1936
   put at least 30% of crypt sales into a separate fund. Pre-need funeral money goes into a trust or insurance within
   5 business days after the cooling-off period.
@@ -34,14 +34,14 @@ perpetual_care:
     basis: payment
     verified: true
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ma-lot
     item: other
     description: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt
       is paid goes to the permanent care and improvement fund.
     verified: true
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline: null
   principal: null
   income: Mausoleum fund income goes to care, maintenance and improvement of the mausoleum.
@@ -75,7 +75,7 @@ preneed:
     verified: true
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
     id: ma-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -84,7 +84,7 @@ preneed:
     verified: true
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
     id: ma-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None found. Surplus kept by the firm only for cost-protected categories.
   holders: A federal or state chartered bank with trust powers, or a trust company, in Massachusetts. Managed under
     M.G.L. c. 203C.
@@ -100,7 +100,7 @@ preneed:
     verified: false
     source: https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report
     id: ma-pn-report-massachusetts-state-board-pre-need-funer
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

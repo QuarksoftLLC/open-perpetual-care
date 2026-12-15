@@ -1,6 +1,6 @@
 state: NY
 name: New York
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Regulated not-for-profit cemeteries put 10% of each lot sale and $35 per interment into a Permanent Maintenance
   Fund at the time of sale (plus 15% to a current maintenance fund) and file an annual report by March 15 (or 75
   days after a fiscal year end). Pre-need funeral money is 100% trusted within 10 business days.
@@ -42,7 +42,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ny-lot-current
     item: any_sale
     fund: Current maintenance fund
@@ -51,7 +51,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: ny-interment
     item: interment
     fund: Permanent Maintenance Fund
@@ -59,7 +59,7 @@ perpetual_care:
     flat_amount: 35
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -68,7 +68,7 @@ perpetual_care:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
     id: ny-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Protected. A qualified corporation with a written investment policy may treat up to 4% of prior year-end
     fair market value (less interest and dividends received) as income; more needs Cemetery Board notice.
   income: Perpetual care income allocations are set by the officers by March 15.
@@ -93,7 +93,7 @@ perpetual_care:
     verified: true
     source: https://dos.ny.gov/division-cemeteries
     id: ny-pc-report-annual-report-to-the-cemetery-board-n-pc
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: CPA audit at $10M assets or $1M annual receipts.
   penalties:
   - text: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.
@@ -101,7 +101,7 @@ perpetual_care:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1508
     id: ny-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: 'Also a $3 fee per interment, cremation or natural organic reduction beyond the first 15 in the prior year
     (N-PCL 1508(c)). NY State Comptroller audit 2016-S-79 (2017): 37% of 1,745 cemeteries had overdue audits and
@@ -125,7 +125,7 @@ preneed:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/GBS/453
     id: ny-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 10
@@ -133,7 +133,7 @@ preneed:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/GBS/453
     id: ny-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None. No administrative or consultation fee may be charged to the payer.
   holders: Interest-bearing account at a NY-authorized bank, national bank, federal savings bank, S&L, credit union,
     or a trust company.
@@ -153,7 +153,7 @@ preneed:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/GBS/453
     id: ny-pn-report-annual-cpa-audit-of-pre-need-funds
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: Every firm, every year.
   penalties:
   - text: Court may impose a civil penalty of up to $1,000 per violation. Some knowing and willful violations are
@@ -162,7 +162,7 @@ preneed:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/GBS/453
     id: ny-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Abandoned accounts are transferred by March 10 each year.
 sources_checked:

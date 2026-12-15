@@ -109,7 +109,7 @@
         "sqft": 200
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-grave@base",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
@@ -144,7 +144,7 @@
         "sqft": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-crypt@base",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
@@ -179,7 +179,7 @@
         "sqft": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-niche@base",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
@@ -225,7 +225,7 @@
         "wholesale_cost": null
        },
        "math": "75% x $6,000.00 = $4,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-pn-all@base",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
@@ -259,7 +259,7 @@
         "wholesale_cost": "1500"
        },
        "math": "75% x $4,000.00 = $3,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-pn-all@base",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
@@ -293,7 +293,7 @@
         "wholesale_cost": null
        },
        "math": "75% x $800.00 = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-pn-all@base",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
@@ -327,7 +327,7 @@
         "wholesale_cost": "700"
        },
        "math": "75% x $1,500.00 = $1,125.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "co-pn-all@base",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [

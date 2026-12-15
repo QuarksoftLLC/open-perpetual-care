@@ -1,6 +1,6 @@
 state: IA
 name: Iowa
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Perpetual care cemeteries put the greater of $50 or 20% of each interment rights sale into the care fund,
   within 15 days after the month of final payment, and report to the Insurance Commissioner within four months of
   year end. Pre-need sellers trust 80% (guaranteed) or 100% (nonguaranteed) within 15 days.
@@ -37,7 +37,7 @@ perpetual_care:
     min_amount: 50
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: 15
@@ -45,7 +45,7 @@ perpetual_care:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
     id: ia-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: A two-thirds board vote may withdraw up to 20% of principal for land or repairs.
   income: null
   unitrust: null
@@ -61,7 +61,7 @@ perpetual_care:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
     id: ia-pc-report-perpetual-care-cemetery-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late fee of $5 per day after April 30, max $500.
@@ -69,13 +69,13 @@ perpetual_care:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
     id: ia-pc-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Civil penalty up to $10,000 per violation; each day of a continuing violation counts separately.
     per_day: null
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
     id: ia-pc-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: null
 preneed:
@@ -103,14 +103,14 @@ preneed:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-all-guaranteed
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: all
     percent: 100
     description: Nonguaranteed purchase agreement. 100% of all payments.
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-all-nonguaranteed
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 15
@@ -118,7 +118,7 @@ preneed:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 20% on guaranteed agreements. Trust principal may not be invaded.
   holders: Financial institution trustee.
   income: null
@@ -135,7 +135,7 @@ preneed:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-report-preneed-seller-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - name: Financial institution annual report
     due:
       kind: fixed_date
@@ -146,7 +146,7 @@ preneed:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-report-financial-institution-annual-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late fee of $5 per day after April 15, max $500.
@@ -154,13 +154,13 @@ preneed:
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - text: Civil penalty up to $1,000 per violation, up to $10,000 per six months.
     per_day: null
     verified: true
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-penalty-2
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Insurance and annuity funding allowed under 523A.401 and 523A.402.
 sources_checked:

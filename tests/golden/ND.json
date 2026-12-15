@@ -114,7 +114,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $20.00 = $20.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-adult@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
@@ -147,7 +147,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $5.00 = $5.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-child@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
@@ -180,7 +180,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-crypt@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
@@ -213,7 +213,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-above-ground@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
@@ -246,7 +246,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $10.00 = $10.00) = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-niche@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
@@ -291,7 +291,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-pn-services@base",
        "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
        "statutes": [
@@ -322,7 +322,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "nd-pn-merchandise@base",
        "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
        "statutes": [

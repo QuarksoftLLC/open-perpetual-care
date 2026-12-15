@@ -105,7 +105,7 @@
         "sqft": 200
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-grave@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
@@ -138,7 +138,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $250.00 = $250.00) = $1,200.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-crypt@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
@@ -171,7 +171,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $150.00 = $150.00) = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-niche@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
@@ -204,7 +204,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $500.00 = $50.00, minimum $150.00 = $150.00) = $150.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-scattering@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
@@ -247,7 +247,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-pn-all@base",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
@@ -278,7 +278,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-pn-all@base",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
@@ -309,7 +309,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-pn-all@base",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
@@ -340,7 +340,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-pn-all@base",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
@@ -414,7 +414,7 @@
         "sqft": null
        },
        "math": "greater of (6% x $5,000.00 = $300.00, minimum $200.00 = $200.00) = $300.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-grave@2023-01-01",
        "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
@@ -447,7 +447,7 @@
         "sqft": null
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ca-grave@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [

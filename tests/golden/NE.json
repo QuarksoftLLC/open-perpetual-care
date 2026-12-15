@@ -105,7 +105,7 @@
         "sqft": 200
        },
        "math": "$100.00 flat = $100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ne-lot@base",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.02",
        "statutes": [
@@ -153,7 +153,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $6,000.00 = $5,100.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ne-pn-all@base",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
@@ -185,7 +185,7 @@
         "wholesale_cost": "1500"
        },
        "math": "85% x $4,000.00 = $3,400.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ne-pn-all@base",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
@@ -217,7 +217,7 @@
         "wholesale_cost": null
        },
        "math": "85% x $800.00 = $680.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ne-pn-all@base",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
@@ -249,7 +249,7 @@
         "wholesale_cost": "700"
        },
        "math": "85% x $1,500.00 = $1,275.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ne-pn-all@base",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [

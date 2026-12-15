@@ -107,7 +107,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ak-pn-all@base",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
@@ -138,7 +138,7 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ak-pn-all@base",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
@@ -169,7 +169,7 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ak-pn-all@base",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
@@ -200,7 +200,7 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-15",
+       "retrieved": "2026-12-14",
        "rule": "ak-pn-all@base",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [

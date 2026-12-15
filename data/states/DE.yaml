@@ -1,6 +1,6 @@
 state: DE
 name: Delaware
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: For-profit sellers of burial lots with perpetual care must put at least one tenth of each lot's gross price
   into a permanent lot care fund held by a bank trustee. There is no state trust regulator or annual report for
   it. Preneed funeral payments are 100% trust funds deposited within 30 days and supervised by the State Bank Commissioner.
@@ -27,7 +27,7 @@ perpetual_care:
     basis: gross_price
     verified: true
     source: https://delcode.delaware.gov/title12/c035/sc04/index.html
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -35,7 +35,7 @@ perpetual_care:
     verified: true
     source: https://delcode.delaware.gov/title12/c035/sc04/index.html
     id: de-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: Permanent fund invested under 12 Del. C. Chapter 33.
   income: Trustee pays net income at least semiannually to the seller for perpetual care of lots.
   unitrust: null
@@ -71,7 +71,7 @@ preneed:
     verified: true
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -79,7 +79,7 @@ preneed:
     verified: true
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: None.
   holders: Insured depository institution or insured credit union. Licensee files a $50,000 to $200,000 surety bond.
   income: All earnings stay with principal.
@@ -97,14 +97,14 @@ preneed:
     verified: true
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-report-periodic-reports-to-the-state-bank-commi
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Willful violation fined $500 to $1,000.
     verified: true
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-penalty-1
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   verified: true
   notes: Sellers need a license from the Commissioner to accept preneed payments (5 Del. C. 3406).
 sources_checked:

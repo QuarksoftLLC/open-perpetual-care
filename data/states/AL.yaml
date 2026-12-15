@@ -1,6 +1,6 @@
 state: AL
 name: Alabama
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowment care cemeteries deposit 15% of net price per grave or lawn crypt and 5% per mausoleum crypt or
   niche within four months after the month of final payment. Preneed sellers trust 75% of funeral goods and services,
   60% of outer burial containers, 100% of cash advances. Regulator is the Alabama Board of Funeral Service.
@@ -37,7 +37,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: al-crypt
     item: crypt
     fund: null
@@ -50,7 +50,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: al-niche
     item: niche
     fund: null
@@ -63,7 +63,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: al-free-space
     item: other
     fund: null
@@ -76,7 +76,7 @@ perpetual_care:
     cap: null
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -84,7 +84,7 @@ perpetual_care:
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
     id: al-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -101,7 +101,7 @@ perpetual_care:
     verified: true
     source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
     id: al-pc-report-annual-endowment-care-trust-activity-rep
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -129,7 +129,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-services
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: merchandise
     percent: 75
     wholesale_multiple: null
@@ -137,7 +137,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: outer_burial_container
     percent: 60
     wholesale_multiple: null
@@ -145,7 +145,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-outer-burial-container
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: null
     wholesale_multiple: 1.1
@@ -153,7 +153,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-cemetery-merchandise
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - line: cash_advance
     percent: 100
     wholesale_multiple: null
@@ -161,7 +161,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-cash-advance
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -170,7 +170,7 @@ preneed:
     verified: true
     source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
     id: al-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Untrusted share of the price (25% of funeral goods and services, 40% of outer burial containers).
   holders: Trust; surety bond or evergreen letter of credit also allowed with Board approval.
   income: Principal and income remain intact, less trust operating costs.

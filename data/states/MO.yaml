@@ -1,6 +1,6 @@
 state: MO
 name: Missouri
-last_reviewed: '2026-12-15'
+last_reviewed: '2026-12-14'
 summary: Endowed care is optional in Missouri, but a cemetery that calls itself endowed care must trust 15% of each
   grave sale (min $20) and 10% of crypt and niche sales, deposited monthly once paid in full. Pre-need funeral payments
   go 100% into trust within 60 days, and the seller may draw up to 5% plus 10% back.
@@ -41,7 +41,7 @@ perpetual_care:
     min_amount: 20
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: mo-crypt-community
     item: crypt
     description: Community mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -50,7 +50,7 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: mo-niche-community
     item: niche
     description: Community mausoleum niche. At least 10% of gross sales price or $50, whichever is greater.
@@ -59,7 +59,7 @@ perpetual_care:
     min_amount: 50
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: mo-crypt-garden
     item: crypt
     description: Garden mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -68,7 +68,7 @@ perpetual_care:
     min_amount: 100
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: mo-niche-garden
     item: niche
     description: Garden mausoleum niche. At least 10% of gross sales price or $25, whichever is greater.
@@ -77,7 +77,7 @@ perpetual_care:
     min_amount: 25
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   - id: mo-lawn-crypt
     item: crypt
     description: Lawn crypt. At least 10% of gross sales price or $75, whichever is greater.
@@ -86,7 +86,7 @@ perpetual_care:
     min_amount: 75
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -94,7 +94,7 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     id: mo-pc-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   principal: No principal distribution except under a unitrust election (per prior research).
   income: Income may be paid to the operator at least annually, no later than 60 days after trust year end. Undistributed
     income then becomes principal.
@@ -113,7 +113,7 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.340
     id: mo-pc-report-annual-endowed-care-trust-fund-report
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
@@ -142,7 +142,7 @@ preneed:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-all
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 60
@@ -150,7 +150,7 @@ preneed:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-deposit-deadline
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   seller_retention: Up to 5% origination fee plus up to 10% of face value.
   holders: State or federally chartered financial institution with Missouri trust powers, not controlled by the
     seller.
@@ -167,7 +167,7 @@ preneed:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
     id: mo-pn-report-seller-annual-report-to-the-board
-    retrieved: '2026-12-15'
+    retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
