@@ -72,6 +72,7 @@ python3 scripts/validate.py     # schema and cross-checks
 python3 scripts/lock.py         # no published rule version changed in place
 python3 -m pytest -q            # golden answers, Python and JS engines
 python3 scripts/build_site.py   # writes site/data.json; open site/index.html via any static server
+python3 scripts/changes.py      # rule versions added or closed since the last commit (the alert feed)
 ```
 
 ## License
