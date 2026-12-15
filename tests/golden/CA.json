@@ -362,5 +362,120 @@
    },
    "reports": []
   }
+ },
+ {
+  "case": {
+   "as_of": "2024-06-30",
+   "name": "ca-2023-vs-2024-grave",
+   "sales": [
+    {
+     "item": "ground",
+     "price": "5000",
+     "received": "2023-08-01",
+     "ref": "sold-2023"
+    },
+    {
+     "item": "ground",
+     "price": "5000",
+     "received": "2024-03-01",
+     "ref": "sold-2024"
+    },
+    {
+     "item": "ground",
+     "price": "5000",
+     "received": "2022-08-01",
+     "ref": "sold-2022"
+    }
+   ]
+  },
+  "expect": {
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "300.00",
+      "basis": "Greater of 6% of net price or $200 per grave, capped at $6,000.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "sold-2023",
+      "rule_id": "ca-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.",
+       "effective_from": "2023-01-01",
+       "effective_to": "2024-01-01",
+       "evaluated_on": "2023-08-01",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2023-08-01",
+        "sqft": null
+       },
+       "math": "greater of (6% x $5,000.00 = $300.00, minimum $200.00 = $200.00) = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "ca-grave@2023-01-01",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
+       "statutes": [
+        "Health and Safety Code Section 8738"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "500.00",
+      "basis": "Greater of 10% of net price or $250 per grave, capped at $10,000.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "sold-2024",
+      "rule_id": "ca-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "effective_from": "2024-01-01",
+       "effective_to": null,
+       "evaluated_on": "2024-03-01",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2024-03-01",
+        "sqft": null
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "ca-grave@2024-01-01",
+       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "statutes": [
+        "Health and Safety Code Section 8738"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "CA",
+    "total": "800.00",
+    "totals": {
+     "Endowment care fund": "800.00"
+    },
+    "warnings": [
+     "sold-2022: no CA deposit rule in effect on 2022-08-01 for item 'ground'."
+    ]
+   },
+   "preneed": {
+    "lines": [],
+    "state": "CA",
+    "total": "0.00",
+    "totals": {},
+    "warnings": [
+     "The deposit deadline for this state is not verified."
+    ]
+   }
+  }
  }
 ]

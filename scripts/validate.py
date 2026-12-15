@@ -31,9 +31,18 @@ def extra_checks(code: str, rec: dict) -> list[str]:
             rules = sec.get("deposits") if part == "perpetual_care" else sec.get("trust_rules")
             if any(not r.get("verified") for r in rules or []):
                 errs.append(f"{part}: verified=true but a deposit/trust rule is unverified")
-        ids = [d.get("id") for d in sec.get("deposits", []) or []]
-        if len(ids) != len(set(ids)):
-            errs.append(f"{part}: duplicate deposit ids")
+        # Versions of one rule id must not overlap in time.
+        for kind in ("deposits", "trust_rules", "reports"):
+            by_id: dict = {}
+            for r in sec.get(kind) or []:
+                by_id.setdefault(r.get("id"), []).append(r)
+            for rid, vers in by_id.items():
+                for i, a in enumerate(vers):
+                    for b in vers[i + 1:]:
+                        a0, a1 = a.get("effective_from") or "0000", a.get("effective_to") or "9999"
+                        b0, b1 = b.get("effective_from") or "0000", b.get("effective_to") or "9999"
+                        if a0 < b1 and b0 < a1:
+                            errs.append(f"{part}: versions of {rid} overlap in time")
         for d in sec.get("deposits", []) or []:
             amounts = [d.get(k) for k in ("percent", "flat_amount", "min_amount", "per_sqft")]
             if d.get("item") != "other" and all(a is None for a in amounts):

@@ -568,5 +568,107 @@
     }
    ]
   }
+ },
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interments": 40,
+   "name": "ny-late-annual-report"
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is NY Department of State, Division of Cemeteries (Cemetery Board).",
+    "Deposit: At least 10% of gross proceeds of each lot, plot or part sale.",
+    "Deposit: 15% of gross proceeds of each lot sale to the current maintenance fund (not the PMF).",
+    "Deposit: $35 per interment or inurnment to the PMF.",
+    "Deposit timing: At the time of sale for lot proceeds. At the time payment is received for the $35 interment deposit. No day count is given.",
+    "File: Annual report to the Cemetery Board (N-PCL 1508), On or before March 15 for calendar-year filers, or 75 days after the close of a fiscal year. The Board may extend. Division web page states 90 days. (for FYE 2025-12-31: 2026-03-16) CPA: CPA audit required when financial assets are $10M or more, annual receipts $1M or more, or no full body burial is offered.",
+    "Penalty: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.",
+    "Pre-need: regulator is NY Department of Health, Bureau of Funeral Directing.",
+    "Trust: 100% of all money paid for undelivered goods and services, no commingling.",
+    "Deposit timing: Within 10 business days of receipt.",
+    "File: Annual CPA audit of pre-need funds, Within 120 days after year end, by a NY-licensed CPA. (for FYE 2025-12-31: 2026-04-30) CPA: Required every year.",
+    "Penalty: Court may impose a civil penalty of up to $1,000 per violation. Some knowing and willful violations are a misdemeanor.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "1400.00",
+      "basis": "$35 per interment or inurnment to the PMF.",
+      "due": null,
+      "fund": "Permanent Maintenance Fund",
+      "note": "",
+      "ref": "40 interments",
+      "rule_id": "ny-interment",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-30",
+       "inputs": {
+        "interment_fee": null,
+        "interments": 40
+       },
+       "math": "$35.00 flat = $35.00, x 40 interments = $1,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "ny-interment@base",
+       "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
+       "statutes": [
+        "N-PCL Article 15, Section 1507",
+        "N-PCL Section 1508 (annual reports)",
+        "N-PCL Section 1503 (application of article)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NY",
+    "total": "1400.00",
+    "totals": {
+     "Permanent Maintenance Fund": "1400.00"
+    },
+    "warnings": []
+   },
+   "preneed": {
+    "lines": [],
+    "state": "NY",
+    "total": "0.00",
+    "totals": {},
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "On or before March 15 for calendar-year filers, or 75 days after the close of a fiscal year. The Board may extend. Division web page states 90 days.",
+     "form_url": "https://dos.ny.gov/cemetery-operators",
+     "penalty_estimate": "10600.00",
+     "program": "perpetual_care",
+     "report": "Annual report to the Cemetery Board (N-PCL 1508)",
+     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@base",
+     "source": "https://dos.ny.gov/division-cemeteries",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 61,
+     "due": "2026-04-30",
+     "due_text": "Within 120 days after year end, by a NY-licensed CPA.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual CPA audit of pre-need funds",
+     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@base",
+     "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
  }
 ]

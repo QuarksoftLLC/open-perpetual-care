@@ -26,3 +26,35 @@ def test_in_effect_bounds():
     assert in_effect(rule, date(2024, 12, 31))
     assert not in_effect(rule, date(2025, 1, 1))
     assert in_effect({}, date(1990, 1, 1))
+
+
+def test_in_place_edit_is_caught(tmp_path, monkeypatch):
+    """Negative control: change a published rule's number without a new version. Lock and golden must both fail."""
+    import os
+    import shutil
+    import yaml
+    from open_perpetual_care.golden import evaluate
+
+    data = tmp_path / "states"
+    shutil.copytree(ROOT / "data" / "states", data)
+    rec = yaml.safe_load((data / "TX.yaml").read_text())
+    rule = next(r for r in rec["perpetual_care"]["deposits"] if r["item"] == "ground")
+    rule["percent"] = rule["percent"] + 1
+    (data / "TX.yaml").write_text(yaml.safe_dump(rec, sort_keys=False))
+
+    env = dict(os.environ, OPC_DATA_DIR=str(data))
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "lock.py")], capture_output=True, text=True, env=env)
+    assert r.returncode == 1 and "changed in place" in r.stdout
+
+    gold = json.loads((ROOT / "tests" / "golden" / "TX.json").read_text())[0]
+    assert evaluate(rec, gold["case"]) != gold["expect"]
+
+
+def test_new_version_leaves_past_answers_alone():
+    """CA's 2024 change is a new version: a 2023 sale still uses the 2023 rule."""
+    from open_perpetual_care import Sale, load_state, perpetual_care
+    st = load_state("CA")
+    r23 = perpetual_care(st, [Sale("ground", "5000", received=date(2023, 8, 1))])
+    r24 = perpetual_care(st, [Sale("ground", "5000", received=date(2024, 3, 1))])
+    assert str(r23.total) == "300.00" and r23.lines[0].trace["rule"] == "ca-grave@2023-01-01"
+    assert str(r24.total) == "500.00" and r24.lines[0].trace["rule"] == "ca-grave@2024-01-01"

@@ -371,5 +371,75 @@
     }
    ]
   }
+ },
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "name": "tx-sqft-floor-wins",
+   "sales": [
+    {
+     "deposited": "2026-07-01",
+     "item": "ground",
+     "price": "1000",
+     "received": "2026-05-10",
+     "ref": "big-lot-cheap",
+     "sqft": 400
+    }
+   ]
+  },
+  "expect": {
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "700.00",
+      "basis": "Greater of $1.75 per sq ft of ground conveyed or 15% of the ground price.",
+      "due": "2026-06-20",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "big-lot-cheap",
+      "rule_id": "tx-ground",
+      "status": "late",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "1000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 400
+       },
+       "math": "greater of (15% x $1,000.00 = $150.00, $1.75/sq ft x 400 sq ft = $700.00) = $700.00",
+       "retrieved": "2026-12-15",
+       "rule": "tx-ground@base",
+       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "statutes": [
+        "Health and Safety Code Chapter 712",
+        "Health and Safety Code Section 712.028",
+        "Health and Safety Code Section 712.029"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "TX",
+    "total": "700.00",
+    "totals": {
+     "Perpetual care trust fund": "700.00"
+    },
+    "warnings": []
+   },
+   "preneed": {
+    "lines": [],
+    "state": "TX",
+    "total": "0.00",
+    "totals": {},
+    "warnings": []
+   }
+  }
  }
 ]

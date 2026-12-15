@@ -66,6 +66,57 @@ perpetual_care:
     verified: true
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
     retrieved: '2026-12-15'
+  - id: ca-grave
+    effective_from: '2023-01-01'
+    effective_to: '2024-01-01'
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    item: ground
+    description: Greater of 6% of net price or $200 per grave, capped at $6,000.
+    percent: 6
+    basis: net_price
+    min_amount: 200
+    cap: 6000
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+  - id: ca-niche
+    effective_from: '2023-01-01'
+    effective_to: '2024-01-01'
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    item: niche
+    description: Greater of 6% of net price or $100 per niche, capped at $6,000.
+    percent: 6
+    basis: net_price
+    min_amount: 100
+    cap: 6000
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+  - id: ca-crypt
+    effective_from: '2023-01-01'
+    effective_to: '2024-01-01'
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    item: crypt
+    description: Greater of 6% of net price or $200 per crypt, capped at $6,000.
+    percent: 6
+    basis: net_price
+    min_amount: 200
+    cap: 6000
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+  - id: ca-scattering
+    effective_from: '2023-01-01'
+    effective_to: '2024-01-01'
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    item: scattering
+    description: Greater of 6% of net price or $100 for scattering in a garden or open area. No cap.
+    percent: 6
+    basis: net_price
+    min_amount: 100
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
   deposit_deadline:
     kind: other
     days: null
@@ -126,6 +177,7 @@ sources_checked:
 - https://california.public.law/codes/ca_health_and_safety_code_section_8738
 - https://california.public.law/codes/ca_bus_and_prof_code_section_7735
 unverified_items:
+- Endowment care deposit amounts before 2023-01-01 (older flat per-square-foot table) are not in the dataset yet.
 - Endowment care deposit and annual report rules beyond H&SC 8738.
 - Pre-need funeral deposit deadline.
 - Pre-need cemetery merchandise and services trust rules.
