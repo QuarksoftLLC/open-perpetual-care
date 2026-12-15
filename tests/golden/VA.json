@@ -97,7 +97,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -112,7 +112,7 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "va-grave@base",
+       "rule": "va-grave@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
         "Code of Virginia 54.1-2316 (perpetual care trust fund required)",
@@ -120,7 +120,8 @@
         "Code of Virginia 54.1-2322 (use of income; distributions)",
         "Code of Virginia 54.1-2324 (financial report and CPA report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,7 +136,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,7 +151,7 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "va-crypt@base",
+       "rule": "va-crypt@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
         "Code of Virginia 54.1-2316 (perpetual care trust fund required)",
@@ -158,7 +159,8 @@
         "Code of Virginia 54.1-2322 (use of income; distributions)",
         "Code of Virginia 54.1-2324 (financial report and CPA report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -173,7 +175,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,7 +190,7 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "va-niche@base",
+       "rule": "va-niche@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/",
        "statutes": [
         "Code of Virginia 54.1-2316 (perpetual care trust fund required)",
@@ -196,7 +198,8 @@
         "Code of Virginia 54.1-2322 (use of income; distributions)",
         "Code of Virginia 54.1-2324 (financial report and CPA report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -208,7 +211,8 @@
     },
     "warnings": [
      "S4: no VA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "VA: no per-interment deposit rule in the dataset."
+     "VA: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -224,7 +228,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -239,7 +243,7 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "va-pn-all@base",
+       "rule": "va-pn-all@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
         "Code of Virginia 54.1-2325 (cemetery preneed trust deposit)",
@@ -247,7 +251,8 @@
         "Code of Virginia 54.1-2822 (funeral preneed deposit)",
         "Code of Virginia 54.1-2820 (funeral preneed contract requirements)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -262,7 +267,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -277,7 +282,7 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "va-pn-all@base",
+       "rule": "va-pn-all@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
         "Code of Virginia 54.1-2325 (cemetery preneed trust deposit)",
@@ -285,7 +290,8 @@
         "Code of Virginia 54.1-2822 (funeral preneed deposit)",
         "Code of Virginia 54.1-2820 (funeral preneed contract requirements)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -300,7 +306,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -315,7 +321,7 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "va-pn-all@base",
+       "rule": "va-pn-all@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
         "Code of Virginia 54.1-2325 (cemetery preneed trust deposit)",
@@ -323,7 +329,8 @@
         "Code of Virginia 54.1-2822 (funeral preneed deposit)",
         "Code of Virginia 54.1-2820 (funeral preneed contract requirements)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -338,7 +345,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -353,7 +360,7 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "va-pn-all@base",
+       "rule": "va-pn-all@unknown",
        "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/",
        "statutes": [
         "Code of Virginia 54.1-2325 (cemetery preneed trust deposit)",
@@ -361,7 +368,8 @@
         "Code of Virginia 54.1-2822 (funeral preneed deposit)",
         "Code of Virginia 54.1-2820 (funeral preneed contract requirements)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -371,7 +379,9 @@
     "totals": {
      "Pre-need trust": "11070.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -382,7 +392,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Perpetual care trust fund financial report to the Cemetery Board",
-     "rule": "va-pc-report-perpetual-care-trust-fund-financial-repo@base",
+     "rule": "va-pc-report-perpetual-care-trust-fund-financial-repo@unknown",
      "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2324/",
      "status": "check",
      "verified": true
@@ -395,7 +405,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Preneed trust account financial report to the Cemetery Board",
-     "rule": "va-pn-report-preneed-trust-account-financial-report-t@base",
+     "rule": "va-pn-report-preneed-trust-account-financial-report-t@unknown",
      "source": "https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2333/",
      "status": "check",
      "verified": true

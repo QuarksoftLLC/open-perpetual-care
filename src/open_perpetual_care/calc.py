@@ -85,6 +85,7 @@ def _trace(rule: dict, state: dict, section: str, inputs: dict, math: str, on: d
         "rule": version_key(rule),
         "effective_from": rule.get("effective_from"),
         "effective_to": rule.get("effective_to"),
+        "verified_as_of": rule.get("verified_as_of"),
         "evaluated_on": on.isoformat() if on else None,
         "inputs": inputs,
         "math": math,
@@ -411,9 +412,19 @@ def _flag_unverified(res: Result, section: dict, on: date | None = None) -> None
     dl = pick_deadline(section.get("deposit_deadline"), on)
     if dl and not dl.get("verified"):
         res.warnings.append("The deposit deadline for this state is not verified.")
-    if any(str(ln.trace.get("rule", "")).endswith("@unknown") for ln in res.lines) or (dl and dl.get("effective_from") == "unknown"):
-        res.warnings.append("Some rules used here have no confirmed start date (effective_from: unknown). "
-                            "Answers for past dates may not match the law then.")
+    def _line_day(ln):
+        ev = ln.trace.get("evaluated_on")
+        return date.fromisoformat(ev) if ev else on
+    if (any(_line_day(ln) and _before_check(ln.trace.get("effective_from"), ln.trace.get("verified_as_of"), _line_day(ln))
+            for ln in res.lines)
+            or (on and dl and _before_check(dl.get("effective_from"), dl.get("verified_as_of"), on))):
+        res.warnings.append("This date is before we confirmed some of these rules in force, and their start dates "
+                            "aren't known yet (effective_from: unknown). The law may have been different then.")
+
+
+def _before_check(effective_from: str | None, verified_as_of: str | None, on: date) -> bool:
+    """True when a rule with an unknown start date is applied to a date before we last read it in force."""
+    return effective_from == "unknown" and bool(verified_as_of) and on < date.fromisoformat(verified_as_of)
 
 
 # ---------------------------------------------------------------- reports and checklist

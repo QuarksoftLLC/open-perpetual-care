@@ -44,6 +44,8 @@ perpetual_care:
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wv-crypt
     item: crypt
     description: At least 5% of gross sales proceeds of any entombment right.
@@ -52,6 +54,8 @@ perpetual_care:
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wv-niche
     item: niche
     description: At least 5% of gross sales proceeds of any columbarium right.
@@ -60,6 +64,8 @@ perpetual_care:
     verified: true
     source: https://code.wvlegislature.gov/35-5A-4/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -68,6 +74,8 @@ perpetual_care:
     source: https://code.wvlegislature.gov/35-5A-4/
     id: wv-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Invested by the trustee to produce income.
   income: Used for maintenance, improvement and preservation of the grounds, lots, buildings and equipment.
   unitrust: null
@@ -80,6 +88,8 @@ perpetual_care:
     source: https://code.wvlegislature.gov/35-5A-8/
     id: wv-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: Article 35-5A names no state regulator or report. Section left unverified because no report rule was found.
   confirmed_none:
@@ -115,6 +125,8 @@ preneed:
     source: https://code.wvlegislature.gov/47-14-5/
     id: wv-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -123,6 +135,8 @@ preneed:
     source: https://code.wvlegislature.gov/47-14-5/
     id: wv-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 10% of the total original contract amount, exempt from trust and refund.
   holders: Insured bank, savings institution, building and loan or credit union in WV, or a WV bank or trust company under
     a trust instrument.
@@ -137,11 +151,15 @@ preneed:
     source: https://code.wvlegislature.gov/47-14-13/
     id: wv-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - text: Other violations are misdemeanors, $500 to $5,000 per occurrence, up to 1 year, or both.
     verified: true
     source: https://code.wvlegislature.gov/47-14-13/
     id: wv-pn-penalty-2
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: Annual report duties likely sit in Division legislative rules, not read this pass.
 sources_checked:

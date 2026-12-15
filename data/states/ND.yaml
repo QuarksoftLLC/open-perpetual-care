@@ -1,9 +1,9 @@
 state: ND
 name: North Dakota
 last_reviewed: '2026-12-14'
-summary: North Dakota perpetual care cemeteries are licensed by the county recorder, start with a $25,000 fund and
-  deposit at least 10% of each space's gross price with per-item minimums. Pre-need funeral money is 100% deposited
-  and cemetery merchandise 50%, within 10 days, with an annual report to the Insurance Commissioner.
+summary: North Dakota perpetual care cemeteries are licensed by the county recorder, start with a $25,000 fund and deposit
+  at least 10% of each space's gross price with per-item minimums. Pre-need funeral money is 100% deposited and cemetery
+  merchandise 50%, within 10 days, with an annual report to the Insurance Commissioner.
 perpetual_care:
   status: partial
   program_name: Perpetual care fund
@@ -33,6 +33,8 @@ perpetual_care:
     verified: true
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nd-child
     item: ground
     description: 10% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).
@@ -43,8 +45,10 @@ perpetual_care:
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
     variant: child
-    change_note: Fixed after independent review 2026-12-14. Variant 'child' so it no longer stacks with the default
-      ground rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'child' so it no longer stacks with the default ground
+      rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nd-crypt
     item: crypt
     description: 10% of gross price, at least $100 per mausoleum space or crypt.
@@ -54,6 +58,8 @@ perpetual_care:
     verified: true
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nd-niche
     item: niche
     description: 10% of gross price, at least $10 per columbarium niche.
@@ -63,6 +69,8 @@ perpetual_care:
     verified: true
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nd-above-ground
     item: crypt
     description: 10% of gross price, at least $100 per crypt garden or other above-ground space.
@@ -73,8 +81,10 @@ perpetual_care:
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
     variant: above_ground
-    change_note: Fixed after independent review 2026-12-14. Variant 'above_ground' so it no longer stacks with the
-      default crypt rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'above_ground' so it no longer stacks with the default
+      crypt rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -83,6 +93,8 @@ perpetual_care:
     source: null
     id: nd-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   principal: Only income may be used for care and maintenance.
   income: Income used for care and maintenance of the cemetery.
   unitrust: null
@@ -96,6 +108,8 @@ perpetual_care:
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     id: nd-pc-report-license-renewal-report-to-county-recorde
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Annual report to the district court
     due:
       kind: other
@@ -104,6 +118,8 @@ perpetual_care:
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     id: nd-pc-report-annual-report-to-the-district-court
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Any violation is a class A misdemeanor; each day is a separate offense.
@@ -111,6 +127,8 @@ perpetual_care:
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     id: nd-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: Free spaces for paupers and infants need no deposit. Nonperpetual cemeteries must post a sign.
 preneed:
@@ -132,6 +150,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: merchandise
     percent: 100
     description: 100% of funds for personal property used in funeral services.
@@ -139,6 +159,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_merchandise
     percent: 50
     description: 50% of funds for cemetery merchandise.
@@ -146,6 +168,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 10
@@ -154,6 +178,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: 50% of cemetery merchandise payments.
   holders: Trust company in North Dakota or federally insured bank, credit union or S&L in North Dakota.
   income: null
@@ -169,6 +195,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-report-annual-pre-need-report-to-the-insurance-
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Commissioner verifies reports with depositories within 90 days.
   penalties:
   - text: Civil penalty up to $10,000 per violation, plus cease and desist orders.
@@ -176,6 +204,8 @@ preneed:
     source: https://ndlegis.gov/cencode/t43c10-1.pdf
     id: nd-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Sellers who file an annual report must keep a surety bond (43-10.1-04).
 sources_checked:

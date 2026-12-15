@@ -95,7 +95,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,13 +110,14 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $40.00 = $40.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-grave@base",
+       "rule": "sc-grave@unknown",
        "source": "https://www.scstatehouse.gov/code/t40c008.php",
        "statutes": [
         "S.C. Code 40-8-110",
         "S.C. Code 40-8-200"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -131,7 +132,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -146,13 +147,14 @@
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $100.00 = $100.00) = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-crypt@base",
+       "rule": "sc-crypt@unknown",
        "source": "https://www.scstatehouse.gov/code/t40c008.php",
        "statutes": [
         "S.C. Code 40-8-110",
         "S.C. Code 40-8-200"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -167,7 +169,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -182,13 +184,14 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $40.00 = $40.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-niche@base",
+       "rule": "sc-niche@unknown",
        "source": "https://www.scstatehouse.gov/code/t40c008.php",
        "statutes": [
         "S.C. Code 40-8-110",
         "S.C. Code 40-8-200"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -200,7 +203,8 @@
     },
     "warnings": [
      "S4: no SC deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "SC: no per-interment deposit rule in the dataset."
+     "SC: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -216,7 +220,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -231,13 +235,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@base",
+       "rule": "sc-pn-all@unknown",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -252,7 +257,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -267,13 +272,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@base",
+       "rule": "sc-pn-all@unknown",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -288,7 +294,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -303,13 +309,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@base",
+       "rule": "sc-pn-all@unknown",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -324,7 +331,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -339,13 +346,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@base",
+       "rule": "sc-pn-all@unknown",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -355,7 +363,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -366,7 +376,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual financial report to the Board",
-     "rule": "sc-pc-report-trustee-annual-financial-report-to-the-b@base",
+     "rule": "sc-pc-report-trustee-annual-financial-report-to-the-b@unknown",
      "source": "https://www.scstatehouse.gov/code/t40c008.php",
      "status": "late",
      "verified": true

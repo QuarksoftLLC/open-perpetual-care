@@ -1,11 +1,11 @@
 state: KY
 name: Kentucky
 last_reviewed: '2026-12-14'
-summary: 'Kentucky cemetery sellers fund an irrevocable perpetual care and maintenance fund within 30 days after
-  each calendar quarter: 20% of grave spaces (min $20), 5% of underground crypts (min $25), 5% of mausoleum crypts
-  (min $50) and 10% of niches (min $15). Preneed funeral payments are 100% trust funds deposited within 30 days,
-  with a guaranteed-price admin fee up to 15% since 2026-07-15. Preneed cemetery merchandise is 40% trusted. The
-  Office of the Attorney General regulates.'
+summary: 'Kentucky cemetery sellers fund an irrevocable perpetual care and maintenance fund within 30 days after each
+  calendar quarter: 20% of grave spaces (min $20), 5% of underground crypts (min $25), 5% of mausoleum crypts (min $50)
+  and 10% of niches (min $15). Preneed funeral payments are 100% trust funds deposited within 30 days, with a guaranteed-price
+  admin fee up to 15% since 2026-07-15. Preneed cemetery merchandise is 40% trusted. The Office of the Attorney General
+  regulates.'
 perpetual_care:
   status: required
   program_name: Perpetual care and maintenance fund
@@ -42,6 +42,8 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ky-underground-crypt
     item: crypt
     description: Underground crypt, 5% of gross selling price, minimum $25.
@@ -52,8 +54,10 @@ perpetual_care:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
     variant: underground
-    change_note: Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the
-      default crypt rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default
+      crypt rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ky-mausoleum-crypt
     item: crypt
     description: Mausoleum crypt, 5% of gross selling price, minimum $50.
@@ -63,6 +67,8 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ky-niche
     item: niche
     description: Columbarium niche, 10% of gross selling price, minimum $15.
@@ -72,6 +78,8 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_quarter_end
     days: 30
@@ -80,11 +88,13 @@ perpetual_care:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     id: ky-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Irrevocable trust. Defaulted contract deposits may be released to the depositor by sworn affidavit.
   income: Used solely for general care, maintenance and embellishment of the cemetery.
   unitrust: null
-  trustee: A financial institution authorized to administer trust funds, or another sound entity with prior written
-    Attorney General approval.
+  trustee: A financial institution authorized to administer trust funds, or another sound entity with prior written Attorney
+    General approval.
   reports:
   - name: Annual registrant report to the Attorney General
     due:
@@ -96,6 +106,8 @@ perpetual_care:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35120
     id: ky-pc-report-annual-registrant-report-to-the-attorney
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Attorney General may hire a special auditor (KRS 367.950).
   penalties:
   - text: Willful violation of a trust provision is a Class C felony. Each violation is a separate offense.
@@ -103,6 +115,8 @@ perpetual_care:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35159
     id: ky-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: null
 preneed:
@@ -133,17 +147,19 @@ preneed:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: All payments are trust funds deposited with a bank, trust company, savings and loan or federal
-      credit union.
+    description: All payments are trust funds deposited with a bank, trust company, savings and loan or federal credit
+      union.
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554
     id: ky-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_merchandise
     percent: 40
     wholesale_multiple: null
-    description: 40% of payments for cemetery merchandise not delivered within 6 months, deposited within 6 months
-      of contract, later payments within 30 days after each quarter.
+    description: 40% of payments for cemetery merchandise not delivered within 6 months, deposited within 6 months of
+      contract, later payments within 30 days after each quarter.
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
     id: ky-pn-cemetery-merchandise
@@ -156,6 +172,8 @@ preneed:
       verified: true
       source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
     change_note: Fixed after independent review 2026-12-14. Own deadline, six months from contract.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -164,12 +182,14 @@ preneed:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35116
     id: ky-pn-deposit-deadline
     retrieved: '2026-12-14'
-  seller_retention: Since 2026-07-15, a guaranteed-price agent may collect an administrative fee up to 15% of total
-    payments, once, after installments are complete.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  seller_retention: Since 2026-07-15, a guaranteed-price agent may collect an administrative fee up to 15% of total payments,
+    once, after installments are complete.
   holders: Bank, trust company, savings and loan association or federally chartered credit union, as trustee.
   income: All interest and accretions stay with principal.
-  cancellation: Refunds under KRS 367.936 (not read in detail). Irrevocable trusts allowed for benefit eligibility
-    (KRS 367.937).
+  cancellation: Refunds under KRS 367.936 (not read in detail). Irrevocable trusts allowed for benefit eligibility (KRS
+    367.937).
   insurance_funding_allowed: true
   reports:
   - name: Annual agent report to the Attorney General
@@ -182,6 +202,8 @@ preneed:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35117
     id: ky-pn-report-annual-agent-report-to-the-attorney-gene
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Willful violation of a trust provision is a Class C felony.
@@ -189,9 +211,10 @@ preneed:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35159
     id: ky-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
-  notes: $5 per-contract service charge is paid to the Attorney General. A bond may replace the cemetery merchandise
-    trust.
+  notes: $5 per-contract service charge is paid to the Attorney General. A bond may replace the cemetery merchandise trust.
 sources_checked:
 - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
 - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554

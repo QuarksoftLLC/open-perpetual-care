@@ -96,7 +96,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,13 +111,14 @@
        },
        "math": "$100.00 flat = $100.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-crypt@base",
+       "rule": "ct-crypt@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
         "Conn. Gen. Stat. Sec. 19a-312 (mausoleums and columbariums)",
         "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -132,7 +133,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -147,13 +148,14 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-niche@base",
+       "rule": "ct-niche@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
         "Conn. Gen. Stat. Sec. 19a-312 (mausoleums and columbariums)",
         "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -166,7 +168,8 @@
     "warnings": [
      "S1: no CT deposit rule in effect on 2026-05-10 for item 'ground'.",
      "S4: no CT deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "CT: no per-interment deposit rule in the dataset."
+     "CT: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -182,7 +185,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -197,12 +200,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "rule": "ct-pn-all@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -217,7 +221,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -232,12 +236,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "rule": "ct-pn-all@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -252,7 +257,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -267,12 +272,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "rule": "ct-pn-all@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -287,7 +293,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -302,12 +308,13 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "rule": "ct-pn-all@unknown",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -317,7 +324,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -328,7 +337,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Treasurer report on the perpetual fund, copy filed with the probate court",
-     "rule": "ct-pc-report-treasurer-report-on-the-perpetual-fund-c@base",
+     "rule": "ct-pc-report-treasurer-report-on-the-perpetual-fund-c@unknown",
      "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
      "status": "due_soon",
      "verified": true
@@ -341,7 +350,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual statement to each contract party",
-     "rule": "ct-pn-report-annual-statement-to-each-contract-party@base",
+     "rule": "ct-pn-report-annual-statement-to-each-contract-party@unknown",
      "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
      "status": "check",
      "verified": true

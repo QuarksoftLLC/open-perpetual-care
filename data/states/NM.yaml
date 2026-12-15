@@ -34,6 +34,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nm-crypt
     item: crypt
     description: 10% of the crypt sales price.
@@ -42,6 +44,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nm-niche
     item: niche
     description: 10% of the niche sales price.
@@ -50,6 +54,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -58,6 +64,8 @@ perpetual_care:
     source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     id: nm-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Held in trust in perpetuity.
   income: Only income is used for endowed care (58-17-9, unverified).
   unitrust: null
@@ -112,6 +120,8 @@ preneed:
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
     id: nm-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   deposit_deadline: null
   seller_retention: null
   holders: Bank or savings and loan in New Mexico with federally insured deposits (unverified).
@@ -126,6 +136,8 @@ preneed:
     source: null
     id: nm-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   verified: false
   notes: GAO 2011 table reported no trust rule for NM, which conflicts with 59A-49-6 excerpts.
   confirmed_none:

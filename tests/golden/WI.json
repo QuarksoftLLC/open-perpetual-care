@@ -96,7 +96,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,7 +111,7 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "wi-lot@base",
+       "rule": "wi-lot@unknown",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.11",
        "statutes": [
         "Wis. Stat. 157.11(9g)",
@@ -119,7 +119,8 @@
         "Wis. Stat. 157.19",
         "Wis. Stat. 157.62"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -134,7 +135,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -149,7 +150,7 @@
        },
        "math": "25% x $12,000.00 = $3,000.00",
        "retrieved": "2026-12-14",
-       "rule": "wi-mausoleum@base",
+       "rule": "wi-mausoleum@unknown",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
        "statutes": [
         "Wis. Stat. 157.11(9g)",
@@ -157,7 +158,8 @@
         "Wis. Stat. 157.19",
         "Wis. Stat. 157.62"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -172,7 +174,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -187,7 +189,7 @@
        },
        "math": "25% x $3,000.00 = $750.00, x 2 units = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "wi-church-columbarium@base",
+       "rule": "wi-church-columbarium@unknown",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
        "statutes": [
         "Wis. Stat. 157.11(9g)",
@@ -195,7 +197,8 @@
         "Wis. Stat. 157.19",
         "Wis. Stat. 157.62"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -207,7 +210,8 @@
     },
     "warnings": [
      "S4: no WI deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WI: no per-interment deposit rule in the dataset."
+     "WI: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -223,7 +227,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -238,13 +242,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "wi-pn-services@base",
+       "rule": "wi-pn-services@unknown",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
        "statutes": [
         "Wis. Stat. 440.92",
         "Wis. Stat. 445.125"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -259,7 +264,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -274,13 +279,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "wi-pn-merchandise@base",
+       "rule": "wi-pn-merchandise@unknown",
        "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
        "statutes": [
         "Wis. Stat. 440.92",
         "Wis. Stat. 445.125"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -292,7 +298,8 @@
     },
     "warnings": [
      "P3: no WI trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no WI trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no WI trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -304,7 +311,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Cemetery authority annual report to the Cemetery Board",
-     "rule": "wi-pc-report-cemetery-authority-annual-report-to-the-@base",
+     "rule": "wi-pc-report-cemetery-authority-annual-report-to-the-@unknown",
      "source": "https://docs.legis.wisconsin.gov/document/statutes/157.62",
      "status": "late",
      "verified": true
@@ -317,7 +324,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Preneed seller annual report to the Cemetery Board",
-     "rule": "wi-pn-report-preneed-seller-annual-report-to-the-ceme@base",
+     "rule": "wi-pn-report-preneed-seller-annual-report-to-the-ceme@unknown",
      "source": "https://docs.legis.wisconsin.gov/document/statutes/440.92",
      "status": "late",
      "verified": true

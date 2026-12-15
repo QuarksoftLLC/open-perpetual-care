@@ -120,7 +120,8 @@
         "760 ILCS 100/12",
         "760 ILCS 100/4 (care fund deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -157,7 +158,8 @@
         "760 ILCS 100/12",
         "760 ILCS 100/4 (care fund deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -194,7 +196,8 @@
         "760 ILCS 100/12",
         "760 ILCS 100/4 (care fund deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -207,7 +210,7 @@
     "warnings": [
      "S4: no IL deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "IL: no per-interment deposit rule in the dataset.",
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -223,7 +226,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -238,13 +241,14 @@
        },
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
-       "rule": "il-pn-services@base",
+       "rule": "il-pn-services@unknown",
        "source": "https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm",
        "statutes": [
         "225 ILCS 45 (Funeral or Burial Funds Act)",
         "815 ILCS 390 (Illinois Pre-Need Cemetery Sales Act)"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -260,7 +264,7 @@
      "P4: no IL trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
      "Some amounts use rules not yet checked against the statute (verified: false).",
      "The deposit deadline for this state is not verified.",
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -272,7 +276,7 @@
      "penalty_estimate": "530.00",
      "program": "perpetual_care",
      "report": "Illinois Cemetery Care Act Annual Report PLUS Bank Confirmation",
-     "rule": "il-pc-report-illinois-cemetery-care-act-annual-report@base",
+     "rule": "il-pc-report-illinois-cemetery-care-act-annual-report@unknown",
      "source": "https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf",
      "status": "late",
      "verified": true
@@ -285,7 +289,7 @@
      "penalty_estimate": "530.00",
      "program": "preneed",
      "report": "Funeral or Burial Funds Act Annual Report PLUS Bank Confirmation",
-     "rule": "il-pn-report-funeral-or-burial-funds-act-annual-repor@base",
+     "rule": "il-pn-report-funeral-or-burial-funds-act-annual-repor@unknown",
      "source": "https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf",
      "status": "late",
      "verified": true
@@ -298,7 +302,7 @@
      "penalty_estimate": "530.00",
      "program": "preneed",
      "report": "Illinois Pre-Need Cemetery Sales Act Annual Report PLUS Bank Confirmation",
-     "rule": "il-pn-report-illinois-pre-need-cemetery-sales-act-ann@base",
+     "rule": "il-pn-report-illinois-pre-need-cemetery-sales-act-ann@unknown",
      "source": "https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf",
      "status": "late",
      "verified": true

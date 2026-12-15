@@ -84,6 +84,7 @@
       rule: versionKey(rule),
       effective_from: rule.effective_from ?? null,
       effective_to: rule.effective_to ?? null,
+      verified_as_of: rule.verified_as_of ?? null,
       evaluated_on: on ? iso(on) : null,
       inputs, math,
       source: rule.source ?? null,
@@ -151,9 +152,11 @@
       res.warnings.push("Some amounts use rules not yet checked against the statute (verified: false).");
     const dl = pickDeadline(section.deposit_deadline, on);
     if (dl && !dl.verified) res.warnings.push("The deposit deadline for this state is not verified.");
-    if (res.lines.some((l) => String(l.trace.rule || "").endsWith("@unknown")) || (dl && dl.effective_from === "unknown"))
-      res.warnings.push("Some rules used here have no confirmed start date (effective_from: unknown). "
-        + "Answers for past dates may not match the law then.");
+    const before = (ef, va, day) => ef === "unknown" && !!va && !!day && day < D(va);
+    if (res.lines.some((l) => before(l.trace.effective_from, l.trace.verified_as_of, l.trace.evaluated_on ? D(l.trace.evaluated_on) : on))
+        || (dl && before(dl.effective_from, dl.verified_as_of, on)))
+      res.warnings.push("This date is before we confirmed some of these rules in force, and their start dates "
+        + "aren't known yet (effective_from: unknown). The law may have been different then.");
   }
 
   // ------------------------------------------------------------ perpetual care

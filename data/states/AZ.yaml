@@ -28,6 +28,8 @@ perpetual_care:
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: az-niche
     item: niche
     description: $36 per niche.
@@ -35,6 +37,8 @@ perpetual_care:
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: az-crypt
     item: crypt
     description: $120 per crypt.
@@ -42,6 +46,8 @@ perpetual_care:
     verified: true
     source: https://www.azleg.gov/ars/32/02194-28.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_paid_in_full
     days: 30
@@ -50,6 +56,8 @@ perpetual_care:
     source: https://www.azleg.gov/ars/32/02194-28.htm
     id: az-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Trust stays permanently intact. Only income is spent on care (A.R.S. 32-2194.27, unverified).
   income: null
   unitrust: null
@@ -88,6 +96,8 @@ preneed:
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -97,6 +107,8 @@ preneed:
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Initial service fee up to 15% of total (A.R.S. 32-1391.06, unverified).
   holders: Federally insured accounts up to the insurance limit, or direct US government obligations.
   income: null

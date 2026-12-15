@@ -28,6 +28,8 @@ perpetual_care:
     verified: true
     source: https://delcode.delaware.gov/title12/c035/sc04/index.html
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -36,6 +38,8 @@ perpetual_care:
     source: https://delcode.delaware.gov/title12/c035/sc04/index.html
     id: de-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Permanent fund invested under 12 Del. C. Chapter 33.
   income: Trustee pays net income at least semiannually to the seller for perpetual care of lots.
   unitrust: null
@@ -78,6 +82,8 @@ preneed:
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -86,6 +92,8 @@ preneed:
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: None.
   holders: Insured depository institution or insured credit union. Licensee files a $50,000 to $200,000 surety bond.
   income: All earnings stay with principal.
@@ -104,6 +112,8 @@ preneed:
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-report-periodic-reports-to-the-state-bank-commi
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Willful violation fined $500 to $1,000.
@@ -111,6 +121,8 @@ preneed:
     source: https://delcode.delaware.gov/title5/c034/index.html
     id: de-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Sellers need a license from the Commissioner to accept preneed payments (5 Del. C. 3406).
 sources_checked:

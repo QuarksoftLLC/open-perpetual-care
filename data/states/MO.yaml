@@ -1,9 +1,9 @@
 state: MO
 name: Missouri
 last_reviewed: '2026-12-14'
-summary: Endowed care is optional in Missouri, but a cemetery that calls itself endowed care must trust 15% of each
-  grave sale (min $20) and 10% of crypt and niche sales, deposited monthly once paid in full. Pre-need funeral payments
-  go 100% into trust within 60 days, and the seller may draw up to 5% plus 10% back.
+summary: Endowed care is optional in Missouri, but a cemetery that calls itself endowed care must trust 15% of each grave
+  sale (min $20) and 10% of crypt and niche sales, deposited monthly once paid in full. Pre-need funeral payments go 100%
+  into trust within 60 days, and the seller may draw up to 5% plus 10% back.
 perpetual_care:
   status: partial
   program_name: Endowed care trust fund
@@ -42,6 +42,8 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mo-crypt-community
     item: crypt
     description: Community mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -51,6 +53,8 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mo-niche-community
     item: niche
     description: Community mausoleum niche. At least 10% of gross sales price or $50, whichever is greater.
@@ -60,6 +64,8 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mo-crypt-garden
     item: crypt
     description: Garden mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -70,8 +76,10 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: garden
-    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
-      crypt rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default crypt
+      rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mo-niche-garden
     item: niche
     description: Garden mausoleum niche. At least 10% of gross sales price or $25, whichever is greater.
@@ -82,8 +90,10 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: garden
-    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
-      niche rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default niche
+      rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mo-lawn-crypt
     item: crypt
     description: Lawn crypt. At least 10% of gross sales price or $75, whichever is greater.
@@ -94,8 +104,10 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: lawn
-    change_note: Fixed after independent review 2026-12-14. Variant 'lawn' so it no longer stacks with the default
-      crypt rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'lawn' so it no longer stacks with the default crypt
+      rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -104,30 +116,34 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     id: mo-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: No principal distribution except under a unitrust election (per prior research).
   income: Income may be paid to the operator at least annually, no later than 60 days after trust year end. Undistributed
     income then becomes principal.
   unitrust: null
-  trustee: Trustee must be a state or federally chartered financial institution with Missouri trust powers (per
-    prior research). Records kept in Missouri or producible within 15 business days.
+  trustee: Trustee must be a state or federally chartered financial institution with Missouri trust powers (per prior
+    research). Records kept in Missouri or producible within 15 business days.
   reports:
   - name: Annual endowed care trust fund report
     due:
       kind: days_after_fiscal_year_end
       days: 90
-      text: Placed in the cemetery office within 90 days of trust fiscal year end. A copy is filed with the division
-        as a condition of license renewal.
+      text: Placed in the cemetery office within 90 days of trust fiscal year end. A copy is filed with the division as
+        a condition of license renewal.
     form_url: null
     cpa_audit: null
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.340
     id: mo-pc-report-annual-endowed-care-trust-fund-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
-  notes: An operator who funded the initial deposit from its own money may deposit half the grave and community
-    mausoleum minimums until recouped (214.320.2).
+  notes: An operator who funded the initial deposit from its own money may deposit half the grave and community mausoleum
+    minimums until recouped (214.320.2).
 preneed:
   status: required
   program_name: Trust-funded guaranteed preneed contract (Chapter 436)
@@ -141,17 +157,19 @@ preneed:
   - cite: RSMo 436.460
     url: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
     verified: true
-  applies_to: Preneed sellers of funeral contracts. Cemetery operators are exempt from Chapter 436 for cemetery
-    items (214.320.5).
+  applies_to: Preneed sellers of funeral contracts. Cemetery operators are exempt from Chapter 436 for cemetery items
+    (214.320.5).
   trust_rules:
   - line: all
     percent: 100
-    description: All payments deposited into the preneed trust. Seller may then draw up to 5% as an origination
-      fee plus up to 10% of face value, so at least 85% stays in trust.
+    description: All payments deposited into the preneed trust. Seller may then draw up to 5% as an origination fee plus
+      up to 10% of face value, so at least 85% stays in trust.
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 60
@@ -160,9 +178,10 @@ preneed:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 5% origination fee plus up to 10% of face value.
-  holders: State or federally chartered financial institution with Missouri trust powers, not controlled by the
-    seller.
+  holders: State or federally chartered financial institution with Missouri trust powers, not controlled by the seller.
   income: Income accrues; admin costs paid from income, never principal. Net income goes to seller at final disposition.
   cancellation: null
   insurance_funding_allowed: true
@@ -177,11 +196,13 @@ preneed:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
     id: mo-pn-report-seller-annual-report-to-the-board
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
-  notes: Rewritten by 2009 SB 1 after the National Prearranged Services collapse. 436.460 also covers insurance
-    and joint account funded contracts.
+  notes: Rewritten by 2009 SB 1 after the National Prearranged Services collapse. 436.460 also covers insurance and joint
+    account funded contracts.
 sources_checked:
 - https://revisor.mo.gov/main/OneSection.aspx?section=214.310
 - https://revisor.mo.gov/main/OneSection.aspx?section=214.320

@@ -33,6 +33,8 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wa-niche
     item: niche
     description: 10% of gross sales price per niche.
@@ -41,6 +43,8 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wa-crypt
     item: crypt
     description: 10% of gross sales price per crypt.
@@ -49,6 +53,8 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
@@ -58,6 +64,8 @@ perpetual_care:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     id: wa-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -103,6 +111,8 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_services
     percent: 50
     description: 50% of contract price or the direct cost of services, whichever is higher.
@@ -110,6 +120,8 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-cemetery-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -118,6 +130,8 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 50% of price, subject to the wholesale or direct cost floor.
   holders: null
   income: null

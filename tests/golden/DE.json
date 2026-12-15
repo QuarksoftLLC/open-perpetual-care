@@ -92,7 +92,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -107,13 +107,14 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "de-lot@base",
+       "rule": "de-lot@unknown",
        "source": "https://delcode.delaware.gov/title12/c035/sc04/index.html",
        "statutes": [
         "12 Del. C. 3554 (perpetual care burial lots)",
         "29 Del. C. Chapter 79A (cemetery registration and Distressed Cemetery Fund)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -127,7 +128,8 @@
      "S2: no DE deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no DE deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no DE deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "DE: no per-interment deposit rule in the dataset."
+     "DE: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -143,7 +145,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -158,14 +160,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "de-pn-all@base",
+       "rule": "de-pn-all@unknown",
        "source": "https://delcode.delaware.gov/title5/c034/index.html",
        "statutes": [
         "5 Del. C. 3402 (preneed payments are trust funds)",
         "5 Del. C. 3405 (deposit within 30 days)",
         "5 Del. C. 3408 and 3410 (reports and penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -180,7 +183,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -195,14 +198,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "de-pn-all@base",
+       "rule": "de-pn-all@unknown",
        "source": "https://delcode.delaware.gov/title5/c034/index.html",
        "statutes": [
         "5 Del. C. 3402 (preneed payments are trust funds)",
         "5 Del. C. 3405 (deposit within 30 days)",
         "5 Del. C. 3408 and 3410 (reports and penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -217,7 +221,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -232,14 +236,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "de-pn-all@base",
+       "rule": "de-pn-all@unknown",
        "source": "https://delcode.delaware.gov/title5/c034/index.html",
        "statutes": [
         "5 Del. C. 3402 (preneed payments are trust funds)",
         "5 Del. C. 3405 (deposit within 30 days)",
         "5 Del. C. 3408 and 3410 (reports and penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -254,7 +259,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -269,14 +274,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "de-pn-all@base",
+       "rule": "de-pn-all@unknown",
        "source": "https://delcode.delaware.gov/title5/c034/index.html",
        "statutes": [
         "5 Del. C. 3402 (preneed payments are trust funds)",
         "5 Del. C. 3405 (deposit within 30 days)",
         "5 Del. C. 3408 and 3410 (reports and penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -286,7 +292,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -297,7 +305,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Periodic reports to the State Bank Commissioner",
-     "rule": "de-pn-report-periodic-reports-to-the-state-bank-commi@base",
+     "rule": "de-pn-report-periodic-reports-to-the-state-bank-commi@unknown",
      "source": "https://delcode.delaware.gov/title5/c034/index.html",
      "status": "check",
      "verified": true

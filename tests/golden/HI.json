@@ -93,7 +93,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -108,14 +108,15 @@
        },
        "math": "$1.00/sq ft x 200 sq ft = $200.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-ground@base",
+       "rule": "hi-ground@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
         "HRS 441-37 and 441-39",
         "HRS 441-24.5 (audited statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -130,7 +131,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -145,14 +146,15 @@
        },
        "math": "minimum $50.00 = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-crypt@base",
+       "rule": "hi-crypt@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
         "HRS 441-37 and 441-39",
         "HRS 441-24.5 (audited statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -167,7 +169,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -182,14 +184,15 @@
        },
        "math": "minimum $15.00 = $15.00, x 2 units = $30.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-niche@base",
+       "rule": "hi-niche@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38",
         "HRS 441-37 and 441-39",
         "HRS 441-24.5 (audited statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -201,7 +204,8 @@
     },
     "warnings": [
      "S4: no HI deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "HI: no per-interment deposit rule in the dataset."
+     "HI: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -217,7 +221,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -232,13 +236,14 @@
        },
        "math": "70% x $6,000.00 = $4,200.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-pn-all@base",
+       "rule": "hi-pn-all@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38(b)",
         "HRS 441-39(b)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -253,7 +258,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -268,13 +273,14 @@
        },
        "math": "70% x $4,000.00 = $2,800.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-pn-all@base",
+       "rule": "hi-pn-all@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38(b)",
         "HRS 441-39(b)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -289,7 +295,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -304,13 +310,14 @@
        },
        "math": "70% x $800.00 = $560.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-pn-all@base",
+       "rule": "hi-pn-all@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38(b)",
         "HRS 441-39(b)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -325,7 +332,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -340,13 +347,14 @@
        },
        "math": "70% x $1,500.00 = $1,050.00",
        "retrieved": "2026-12-14",
-       "rule": "hi-pn-all@base",
+       "rule": "hi-pn-all@unknown",
        "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
        "statutes": [
         "HRS 441-38(b)",
         "HRS 441-39(b)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -356,7 +364,9 @@
     "totals": {
      "Pre-need trust": "8610.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {

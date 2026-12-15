@@ -91,7 +91,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -106,12 +106,13 @@
        },
        "math": "30% x $5,000.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "me-lot@base",
+       "rule": "me-lot@unknown",
        "source": "https://www.legislature.maine.gov/statutes/13/title13sec1306.html",
        "statutes": [
         "13 MRSA Section 1306"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -126,7 +127,8 @@
      "S3: no ME deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no ME deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "ME: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -142,7 +144,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -157,13 +159,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -178,7 +181,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -193,13 +196,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -214,7 +218,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -229,13 +233,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -250,7 +255,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -265,13 +270,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -281,7 +287,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": []
   }

@@ -107,6 +107,8 @@ perpetual_care:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pc-report-illinois-cemetery-care-act-annual-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: $5 for each day the annual report is late (760 ILCS 100/12).
@@ -115,6 +117,8 @@ perpetual_care:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: Cemetery Oversight Act (225 ILCS 411, IDFPR) covers operations, not trust money (lead only).
 preneed:
@@ -139,6 +143,8 @@ preneed:
     source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
     id: il-pn-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   - line: cemetery_merchandise
     percent: 50
     description: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.
@@ -146,6 +152,8 @@ preneed:
     source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
     id: il-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   deposit_deadline:
     kind: other
     days: null
@@ -176,6 +184,8 @@ preneed:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pn-report-funeral-or-burial-funds-act-annual-repor
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Illinois Pre-Need Cemetery Sales Act Annual Report PLUS Bank Confirmation
     due:
       kind: days_after_fiscal_year_end
@@ -187,6 +197,8 @@ preneed:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pn-report-illinois-pre-need-cemetery-sales-act-ann
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late report. $5 per day for days 1 to 15, $10 for 16 to 30, $15 for 31 to 45, $20 from day 46 (225 ILCS 45/3,
@@ -196,6 +208,8 @@ preneed:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: The pre-need cemetery form references 50% performance bonds for pre-construction trust funds.
 sources_checked:

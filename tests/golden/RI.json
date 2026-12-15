@@ -93,7 +93,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -108,13 +108,14 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-ground@base",
+       "rule": "ri-ground@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm",
        "statutes": [
         "R.I. Gen. Laws Section 23-18-8.1",
         "R.I. Gen. Laws Section 23-18-8.3"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -129,7 +130,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -144,13 +145,14 @@
        },
        "math": "20% x $12,000.00 = $2,400.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-crypt@base",
+       "rule": "ri-crypt@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm",
        "statutes": [
         "R.I. Gen. Laws Section 23-18-8.1",
         "R.I. Gen. Laws Section 23-18-8.3"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -165,7 +167,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -180,13 +182,14 @@
        },
        "math": "20% x $3,000.00 = $600.00, x 2 units = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-niche@base",
+       "rule": "ri-niche@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm",
        "statutes": [
         "R.I. Gen. Laws Section 23-18-8.1",
         "R.I. Gen. Laws Section 23-18-8.3"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -199,7 +202,8 @@
     "warnings": [
      "S4: no RI deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "RI: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -215,7 +219,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -230,13 +234,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-pn-all@base",
+       "rule": "ri-pn-all@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm",
        "statutes": [
         "R.I. Gen. Laws Section 5-33.1-4",
         "R.I. Gen. Laws Section 5-33.1-5"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -251,7 +256,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -266,13 +271,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-pn-all@base",
+       "rule": "ri-pn-all@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm",
        "statutes": [
         "R.I. Gen. Laws Section 5-33.1-4",
         "R.I. Gen. Laws Section 5-33.1-5"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -287,7 +293,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -302,13 +308,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-pn-all@base",
+       "rule": "ri-pn-all@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm",
        "statutes": [
         "R.I. Gen. Laws Section 5-33.1-4",
         "R.I. Gen. Laws Section 5-33.1-5"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -323,7 +330,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -338,13 +345,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ri-pn-all@base",
+       "rule": "ri-pn-all@unknown",
        "source": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm",
        "statutes": [
         "R.I. Gen. Laws Section 5-33.1-4",
         "R.I. Gen. Laws Section 5-33.1-5"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -354,7 +362,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -365,7 +375,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual statement from the financial institution to the escrow agent",
-     "rule": "ri-pn-report-annual-statement-from-the-financial-inst@base",
+     "rule": "ri-pn-report-annual-statement-from-the-financial-inst@unknown",
      "source": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm",
      "status": "check",
      "verified": true

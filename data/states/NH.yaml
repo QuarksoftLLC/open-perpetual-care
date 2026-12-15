@@ -79,6 +79,8 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -87,6 +89,8 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: null
   holders: NH bank, trust company, credit union, savings institution, licensed insurer, or bonded registered broker-dealer.
   income: null
@@ -101,6 +105,8 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Trustee gives the payor proof of deposit within 30 days. Excess at death is refunded to the estate.
 sources_checked:

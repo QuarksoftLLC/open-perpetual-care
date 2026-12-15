@@ -92,7 +92,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -107,13 +107,14 @@
        },
        "math": "$2.75/sq ft x 200 sq ft = $550.00",
        "retrieved": "2026-12-14",
-       "rule": "az-grave@base",
+       "rule": "az-grave@unknown",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
         "A.R.S. 32-2194.26 (initial deposit)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -128,7 +129,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -143,13 +144,14 @@
        },
        "math": "$120.00 flat = $120.00",
        "retrieved": "2026-12-14",
-       "rule": "az-crypt@base",
+       "rule": "az-crypt@unknown",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
         "A.R.S. 32-2194.26 (initial deposit)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -164,7 +166,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -179,13 +181,14 @@
        },
        "math": "$36.00 flat = $36.00, x 2 units = $72.00",
        "retrieved": "2026-12-14",
-       "rule": "az-niche@base",
+       "rule": "az-niche@unknown",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
         "A.R.S. 32-2194.26 (initial deposit)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -197,7 +200,8 @@
     },
     "warnings": [
      "S4: no AZ deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AZ: no per-interment deposit rule in the dataset."
+     "AZ: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -213,7 +217,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -228,13 +232,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "az-pn-all@base",
+       "rule": "az-pn-all@unknown",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
         "A.R.S. 32-1391.06 (service fees)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -249,7 +254,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -264,13 +269,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "az-pn-all@base",
+       "rule": "az-pn-all@unknown",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
         "A.R.S. 32-1391.06 (service fees)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -285,7 +291,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -300,13 +306,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "az-pn-all@base",
+       "rule": "az-pn-all@unknown",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
         "A.R.S. 32-1391.06 (service fees)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -321,7 +328,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -336,13 +343,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "az-pn-all@base",
+       "rule": "az-pn-all@unknown",
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
         "A.R.S. 32-1391.06 (service fees)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -352,7 +360,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": []
   }
@@ -385,7 +395,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-01-10",
        "inputs": {
@@ -400,13 +410,14 @@
        },
        "math": "",
        "retrieved": "2026-12-14",
-       "rule": "az-grave@base",
+       "rule": "az-grave@unknown",
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
         "A.R.S. 32-2194.26 (initial deposit)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -417,7 +428,8 @@
      "Endowed-care fund": "0.00"
     },
     "warnings": [
-     "az-grave: square footage missing, per-sq-ft floor skipped"
+     "az-grave: square footage missing, per-sq-ft floor skipped",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -425,7 +437,9 @@
     "state": "AZ",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    }
   }
  }

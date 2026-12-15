@@ -4,6 +4,12 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Start-date migration. No rule is undated now. Every rule that had no effective_from (465 of them)
+  carries effective_from: unknown plus verified_as_of, the date we last read it in force (its retrieved date or
+  the state's last_reviewed, null if never checked). Logic is unchanged and no golden amount, date or status moved.
+  Lock re-pinned with --rebaseline (keys @base to @unknown). Both engines warn only when an answer is for a date
+  before verified_as_of. Coverage scores "start date known" as its own number (8 of 499 rules, 2%), separate from
+  "filled and checked", and adds a start-dates row per state to the research gaps. The site banner shows both.
 - 2026-12-15 Coverage pass 1, from official legislature and regulator sources where they let us read them, and
   labeled unofficial reprints (FindLaw, Cornell LII) where not. Each new rule's change_note says which. These fill
   gaps in existing law. Their start date isn't confirmed yet, so each carries effective_from: unknown and
@@ -61,10 +67,113 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-15 LOCK REBASELINE (601 versions): Start-date migration: every rule that had no effective_from now carries effective_from: unknown plus verified_as_of (the date we last read it in force, or null if never checked). Keys move from @base to @unknown. Rule logic is unchanged.
 - 2026-12-15 CORRECTION IL/perpetual_care/deposit_deadline/il-pc-deposit-deadline@base: Filled a gap: the record said 'Not captured'. Replaced by il-pc-deposit-deadline@unknown (760 ILCS 100/4: 30 days after the close of the month of final payment), start date not yet confirmed.
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 WV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 WI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 WA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 VT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 VA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 UT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 TX: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 TN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 SD: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 SC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 RI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 PA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 OR: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 OK: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 OH: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NM: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NJ: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NH: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NE: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 ND: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 NC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MS: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MO: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 ME: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MD: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 MA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 LA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 KY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 KS: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 IN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 IL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 ID: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 IA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 HI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 GA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 FL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 DE: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 DC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 CT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 CO: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 CA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 AZ: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 AR: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 AL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 AK: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
+- 2026-12-15 WY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 WV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 WI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 WA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 VT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 VA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 UT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 TX: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 TN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 SD: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 SC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 RI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 PA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 OR: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 OK: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 OH: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NM: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NJ: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NH: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NE: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 ND: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 NC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MS: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MO: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 ME: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MD: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 MA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 LA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 KY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 KS: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 IN: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 IL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 ID: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 IA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 HI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 GA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 FL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 DE: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 DC: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 CT: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 CO: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 CA: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 AZ: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 AR: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 AL: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
+- 2026-12-15 AK: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of added to traces. No amounts changed.
 - 2026-12-15 WY: Coverage pass 1 (2026-12-15): filled gaps from the statute; new rules carry effective_from unknown. See CHANGELOG.
 - 2026-12-15 WA: Coverage pass 1 (2026-12-15): filled gaps from the statute; new rules carry effective_from unknown. See CHANGELOG.
 - 2026-12-15 OR: Coverage pass 1 (2026-12-15): filled gaps from the statute; new rules carry effective_from unknown. See CHANGELOG.

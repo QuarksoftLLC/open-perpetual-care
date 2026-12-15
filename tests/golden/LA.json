@@ -95,7 +95,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,7 +110,7 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
@@ -118,7 +118,8 @@
         "R.S. 8:455",
         "R.S. 8:456"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -133,7 +134,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -148,7 +149,7 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
@@ -156,7 +157,8 @@
         "R.S. 8:455",
         "R.S. 8:456"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +173,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,7 +188,7 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
@@ -194,7 +196,8 @@
         "R.S. 8:455",
         "R.S. 8:456"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -209,7 +212,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -224,7 +227,7 @@
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
@@ -232,7 +235,8 @@
         "R.S. 8:455",
         "R.S. 8:456"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -244,7 +248,8 @@
     },
     "warnings": [
      "LA: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -256,7 +261,8 @@
      "P1: no LA trust rule in effect on 2026-05-10 for line 'services'.",
      "P2: no LA trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no LA trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no LA trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no LA trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -268,7 +274,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Cemetery annual report",
-     "rule": "la-pc-report-cemetery-annual-report@base",
+     "rule": "la-pc-report-cemetery-annual-report@unknown",
      "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
      "status": "late",
      "verified": true
@@ -281,7 +287,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual report",
-     "rule": "la-pc-report-trustee-annual-report@base",
+     "rule": "la-pc-report-trustee-annual-report@unknown",
      "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
      "status": "check",
      "verified": true
@@ -294,7 +300,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Funeral trust accounts annual report (sworn affidavit)",
-     "rule": "la-pn-report-funeral-trust-accounts-annual-report-swo@base",
+     "rule": "la-pn-report-funeral-trust-accounts-annual-report-swo@unknown",
      "source": "https://legis.la.gov/Legis/LawPrint.aspx?d=631302",
      "status": "check",
      "verified": true

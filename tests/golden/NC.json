@@ -99,7 +99,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,7 +114,7 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $100.00 = $100.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-grave@base",
+       "rule": "nc-grave@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
         "G.S. 65-61",
@@ -123,7 +123,8 @@
         "G.S. 65-65",
         "G.S. 65-47"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -138,7 +139,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -153,7 +154,7 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-crypt@base",
+       "rule": "nc-crypt@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
         "G.S. 65-61",
@@ -162,7 +163,8 @@
         "G.S. 65-65",
         "G.S. 65-47"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -177,7 +179,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -192,7 +194,7 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $100.00 = $100.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-niche@base",
+       "rule": "nc-niche@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
        "statutes": [
         "G.S. 65-61",
@@ -201,7 +203,8 @@
         "G.S. 65-65",
         "G.S. 65-47"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -213,7 +216,8 @@
     },
     "warnings": [
      "S4: no NC deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NC: no per-interment deposit rule in the dataset."
+     "NC: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -229,7 +233,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -244,14 +248,15 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-pn-all@base",
+       "rule": "nc-pn-all@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
         "G.S. 90-210.61",
         "G.S. 90-210.68",
         "G.S. 65-66"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -266,7 +271,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -281,14 +286,15 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-pn-all@base",
+       "rule": "nc-pn-all@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
         "G.S. 90-210.61",
         "G.S. 90-210.68",
         "G.S. 65-66"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -303,7 +309,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -318,14 +324,15 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-pn-all@base",
+       "rule": "nc-pn-all@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
         "G.S. 90-210.61",
         "G.S. 90-210.68",
         "G.S. 65-66"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -340,7 +347,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -355,14 +362,15 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "nc-pn-all@base",
+       "rule": "nc-pn-all@unknown",
        "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
        "statutes": [
         "G.S. 90-210.61",
         "G.S. 90-210.68",
         "G.S. 65-66"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -372,7 +380,9 @@
     "totals": {
      "Pre-need trust": "11070.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -383,7 +393,7 @@
      "penalty_estimate": "121.00",
      "program": "perpetual_care",
      "report": "Trustee financial report to the Commission",
-     "rule": "nc-pc-report-trustee-financial-report-to-the-commissi@base",
+     "rule": "nc-pc-report-trustee-financial-report-to-the-commissi@unknown",
      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-65.html",
      "status": "late",
      "verified": true
@@ -396,7 +406,7 @@
      "penalty_estimate": "121.00",
      "program": "perpetual_care",
      "report": "Cemetery care and maintenance work report",
-     "rule": "nc-pc-report-cemetery-care-and-maintenance-work-repor@base",
+     "rule": "nc-pc-report-cemetery-care-and-maintenance-work-repor@unknown",
      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-62.html",
      "status": "late",
      "verified": true
@@ -409,7 +419,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Preneed licensee annual report to the Board",
-     "rule": "nc-pn-report-preneed-licensee-annual-report-to-the-bo@base",
+     "rule": "nc-pn-report-preneed-licensee-annual-report-to-the-bo@unknown",
      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.68.html",
      "status": "late",
      "verified": true

@@ -96,7 +96,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,14 +111,15 @@
        },
        "math": "$1.50/sq ft x 200 sq ft = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-grave@base",
+       "rule": "ut-grave@unknown",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
         "Utah Code 8-4-1 (entities subject to chapter)",
         "Utah Code 8-4-2 (endowment care trust funds, deposits, reports, penalties)",
         "Utah Code 8-4-3 (withdrawals from endowment fund)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -133,7 +134,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -148,14 +149,15 @@
        },
        "math": "minimum $60.00 = $60.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-crypt@base",
+       "rule": "ut-crypt@unknown",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
         "Utah Code 8-4-1 (entities subject to chapter)",
         "Utah Code 8-4-2 (endowment care trust funds, deposits, reports, penalties)",
         "Utah Code 8-4-3 (withdrawals from endowment fund)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -170,7 +172,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -185,14 +187,15 @@
        },
        "math": "minimum $15.00 = $15.00, x 2 units = $30.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-niche@base",
+       "rule": "ut-niche@unknown",
        "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
        "statutes": [
         "Utah Code 8-4-1 (entities subject to chapter)",
         "Utah Code 8-4-2 (endowment care trust funds, deposits, reports, penalties)",
         "Utah Code 8-4-3 (withdrawals from endowment fund)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -204,7 +207,8 @@
     },
     "warnings": [
      "S4: no UT deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "UT: no per-interment deposit rule in the dataset."
+     "UT: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -220,7 +224,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,12 +239,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-pn-all@base",
+       "rule": "ut-pn-all@unknown",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
         "Utah Code 58-9-701 to 58-9-708"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -255,7 +260,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -270,12 +275,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-pn-all@base",
+       "rule": "ut-pn-all@unknown",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
         "Utah Code 58-9-701 to 58-9-708"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -290,7 +296,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -305,12 +311,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-pn-all@base",
+       "rule": "ut-pn-all@unknown",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
         "Utah Code 58-9-701 to 58-9-708"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -325,7 +332,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -340,12 +347,13 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ut-pn-all@base",
+       "rule": "ut-pn-all@unknown",
        "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
        "statutes": [
         "Utah Code 58-9-701 to 58-9-708"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -355,7 +363,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -366,7 +376,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual written report to trustor lot holders, kept at the cemetery",
-     "rule": "ut-pc-report-annual-written-report-to-trustor-lot-hol@base",
+     "rule": "ut-pc-report-annual-written-report-to-trustor-lot-hol@unknown",
      "source": "https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf",
      "status": "check",
      "verified": true
@@ -379,7 +389,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual report of preneed trust funds and insurance (maintained by establishment)",
-     "rule": "ut-pn-report-annual-report-of-preneed-trust-funds-and@base",
+     "rule": "ut-pn-report-annual-report-of-preneed-trust-funds-and@unknown",
      "source": "https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf",
      "status": "check",
      "verified": true

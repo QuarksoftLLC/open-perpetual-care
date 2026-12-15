@@ -95,7 +95,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,13 +110,14 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "wa-grave@base",
+       "rule": "wa-grave@unknown",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
         "RCW 68.44.150 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -131,7 +132,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -146,13 +147,14 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "wa-crypt@base",
+       "rule": "wa-crypt@unknown",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
         "RCW 68.44.150 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -167,7 +169,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -182,13 +184,14 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "wa-niche@base",
+       "rule": "wa-niche@unknown",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
         "RCW 68.44.150 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -200,7 +203,8 @@
     },
     "warnings": [
      "S4: no WA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WA: no per-interment deposit rule in the dataset."
+     "WA: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -212,7 +216,8 @@
      "P1: no WA trust rule in effect on 2026-05-10 for line 'services'.",
      "P2: no WA trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no WA trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no WA trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no WA trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
