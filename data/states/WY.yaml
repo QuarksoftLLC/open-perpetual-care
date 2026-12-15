@@ -13,8 +13,8 @@ perpetual_care:
     url: https://doi.wyo.gov/companies/cemeteries
   statutes:
   - cite: W.S. 35-8-103 (perpetual care fund)
-    url: null
-    verified: false
+    url: https://wyoleg.gov/statutes/compress/title35.pdf
+    verified: true
   - cite: W.S. 35-8-404 (mausoleum and columbarium trust)
     url: null
     verified: false
@@ -34,11 +34,11 @@ perpetual_care:
   deposits:
   - id: wy-lot-sqft
     item: ground
-    description: At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).
+    description: At least 90 cents per square foot of lot sold (W.S. 35-8-103).
     per_sqft: 0.9
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title35.pdf
+    retrieved: '2026-12-15'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -119,13 +119,11 @@ sources_checked:
 - https://doi.wyo.gov/companies/cemeteries
 - https://doi.wyo.gov/companies/pre-need-funeral
 - https://www.wyoleg.gov/2025/Enroll/HB0181.pdf
+- https://wyoleg.gov/statutes/compress/title35.pdf
 unverified_items:
 - Per-sale perpetual care deposit (90 cents per square foot, W.S. 35-8-103) and any crypt or mausoleum amount.
 - W.S. 35-8-404 mausoleum trust terms.
 - Preneed trust percentage and deposit deadline (GAO 2011 says 100%).
 - W.S. 26-1-107 penalty text.
 - Insurance-funded preneed.
-- 'Pending re-verification (2026-12-15): wy-lot-sqft. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
 notes: Some sources were removed pending re-verification from official sites that permit automated agents (2026-12-15).

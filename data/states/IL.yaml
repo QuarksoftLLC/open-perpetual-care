@@ -139,9 +139,5 @@ unverified_items:
 - Pre-need cemetery trust percentage (50% per GAO 2011).
 - Pre-need deposit deadlines.
 - Cancellation and seller retention rules.
-- 'Pending re-verification (2026-12-15): il-pn-services. Its citation was removed because it was fetched from a
-  site that does not permit automated agents. It will be re-sourced from an official source that does, or marked
-  not available.'
-- 'Pending re-verification (2026-12-15): il-pn-cemetery-merchandise. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
+- 'il-pn-services: source not available (official sites do not permit automated agents or have no text; ilga.gov TLS certificate failure), 2026-12-15'
+- 'il-pn-cemetery-merchandise: source not available (official sites do not permit automated agents or have no text; ilga.gov TLS certificate failure), 2026-12-15'

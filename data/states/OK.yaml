@@ -102,7 +102,7 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Disposition of funds is in 36 O.S. 6125, not read yet. Pending re-verification from an official source that permits automated agents (2026-12-15).
+  notes: Disposition of funds is in 36 O.S. 6125, not read yet. No official source that permits automated agents was found (2026-12-15). See unverified items.
 sources_checked:
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/

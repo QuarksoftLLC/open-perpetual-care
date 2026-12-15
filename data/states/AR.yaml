@@ -62,7 +62,7 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Pending re-verification from an official source that permits automated agents (2026-12-15).
+  notes: No official source that permits automated agents was found (2026-12-15). See unverified items.
 preneed:
   status: required
   program_name: Prepaid funeral benefits
@@ -103,7 +103,7 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Pending re-verification from an official source that permits automated agents (2026-12-15).
+  notes: No official source that permits automated agents was found (2026-12-15). See unverified items.
 sources_checked:
 - https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/ (503)
 unverified_items:
@@ -112,25 +112,11 @@ unverified_items:
 - Perpetual care annual report.
 - Prepaid trust percentage and deposit deadline.
 - Prepaid annual report March 15 date.
-- 'Pending re-verification (2026-12-15): Ark. Code Ann. 20-17-1013. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): Ark. Code Ann. 20-17-1016. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): ar-ground. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
-- 'Pending re-verification (2026-12-15): ar-crypt. Its citation was removed because it was fetched from a site that
-  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): ar-niche. Its citation was removed because it was fetched from a site that
-  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): ar-pc-deposit-deadline. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): Ark. Code Ann. 23-40-101 et seq.. Its citation was removed because it was
-  fetched from a site that does not permit automated agents. It will be re-sourced from an official source that
-  does, or marked not available.'
-- 'Pending re-verification (2026-12-15): ar-pn-report-prepaid-funeral-annual-report. Its citation was removed because
-  it was fetched from a site that does not permit automated agents. It will be re-sourced from an official source
-  that does, or marked not available.'
+- 'Ark. Code Ann. 20-17-1013: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'Ark. Code Ann. 20-17-1016: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'ar-ground: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'ar-crypt: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'ar-niche: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'ar-pc-deposit-deadline: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'Ark. Code Ann. 23-40-101 et seq.: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'ar-pn-report-prepaid-funeral-annual-report: source not available (official sites do not permit automated agents or have no text), 2026-12-15'

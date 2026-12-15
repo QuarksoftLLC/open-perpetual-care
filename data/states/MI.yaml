@@ -147,10 +147,10 @@ preneed:
       text: Prepared and dated on or before July 1 for the prior calendar year, on department forms.
     form_url: null
     cpa_audit: Michigan-licensed CPA report required.
-    verified: false
+    verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-report-annual-cpa-report-on-escrowed-funds
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   audit_thresholds: Every registrant holding or depositing escrow funds.
   penalties:
   - text: Converting funds or failing to escrow is a felony, $5,000 fine or up to 5 years, or both, per violation.
@@ -172,12 +172,7 @@ unverified_items:
 - LARA filing date practice (guide says June 30 or July 15; guide pages blocked with 403).
 - Exact day of month for perpetual care deposits.
 - Form URL currency (2017 LFC100).
-- 'Pending re-verification (2026-12-15): Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations,
-  Securities and Commercial Licensing Bureau. Its citation was removed because it was fetched from a site that does
-  not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): Michigan Department of Licensing and Regulatory Affairs (LARA). Its citation
-  was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from
-  an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): mi-pn-report-annual-cpa-report-on-escrowed-funds. Its citation was removed
-  because it was fetched from a site that does not permit automated agents. It will be re-sourced from an official
-  source that does, or marked not available.'
+- 'Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing
+  Bureau: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'Michigan Department of Licensing and Regulatory Affairs (LARA): source not available (official sites do not
+  permit automated agents or have no text), 2026-12-15'

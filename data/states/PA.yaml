@@ -124,11 +124,11 @@ preneed:
     url: https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/funeral-directors
   statutes:
   - cite: 63 P.S. 479.13(c) (Funeral Director Law)
-    url: null
-    verified: false
+    url: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1951&ActNum=0522.&SessInd=0
+    verified: true
   - cite: 63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)
-    url: null
-    verified: false
+    url: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
+    verified: true
   - cite: 49 Pa. Code 13.224
     url: https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
     verified: true
@@ -149,27 +149,27 @@ preneed:
     wholesale_multiple: null
     description: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale
       price into a merchandise trust fund.
-    verified: false
-    source: null
+    verified: true
+    source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-merchandise
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   - line: cemetery_services
     percent: 70
     wholesale_multiple: null
     description: Same 70% rule applies to personal services sold for future need.
-    verified: false
-    source: null
+    verified: true
+    source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-services
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
     text: 70% sellers deposit to the trust within 30 days after the end of the month of final payment, and hold
       payments in a special account at each month end until then. Funeral directors deposit forthwith.
-    verified: false
-    source: null
+    verified: true
+    source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   seller_retention: 30% for 480.2 sellers. None for funeral directors.
   holders: A Pennsylvania banking institution authorized to perform trust functions (480.2) or a Pennsylvania bank
     escrow or trust (funeral).
@@ -193,6 +193,8 @@ preneed:
 sources_checked:
 - https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
 - https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
+- 'https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1951&ActNum=0522.&SessInd=0'
+- 'https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0'
 unverified_items:
 - Whether insurance funding is allowed for pre-need.
 - Treatment of trust income for 70% merchandise trusts.
@@ -200,19 +202,4 @@ unverified_items:
 - Regulator page URLs were not fetched.
 - 'PA 9 P.S. 303: whether the $50 and $25 crypt and niche minimums are floors on the deposit (our reading) or on
   the 15% calculation.'
-- 'Pending re-verification (2026-12-15): 63 P.S. 479.13(c) (Funeral Director Law). Its citation was removed because
-  it was fetched from a site that does not permit automated agents. It will be re-sourced from an official source
-  that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): 63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459). Its citation
-  was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from
-  an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): pa-pn-cemetery-merchandise. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): pa-pn-cemetery-services. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): pa-pn-deposit-deadline. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
 notes: null

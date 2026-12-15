@@ -71,7 +71,7 @@
    "checklist": [
     "Perpetual care (some rules unverified): regulator is Wyoming Department of Insurance.",
     "Keep the minimum fund: Initial $10,000 cash. After the fund reaches $20,000, $1,000 may be withdrawn per $2,000 added, with commissioner approval.",
-    "Deposit: At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).",
+    "Deposit: At least 90 cents per square foot of lot sold (W.S. 35-8-103).",
     "Deposit timing: Within 30 days after the close of the month the payment was received. Pro rata on installments.",
     "File: Privately Owned Cemetery Annual Report, On or before March 1 each year. 30-day extension on written request. $60 renewal fee. (for FYE 2025-12-31: 2026-03-01)",
     "Penalty: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).",
@@ -83,7 +83,7 @@
     "lines": [
      {
       "amount": "180.00",
-      "basis": "At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).",
+      "basis": "At least 90 cents per square foot of lot sold (W.S. 35-8-103).",
       "due": "2026-06-30",
       "fund": "Perpetual care trust fund (privately owned cemeteries)",
       "note": "",
@@ -106,17 +106,17 @@
         "variant": null
        },
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "wy-lot-sqft@base",
-       "source": null,
+       "source": "https://wyoleg.gov/statutes/compress/title35.pdf",
        "statutes": [
         "W.S. 35-8-103 (perpetual care fund)",
         "W.S. 35-8-404 (mausoleum and columbarium trust)",
         "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "WY",
@@ -128,8 +128,7 @@
      "S2: no WY deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no WY deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no WY deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WY: no per-interment deposit rule in the dataset.",
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "WY: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {

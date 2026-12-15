@@ -4,6 +4,11 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Re-sourcing pass under the sourcing policy (tool user-agent, robots.txt checked, Crawl-delay honored):
+  re-sourced and verified DC 43-106, 43-113, 3-420 (DC Council law-xml), MI 328.218, NJ 45:27-12, -13, -15 and
+  the NJ deposit rules (P.L.2003 c.261, P.L.2006 c.26), PA 63 P.S. 479.13 and 480.2 (palegis.us), WY 35-8-103.
+  Marked "source not available": all AR and NM items, AK statutes, IL pre-need, N.J.A.C. 13:44J-5.3, and the
+  AZ, GA, MI, NY, VT and WA regulator links. NJ transfer stays unverified (P.L.2015 c.61 not readable).
 - 2026-12-15 Sourcing: removed citations fetched from sites that don't permit automated agents (16 states:
   AK AR AZ DC GA IL IN MI NJ NM NY OK PA VT WA WY). Those rules are unverified, pending re-verification from
   official sources fetched under the README sourcing policy. Amounts and deadlines are unchanged.
@@ -31,6 +36,10 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
+- 2026-12-15 PA: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
+- 2026-12-15 NJ: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
+- 2026-12-15 MI: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
 - 2026-12-15 WY: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
 - 2026-12-15 PA: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
 - 2026-12-15 NY: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.

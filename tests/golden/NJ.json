@@ -111,18 +111,18 @@
         "variant": null
        },
        "math": "15% x $5,000.00 = $750.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nj-grave@base",
-       "source": null,
+       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "1200.00",
@@ -149,18 +149,18 @@
         "variant": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nj-crypt@base",
-       "source": null,
+       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "600.00",
@@ -187,18 +187,18 @@
         "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nj-niche@base",
-       "source": null,
+       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "1125.00",
@@ -219,18 +219,18 @@
         "interments": 25
        },
        "math": "greater of (3% x $1,500.00 = $45.00, minimum $20.00 = $20.00) = $45.00, x 25 interments = $1,125.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nj-interment@base",
-       "source": null,
+       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "NJ",
@@ -239,9 +239,7 @@
      "Maintenance and Preservation Fund": "3675.00"
     },
     "warnings": [
-     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'."
     ]
    },
    "preneed": {
@@ -408,9 +406,9 @@
      "program": "perpetual_care",
      "report": "Annual Report of Maintenance and Preservation Fund and Other Funds",
      "rule": "nj-pc-report-annual-report-of-maintenance-and-preserv@base",
-     "source": null,
+     "source": "https://pub.njleg.gov/bills/2002/PL03/261_.HTM",
      "status": "late",
-     "verified": false
+     "verified": true
     }
    ]
   }
@@ -456,18 +454,18 @@
         "variant": null
        },
        "math": "15% x $3,000.00 = $450.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nj-grave@base",
-       "source": null,
+       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "NJ",
@@ -475,10 +473,7 @@
     "totals": {
      "Maintenance and Preservation Fund": "450.00"
     },
-    "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
-    ]
+    "warnings": []
    },
    "preneed": {
     "lines": [],

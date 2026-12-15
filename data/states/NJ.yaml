@@ -12,14 +12,14 @@ perpetual_care:
     url: https://www.njconsumeraffairs.gov/cem
   statutes:
   - cite: N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)
-    url: null
-    verified: false
+    url: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+    verified: true
   - cite: N.J.S.A. 45:27-13 (deposits)
-    url: null
-    verified: false
+    url: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    verified: true
   - cite: N.J.S.A. 45:27-15 (annual report)
-    url: null
-    verified: false
+    url: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+    verified: true
   - cite: N.J.A.C. 13:44J-5.3
     url: null
     verified: false
@@ -31,51 +31,51 @@ perpetual_care:
     amount: 75000
     text: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate
       of authority. Not required for certain managed cemeteries under P.L.2006, c.26.
-    verified: false
-    source: null
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
   deposits:
   - id: nj-grave
     item: ground
     description: 15% of the gross sales price on the initial sale of each grave.
     percent: 15
     basis: gross_price
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
   - id: nj-crypt
     item: crypt
     description: 10% of the initial sales price of a crypt in a public mausoleum.
     percent: 10
     basis: gross_price
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
   - id: nj-niche
     item: niche
     description: 10% of the initial sales price of a niche in a public mausoleum or columbarium.
     percent: 10
     basis: gross_price
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
   - id: nj-interment
     item: interment
     description: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.
     percent: 3
     basis: interment_fee
     min_amount: 20
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
   - id: nj-foundation
     item: other
     description: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.
     percent: 10
     basis: gross_price
     min_amount: 20
-    verified: false
-    source: null
-    retrieved: '2026-12-14'
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
     variant: foundation
     change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the
       default other rule.
@@ -87,8 +87,8 @@ perpetual_care:
     percent: 15
     basis: gross_price
     verified: false
-    source: null
-    retrieved: '2026-12-14'
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    retrieved: '2026-12-15'
     variant: transfer
     change_note: Fixed after independent review 2026-12-14. Variant 'transfer' so it no longer stacks with the default
       other rule.
@@ -97,10 +97,10 @@ perpetual_care:
     days: 0
     text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may
       deposit when the deed issues or as payments come in.
-    verified: false
-    source: null
+    verified: true
+    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     id: nj-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   principal: Irrevocable trust. Capital gains stay in principal unless Board rules say otherwise.
   income: Only income is spent, for maintenance and preservation of the cemetery.
   unitrust: null
@@ -115,14 +115,14 @@ perpetual_care:
         is due in the same window. The Board may extend for good cause.
     form_url: https://www.njconsumeraffairs.gov/cem/Applications/Annual-Report-of-Maintenance-and-Preservation-Fund-and-Other-Funds.pdf
     cpa_audit: Not required by 45:27-15.
-    verified: false
-    source: null
+    verified: true
+    source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
     id: nj-pc-report-annual-report-of-maintenance-and-preserv
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
   audit_thresholds: None in statute.
   penalties: []
   verified: false
-  notes: Pending re-verification from an official source that permits automated agents (2026-12-15).
+  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C. 13:44J-5.3 remain unverified.
 preneed:
   status: required
   program_name: Prepaid funeral agreements
@@ -168,44 +168,15 @@ preneed:
   notes: Purchaser must get evidence a funeral trust was set up, unless a pooled trust notifies them.
 sources_checked:
 - https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
+- https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+- https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
 unverified_items:
 - Religious and municipal exemptions from the Cemetery Act.
 - Penalties for late fund deposits or reports.
 - Text of N.J.S.A. 45:7-82 to 45:7-89 (only the regulation was read).
 - Pre-need cancellation and irrevocability rules.
-- 'Pending re-verification (2026-12-15): N.J.S.A. 45:27-12 (Maintenance and Preservation Fund). Its citation was
-  removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from an
-  official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): N.J.S.A. 45:27-13 (deposits). Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): N.J.S.A. 45:27-15 (annual report). Its citation was removed because it
-  was fetched from a site that does not permit automated agents. It will be re-sourced from an official source that
-  does, or marked not available.'
-- 'Pending re-verification (2026-12-15): minimum_fund. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
-- 'Pending re-verification (2026-12-15): nj-grave. Its citation was removed because it was fetched from a site that
-  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): nj-crypt. Its citation was removed because it was fetched from a site that
-  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): nj-niche. Its citation was removed because it was fetched from a site that
-  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): nj-interment. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
-- 'Pending re-verification (2026-12-15): nj-foundation. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
-- 'Pending re-verification (2026-12-15): nj-transfer. Its citation was removed because it was fetched from a site
-  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
-  available.'
-- 'Pending re-verification (2026-12-15): nj-pc-deposit-deadline. Its citation was removed because it was fetched
-  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
-  marked not available.'
-- 'Pending re-verification (2026-12-15): nj-pc-report-annual-report-of-maintenance-and-preserv. Its citation was
-  removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from an
-  official source that does, or marked not available.'
-- 'Pending re-verification (2026-12-15): N.J.A.C. 13:44J-5.3. Its citation was removed because it was fetched from
-  a site that does not permit automated agents.'
-notes: Some sources were removed pending re-verification from official sites that permit automated agents (2026-12-15).
+- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments;
+  excludes sales to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified because P.L.2015, c.61
+  later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
+- 'N.J.A.C. 13:44J-5.3: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+notes: Sources re-verified from official NJ Legislature session laws on 2026-12-15; see unverified_items for gaps.

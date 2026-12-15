@@ -429,7 +429,7 @@
      "rule": "mi-pn-report-annual-cpa-report-on-escrowed-funds@base",
      "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
      "status": "due_soon",
-     "verified": false
+     "verified": true
     }
    ]
   }
