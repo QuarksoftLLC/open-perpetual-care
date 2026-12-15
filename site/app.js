@@ -36,8 +36,17 @@ function renderTiles() {
   const pn = sts.filter((s) => ["required", "partial"].includes(s.preneed.status)).length;
   $("#tiles").innerHTML = [
     [sts.length, "states and DC covered"], [pc, "with a perpetual care trust rule"], [pn, "with a pre-need trust rule"],
-    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of rules have a primary source on file (see each state for open points)"],
+    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of those rules checked against the statute (see each state for open points)"],
   ].map(([n, l]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+}
+
+function renderBeta() {
+  const c = DATA.coverage;
+  if (!c) return;
+  const t = c.totals;
+  $("#beta-text").innerHTML = `${c.percent_filled}% of the rule fields we track are filled and checked against the statute (${t.filled} of ${c.fields}). `
+    + `${c.states_ready.length} of 51 have the core numbers checked: deposit rates and deadlines for perpetual care and pre-need. `
+    + `${t["not researched"]} fields aren't researched yet.`;
 }
 
 function renderGrid() {
@@ -199,6 +208,7 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   $("#c-state").onchange = (e) => { select(e.target.value); refreshVariants(); };
   $("#h-state").onchange = () => renderHistory();
   renderTiles();
+  renderBeta();
   refreshVariants();
   const hash = location.hash.replace("#", "").toUpperCase();
   select(d.states[hash] ? hash : "NY");
