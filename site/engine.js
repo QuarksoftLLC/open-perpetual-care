@@ -347,5 +347,6 @@
     return items;
   }
 
-  return { perpetualCare, preneed, reportStatus, checklist, inEffect, versionKey, fmt, moneyStr, micros };
+  return { perpetualCare, preneed, reportStatus, checklist, inEffect, versionKey, fmt, moneyStr, micros,
+    reportDue, depositDue, pickDeadline };
 });

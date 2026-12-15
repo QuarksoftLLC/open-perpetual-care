@@ -4,6 +4,12 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 State-first page (redesign option A): the page now opens on "What does your state require?". Pick a
+  state, say whether you run a cemetery or a funeral home or you're a CPA, and see what goes into the trust, the
+  deposit deadline with a worked example, the next report date, penalties and the regulator. A Timeline switch shows
+  the next 12 months of report and deposit dates. Each state says how many of its fields are still open. The full
+  rule detail moves to "All rules and sources". Printing the checklist uses the existing free access form. No rule
+  data changed.
 - 2026-12-15 Coverage report: `scripts/coverage.py` scores 24 operator-facing fields per state as filled, pending,
   not available or not researched, and ranks the gaps (docs/COVERAGE.md, data/coverage.json). The site shows a
   "Beta, coverage in progress" banner with those numbers. The "% verified" tile now says what it counts. Fixed

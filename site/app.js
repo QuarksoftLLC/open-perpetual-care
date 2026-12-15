@@ -105,9 +105,108 @@ function renderDetail() {
 
 function select(c, scroll) {
   current = c;
-  renderGrid(); renderDetail();
+  renderGrid(); renderDetail(); renderMine();
   $("#c-state").value = c; $("#h-state").value = c; renderHistory();
   if (scroll) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+// ------------------------------------------------------------ your state (the checklist)
+const ROLE_KEY = "opc-role-v1";
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+let role = "cemetery";
+let view = "list";
+const VIEW_KEY = "opc-view-v1";
+const todayIso = () => { const x = new Date(); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
+const longDate = (s) => { const [y, m, d] = s.split("-").map(Number); return `${MONTHS[m - 1].slice(0, 3)} ${d}, ${y}`; };
+const STATUS_WORDS = { pending: "on file, not checked yet", "not available": "source refused us or had no text", "not researched": "not researched yet" };
+
+function itemHtml(i) {
+  const right = i.big ? `<span class="big">${esc(i.big)}</span>`
+    : i.due ? `<span class="due"><b>${esc(longDate(i.due))}</b><span class="soon${i.days <= 30 ? " hot" : ""}">${i.days === 0 ? "today" : `in ${i.days} days`}</span></span>` : "";
+  const url = i.url ? link(i.url, i.kind === "regulator" ? "website" : "read it") : link(i.source);
+  const showText = i.kind !== "regulator" && i.kind !== "statute" ? i.text : "";
+  const head = i.kind === "regulator" || i.kind === "statute" ? `${esc(i.label)}: ${esc(i.text)}` : esc(i.label);
+  return `<div class="mi${i.kind === "none" ? " none" : ""}"><div class="top"><span class="lab">${head}${i.fund ? `<span class="fund">to ${esc(i.fund)}</span>` : ""}</span>${right}</div>
+    ${showText ? `<p>${esc(showText)}</p>` : ""}${i.example ? `<p class="ex">${esc(i.example)}</p>` : ""}${i.audit ? `<p>CPA audit: ${esc(i.audit)}</p>` : ""}
+    <div class="meta">${vpill(i.verified)} ${url}${i.form_url ? ` ${link(i.form_url, "form")}` : ""}</div></div>`;
+}
+
+// Statute citations collapse into one card so the list stays short.
+function groupHtml(items) {
+  const laws = items.filter((i) => i.kind === "statute");
+  const rest = items.filter((i) => i.kind !== "statute").map(itemHtml).join("");
+  if (!laws.length) return rest;
+  return rest + `<div class="mi"><div class="top"><span class="lab">${laws.length > 1 ? "Laws" : "Law"}</span></div><ul class="laws">${laws.map((l) =>
+    `<li>${l.url ? link(l.url, l.text) : esc(l.text)} ${vpill(l.verified)}</li>`).join("")}</ul></div>`;
+}
+
+function timelineHtml(st) {
+  const tl = OPCList.timeline(st, role, { asOf: todayIso(), fye: $("#m-fye").value });
+  let month = "";
+  const rows = tl.events.map((e) => {
+    const [yy, mm] = e.date.split("-").map(Number);
+    const m = `${MONTHS[mm - 1]} ${yy}`;
+    const head = m !== month ? `<h4 class="tm">${esc(m)}</h4>` : "";
+    month = m;
+    return `${head}<div class="te ${e.kind}"><span class="td"><b>${esc(longDate(e.date).split(",")[0])}</b><span class="soon${e.days <= 30 ? " hot" : ""}">${e.days === 0 ? "today" : `in ${e.days} days`}</span></span>
+      <span class="tl">${esc(e.label)} <span class="kindtag">${e.kind === "report" ? "report" : "deposit"}</span> ${vpill(e.verified)} ${link(e.source)}</span></div>`;
+  }).join("");
+  const every = tl.every_sale.map((i) => `<div class="mi"><div class="top"><span class="lab">${esc(i.label)}</span></div>${i.text ? `<p>${esc(i.text)}</p>` : ""}${i.example ? `<p class="ex">${esc(i.example)}</p>` : ""}<div class="meta">${vpill(i.verified)} ${link(i.source)}</div></div>`).join("");
+  return `<p class="print-only"><b>${esc(st.name)}: ${esc(OPCList.ROLES[role].label)} timeline</b>, next 12 months from ${esc(longDate(tl.as_of))}. From perpetualcare.quarksoft.com. Reference only, not legal advice.</p>
+    <div class="tgrid"><div><h3>Next 12 months</h3>${rows || '<p class="muted">No dated deadlines on file for this role. See the checklist and what\'s still open.</p>'}</div>
+    ${every ? `<div><h3>Not on a calendar</h3><p class="muted">These run from each payment or contract, or have no set date, so they can't be dated ahead of time.</p>${every}</div>` : ""}</div>`;
+}
+
+function renderMine() {
+  const st = DATA.states[current];
+  const cov = DATA.coverage && DATA.coverage.states[current];
+  const c = OPCList.card(st, role, { asOf: todayIso(), fye: $("#m-fye").value, coverage: cov, labels: DATA.coverage && DATA.coverage.labels });
+  $("#m-card").innerHTML = view === "timeline" ? timelineHtml(st) : `<p class="print-only"><b>${esc(st.name)}: ${esc(OPCList.ROLES[role].label)} checklist</b>, ${esc(longDate(c.as_of))}. From perpetualcare.quarksoft.com. Reference only, not legal advice.</p>
+    <div class="mgroups">${c.groups.map((g) => `<div class="mg"><h3>${esc(g.title)}</h3>${groupHtml(g.items)}</div>`).join("")}</div>`;
+  const n = cov ? cov.counts : null;
+  const total = n ? Object.values(n).reduce((a, b) => a + b, 0) : 0;
+  const gl = c.gaps.map((g) => `<li>${esc(g.label)}: ${esc(STATUS_WORDS[g.status] || g.status)}</li>`).join("");
+  $("#m-cov").innerHTML = n ? `<p class="covline">${esc(st.name)}: ${n.filled} of ${total} fields filled and checked.
+    ${c.gaps.length ? `${c.gaps.length} still open for this role. Don't rely on the list below being complete.` : "Nothing open for this role."}</p>
+    ${gl ? `<details><summary>What's still open for ${esc(st.name)}</summary><ul>${gl}</ul></details>` : ""}` : "";
+  document.querySelectorAll("#mine .seg button[data-role]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.role === role)));
+  document.querySelectorAll("#mine .seg button[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+  $("#m-print").textContent = view === "timeline" ? "Print or save this timeline" : "Print or save this checklist";
+  $("#m-state").value = current;
+}
+
+function setupMine(opts) {
+  $("#m-state").innerHTML = opts;
+  $("#m-fye").innerHTML = MONTHS.map((m, i) => {
+    const md = `${String(i + 1).padStart(2, "0")}-${String(new Date(Date.UTC(2023, i + 1, 0)).getUTCDate()).padStart(2, "0")}`;
+    return `<option value="${md}"${i === 11 ? " selected" : ""}>${m}</option>`;
+  }).join("");
+  try { const r = localStorage.getItem(ROLE_KEY); if (r && OPCList.ROLES[r]) role = r; } catch (e) { /* no storage */ }
+  try { const v = localStorage.getItem(VIEW_KEY); if (v === "list" || v === "timeline") view = v; } catch (e) { /* no storage */ }
+  $("#m-state").onchange = (e) => { select(e.target.value); history.replaceState(null, "", `#${e.target.value}`); };
+  $("#m-fye").onchange = renderMine;
+  $("#mine .pick").onclick = (e) => {
+    const b = e.target.closest("button[data-role],button[data-view]"); if (!b) return;
+    if (b.dataset.role) { role = b.dataset.role; try { localStorage.setItem(ROLE_KEY, role); } catch (err) { /* no storage */ } }
+    if (b.dataset.view) { view = b.dataset.view; try { localStorage.setItem(VIEW_KEY, view); } catch (err) { /* no storage */ } }
+    renderMine();
+  };
+  $("#m-math").onclick = () => {
+    $("#c-state").value = current; refreshVariants();
+    $("#calc").scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  $("#m-print").onclick = () => {
+    if (!hasAccess()) {
+      $("#m-msg").textContent = "Printing is part of free access. Fill in the short form below and it opens right away.";
+      $("#gate").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    document.body.classList.add("print-mine");
+    const done = () => { document.body.classList.remove("print-mine"); window.removeEventListener("afterprint", done); };
+    window.addEventListener("afterprint", done);
+    window.print();
+    setTimeout(done, 1000);
+  };
 }
 
 // ------------------------------------------------------------ calculator
@@ -205,6 +304,7 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   DATA = d;
   const opts = Object.keys(d.states).sort().map((c) => `<option value="${c}">${c}, ${esc(d.states[c].name)}</option>`).join("");
   $("#c-state").innerHTML = opts; $("#h-state").innerHTML = opts;
+  setupMine(opts);
   $("#c-state").onchange = (e) => { select(e.target.value); refreshVariants(); };
   $("#h-state").onchange = () => renderHistory();
   renderTiles();
@@ -226,8 +326,10 @@ fetch("data.json").then((r) => r.json()).then((d) => {
 });
 
 const ACCESS_KEY = "opc-access-v1";
+function hasAccess() { try { return !!localStorage.getItem(ACCESS_KEY); } catch (e) { return false; } }
 function unlock() {
   $("#gate").hidden = true;
+  if ($("#m-msg")) $("#m-msg").textContent = "";
   $("#calc-body").hidden = false;
 }
 function setupGate() {

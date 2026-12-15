@@ -45,7 +45,8 @@ def _coverage_summary() -> dict:
     cov = coverage.build()
     return {"totals": cov["totals"], "fields": cov["fields"], "percent_filled": cov["percent_filled"],
             "states_ready": cov["states_ready"],
-            "states": {c: s["counts"] for c, s in cov["states"].items()}}
+            "labels": {f"{p}.{f}": label for p, f, _w, label in coverage.FIELDS},
+            "states": {c: {"counts": s["counts"], "fields": s["fields"]} for c, s in cov["states"].items()}}
 
 
 def main() -> int:
