@@ -91,12 +91,12 @@
      {
       "amount": "1000.00",
       "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
-      "due": null,
+      "due": "2026-06-15",
       "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
       "note": "",
       "ref": "S1",
       "rule_id": "ia-interment-rights",
-      "status": "n/a",
+      "status": "late",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -105,10 +105,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $50.00 = $50.00) = $1,000.00",
        "retrieved": "2026-12-14",
@@ -126,12 +128,12 @@
      {
       "amount": "2400.00",
       "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
-      "due": null,
+      "due": "2026-06-15",
       "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
       "note": "",
       "ref": "S2",
       "rule_id": "ia-interment-rights",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -140,10 +142,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $50.00 = $50.00) = $2,400.00",
        "retrieved": "2026-12-14",
@@ -161,12 +165,12 @@
      {
       "amount": "1200.00",
       "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
-      "due": null,
+      "due": "2026-07-15",
       "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
       "note": "",
       "ref": "S3",
       "rule_id": "ia-interment-rights",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -175,10 +179,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00, x 2 units = $1,200.00",
        "retrieved": "2026-12-14",
@@ -196,12 +202,12 @@
      {
       "amount": "100.00",
       "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
-      "due": null,
+      "due": "2026-07-15",
       "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
       "note": "",
       "ref": "S4",
       "rule_id": "ia-interment-rights",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -210,10 +216,12 @@
        "inputs": {
         "cost": null,
         "item": "scattering",
+        "paid_in_full": null,
         "price": "500",
         "quantity": 1,
         "received": "2026-06-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (20% x $500.00 = $100.00, minimum $50.00 = $50.00) = $100.00",
        "retrieved": "2026-12-14",
@@ -241,13 +249,13 @@
    "preneed": {
     "lines": [
      {
-      "amount": "4800.00",
-      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "amount": "6000.00",
+      "basis": "Nonguaranteed purchase agreement. 100% of all payments.",
       "due": "2026-05-25",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P1",
-      "rule_id": "ia-pn-all-guaranteed",
+      "rule_id": "ia-pn-all-nonguaranteed",
       "status": "overdue",
       "trace": {
        "change_note": null,
@@ -256,13 +264,17 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
-       "math": "80% x $6,000.00 = $4,800.00",
+       "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-guaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
@@ -274,13 +286,13 @@
       "verified": true
      },
      {
-      "amount": "3200.00",
-      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "amount": "4000.00",
+      "basis": "Nonguaranteed purchase agreement. 100% of all payments.",
       "due": "2026-05-25",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P2",
-      "rule_id": "ia-pn-all-guaranteed",
+      "rule_id": "ia-pn-all-nonguaranteed",
       "status": "on_time",
       "trace": {
        "change_note": null,
@@ -289,13 +301,17 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
-       "math": "80% x $4,000.00 = $3,200.00",
+       "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-guaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
@@ -307,13 +323,13 @@
       "verified": true
      },
      {
-      "amount": "640.00",
-      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "amount": "800.00",
+      "basis": "Nonguaranteed purchase agreement. 100% of all payments.",
       "due": "2026-07-10",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P3",
-      "rule_id": "ia-pn-all-guaranteed",
+      "rule_id": "ia-pn-all-nonguaranteed",
       "status": "pending",
       "trace": {
        "change_note": null,
@@ -322,13 +338,17 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
-       "math": "80% x $800.00 = $640.00",
+       "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-guaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
@@ -340,13 +360,13 @@
       "verified": true
      },
      {
-      "amount": "1200.00",
-      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "amount": "1500.00",
+      "basis": "Nonguaranteed purchase agreement. 100% of all payments.",
       "due": "2026-07-05",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P4",
-      "rule_id": "ia-pn-all-guaranteed",
+      "rule_id": "ia-pn-all-nonguaranteed",
       "status": "pending",
       "trace": {
        "change_note": null,
@@ -355,13 +375,17 @@
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
-       "math": "80% x $1,500.00 = $1,200.00",
+       "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-guaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@base",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
@@ -374,9 +398,9 @@
      }
     ],
     "state": "IA",
-    "total": "9840.00",
+    "total": "12300.00",
     "totals": {
-     "Pre-need trust": "9840.00"
+     "Pre-need trust": "12300.00"
     },
     "warnings": []
    },

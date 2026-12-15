@@ -135,7 +135,11 @@
             "days_after_receipt",
             "business_days_after_receipt",
             "days_after_month_paid_in_full",
-            "other"
+            "other",
+            "days_after_following_month_end",
+            "days_after_quarter_end",
+            "months_after_receipt",
+            "days_after_paid_in_full"
           ]
         },
         "days": {
@@ -184,6 +188,13 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
+        },
+        "months": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
         }
       }
     },
@@ -336,6 +347,12 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
+        },
+        "report_id": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     },
@@ -451,6 +468,16 @@
             "string",
             "null"
           ]
+        },
+        "variant": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "deposit_deadline": {
+          "$ref": "#/$defs/deadline_or_list"
         }
       }
     },
@@ -528,6 +555,39 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
+        },
+        "variant": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "deposit_deadline": {
+          "$ref": "#/$defs/deadline_or_list"
+        },
+        "retention": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "share_percent",
+            "cap_percent"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "share_percent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "cap_percent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
         }
       }
     },

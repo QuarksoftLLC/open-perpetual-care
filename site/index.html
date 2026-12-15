@@ -46,10 +46,12 @@ Check the statute and your regulator before you rely on a number, and <a href="#
     <div><label>Interment fee (if % based)</label><input type="number" id="c-ifee" min="0" step="0.01"></div>
   </div>
   <h3>Cemetery sales</h3>
-  <table id="sales"><thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Sq ft</th><th>Construction cost</th><th>Received</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table>
+  <div class="scroll"><table id="sales"><thead><tr><th>Item</th><th>Variant</th><th>Price</th><th>Qty</th><th>Sq ft</th><th>Construction cost</th><th>Received</th><th>Paid in full</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table></div>
+  <datalist id="v-pc"></datalist><datalist id="v-pn"></datalist>
   <button class="btn ghost" id="add-sale">Add sale</button>
   <h3>Pre-need payments</h3>
-  <table id="pays"><thead><tr><th>Line</th><th>Amount</th><th>Wholesale cost</th><th>Received</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table>
+  <div class="scroll"><table id="pays"><thead><tr><th>Line</th><th>Variant</th><th>Amount</th><th>Wholesale cost</th><th>Contract price</th><th>Paid before</th><th>Received</th><th>Paid in full</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table></div>
+  <p class="muted">Variant picks a special rule where a state has one (for example an underground crypt, a child's space, or a guaranteed-price contract). Leave it blank for the standard rule. Contract price and paid before are only needed where the seller keeps part of early payments (Texas).</p>
   <button class="btn ghost" id="add-pay">Add payment</button>
   <p><button class="btn" id="run">Calculate</button></p>
   <div id="out"></div>

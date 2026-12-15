@@ -39,7 +39,8 @@ perpetual_care:
   - id: pa-crypt
     item: crypt
     description: 15% of the construction cost of each crypt sold, or $50 per crypt, whichever is greater. Basis
-      is construction cost, not price.
+      is construction cost, not price. Section 303 could also be read as the minimum applying to the 15% figure
+      itself; this reading needs confirming.
     percent: 15
     basis: construction_cost
     min_amount: 50
@@ -49,7 +50,8 @@ perpetual_care:
   - id: pa-niche
     item: niche
     description: 15% of the construction cost of each niche sold, or $25 per niche, whichever is greater. Basis
-      is construction cost, not price.
+      is construction cost, not price. Section 303 could also be read as the minimum applying to the 15% figure
+      itself; this reading needs confirming.
     percent: 15
     basis: construction_cost
     min_amount: 25
@@ -198,4 +200,6 @@ unverified_items:
 - Treatment of trust income for 70% merchandise trusts.
 - Whether bills to raise the 70% rule (HB 2458 of 2014, HB 1069 of 2017) passed.
 - Regulator page URLs were not fetched.
+- 'PA 9 P.S. 303: whether the $50 and $25 crypt and niche minimums are floors on the deposit (our reading) or on
+  the 15% calculation.'
 notes: null

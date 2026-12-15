@@ -47,6 +47,9 @@ perpetual_care:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
     retrieved: '2026-12-14'
+    variant: child
+    change_note: Fixed after independent review 2026-12-14. Variant 'child' so it no longer stacks with the default
+      ground rule.
   - id: sd-crypt
     item: crypt
     description: 20% of gross price, at least $100 per public mausoleum crypt.

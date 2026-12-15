@@ -77,7 +77,8 @@
     "File: Annual report of trust assets and investments, kept for inspection by interment right owners, Prepared annually and kept available. Not filed with the state under 1721.21.",
     "Penalty: Violating ORC 1721.21 or 1721.211 is punishable by a fine of up to $5,000, up to 1 year in prison, or both.",
     "Pre-need: regulator is Ohio Board of Embalmers and Funeral Directors (funeral); Division of Real Estate and Professional Licensing (cemetery).",
-    "Trust: All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.",
+    "Trust: All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+    "Trust: Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to 10%.",
     "Trust: Greater of 110% of seller's actual cost or 30% of retail price of merchandise.",
     "Trust: 70% of the seller's retail price of services.",
     "Deposit timing: Funeral payments remitted to trustee within 30 days of receipt. Cemetery amounts due within 30 days after the last business day of the month of final payment.",
@@ -104,10 +105,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
@@ -139,10 +142,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
@@ -174,10 +179,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -209,10 +216,12 @@
        "inputs": {
         "cost": null,
         "item": "scattering",
+        "paid_in_full": null,
         "price": "500",
         "quantity": 1,
         "received": "2026-06-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",
@@ -240,8 +249,8 @@
    "preneed": {
     "lines": [
      {
-      "amount": "5400.00",
-      "basis": "All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.",
+      "amount": "6000.00",
+      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -249,17 +258,21 @@
       "rule_id": "oh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
        "effective_from": null,
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
-       "math": "90% x $6,000.00 = $5,400.00",
+       "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
        "rule": "oh-pn-all@base",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
@@ -274,8 +287,8 @@
       "verified": true
      },
      {
-      "amount": "3600.00",
-      "basis": "All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.",
+      "amount": "4000.00",
+      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -283,17 +296,21 @@
       "rule_id": "oh-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
        "effective_from": null,
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
-       "math": "90% x $4,000.00 = $3,600.00",
+       "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
        "rule": "oh-pn-all@base",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
@@ -308,8 +325,8 @@
       "verified": true
      },
      {
-      "amount": "720.00",
-      "basis": "All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.",
+      "amount": "800.00",
+      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
       "due": "2026-07-25",
       "fund": "Pre-need trust",
       "note": "",
@@ -317,17 +334,21 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
        "effective_from": null,
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
-       "math": "90% x $800.00 = $720.00",
+       "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
        "rule": "oh-pn-all@base",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
@@ -342,8 +363,8 @@
       "verified": true
      },
      {
-      "amount": "1350.00",
-      "basis": "All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.",
+      "amount": "1500.00",
+      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
       "due": "2026-07-20",
       "fund": "Pre-need trust",
       "note": "",
@@ -351,17 +372,21 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
        "effective_from": null,
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
-       "math": "90% x $1,500.00 = $1,350.00",
+       "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
        "rule": "oh-pn-all@base",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
@@ -377,9 +402,9 @@
      }
     ],
     "state": "OH",
-    "total": "11070.00",
+    "total": "12300.00",
     "totals": {
-     "Pre-need trust": "11070.00"
+     "Pre-need trust": "12300.00"
     },
     "warnings": []
    },
@@ -424,6 +449,168 @@
      "verified": true
     }
    ]
+  }
+ },
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "name": "oh-guaranteed-vs-not",
+   "payments": [
+    {
+     "amount": "1000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "nonguaranteed"
+    },
+    {
+     "amount": "1000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "guaranteed",
+     "variant": "guaranteed"
+    },
+    {
+     "amount": "1000",
+     "line": "cemetery_merchandise",
+     "paid_in_full": "2026-07-15",
+     "received": "2026-05-10",
+     "ref": "cem-merch",
+     "wholesale_cost": "500"
+    }
+   ]
+  },
+  "expect": {
+   "perpetual_care": {
+    "lines": [],
+    "state": "OH",
+    "total": "0.00",
+    "totals": {},
+    "warnings": []
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "1000.00",
+      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "nonguaranteed",
+      "rule_id": "oh-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "1000",
+        "contract_price": null,
+        "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $1,000.00 = $1,000.00",
+       "retrieved": "2026-12-14",
+       "rule": "oh-pn-all@base",
+       "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
+       "statutes": [
+        "ORC 4717.36",
+        "ORC 4717.31 (annual report duty)",
+        "ORC 1721.211 (preneed cemetery merchandise and services)",
+        "OAC 4717-10-01 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "900.00",
+      "basis": "Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to 10%.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "guaranteed",
+      "rule_id": "oh-pn-all-guaranteed",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Fixed after independent review 2026-12-14.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "1000",
+        "contract_price": null,
+        "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": "guaranteed",
+        "wholesale_cost": null
+       },
+       "math": "90% x $1,000.00 = $900.00",
+       "retrieved": "2026-12-14",
+       "rule": "oh-pn-all-guaranteed@base",
+       "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
+       "statutes": [
+        "ORC 4717.36",
+        "ORC 4717.31 (annual report duty)",
+        "ORC 1721.211 (preneed cemetery merchandise and services)",
+        "OAC 4717-10-01 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "550.00",
+      "basis": "Greater of 110% of seller's actual cost or 30% of retail price of merchandise.",
+      "due": "2026-08-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "cem-merch",
+      "rule_id": "oh-pn-cemetery-merchandise",
+      "status": "pending",
+      "trace": {
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline under 1721.211.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "1000",
+        "contract_price": null,
+        "line": "cemetery_merchandise",
+        "paid_before": null,
+        "paid_in_full": "2026-07-15",
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": "500"
+       },
+       "math": "greater of (30% x $1,000.00 = $300.00, 1.1 x wholesale $500.00 = $550.00) = $550.00",
+       "retrieved": "2026-12-14",
+       "rule": "oh-pn-cemetery-merchandise@base",
+       "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.211",
+       "statutes": [
+        "ORC 4717.36",
+        "ORC 4717.31 (annual report duty)",
+        "ORC 1721.211 (preneed cemetery merchandise and services)",
+        "OAC 4717-10-01 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "OH",
+    "total": "2450.00",
+    "totals": {
+     "Pre-need trust": "2450.00"
+    },
+    "warnings": []
+   }
   }
  }
 ]

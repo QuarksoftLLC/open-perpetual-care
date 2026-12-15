@@ -98,10 +98,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
        "retrieved": "2026-12-14",

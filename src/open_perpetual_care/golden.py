@@ -36,9 +36,12 @@ def evaluate(state: dict, case: dict) -> dict:
     as_of = _d(case.get("as_of"))
     sales = [calc.Sale(item=s["item"], price=s["price"], quantity=s.get("quantity", 1), sqft=s.get("sqft"),
                        received=_d(s.get("received")), paid_in_full=_d(s.get("paid_in_full")),
-                       deposited=_d(s.get("deposited")), ref=s.get("ref"), cost=s.get("cost")) for s in case.get("sales", [])]
+                       deposited=_d(s.get("deposited")), ref=s.get("ref"), cost=s.get("cost"),
+                       variant=s.get("variant")) for s in case.get("sales", [])]
     pays = [calc.PreneedPayment(line=p["line"], amount=p["amount"], wholesale_cost=p.get("wholesale_cost"),
-                                received=_d(p.get("received")), deposited=_d(p.get("deposited")), ref=p.get("ref"))
+                                received=_d(p.get("received")), deposited=_d(p.get("deposited")), ref=p.get("ref"),
+                                variant=p.get("variant"), paid_in_full=_d(p.get("paid_in_full")),
+                                contract_price=p.get("contract_price"), paid_before=p.get("paid_before"))
             for p in case.get("payments", [])]
     out = {
         "perpetual_care": calc.perpetual_care(state, sales, case.get("interments", 0), as_of,

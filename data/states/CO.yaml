@@ -55,7 +55,7 @@ perpetual_care:
     retrieved: '2026-12-14'
   deposit_deadline:
     kind: other
-    days: 30
+    days: null
     text: Plan A within 30 days after a sale is completed. Plan B within 30 days after the end of the fiscal year
       the payments were received. Plan C (mausoleums) within 13 months after fiscal year end.
     verified: true

@@ -117,14 +117,25 @@ preneed:
     cemetery merchandise and services.
   trust_rules:
   - line: all
-    percent: 90
+    percent: 100
     wholesale_multiple: null
-    description: All payments go to the trustee except an initial service fee of up to 10% on guaranteed-price contracts
-      and sales tax. Non-guaranteed contracts have no fee, so 100% is trusted.
+    description: All payments go to the trustee. Non-guaranteed contracts trust 100%.
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
     id: oh-pn-all
     retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to
+      guaranteed-price contracts.
+  - id: oh-pn-all-guaranteed
+    line: all
+    variant: guaranteed
+    percent: 90
+    description: Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to
+      10%.
+    verified: true
+    source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
+    retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14.
   - line: cemetery_merchandise
     percent: 30
     wholesale_multiple: 1.1
@@ -133,6 +144,14 @@ preneed:
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     id: oh-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    deposit_deadline:
+      kind: days_after_month_paid_in_full
+      days: 30
+      text: Within 30 days after the last business day of the month final payment is received (ORC 1721.211). The
+        calculator counts from the last calendar day.
+      verified: true
+      source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
+    change_note: Fixed after independent review 2026-12-14. Own deadline under 1721.211.
   - line: cemetery_services
     percent: 70
     wholesale_multiple: null
@@ -141,6 +160,14 @@ preneed:
     source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     id: oh-pn-cemetery-services
     retrieved: '2026-12-14'
+    deposit_deadline:
+      kind: days_after_month_paid_in_full
+      days: 30
+      text: Within 30 days after the last business day of the month final payment is received (ORC 1721.211). The
+        calculator counts from the last calendar day.
+      verified: true
+      source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
+    change_note: Fixed after independent review 2026-12-14. Own deadline under 1721.211.
   deposit_deadline:
     kind: days_after_receipt
     days: 30

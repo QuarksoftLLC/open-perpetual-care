@@ -100,10 +100,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
@@ -133,10 +135,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
@@ -166,10 +170,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",

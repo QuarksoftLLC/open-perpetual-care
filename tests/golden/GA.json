@@ -105,10 +105,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $50.00 = $50.00) = $750.00",
        "retrieved": "2026-12-14",
@@ -139,10 +141,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "7.5% x $12,000.00 = $900.00",
        "retrieved": "2026-12-14",
@@ -173,10 +177,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "7.5% x $3,000.00 = $225.00, x 2 units = $450.00",
        "retrieved": "2026-12-14",
@@ -221,8 +227,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -252,8 +262,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "greater of (100% x $4,000.00 = $4,000.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $4,000.00",
@@ -283,8 +297,12 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",

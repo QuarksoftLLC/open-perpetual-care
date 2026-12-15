@@ -116,7 +116,7 @@ preneed:
     id: in-pn-all
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_receipt
     days: 30
     text: Within 30 days after the contract is signed. Cash of $500 or more goes to escrow within 5 days (older
       contracts). Later installments within 30 days of receipt (board rule, unverified).

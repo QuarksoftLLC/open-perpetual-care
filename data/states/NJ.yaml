@@ -76,18 +76,25 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
     retrieved: '2026-12-14'
+    variant: foundation
+    change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the
+      default other rule.
   - id: nj-transfer
     item: other
     description: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less
-      amounts already paid in. Bulk sales pay on current retail price of comparable spaces.
+      amounts already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price
+      of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.
     percent: 15
     basis: gross_price
     verified: true
     source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
     retrieved: '2026-12-14'
+    variant: transfer
+    change_note: Fixed after independent review 2026-12-14. Variant 'transfer' so it no longer stacks with the default
+      other rule.
   deposit_deadline:
-    kind: other
-    days: null
+    kind: days_after_following_month_end
+    days: 0
     text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may
       deposit when the deed issues or as payments come in.
     verified: true

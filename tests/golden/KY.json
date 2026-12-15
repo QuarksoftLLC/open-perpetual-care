@@ -91,12 +91,12 @@
      {
       "amount": "1000.00",
       "basis": "20% of gross selling price of each grave space, minimum $20.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual care and maintenance fund",
       "note": "",
       "ref": "S1",
       "rule_id": "ky-grave",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -105,10 +105,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $20.00 = $20.00) = $1,000.00",
        "retrieved": "2026-12-14",
@@ -125,48 +127,13 @@
      },
      {
       "amount": "600.00",
-      "basis": "Underground crypt, 5% of gross selling price, minimum $25.",
-      "due": null,
-      "fund": "Perpetual care and maintenance fund",
-      "note": "",
-      "ref": "S2",
-      "rule_id": "ky-underground-crypt",
-      "status": "n/a",
-      "trace": {
-       "change_note": null,
-       "effective_from": null,
-       "effective_to": null,
-       "evaluated_on": "2026-05-10",
-       "inputs": {
-        "cost": "7000",
-        "item": "crypt",
-        "price": "12000",
-        "quantity": 1,
-        "received": "2026-05-10",
-        "sqft": null
-       },
-       "math": "greater of (5% x $12,000.00 = $600.00, minimum $25.00 = $25.00) = $600.00",
-       "retrieved": "2026-12-14",
-       "rule": "ky-underground-crypt@base",
-       "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
-       "statutes": [
-        "KRS 367.952",
-        "KRS 367.946 (registration and annual report)",
-        "KRS 367.991 (penalty)"
-       ],
-       "verified": true
-      },
-      "verified": true
-     },
-     {
-      "amount": "600.00",
       "basis": "Mausoleum crypt, 5% of gross selling price, minimum $50.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual care and maintenance fund",
       "note": "",
       "ref": "S2",
       "rule_id": "ky-mausoleum-crypt",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -175,10 +142,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
        "retrieved": "2026-12-14",
@@ -196,12 +165,12 @@
      {
       "amount": "600.00",
       "basis": "Columbarium niche, 10% of gross selling price, minimum $15.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual care and maintenance fund",
       "note": "",
       "ref": "S3",
       "rule_id": "ky-niche",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -210,10 +179,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $15.00 = $15.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -230,9 +201,9 @@
      }
     ],
     "state": "KY",
-    "total": "2800.00",
+    "total": "2200.00",
     "totals": {
-     "Perpetual care and maintenance fund": "2800.00"
+     "Perpetual care and maintenance fund": "2200.00"
     },
     "warnings": [
      "S4: no KY deposit rule in effect on 2026-06-01 for item 'scattering'.",
@@ -257,8 +228,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -292,8 +267,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
@@ -327,8 +306,12 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
@@ -362,8 +345,12 @@
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
@@ -417,6 +404,170 @@
      "verified": true
     }
    ]
+  }
+ },
+ {
+  "case": {
+   "as_of": "2026-12-01",
+   "name": "ky-crypt-variants-no-stacking",
+   "payments": [
+    {
+     "amount": "2000",
+     "line": "cemetery_merchandise",
+     "received": "2026-02-10",
+     "ref": "merch"
+    }
+   ],
+   "sales": [
+    {
+     "item": "crypt",
+     "price": "10000",
+     "received": "2026-02-10",
+     "ref": "mausoleum"
+    },
+    {
+     "item": "crypt",
+     "price": "10000",
+     "received": "2026-02-10",
+     "ref": "underground",
+     "variant": "underground"
+    }
+   ]
+  },
+  "expect": {
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "Mausoleum crypt, 5% of gross selling price, minimum $50.",
+      "due": "2026-04-30",
+      "fund": "Perpetual care and maintenance fund",
+      "note": "",
+      "ref": "mausoleum",
+      "rule_id": "ky-mausoleum-crypt",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-02-10",
+       "inputs": {
+        "cost": null,
+        "item": "crypt",
+        "paid_in_full": null,
+        "price": "10000",
+        "quantity": 1,
+        "received": "2026-02-10",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "greater of (5% x $10,000.00 = $500.00, minimum $50.00 = $50.00) = $500.00",
+       "retrieved": "2026-12-14",
+       "rule": "ky-mausoleum-crypt@base",
+       "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
+       "statutes": [
+        "KRS 367.952",
+        "KRS 367.946 (registration and annual report)",
+        "KRS 367.991 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "500.00",
+      "basis": "Underground crypt, 5% of gross selling price, minimum $25.",
+      "due": "2026-04-30",
+      "fund": "Perpetual care and maintenance fund",
+      "note": "",
+      "ref": "underground",
+      "rule_id": "ky-underground-crypt",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default crypt rule.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-02-10",
+       "inputs": {
+        "cost": null,
+        "item": "crypt",
+        "paid_in_full": null,
+        "price": "10000",
+        "quantity": 1,
+        "received": "2026-02-10",
+        "sqft": null,
+        "variant": "underground"
+       },
+       "math": "greater of (5% x $10,000.00 = $500.00, minimum $25.00 = $25.00) = $500.00",
+       "retrieved": "2026-12-14",
+       "rule": "ky-underground-crypt@base",
+       "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
+       "statutes": [
+        "KRS 367.952",
+        "KRS 367.946 (registration and annual report)",
+        "KRS 367.991 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "KY",
+    "total": "1000.00",
+    "totals": {
+     "Perpetual care and maintenance fund": "1000.00"
+    },
+    "warnings": []
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "800.00",
+      "basis": "40% of payments for cemetery merchandise not delivered within 6 months, deposited within 6 months of contract, later payments within 30 days after each quarter.",
+      "due": "2026-08-10",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "merch",
+      "rule_id": "ky-pn-cemetery-merchandise",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline, six months from contract.",
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-02-10",
+       "inputs": {
+        "amount": "2000",
+        "contract_price": null,
+        "line": "cemetery_merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-02-10",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "40% x $2,000.00 = $800.00",
+       "retrieved": "2026-12-14",
+       "rule": "ky-pn-cemetery-merchandise@base",
+       "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565",
+       "statutes": [
+        "KRS 367.934",
+        "KRS 367.935 (administrative fee)",
+        "KRS 367.938 (deposit timing)",
+        "KRS 367.954 (cemetery merchandise)",
+        "KRS 367.940 (agent license and annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "KY",
+    "total": "800.00",
+    "totals": {
+     "Pre-need trust": "800.00"
+    },
+    "warnings": []
+   }
   }
  }
 ]

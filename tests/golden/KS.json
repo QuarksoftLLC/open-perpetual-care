@@ -111,10 +111,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
        "retrieved": "2026-12-14",
@@ -147,50 +149,16 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
        "rule": "ks-community-crypt@base",
-       "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
-       "statutes": [
-        "K.S.A. 17-1301c (funding requirement)",
-        "K.S.A. 17-1311",
-        "K.S.A. 17-1312 and 17-1312a to 17-1312g",
-        "K.S.A. 17-1308 (initial deposit before selling lots)"
-       ],
-       "verified": true
-      },
-      "verified": true
-     },
-     {
-      "amount": "600.00",
-      "basis": "5% of the purchase price of a garden mausoleum crypt, not less than $50.",
-      "due": "2026-06-30",
-      "fund": "Permanent maintenance fund",
-      "note": "",
-      "ref": "S2",
-      "rule_id": "ks-garden-crypt",
-      "status": "pending",
-      "trace": {
-       "change_note": null,
-       "effective_from": null,
-       "effective_to": null,
-       "evaluated_on": "2026-05-10",
-       "inputs": {
-        "cost": "7000",
-        "item": "crypt",
-        "price": "12000",
-        "quantity": 1,
-        "received": "2026-05-10",
-        "sqft": null
-       },
-       "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
-       "retrieved": "2026-12-14",
-       "rule": "ks-garden-crypt@base",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
         "K.S.A. 17-1301c (funding requirement)",
@@ -219,10 +187,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (5% x $3,000.00 = $150.00, minimum $50.00 = $50.00) = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
@@ -240,9 +210,9 @@
      }
     ],
     "state": "KS",
-    "total": "2850.00",
+    "total": "2250.00",
     "totals": {
-     "Permanent maintenance fund": "2850.00"
+     "Permanent maintenance fund": "2250.00"
     },
     "warnings": [
      "S4: no KS deposit rule in effect on 2026-06-01 for item 'scattering'.",
@@ -267,8 +237,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -299,8 +273,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",

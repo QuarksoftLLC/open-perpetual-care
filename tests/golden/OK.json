@@ -83,12 +83,12 @@
      {
       "amount": "500.00",
       "basis": "Not less than 10% of the purchase price of each burial space.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Perpetual Care Fund Act",
       "note": "",
       "ref": "S1",
       "rule_id": "ok-burial-space",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -97,10 +97,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
@@ -117,12 +119,12 @@
      {
       "amount": "1200.00",
       "basis": "Not less than 10% of the purchase price of each burial space.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Perpetual Care Fund Act",
       "note": "",
       "ref": "S2",
       "rule_id": "ok-burial-space",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -131,10 +133,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
@@ -151,12 +155,12 @@
      {
       "amount": "600.00",
       "basis": "Not less than 10% of the purchase price of each burial space.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual Care Fund Act",
       "note": "",
       "ref": "S3",
       "rule_id": "ok-burial-space",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -165,10 +169,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -185,12 +191,12 @@
      {
       "amount": "50.00",
       "basis": "Not less than 10% of the purchase price of each burial space.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual Care Fund Act",
       "note": "",
       "ref": "S4",
       "rule_id": "ok-burial-space",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -199,10 +205,12 @@
        "inputs": {
         "cost": null,
         "item": "scattering",
+        "paid_in_full": null,
         "price": "500",
         "quantity": 1,
         "received": "2026-06-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",

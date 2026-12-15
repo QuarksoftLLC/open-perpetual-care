@@ -1,19 +1,136 @@
-# Hand-written golden cases, by state. Each is pinned on first run of scripts/golden.py.
 CA:
-  - name: ca-2023-vs-2024-grave
-    as_of: "2024-06-30"
-    sales:
-      - {ref: sold-2023, item: ground, price: "5000", received: "2023-08-01"}
-      - {ref: sold-2024, item: ground, price: "5000", received: "2024-03-01"}
-      - {ref: sold-2022, item: ground, price: "5000", received: "2022-08-01"}
+- name: ca-2023-vs-2024-grave
+  as_of: '2024-06-30'
+  sales:
+  - ref: sold-2023
+    item: ground
+    price: '5000'
+    received: '2023-08-01'
+  - ref: sold-2024
+    item: ground
+    price: '5000'
+    received: '2024-03-01'
+  - ref: sold-2022
+    item: ground
+    price: '5000'
+    received: '2022-08-01'
 NY:
-  - name: ny-late-annual-report
-    as_of: "2026-06-30"
-    fiscal_year_end: "2025-12-31"
-    filed: {}
-    interments: 40
+- name: ny-late-annual-report
+  as_of: '2026-06-30'
+  fiscal_year_end: '2025-12-31'
+  filed: {}
+  interments: 40
+- name: ny-crypt-not-lot
+  as_of: '2026-06-30'
+  fiscal_year_end: '2025-12-31'
+  filed: {}
+  sales:
+  - ref: crypt
+    item: crypt
+    price: '10000'
+    received: '2026-05-01'
 TX:
-  - name: tx-sqft-floor-wins
-    as_of: "2026-06-30"
-    sales:
-      - {ref: big-lot-cheap, item: ground, price: "1000", sqft: 400, received: "2026-05-10", deposited: "2026-07-01"}
+- name: tx-sqft-floor-wins
+  as_of: '2026-06-30'
+  sales:
+  - ref: big-lot-cheap
+    item: ground
+    price: '1000'
+    sqft: 400
+    received: '2026-05-10'
+    deposited: '2026-07-01'
+- name: tx-retention
+  as_of: '2026-06-30'
+  payments:
+  - ref: first
+    line: services
+    amount: '1000'
+    contract_price: '8000'
+    paid_before: '0'
+    received: '2026-05-01'
+  - ref: second
+    line: services
+    amount: '1000'
+    contract_price: '8000'
+    paid_before: '1000'
+    received: '2026-05-01'
+  - ref: third
+    line: services
+    amount: '1000'
+    contract_price: '8000'
+    paid_before: '2000'
+    received: '2026-05-01'
+  - ref: no-price
+    line: services
+    amount: '1000'
+    received: '2026-05-01'
+- name: tx-inner-crypt
+  as_of: '2026-06-30'
+  sales:
+  - ref: inner
+    item: crypt
+    variant: inner
+    price: '500'
+    received: '2026-05-01'
+KY:
+- name: ky-crypt-variants-no-stacking
+  as_of: '2026-12-01'
+  sales:
+  - ref: mausoleum
+    item: crypt
+    price: '10000'
+    received: '2026-02-10'
+  - ref: underground
+    item: crypt
+    variant: underground
+    price: '10000'
+    received: '2026-02-10'
+  payments:
+  - ref: merch
+    line: cemetery_merchandise
+    amount: '2000'
+    received: '2026-02-10'
+OH:
+- name: oh-guaranteed-vs-not
+  as_of: '2026-06-30'
+  payments:
+  - ref: nonguaranteed
+    line: services
+    amount: '1000'
+    received: '2026-05-10'
+  - ref: guaranteed
+    line: services
+    variant: guaranteed
+    amount: '1000'
+    received: '2026-05-10'
+  - ref: cem-merch
+    line: cemetery_merchandise
+    amount: '1000'
+    wholesale_cost: '500'
+    received: '2026-05-10'
+    paid_in_full: '2026-07-15'
+FL:
+- name: fl-floor-per-burial-right
+  as_of: '2026-06-30'
+  sales:
+  - ref: cheap
+    item: ground
+    price: '200'
+    received: '2026-05-10'
+NJ:
+- name: nj-deadline-following-month
+  as_of: '2026-06-30'
+  sales:
+  - ref: g
+    item: ground
+    price: '3000'
+    received: '2026-05-10'
+AZ:
+- name: az-paid-in-full-clock
+  as_of: '2026-06-30'
+  sales:
+  - ref: g
+    item: ground
+    price: '3000'
+    received: '2026-01-10'
+    paid_in_full: '2026-05-20'

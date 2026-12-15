@@ -58,11 +58,16 @@ perpetual_care:
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     retrieved: '2026-12-14'
   - id: ms-private-mausoleum
-    item: other
-    description: Private mausoleum, 15% of the ground price plus 5% of the mausoleum invoice price.
+    item: crypt
+    description: Private mausoleum, 5% of the mausoleum invoice price. Enter the ground under it as a separate ground
+      sale (15%).
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     retrieved: '2026-12-14'
+    variant: private_mausoleum
+    percent: 5
+    basis: gross_price
+    change_note: Fixed after independent review 2026-12-14. Was text only and computed $0.
   deposit_deadline:
     kind: days_after_month_end
     days: 5

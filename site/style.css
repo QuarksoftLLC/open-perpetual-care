@@ -55,3 +55,6 @@ ul.check{list-style:none;padding:0}ul.check li{padding:4px 0 4px 26px;position:r
 .offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-4);margin:var(--space-4) 0}
 footer{padding:var(--space-6) 0 var(--space-8);color:var(--ink-muted);font-size:14px}
 @media (max-width:600px){.cols{grid-template-columns:1fr}h1.title{font-size:30px}dl.kv{grid-template-columns:1fr}}
+.scroll{overflow-x:auto}
+.scroll table{min-width:900px}
+.scroll select{min-width:150px}

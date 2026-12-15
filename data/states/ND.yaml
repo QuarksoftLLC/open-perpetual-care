@@ -42,6 +42,9 @@ perpetual_care:
     verified: true
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
+    variant: child
+    change_note: Fixed after independent review 2026-12-14. Variant 'child' so it no longer stacks with the default
+      ground rule.
   - id: nd-crypt
     item: crypt
     description: 10% of gross price, at least $100 per mausoleum space or crypt.
@@ -69,6 +72,9 @@ perpetual_care:
     verified: true
     source: https://ndlegis.gov/cencode/t23c21-1.pdf
     retrieved: '2026-12-14'
+    variant: above_ground
+    change_note: Fixed after independent review 2026-12-14. Variant 'above_ground' so it no longer stacks with the
+      default crypt rule.
   deposit_deadline:
     kind: other
     days: null

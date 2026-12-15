@@ -69,6 +69,9 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    variant: garden
+    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
+      crypt rule.
   - id: mo-niche-garden
     item: niche
     description: Garden mausoleum niche. At least 10% of gross sales price or $25, whichever is greater.
@@ -78,6 +81,9 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    variant: garden
+    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
+      niche rule.
   - id: mo-lawn-crypt
     item: crypt
     description: Lawn crypt. At least 10% of gross sales price or $75, whichever is greater.
@@ -87,6 +93,9 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    variant: lawn
+    change_note: Fixed after independent review 2026-12-14. Variant 'lawn' so it no longer stacks with the default
+      crypt rule.
   deposit_deadline:
     kind: other
     days: null

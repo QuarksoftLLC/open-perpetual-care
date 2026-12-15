@@ -4,12 +4,29 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-14 Independent review fixes (pre-publication):
+  - Rules that are alternatives no longer add up on one sale. They now carry a `variant`: KY underground crypt,
+    KS/MO garden crypts and niches, MO lawn crypt, ND/SD child spaces, ND above-ground, NV/TN/NJ special items.
+  - NY: PMF and current-fund deposits apply to lot sales only (were every sale). Annual report due March 15.
+  - TX: inner crypts use the $60 minimum. Pre-need seller retention is half of each payment until 10% of the
+    contract, not a flat 90%.
+  - OH: funeral pre-need defaults to 100%, 90% only for guaranteed-price contracts. Cemetery lines get the
+    1721.211 month-of-final-payment clock.
+  - IA: 100% non-guaranteed is the default, 80% guaranteed is a variant.
+  - FL: the $25 floor applies per burial right, not per installment.
+  - MS: private mausolea compute 5% of the mausoleum price (were $0).
+  - KY: quarterly perpetual care clock. Six-month clock for cemetery merchandise.
+  - NJ: deposits due by the end of the following month. Transfer rule caveat added.
+  - AR, AZ, HI, IA, ID, IN, OK, SC: deposit deadlines now computable.
+  - CA: minimum fund added (unverified). PA: crypt and niche minimum reading flagged.
 - 2026-12-14 CA: added the 2023 endowment care deposit versions (6%, $200/$100 minimums, $6,000 cap),
   H&S 8738 as added by AB 651, in force 2023-01-01 to 2023-12-31. Sales in 2023 now use them. Pre-2023 rules not yet added.
 - 2026-12-14 First dataset: 50 states and DC, researched from statutes and regulator pages. See each file's
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-14 All states: re-pinned before publication after the independent review fixes (see Unreleased). Added cases for each finding.
 - 2026-12-14 All states: pins rewritten before first publication after correcting retrieved and last_reviewed dates from 2026-12-15 to 2026-12-14 (research was done 2026-12-14 ET). No rule logic changed (lock ok).

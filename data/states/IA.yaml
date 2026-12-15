@@ -39,7 +39,7 @@ perpetual_care:
     source: https://www.legis.iowa.gov/docs/code/523I.pdf
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_month_paid_in_full
     days: 15
     text: No later than the 15th day after the close of the month when final payment is received.
     verified: true
@@ -104,6 +104,9 @@ preneed:
     source: https://www.legis.iowa.gov/docs/code/523A.pdf
     id: ia-pn-all-guaranteed
     retrieved: '2026-12-14'
+    variant: guaranteed
+    change_note: Fixed after independent review 2026-12-14. Guaranteed-price contracts are a variant; the 100% non-guaranteed
+      rule is the default.
   - line: all
     percent: 100
     description: Nonguaranteed purchase agreement. 100% of all payments.

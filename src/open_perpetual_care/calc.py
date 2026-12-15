@@ -39,6 +39,20 @@ def _on(d: date | None) -> str:
     return d.isoformat() if d else "any date"
 
 
+def _qty(q: Any) -> int:
+    """Quantities must be whole units. Both engines reject anything else."""
+    v = Decimal(str(q))
+    if v != v.to_integral_value() or v < 1:
+        raise ValueError(f"quantity must be a whole number of at least 1, got {q!r}")
+    return int(v)
+
+
+def _pick_variant(rules: list[dict], variant: str | None) -> list[dict]:
+    """Rules written for this exact variant win; otherwise the rules with no variant apply."""
+    specific = [r for r in rules if r.get("variant") and r.get("variant") == variant]
+    return specific or [r for r in rules if not r.get("variant")]
+
+
 # ---------------------------------------------------------------- versions
 
 def _pd(s: str | None) -> date | None:
@@ -97,11 +111,23 @@ def add_business_days(d: date, n: int) -> date:
     return cur
 
 
+def add_months(d: date, n: int) -> date:
+    y, m = divmod(d.month - 1 + n, 12)
+    year, month = d.year + y, m + 1
+    return date(year, month, min(d.day, calendar.monthrange(year, month)[1]))
+
+
+def end_of_quarter(d: date) -> date:
+    return end_of_month(date(d.year, ((d.month - 1) // 3) * 3 + 3, 1))
+
+
 def deposit_due(deadline: dict | None, received: date | None, paid_in_full: date | None = None) -> date | None:
     """Due date for one deposit under a state's deposit_deadline rule, or None if not computable."""
     if not deadline or received is None:
         return None
     kind, days = deadline.get("kind"), deadline.get("days")
+    if kind == "months_after_receipt" and deadline.get("months") is not None:
+        return add_months(received, deadline["months"])
     if days is None:
         return None
     if kind == "days_after_receipt":
@@ -112,6 +138,12 @@ def deposit_due(deadline: dict | None, received: date | None, paid_in_full: date
         return end_of_month(received) + timedelta(days=days)
     if kind == "days_after_month_paid_in_full":
         return end_of_month(paid_in_full or received) + timedelta(days=days)
+    if kind == "days_after_paid_in_full":
+        return (paid_in_full or received) + timedelta(days=days)
+    if kind == "days_after_following_month_end":
+        return end_of_month(add_months(received.replace(day=1), 1)) + timedelta(days=days)
+    if kind == "days_after_quarter_end":
+        return end_of_quarter(received) + timedelta(days=days)
     return None
 
 
@@ -144,6 +176,7 @@ class Sale:
     deposited: date | None = None  # date the trust deposit was actually made, if any
     ref: str | None = None
     cost: Any = None               # construction cost, for rules based on it (e.g. PA crypts)
+    variant: str | None = None     # e.g. "underground" crypt, "inner" crypt; picks a variant rule when one exists
 
 
 @dataclass
@@ -155,6 +188,10 @@ class PreneedPayment:
     received: date | None = None
     deposited: date | None = None
     ref: str | None = None
+    variant: str | None = None       # e.g. "guaranteed" price contract
+    paid_in_full: date | None = None
+    contract_price: Any = None       # for retention rules (seller keeps part of early payments)
+    paid_before: Any = None          # amount already paid on this contract before this payment
 
 
 @dataclass
@@ -272,23 +309,28 @@ def perpetual_care(state: dict, sales: Iterable[Sale] = (), interments: int = 0,
     for i, s in enumerate(sales):
         ref = s.ref or f"sale {i + 1}"
         on = s.received or as_of
-        matched = [r for r in rules if r["item"] in (s.item, "any_sale") and in_effect(r, on)]
+        live = [r for r in rules if in_effect(r, on)]
+        matched = (_pick_variant([r for r in live if r["item"] == "any_sale"], s.variant)
+                   + _pick_variant([r for r in live if r["item"] == s.item], s.variant))
+        qty = _qty(s.quantity)
         if not matched:
             res.warnings.append(f"{ref}: no {state['state']} deposit rule in effect on {_on(on)} for item '{s.item}'.")
             continue
-        deadline = pick_deadline(pc.get("deposit_deadline"), on)
         for r in matched:
+            deadline = pick_deadline(r.get("deposit_deadline") or pc.get("deposit_deadline"), on)
             if r.get("basis") == "construction_cost":
                 per_unit, notes, math = rule_amount(r, s.cost, s.sqft, "construction cost")
             else:
                 per_unit, notes, math = rule_amount(r, s.price, s.sqft)
-            if s.quantity != 1:
-                math += f", x {s.quantity} units = {_fmt(per_unit * s.quantity)}"
+            if qty != 1:
+                math += f", x {qty} units = {_fmt(per_unit * qty)}"
             due, status = _timing(deadline, s.received, s.paid_in_full, s.deposited, as_of)
-            inputs = {"item": s.item, "price": _num(s.price), "quantity": s.quantity, "sqft": s.sqft,
-                      "cost": s.cost, "received": s.received.isoformat() if s.received else None}
+            inputs = {"item": s.item, "variant": s.variant, "price": None if s.price is None else _num(s.price),
+                      "quantity": qty, "sqft": s.sqft, "cost": s.cost,
+                      "received": s.received.isoformat() if s.received else None,
+                      "paid_in_full": s.paid_in_full.isoformat() if s.paid_in_full else None}
             res.lines.append(Line(ref, r["id"], r.get("fund") or default_fund, r["description"],
-                                  per_unit * s.quantity, bool(r.get("verified")), due, status, "; ".join(notes),
+                                  per_unit * qty, bool(r.get("verified")), due, status, "; ".join(notes),
                                   _trace(r, state, "perpetual_care", inputs, math, on)))
             res.warnings.extend(notes)
     if interments:
@@ -319,14 +361,27 @@ def preneed(state: dict, payments: Iterable[PreneedPayment] = (), as_of: date | 
         ref = p.ref or f"payment {i + 1}"
         on = p.received or as_of
         rules = [r for r in pn.get("trust_rules") or [] if in_effect(r, on)]
-        matched = [r for r in rules if r["line"] == p.line] or [r for r in rules if r["line"] == "all"]
+        matched = (_pick_variant([r for r in rules if r["line"] == p.line], p.variant)
+                   or _pick_variant([r for r in rules if r["line"] == "all"], p.variant))
         if not matched:
             res.warnings.append(f"{ref}: no {state['state']} trust rule in effect on {_on(on)} for line '{p.line}'.")
             continue
         r = dict(matched[0])
         r.setdefault("id", f"{state['state'].lower()}-preneed-{r['line'].replace('_', '-')}")
         cands: list[tuple[Decimal, str]] = []
-        if r.get("percent") is not None:
+        ret = r.get("retention")
+        if ret and p.contract_price is not None:
+            cap = _d(p.contract_price) * _d(ret["cap_percent"]) / Decimal(100)
+            share = _d(ret["share_percent"]) / Decimal(100)
+            before = min(share * (_d(p.paid_before) or Decimal("0")), cap)
+            keep = max(min(share * _d(p.amount), cap - before), Decimal("0"))
+            cands.append((_d(p.amount) - keep,
+                          f"{_fmt(_d(p.amount))} paid - {_fmt(keep)} kept by seller ({_num(ret['share_percent'])}% of each payment "
+                          f"until {_num(ret['cap_percent'])}% of the {_fmt(_d(p.contract_price))} contract)"))
+        elif r.get("percent") is not None:
+            if ret:
+                res.warnings.append(f"{ref}: contract price missing, used the {_num(r['percent'])}% approximation "
+                                    "instead of the seller-retention rule")
             cands.append((_d(p.amount) * _d(r["percent"]) / Decimal(100), f"{_num(r['percent'])}% x {_fmt(_d(p.amount))}"))
         if r.get("wholesale_multiple") is not None:
             if p.wholesale_cost is None:
@@ -337,10 +392,12 @@ def preneed(state: dict, payments: Iterable[PreneedPayment] = (), as_of: date | 
         amount = max((c[0] for c in cands), default=Decimal("0"))
         math = ("greater of (" + ", ".join(f"{t} = {_fmt(v)}" for v, t in cands) + f") = {_fmt(amount)}"
                 if len(cands) > 1 else (f"{cands[0][1]} = {_fmt(amount)}" if cands else ""))
-        deadline = pick_deadline(pn.get("deposit_deadline"), on)
-        due, status = _timing(deadline, p.received, None, p.deposited, as_of)
-        inputs = {"line": p.line, "amount": _num(p.amount), "wholesale_cost": p.wholesale_cost,
-                  "received": p.received.isoformat() if p.received else None}
+        deadline = pick_deadline(r.get("deposit_deadline") or pn.get("deposit_deadline"), on)
+        due, status = _timing(deadline, p.received, p.paid_in_full, p.deposited, as_of)
+        inputs = {"line": p.line, "variant": p.variant, "amount": _num(p.amount), "wholesale_cost": p.wholesale_cost,
+                  "contract_price": p.contract_price, "paid_before": p.paid_before,
+                  "received": p.received.isoformat() if p.received else None,
+                  "paid_in_full": p.paid_in_full.isoformat() if p.paid_in_full else None}
         res.lines.append(Line(ref, r["id"], "Pre-need trust", r["description"], amount, bool(r.get("verified")),
                               due, status, trace=_trace(r, state, "preneed", inputs, math, on)))
     _flag_unverified(res, pn, as_of)
@@ -364,10 +421,12 @@ def report_status(state: dict, fiscal_year_end: date, as_of: date,
     out = []
     for part in ("perpetual_care", "preneed"):
         sec = state[part]
-        per_day = next((p["per_day"] for p in sec.get("penalties", []) if p.get("per_day") and in_effect(p, fiscal_year_end)), None)
+        pens = [p for p in sec.get("penalties", []) if p.get("per_day") and in_effect(p, fiscal_year_end)]
         for r in sec.get("reports", []):
             if not in_effect(r, fiscal_year_end):
                 continue
+            per_day = next((p["per_day"] for p in pens if p.get("report_id") == r.get("id")),
+                           next((p["per_day"] for p in pens if not p.get("report_id")), None))
             due = report_due(r, fiscal_year_end)
             f = filed.get(r["name"])
             if due is None:

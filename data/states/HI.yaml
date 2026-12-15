@@ -43,7 +43,7 @@ perpetual_care:
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_paid_in_full
     days: 30
     text: Not later than 30 days after receipt of final payment of the purchase price.
     verified: true

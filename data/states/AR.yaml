@@ -46,7 +46,7 @@ perpetual_care:
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_receipt
     days: 45
     text: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts
       go to escrow first.

@@ -13,13 +13,16 @@ import json
 from typing import Iterator
 
 LOGIC_FIELDS = {
-    "deposits": ("item", "fund", "percent", "basis", "min_amount", "per_sqft", "flat_amount", "cap",
-                 "effective_from", "effective_to"),
-    "trust_rules": ("line", "percent", "wholesale_multiple", "effective_from", "effective_to"),
-    "deposit_deadline": ("kind", "days", "effective_from", "effective_to"),
+    "deposits": ("item", "variant", "fund", "percent", "basis", "min_amount", "per_sqft", "flat_amount", "cap",
+                 "deposit_deadline", "effective_from", "effective_to"),
+    "trust_rules": ("line", "variant", "percent", "wholesale_multiple", "retention", "deposit_deadline",
+                    "effective_from", "effective_to"),
+    "deposit_deadline": ("kind", "days", "months", "effective_from", "effective_to"),
     "reports": ("name", "due", "effective_from", "effective_to"),
-    "penalties": ("per_day", "effective_from", "effective_to"),
+    "penalties": ("per_day", "report_id", "effective_from", "effective_to"),
 }
+# Section-level fields that change answers (a program switched off, or a fund renamed in every trace).
+META_FIELDS = ("status", "program_name")
 SECTIONS = ("perpetual_care", "preneed")
 
 
@@ -27,6 +30,7 @@ def iter_versions(state: dict) -> Iterator[tuple[str, dict, str]]:
     """Yield (key, rule, kind) for every versioned rule in a state record."""
     for sec in SECTIONS:
         body = state.get(sec) or {}
+        yield f"{state['state']}/{sec}/meta/section@base", body, "meta"
         for kind in LOGIC_FIELDS:
             val = body.get(kind)
             if val is None:
@@ -38,7 +42,8 @@ def iter_versions(state: dict) -> Iterator[tuple[str, dict, str]]:
 
 
 def fingerprint(rule: dict, kind: str) -> str:
-    logic = {k: rule.get(k) for k in LOGIC_FIELDS[kind]}
+    fields = META_FIELDS if kind == "meta" else LOGIC_FIELDS[kind]
+    logic = {k: rule.get(k) for k in fields}
     blob = json.dumps(logic, sort_keys=True, default=str)
     return hashlib.sha256(blob.encode()).hexdigest()[:16]
 
@@ -57,6 +62,8 @@ def timeline(state: dict) -> list[dict]:
     """Every rule version in a state, sorted by effective date, for the site's history view."""
     rows = []
     for key, r, kind in iter_versions(state):
+        if kind == "meta":
+            continue
         rows.append({
             "key": key, "kind": kind, "id": r.get("id"),
             "effective_from": r.get("effective_from"), "effective_to": r.get("effective_to"),

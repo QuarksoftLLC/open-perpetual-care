@@ -79,7 +79,7 @@ perpetual_care:
     source: https://www.scstatehouse.gov/code/t40c008.php
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_paid_in_full
     days: 60
     text: Within 60 days after receipt of final payment.
     verified: true

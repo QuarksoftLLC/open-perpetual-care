@@ -40,14 +40,25 @@ perpetual_care:
     retrieved: '2026-12-14'
   - id: tx-crypt
     item: crypt
-    description: Greater of $105 per crypt interment right or 7% of its price. $60 minimum for a crypt reached only
-      through another crypt.
+    description: Greater of $105 per crypt interment right or 7% of its price. Crypts reached only through another
+      crypt use the inner variant ($60).
     percent: 7
     basis: gross_price
     min_amount: 105
     verified: true
     source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
     retrieved: '2026-12-14'
+  - id: tx-crypt-inner
+    variant: inner
+    item: crypt
+    description: Crypt reachable only through another crypt. Greater of $60 or 7% of its price.
+    percent: 7
+    basis: gross_price
+    min_amount: 60
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+    retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. Inner-crypt minimum was folded into tx-crypt.
   - id: tx-niche
     item: niche
     description: Greater of $35 per niche interment right or 15% of its price.
@@ -104,12 +115,17 @@ preneed:
   trust_rules:
   - line: all
     percent: 90
-    description: Seller may retain up to half of each payment until it has kept 10% of the contract price. The rest
-      is trusted.
+    description: Seller may keep half of each payment until it has kept 10% of the contract price. The rest is trusted.
+      Without a contract price the calculator uses 90%.
     verified: true
     source: https://texas.public.law/statutes/tex._fin._code_section_154.252
     id: tx-pn-all
     retrieved: '2026-12-14'
+    retention:
+      share_percent: 50
+      cap_percent: 10
+    change_note: Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment,
+      capped at 10% of the contract).
   deposit_deadline:
     kind: days_after_receipt
     days: 30

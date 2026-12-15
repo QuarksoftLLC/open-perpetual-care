@@ -17,7 +17,11 @@ perpetual_care:
     verified: true
   applies_to: Endowment care cemeteries under Health and Safety Code Division 8.
   exemptions: []
-  minimum_fund: null
+  minimum_fund:
+    amount: 25000
+    text: $25,000 before selling, or $35,000 for cemeteries established on or after 1977-01-01 (H&S 8738.1).
+    verified: false
+    source: null
   deposits:
   - id: ca-grave
     effective_from: '2024-01-01'
@@ -69,7 +73,8 @@ perpetual_care:
   - id: ca-grave
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation.
     item: ground
     description: Greater of 6% of net price or $200 per grave, capped at $6,000.
     percent: 6
@@ -82,7 +87,8 @@ perpetual_care:
   - id: ca-niche
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation.
     item: niche
     description: Greater of 6% of net price or $100 per niche, capped at $6,000.
     percent: 6
@@ -95,7 +101,8 @@ perpetual_care:
   - id: ca-crypt
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation.
     item: crypt
     description: Greater of 6% of net price or $200 per crypt, capped at $6,000.
     percent: 6
@@ -108,7 +115,8 @@ perpetual_care:
   - id: ca-scattering
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.
+    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation.
     item: scattering
     description: Greater of 6% of net price or $100 for scattering in a garden or open area. No cap.
     percent: 6

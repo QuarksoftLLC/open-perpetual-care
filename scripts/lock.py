@@ -35,10 +35,21 @@ def main() -> int:
     ap.add_argument("--add", action="store_true")
     ap.add_argument("--correct")
     ap.add_argument("--note")
+    ap.add_argument("--baseline", action="store_true", help="allow undated new rules (pre-publication only)")
+    ap.add_argument("--rebaseline", action="store_true",
+                    help="re-pin everything after a fingerprint FORMAT change; needs --note, logged to CHANGELOG")
     a = ap.parse_args()
     old = json.loads(LOCK.read_text()) if LOCK.exists() else {}
     new = fingerprints(all_states())
     added, removed, changed = diff(old, new)
+    if a.rebaseline:
+        if not a.note:
+            print("--rebaseline needs --note"); return 2
+        LOCK.write_text(json.dumps(new, indent=1) + "\n")
+        log = ROOT / "CHANGELOG.md"
+        log.write_text(log.read_text().replace("## Corrections\n",
+                       f"## Corrections\n- {date.today().isoformat()} LOCK REBASELINE ({len(new)} versions): {a.note}\n", 1))
+        print(f"rebaselined {len(new)} versions"); return 0
     if a.correct:
         if not a.note:
             print("--correct needs --note"); return 2
@@ -55,6 +66,16 @@ def main() -> int:
         log.write_text(text.replace("## Corrections\n", "## Corrections\n" + entry, 1))
         print("corrected", a.correct); return 0
     if a.add:
+        locked_states = {k.split("/")[0] for k in old}
+        undated = [k for k in added if k.split("/")[0] in locked_states and k.endswith("@base")
+                   and "/meta/" not in k]
+        if undated and not a.baseline:
+            print("Refusing: new rule(s) in an already published state with no effective_from. An undated rule\n"
+                  "applies to every past date and silently changes old answers. Give it an effective_from,\n"
+                  "or pass --baseline if it is a pre-publication fix:")
+            for k in undated:
+                print("  ", k)
+            return 1
         if changed or removed:
             print("Refusing: existing versions changed or removed. Add a new version (new effective_from)\n"
                   "or use --correct KEY --note for a transcription fix:")

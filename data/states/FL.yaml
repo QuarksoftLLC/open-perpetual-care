@@ -23,10 +23,10 @@ perpetual_care:
   - id: fl-burial-right
     item: ground
     fund: null
-    description: 10% of all payments for burial rights, at least $25 per burial right for sales after 1993-09-30.
-      Free burial rights deposit $25.
+    description: 10% of the price of each burial right, at least $25 per burial right (sales after 1993-09-30).
+      Deposited as payments come in.
     percent: 10
-    basis: payment
+    basis: gross_price
     min_amount: 25
     per_sqft: null
     flat_amount: null
@@ -34,6 +34,8 @@ perpetual_care:
     verified: true
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
     retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. Floor applies once per burial right, so the calculator
+      works on the full price, not each payment.
   - id: fl-general-endowment
     item: other
     fund: null

@@ -108,47 +108,16 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $20.00 = $20.00) = $500.00",
        "retrieved": "2026-12-14",
        "rule": "nd-adult@base",
-       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
-       "statutes": [
-        "N.D.C.C. chapter 23-21.1"
-       ],
-       "verified": true
-      },
-      "verified": true
-     },
-     {
-      "amount": "500.00",
-      "basis": "10% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).",
-      "due": null,
-      "fund": "Perpetual care fund",
-      "note": "",
-      "ref": "S1",
-      "rule_id": "nd-child",
-      "status": "n/a",
-      "trace": {
-       "change_note": null,
-       "effective_from": null,
-       "effective_to": null,
-       "evaluated_on": "2026-05-10",
-       "inputs": {
-        "cost": null,
-        "item": "ground",
-        "price": "5000",
-        "quantity": 1,
-        "received": "2026-05-10",
-        "sqft": 200
-       },
-       "math": "greater of (10% x $5,000.00 = $500.00, minimum $5.00 = $5.00) = $500.00",
-       "retrieved": "2026-12-14",
-       "rule": "nd-child@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 23-21.1"
@@ -174,47 +143,16 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
        "rule": "nd-crypt@base",
-       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
-       "statutes": [
-        "N.D.C.C. chapter 23-21.1"
-       ],
-       "verified": true
-      },
-      "verified": true
-     },
-     {
-      "amount": "1200.00",
-      "basis": "10% of gross price, at least $100 per crypt garden or other above-ground space.",
-      "due": null,
-      "fund": "Perpetual care fund",
-      "note": "",
-      "ref": "S2",
-      "rule_id": "nd-above-ground",
-      "status": "n/a",
-      "trace": {
-       "change_note": null,
-       "effective_from": null,
-       "effective_to": null,
-       "evaluated_on": "2026-05-10",
-       "inputs": {
-        "cost": "7000",
-        "item": "crypt",
-        "price": "12000",
-        "quantity": 1,
-        "received": "2026-05-10",
-        "sqft": null
-       },
-       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
-       "retrieved": "2026-12-14",
-       "rule": "nd-above-ground@base",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 23-21.1"
@@ -240,10 +178,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $10.00 = $10.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -258,9 +198,9 @@
      }
     ],
     "state": "ND",
-    "total": "4000.00",
+    "total": "2300.00",
     "totals": {
-     "Perpetual care fund": "4000.00"
+     "Perpetual care fund": "2300.00"
     },
     "warnings": [
      "S4: no ND deposit rule in effect on 2026-06-01 for item 'scattering'.",
@@ -286,8 +226,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -317,8 +261,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",

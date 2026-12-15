@@ -31,7 +31,7 @@ perpetual_care:
   minimum_fund: null
   deposits:
   - id: ny-lot-pmf
-    item: any_sale
+    item: ground
     fund: Permanent Maintenance Fund
     description: At least 10% of gross proceeds of each lot, plot or part sale.
     percent: 10
@@ -43,8 +43,10 @@ perpetual_care:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
     retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. Statute ties it to lot, plot or part sales, not every
+      sale.
   - id: ny-lot-current
-    item: any_sale
+    item: ground
     fund: Current maintenance fund
     description: 15% of gross proceeds of each lot sale to the current maintenance fund (not the PMF).
     percent: 15
@@ -52,6 +54,8 @@ perpetual_care:
     verified: true
     source: https://www.nysenate.gov/legislation/laws/NPC/1507
     retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. Statute ties it to lot, plot or part sales, not every
+      sale.
   - id: ny-interment
     item: interment
     fund: Permanent Maintenance Fund
@@ -83,10 +87,11 @@ perpetual_care:
   reports:
   - name: Annual report to the Cemetery Board (N-PCL 1508)
     due:
-      kind: days_after_fiscal_year_end
-      days: 75
-      text: On or before March 15 for calendar-year filers, or 75 days after the close of a fiscal year. The Board
-        may extend. Division web page states 90 days.
+      kind: fixed_date
+      days: null
+      date: 03-15
+      text: 'On or before March 15 for calendar-year filers (N-PCL 1508). Non-calendar fiscal years: 75 days after
+        year end.'
     form_url: https://dos.ny.gov/cemetery-operators
     cpa_audit: CPA audit required when financial assets are $10M or more, annual receipts $1M or more, or no full
       body burial is offered.
@@ -94,6 +99,8 @@ perpetual_care:
     source: https://dos.ny.gov/division-cemeteries
     id: ny-pc-report-annual-report-to-the-cemetery-board-n-pc
     retrieved: '2026-12-14'
+    change_note: Fixed after independent review 2026-12-14. 75 days after Dec 31 is March 16 in non-leap years;
+      statute says March 15.
   audit_thresholds: CPA audit at $10M assets or $1M annual receipts.
   penalties:
   - text: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.

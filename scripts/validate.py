@@ -54,10 +54,35 @@ def extra_checks(code: str, rec: dict) -> list[str]:
                 errs.append(f"{part}: report {r.get('name')!r} needs due.days")
             if due.get("kind") == "fixed_date" and not due.get("date"):
                 errs.append(f"{part}: report {r.get('name')!r} needs due.date (MM-DD)")
-        dls = sec.get("deposit_deadline")
-        for dl in (dls if isinstance(dls, list) else [dls] if dls else []):
-            if dl.get("kind") != "other" and dl.get("days") is None:
-                errs.append(f"{part}: deposit_deadline kind {dl.get('kind')} needs days")
+        all_dls = [sec.get("deposit_deadline")] + [r.get("deposit_deadline") for r in
+                                                   (sec.get("deposits") or []) + (sec.get("trust_rules") or [])]
+        for dls in all_dls:
+            for dl in (dls if isinstance(dls, list) else [dls] if dls else []):
+                k = dl.get("kind")
+                if k == "months_after_receipt":
+                    if not dl.get("months"):
+                        errs.append(f"{part}: deposit_deadline months_after_receipt needs months")
+                elif k == "other":
+                    if dl.get("days") is not None:
+                        errs.append(f"{part}: deposit_deadline kind other must not set days (the engine ignores it); "
+                                    "pick a computable kind")
+                elif dl.get("days") is None:
+                    errs.append(f"{part}: deposit_deadline kind {k} needs days")
+        # Rules with different ids must not both fire on one sale or payment: same item/line, variant
+        # and fund, overlapping dates. (Different funds may stack, e.g. NY PMF plus current fund.)
+        for kind, field in (("deposits", "item"), ("trust_rules", "line")):
+            rs = sec.get(kind) or []
+            for i, a in enumerate(rs):
+                for b in rs[i + 1:]:
+                    if a.get("id") == b.get("id"):
+                        continue
+                    same = (a.get(field) == b.get(field) and a.get("variant") == b.get("variant")
+                            and (a.get("fund") or None) == (b.get("fund") or None))
+                    a0, a1 = a.get("effective_from") or "0000", a.get("effective_to") or "9999"
+                    b0, b1 = b.get("effective_from") or "0000", b.get("effective_to") or "9999"
+                    if same and a0 < b1 and b0 < a1:
+                        errs.append(f"{part}: {a.get('id')} and {b.get('id')} both apply to {field} "
+                                    f"'{a.get(field)}' at the same time; give one a variant or a fund")
         for kind in ("deposits", "trust_rules", "reports"):
             items = sec.get(kind) or []
             for a in items:

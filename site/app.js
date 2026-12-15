@@ -2,7 +2,7 @@
 "use strict";
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const link = (u, t) => (u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || "source")}</a>` : "");
+const link = (u, t) => (u && /^https?:\/\//i.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || "source")}</a>` : "");
 const vpill = (v) => (v ? '<span class="pill ok">✓ verified</span>' : '<span class="pill warn">unverified</span>');
 const STATUS = { required: "Required", partial: "Partial", none: "No state rule", unknown: "Not found yet" };
 const ITEMS = ["ground", "crypt", "niche", "scattering"];
@@ -35,7 +35,7 @@ function renderTiles() {
   const pn = sts.filter((s) => ["required", "partial"].includes(s.preneed.status)).length;
   $("#tiles").innerHTML = [
     [sts.length, "states and DC covered"], [pc, "with a perpetual care trust rule"], [pn, "with a pre-need trust rule"],
-    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of individual rules checked against a primary source"],
+    [rules, "rules on file"], [`${Math.round((100 * ver) / Math.max(rules, 1))}%`, "of rules have a primary source on file (see each state for open points)"],
   ].map(([n, l]) => `<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
 }
 
@@ -101,12 +101,22 @@ function select(c, scroll) {
 }
 
 // ------------------------------------------------------------ calculator
+function variantsFor(kind) {
+  const st = DATA.states[$("#c-state").value];
+  const rules = kind === "pc" ? st.perpetual_care.deposits || [] : st.preneed.trust_rules || [];
+  return [...new Set(rules.map((r) => r.variant).filter(Boolean))].sort();
+}
+function refreshVariants() {
+  $("#v-pc").innerHTML = variantsFor("pc").map((v) => `<option value="${esc(v)}">`).join("");
+  $("#v-pn").innerHTML = variantsFor("pn").map((v) => `<option value="${esc(v)}">`).join("");
+}
 function rowSale(v = {}) {
   const tr = document.createElement("tr");
   tr.innerHTML = `<td><select>${ITEMS.map((i) => `<option${i === v.item ? " selected" : ""}>${i}</option>`).join("")}</select></td>
-    <td><input type="number" step="0.01" value="${v.price ?? ""}"></td><td><input type="number" min="1" value="${v.quantity ?? 1}"></td>
+    <td><input list="v-pc" placeholder="default" value="${esc(v.variant ?? "")}"></td>
+    <td><input type="number" step="0.01" value="${v.price ?? ""}"></td><td><input type="number" min="1" step="1" value="${v.quantity ?? 1}"></td>
     <td><input type="number" step="0.01" value="${v.sqft ?? ""}"></td><td><input type="number" step="0.01" value="${v.cost ?? ""}"></td>
-    <td><input type="date" value="${v.received ?? ""}"></td><td><input type="date" value="${v.deposited ?? ""}"></td>
+    <td><input type="date" value="${v.received ?? ""}"></td><td><input type="date" value="${v.paid_in_full ?? ""}"></td><td><input type="date" value="${v.deposited ?? ""}"></td>
     <td><button class="btn ghost" title="Remove">✗</button></td>`;
   tr.querySelector("button").onclick = () => tr.remove();
   $("#sales tbody").appendChild(tr);
@@ -114,8 +124,10 @@ function rowSale(v = {}) {
 function rowPay(v = {}) {
   const tr = document.createElement("tr");
   tr.innerHTML = `<td><select>${LINES.map((i) => `<option${i === v.line ? " selected" : ""}>${i}</option>`).join("")}</select></td>
+    <td><input list="v-pn" placeholder="default" value="${esc(v.variant ?? "")}"></td>
     <td><input type="number" step="0.01" value="${v.amount ?? ""}"></td><td><input type="number" step="0.01" value="${v.wholesale_cost ?? ""}"></td>
-    <td><input type="date" value="${v.received ?? ""}"></td><td><input type="date" value="${v.deposited ?? ""}"></td>
+    <td><input type="number" step="0.01" value="${v.contract_price ?? ""}"></td><td><input type="number" step="0.01" value="${v.paid_before ?? ""}"></td>
+    <td><input type="date" value="${v.received ?? ""}"></td><td><input type="date" value="${v.paid_in_full ?? ""}"></td><td><input type="date" value="${v.deposited ?? ""}"></td>
     <td><button class="btn ghost" title="Remove">✗</button></td>`;
   tr.querySelector("button").onclick = () => tr.remove();
   $("#pays tbody").appendChild(tr);
@@ -137,15 +149,23 @@ function run() {
   const st = DATA.states[$("#c-state").value];
   const asOf = $("#c-asof").value || null, fye = $("#c-fye").value || null;
   const sales = [...$("#sales tbody").rows].map((tr, i) => {
-    const [item, price, qty, sqft, cost, rec, dep] = tr.querySelectorAll("select,input");
-    return { ref: `Sale ${i + 1}`, item: item.value, price: val(price) ?? "0", quantity: Number(qty.value || 1), sqft: val(sqft), cost: val(cost), received: val(rec), deposited: val(dep) };
+    const [item, variant, price, qty, sqft, cost, rec, pif, dep] = tr.querySelectorAll("select,input");
+    return { ref: `Sale ${i + 1}`, item: item.value, variant: val(variant), price: val(price), quantity: qty.value || 1,
+      sqft: val(sqft), cost: val(cost), received: val(rec), paid_in_full: val(pif), deposited: val(dep) };
   });
   const pays = [...$("#pays tbody").rows].map((tr, i) => {
-    const [line, amt, wc, rec, dep] = tr.querySelectorAll("select,input");
-    return { ref: `Payment ${i + 1}`, line: line.value, amount: val(amt) ?? "0", wholesale_cost: val(wc), received: val(rec), deposited: val(dep) };
+    const [line, variant, amt, wc, cp, pb, rec, pif, dep] = tr.querySelectorAll("select,input");
+    return { ref: `Payment ${i + 1}`, line: line.value, variant: val(variant), amount: val(amt) ?? "0", wholesale_cost: val(wc),
+      contract_price: val(cp), paid_before: val(pb), received: val(rec), paid_in_full: val(pif), deposited: val(dep) };
   });
-  const pc = OPC.perpetualCare(st, sales, Number($("#c-int").value || 0), asOf, val($("#c-ifee")));
-  const pn = OPC.preneed(st, pays, asOf);
+  let pc, pn;
+  try {
+    pc = OPC.perpetualCare(st, sales, Number($("#c-int").value || 0), asOf, val($("#c-ifee")));
+    pn = OPC.preneed(st, pays, asOf);
+  } catch (e) {
+    $("#out").innerHTML = `<div class="callout warn">${esc(e.message)}</div>`;
+    return;
+  }
   let html = resultTable("Perpetual care deposits", pc) + resultTable("Pre-need trust deposits", pn);
   if (fye) {
     const rs = OPC.reportStatus(st, fye, asOf || new Date().toISOString().slice(0, 10), {});
@@ -175,9 +195,10 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   DATA = d;
   const opts = Object.keys(d.states).sort().map((c) => `<option value="${c}">${c}, ${esc(d.states[c].name)}</option>`).join("");
   $("#c-state").innerHTML = opts; $("#h-state").innerHTML = opts;
-  $("#c-state").onchange = (e) => select(e.target.value);
+  $("#c-state").onchange = (e) => { select(e.target.value); refreshVariants(); };
   $("#h-state").onchange = () => renderHistory();
   renderTiles();
+  refreshVariants();
   const hash = location.hash.replace("#", "").toUpperCase();
   select(d.states[hash] ? hash : "NY");
   $("#c-asof").value = new Date().toISOString().slice(0, 10);

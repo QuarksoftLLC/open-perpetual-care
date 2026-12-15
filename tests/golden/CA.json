@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care (some rules unverified): regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
+    "Keep the minimum fund: $25,000 before selling, or $35,000 for cemeteries established on or after 1977-01-01 (H&S 8738.1).",
     "Deposit: Greater of 10% of net price or $250 per grave, capped at $10,000.",
     "Deposit: Greater of 10% of net price or $150 per niche, capped at $10,000.",
     "Deposit: Greater of 10% of net price or $250 per crypt, capped at $10,000.",
@@ -99,10 +100,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
        "retrieved": "2026-12-14",
@@ -132,10 +135,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $250.00 = $250.00) = $1,200.00",
        "retrieved": "2026-12-14",
@@ -165,10 +170,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $150.00 = $150.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -198,10 +205,12 @@
        "inputs": {
         "cost": null,
         "item": "scattering",
+        "paid_in_full": null,
         "price": "500",
         "quantity": 1,
         "received": "2026-06-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $500.00 = $50.00, minimum $150.00 = $150.00) = $150.00",
        "retrieved": "2026-12-14",
@@ -242,8 +251,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -273,8 +286,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
@@ -304,8 +321,12 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
@@ -335,8 +356,12 @@
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
@@ -408,10 +433,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2023-08-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (6% x $5,000.00 = $300.00, minimum $200.00 = $200.00) = $300.00",
        "retrieved": "2026-12-14",
@@ -441,10 +468,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2024-03-01",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
        "retrieved": "2026-12-14",

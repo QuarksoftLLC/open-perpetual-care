@@ -34,7 +34,7 @@ perpetual_care:
     source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_month_paid_in_full
     days: 30
     text: Within 30 days after the end of the month the final payment on the burial space is received.
     verified: true

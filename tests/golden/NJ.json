@@ -76,7 +76,7 @@
     "Deposit: 10% of the initial sales price of a niche in a public mausoleum or columbarium.",
     "Deposit: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.",
     "Deposit: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.",
-    "Deposit: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts already paid in. Bulk sales pay on current retail price of comparable spaces.",
+    "Deposit: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.",
     "Deposit timing: Paid monthly, by the last day of the month after the month the money was received. Installment sales may deposit when the deed issues or as payments come in.",
     "File: Annual Report of Maintenance and Preservation Fund and Other Funds, Within 120 days after fiscal year end. A separate Building Maintenance Fund report for a public mausoleum is due in the same window. The Board may extend for good cause. (for FYE 2025-12-31: 2026-04-30) CPA: Not required by 45:27-15.",
     "Pre-need: regulator is New Jersey State Board of Mortuary Science.",
@@ -89,12 +89,12 @@
      {
       "amount": "750.00",
       "basis": "15% of the gross sales price on the initial sale of each grave.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Maintenance and Preservation Fund",
       "note": "",
       "ref": "S1",
       "rule_id": "nj-grave",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -103,10 +103,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
@@ -125,12 +127,12 @@
      {
       "amount": "1200.00",
       "basis": "10% of the initial sales price of a crypt in a public mausoleum.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Maintenance and Preservation Fund",
       "note": "",
       "ref": "S2",
       "rule_id": "nj-crypt",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -139,10 +141,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
@@ -161,12 +165,12 @@
      {
       "amount": "600.00",
       "basis": "10% of the initial sales price of a niche in a public mausoleum or columbarium.",
-      "due": null,
+      "due": "2026-07-31",
       "fund": "Maintenance and Preservation Fund",
       "note": "",
       "ref": "S3",
       "rule_id": "nj-niche",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -175,10 +179,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
@@ -254,8 +260,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -286,8 +296,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
@@ -318,8 +332,12 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
@@ -350,8 +368,12 @@
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
@@ -389,6 +411,77 @@
      "verified": true
     }
    ]
+  }
+ },
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "name": "nj-deadline-following-month",
+   "sales": [
+    {
+     "item": "ground",
+     "price": "3000",
+     "received": "2026-05-10",
+     "ref": "g"
+    }
+   ]
+  },
+  "expect": {
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "450.00",
+      "basis": "15% of the gross sales price on the initial sale of each grave.",
+      "due": "2026-06-30",
+      "fund": "Maintenance and Preservation Fund",
+      "note": "",
+      "ref": "g",
+      "rule_id": "nj-grave",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "paid_in_full": null,
+        "price": "3000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "15% x $3,000.00 = $450.00",
+       "retrieved": "2026-12-14",
+       "rule": "nj-grave@base",
+       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "statutes": [
+        "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
+        "N.J.S.A. 45:27-13 (deposits)",
+        "N.J.S.A. 45:27-15 (annual report)",
+        "N.J.A.C. 13:44J-5.3"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NJ",
+    "total": "450.00",
+    "totals": {
+     "Maintenance and Preservation Fund": "450.00"
+    },
+    "warnings": []
+   },
+   "preneed": {
+    "lines": [],
+    "state": "NJ",
+    "total": "0.00",
+    "totals": {},
+    "warnings": []
+   }
   }
  }
 ]

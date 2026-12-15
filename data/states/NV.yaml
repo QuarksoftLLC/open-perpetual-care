@@ -53,6 +53,9 @@ perpetual_care:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     retrieved: '2026-12-14'
+    variant: lawn_niche
+    change_note: Fixed after independent review 2026-12-14. Variant 'lawn_niche' so it no longer stacks with the
+      default other rule.
   - id: nv-crypt
     item: crypt
     description: $125 per single adult crypt. Tandem crypts $125 first, $100 each added. Small crypts $60.
@@ -68,12 +71,18 @@ perpetual_care:
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     retrieved: '2026-12-14'
+    variant: private_mausoleum
+    change_note: Fixed after independent review 2026-12-14. Variant 'private_mausoleum' so it no longer stacks with
+      the default other rule.
   - id: nv-marker
     item: other
     description: 12 cents per square inch of top face for markers and monument foundations.
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
     retrieved: '2026-12-14'
+    variant: marker
+    change_note: Fixed after independent review 2026-12-14. Variant 'marker' so it no longer stacks with the default
+      other rule.
   deposit_deadline:
     kind: days_after_month_end
     days: 30

@@ -51,6 +51,9 @@ perpetual_care:
     verified: true
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
+    variant: underground
+    change_note: Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the
+      default crypt rule.
   - id: ky-mausoleum-crypt
     item: crypt
     description: Mausoleum crypt, 5% of gross selling price, minimum $50.
@@ -70,7 +73,7 @@ perpetual_care:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_quarter_end
     days: 30
     text: Within 30 days after each calendar quarter, for each payment received.
     verified: true
@@ -145,6 +148,14 @@ preneed:
     source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
     id: ky-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    deposit_deadline:
+      kind: months_after_receipt
+      days: null
+      months: 6
+      text: Within six months of the date of contract (KRS 367.954).
+      verified: true
+      source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
+    change_note: Fixed after independent review 2026-12-14. Own deadline, six months from contract.
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -194,3 +205,4 @@ unverified_items:
 - Annual report due dates.
 - KRS 367.936 refund amounts.
 - Whether 40 KAR 2:155 forms are current.
+- KY 367.954 merchandise clock runs from contract date. The calculator counts from the received date.

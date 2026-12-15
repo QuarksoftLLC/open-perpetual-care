@@ -59,7 +59,7 @@ perpetual_care:
     source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
     retrieved: '2026-12-14'
   deposit_deadline:
-    kind: other
+    kind: days_after_paid_in_full
     days: 30
     text: Not later than 30 days from receipt of the purchaser's final payment.
     verified: true

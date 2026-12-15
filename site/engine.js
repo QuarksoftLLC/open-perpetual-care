@@ -52,6 +52,21 @@
     return cur;
   }
   const onStr = (d) => (d ? iso(d) : "any date");
+  function addMonths(d, n) {
+    const t = d.getUTCMonth() + n, y = d.getUTCFullYear() + Math.floor(t / 12), m = ((t % 12) + 12) % 12;
+    const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m, Math.min(d.getUTCDate(), last)));
+  }
+  const endOfQuarter = (d) => new Date(Date.UTC(d.getUTCFullYear(), Math.floor(d.getUTCMonth() / 3) * 3 + 3, 0));
+  function qtyOf(q) {
+    const v = Number(q ?? 1);
+    if (!Number.isInteger(v) || v < 1) throw new Error(`quantity must be a whole number of at least 1, got ${JSON.stringify(q)}`);
+    return v;
+  }
+  function pickVariant(rules, variant) {
+    const specific = rules.filter((r) => r.variant && r.variant === variant);
+    return specific.length ? specific : rules.filter((r) => !r.variant);
+  }
 
   // ------------------------------------------------------------ versions
   function inEffect(rule, on) {
@@ -80,12 +95,17 @@
   }
 
   function depositDue(dl, received, paidInFull) {
-    if (!dl || !received || dl.days == null) return null;
+    if (!dl || !received) return null;
+    if (dl.kind === "months_after_receipt" && dl.months != null) return addMonths(received, dl.months);
+    if (dl.days == null) return null;
     switch (dl.kind) {
       case "days_after_receipt": return addDays(received, dl.days);
       case "business_days_after_receipt": return addBusinessDays(received, dl.days);
       case "days_after_month_end": return addDays(endOfMonth(received), dl.days);
       case "days_after_month_paid_in_full": return addDays(endOfMonth(paidInFull || received), dl.days);
+      case "days_after_paid_in_full": return addDays(paidInFull || received, dl.days);
+      case "days_after_following_month_end": return addDays(endOfMonth(addMonths(new Date(Date.UTC(received.getUTCFullYear(), received.getUTCMonth(), 1)), 1)), dl.days);
+      case "days_after_quarter_end": return addDays(endOfQuarter(received), dl.days);
       default: return null;
     }
   }
@@ -174,19 +194,23 @@
       const ref = s.ref || `sale ${i + 1}`;
       const received = D(s.received);
       const on = received || asOf;
-      const qty = s.quantity ?? 1;
       const sqft = s.sqft ?? null;
-      const matched = rules.filter((r) => (r.item === s.item || r.item === "any_sale") && inEffect(r, on));
+      const live = rules.filter((r) => inEffect(r, on));
+      const matched = [...pickVariant(live.filter((r) => r.item === "any_sale"), s.variant ?? null),
+                       ...pickVariant(live.filter((r) => r.item === s.item), s.variant ?? null)];
       if (!matched.length) { res.warnings.push(`${ref}: no ${state.state} deposit rule in effect on ${onStr(on)} for item '${s.item}'.`); return; }
-      const dl = pickDeadline(pc.deposit_deadline, on);
+      const qty = qtyOf(s.quantity);
       for (const r of matched) {
+        const dl = pickDeadline(r.deposit_deadline || pc.deposit_deadline, on);
         let [per, notes, math] = r.basis === "construction_cost"
           ? ruleAmount(r, s.cost ?? null, sqft, "construction cost")
           : ruleAmount(r, s.price, sqft);
         const amt = per * BigInt(qty);
         if (qty !== 1) math += `, x ${qty} units = ${fmt(amt)}`;
         const [due, status] = timing(dl, received, D(s.paid_in_full), D(s.deposited), asOf);
-        const inputs = { item: s.item, price: num(s.price), quantity: qty, sqft, cost: s.cost ?? null, received: received ? iso(received) : null };
+        const inputs = { item: s.item, variant: s.variant ?? null, price: s.price == null ? null : num(s.price),
+          quantity: qty, sqft, cost: s.cost ?? null, received: received ? iso(received) : null,
+          paid_in_full: s.paid_in_full || null };
         res.lines.push({ ref, rule_id: r.id, fund: r.fund || defFund, basis: r.description, amount: amt,
           verified: !!r.verified, due, status, note: notes.join("; "), trace: trace(r, state, "perpetual_care", inputs, math, on) });
         res.warnings.push(...notes);
@@ -223,14 +247,24 @@
       const received = D(p.received);
       const on = received || asOf;
       const rules = (pn.trust_rules || []).filter((r) => inEffect(r, on));
-      let matched = rules.filter((r) => r.line === p.line);
-      if (!matched.length) matched = rules.filter((r) => r.line === "all");
+      let matched = pickVariant(rules.filter((r) => r.line === p.line), p.variant ?? null);
+      if (!matched.length) matched = pickVariant(rules.filter((r) => r.line === "all"), p.variant ?? null);
       if (!matched.length) { res.warnings.push(`${ref}: no ${state.state} trust rule in effect on ${onStr(on)} for line '${p.line}'.`); return; }
       const r = Object.assign({}, matched[0]);
       if (r.id == null) r.id = `${state.state.toLowerCase()}-preneed-${r.line.replace(/_/g, "-")}`;
       const amtIn = micros(p.amount);
       const c = [];
-      if (r.percent != null) c.push([pct(amtIn, r.percent), `${num(r.percent)}% x ${fmt(amtIn)}`]);
+      const ret = r.retention;
+      if (ret && p.contract_price != null) {
+        const cap = pct(micros(p.contract_price), ret.cap_percent);
+        const sh = (x) => pct(x, ret.share_percent);
+        let before = sh(micros(p.paid_before) ?? 0n); if (before > cap) before = cap;
+        let keep = sh(amtIn); if (keep > cap - before) keep = cap - before; if (keep < 0n) keep = 0n;
+        c.push([amtIn - keep, `${fmt(amtIn)} paid - ${fmt(keep)} kept by seller (${num(ret.share_percent)}% of each payment until ${num(ret.cap_percent)}% of the ${fmt(micros(p.contract_price))} contract)`]);
+      } else if (r.percent != null) {
+        if (ret) res.warnings.push(`${ref}: contract price missing, used the ${num(r.percent)}% approximation instead of the seller-retention rule`);
+        c.push([pct(amtIn, r.percent), `${num(r.percent)}% x ${fmt(amtIn)}`]);
+      }
       if (r.wholesale_multiple != null) {
         if (p.wholesale_cost == null) res.warnings.push(`${ref}: wholesale cost missing, ${num(r.wholesale_multiple)}x wholesale floor skipped`);
         else c.push([mul(p.wholesale_cost, r.wholesale_multiple), `${num(r.wholesale_multiple)} x wholesale ${fmt(micros(p.wholesale_cost))}`]);
@@ -239,9 +273,11 @@
       const math = c.length > 1
         ? "greater of (" + c.map(([v, t]) => `${t} = ${fmt(v)}`).join(", ") + `) = ${fmt(amount)}`
         : (c.length ? `${c[0][1]} = ${fmt(amount)}` : "");
-      const dl = pickDeadline(pn.deposit_deadline, on);
-      const [due, status] = timing(dl, received, null, D(p.deposited), asOf);
-      const inputs = { line: p.line, amount: num(p.amount), wholesale_cost: p.wholesale_cost ?? null, received: received ? iso(received) : null };
+      const dl = pickDeadline(r.deposit_deadline || pn.deposit_deadline, on);
+      const [due, status] = timing(dl, received, D(p.paid_in_full), D(p.deposited), asOf);
+      const inputs = { line: p.line, variant: p.variant ?? null, amount: num(p.amount), wholesale_cost: p.wholesale_cost ?? null,
+        contract_price: p.contract_price ?? null, paid_before: p.paid_before ?? null,
+        received: received ? iso(received) : null, paid_in_full: p.paid_in_full || null };
       res.lines.push({ ref, rule_id: r.id, fund: "Pre-need trust", basis: r.description, amount, verified: !!r.verified,
         due, status, note: "", trace: trace(r, state, "preneed", inputs, math, on) });
     });
@@ -255,10 +291,11 @@
     const out = [];
     for (const part of ["perpetual_care", "preneed"]) {
       const sec = state[part];
-      const pen = (sec.penalties || []).find((p) => p.per_day && inEffect(p, fye));
-      const perDay = pen ? pen.per_day : null;
+      const pens = (sec.penalties || []).filter((p) => p.per_day && inEffect(p, fye));
       for (const r of sec.reports || []) {
         if (!inEffect(r, fye)) continue;
+        const pen = pens.find((p) => p.report_id === r.id) || pens.find((p) => !p.report_id);
+        const perDay = pen ? pen.per_day : null;
         const due = reportDue(r, fye);
         const f = D(filed[r.name]);
         let status;

@@ -42,6 +42,9 @@ perpetual_care:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     retrieved: '2026-12-14'
+    variant: lawn_crypt
+    change_note: Fixed after independent review 2026-12-14. Variant 'lawn_crypt' so it no longer stacks with the
+      default other rule.
   - id: tn-crypt
     item: crypt
     description: Mausoleum or crypt. At least 10% of the transaction amount.
@@ -67,6 +70,9 @@ perpetual_care:
     verified: true
     source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     retrieved: '2026-12-14'
+    variant: special_care
+    change_note: Fixed after independent review 2026-12-14. Variant 'special_care' so it no longer stacks with the
+      default other rule.
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30

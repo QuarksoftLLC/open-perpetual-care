@@ -63,6 +63,9 @@ perpetual_care:
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
     retrieved: '2026-12-14'
+    variant: garden
+    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
+      crypt rule.
   - id: ks-niche
     item: niche
     description: 5% of the purchase price of a niche, not less than $50.

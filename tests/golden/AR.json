@@ -84,12 +84,12 @@
      {
       "amount": "1000.00",
       "basis": "20% of gross proceeds of each lot or grave space sale, unless the board sets more by rule.",
-      "due": null,
+      "due": "2026-06-24",
       "fund": "Permanent maintenance fund",
       "note": "",
       "ref": "S1",
       "rule_id": "ar-ground",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -98,10 +98,12 @@
        "inputs": {
         "cost": null,
         "item": "ground",
+        "paid_in_full": null,
         "price": "5000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": 200
+        "sqft": 200,
+        "variant": null
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
@@ -118,12 +120,12 @@
      {
       "amount": "600.00",
       "basis": "5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.",
-      "due": null,
+      "due": "2026-06-24",
       "fund": "Permanent maintenance fund",
       "note": "",
       "ref": "S2",
       "rule_id": "ar-crypt",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -132,10 +134,12 @@
        "inputs": {
         "cost": "7000",
         "item": "crypt",
+        "paid_in_full": null,
         "price": "12000",
         "quantity": 1,
         "received": "2026-05-10",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
@@ -152,12 +156,12 @@
      {
       "amount": "300.00",
       "basis": "5% of gross proceeds of each niche sale.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Permanent maintenance fund",
       "note": "",
       "ref": "S3",
       "rule_id": "ar-niche",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -166,10 +170,12 @@
        "inputs": {
         "cost": null,
         "item": "niche",
+        "paid_in_full": null,
         "price": "3000",
         "quantity": 2,
         "received": "2026-06-15",
-        "sqft": null
+        "sqft": null,
+        "variant": null
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
@@ -212,8 +218,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "6000",
+        "contract_price": null,
         "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
@@ -243,8 +253,12 @@
        "evaluated_on": "2026-05-10",
        "inputs": {
         "amount": "4000",
+        "contract_price": null,
         "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-05-10",
+        "variant": null,
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
@@ -274,8 +288,12 @@
        "evaluated_on": "2026-06-25",
        "inputs": {
         "amount": "800",
+        "contract_price": null,
         "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-25",
+        "variant": null,
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
@@ -305,8 +323,12 @@
        "evaluated_on": "2026-06-20",
        "inputs": {
         "amount": "1500",
+        "contract_price": null,
         "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
         "received": "2026-06-20",
+        "variant": null,
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
