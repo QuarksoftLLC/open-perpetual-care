@@ -102,12 +102,10 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Disposition of funds is in 36 O.S. 6125, which was blocked (403) at Justia and 503 at FindLaw.
+  notes: Disposition of funds is in 36 O.S. 6125, not read yet. Pending re-verification from an official source that permits automated agents (2026-12-15).
 sources_checked:
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
-- https://law.justia.com/codes/oklahoma/title-36/section-36-7103/ (blocked 403)
-- https://law.justia.com/codes/oklahoma/title-36/section-36-6125/ (blocked 403)
 unverified_items:
 - Prepaid funeral trust percentage and deposit deadline (36 O.S. 6125).
 - Perpetual care minimum fund.

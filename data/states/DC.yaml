@@ -1,22 +1,20 @@
 state: DC
 name: District of Columbia
-last_reviewed: "2026-12-14"
-summary: >-
-  No perpetual care trust deposit rule was found in DC Code Title 43. Cemetery associations must spend lot
-  sale proceeds on the burial ground and may hold lot care trusts. Pre-need funeral contracts are governed by
-  17 DCMR 3117, but the trust percentage and deadline could not be read.
-
+last_reviewed: '2026-12-14'
+summary: No perpetual care trust deposit rule was found in DC Code Title 43. Cemetery associations must spend lot
+  sale proceeds on the burial ground and may hold lot care trusts. Pre-need funeral contracts are governed by 17
+  DCMR 3117, but the trust percentage and deadline could not be read.
 perpetual_care:
   status: none
   program_name: null
   regulator: null
   statutes:
-    - cite: DC Code 43-106 (application of proceeds of sales of lots)
-      url: https://code.dccouncil.gov/us/dc/council/code/sections/43-106
-      verified: true
-    - cite: DC Code 43-113 (grants and bequests for care of lots)
-      url: https://code.dccouncil.gov/us/dc/council/code/sections/43-113
-      verified: true
+  - cite: DC Code 43-106 (application of proceeds of sales of lots)
+    url: null
+    verified: false
+  - cite: DC Code 43-113 (grants and bequests for care of lots)
+    url: null
+    verified: false
   applies_to: Cemetery associations under DC Code Title 43 Chapter 1.
   exemptions: []
   minimum_fund: null
@@ -31,7 +29,6 @@ perpetual_care:
   penalties: []
   verified: false
   notes: Checked the Title 43 Chapter 1 index only. Other titles were not searched.
-
 preneed:
   status: unknown
   program_name: Pre-need funeral contracts (17 DCMR 3117)
@@ -39,12 +36,12 @@ preneed:
     name: Board of Funeral Directors
     url: null
   statutes:
-    - cite: 17 DCMR 3117 (pre-need funeral contracts)
-      url: https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
-      verified: true
-    - cite: DC Code 3-420 (rules authority, Funeral Services Regulatory Act of 1984)
-      url: https://code.dccouncil.gov/us/dc/council/code/titles/3/chapters/4
-      verified: true
+  - cite: 17 DCMR 3117 (pre-need funeral contracts)
+    url: https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
+    verified: true
+  - cite: DC Code 3-420 (rules authority, Funeral Services Regulatory Act of 1984)
+    url: null
+    verified: false
   applies_to: Funeral services establishments.
   trust_rules: []
   deposit_deadline: null
@@ -57,17 +54,20 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: >-
-    The rule text on DCRegs sits behind a form postback and was not read. Search snippets say the buyer can
+  notes: The rule text on DCRegs sits behind a form postback and was not read. Search snippets say the buyer can
     permit funds to move into insurance or a trust account. Treat that as a lead only.
-
 sources_checked:
-  - https://code.dccouncil.gov/us/dc/council/code/titles/43/chapters/1
-  - https://code.dccouncil.gov/us/dc/council/code/sections/43-106
-  - https://code.dccouncil.gov/us/dc/council/code/sections/43-113
-  - https://code.dccouncil.gov/us/dc/council/code/titles/3/chapters/4
-  - https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
+- https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
 unverified_items:
-  - Whether DC has any perpetual care trust requirement outside Title 43 Chapter 1.
-  - Pre-need trust or escrow percentage, deadline and holder under 17 DCMR 3117.
-  - Pre-need reporting and penalties.
+- Whether DC has any perpetual care trust requirement outside Title 43 Chapter 1.
+- Pre-need trust or escrow percentage, deadline and holder under 17 DCMR 3117.
+- Pre-need reporting and penalties.
+- 'Pending re-verification (2026-12-15): DC Code 43-106 (application of proceeds of sales of lots). Its citation
+  was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from
+  an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): DC Code 43-113 (grants and bequests for care of lots). Its citation was
+  removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from an
+  official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): DC Code 3-420 (rules authority, Funeral Services Regulatory Act of 1984).
+  Its citation was removed because it was fetched from a site that does not permit automated agents. It will be
+  re-sourced from an official source that does, or marked not available.'

@@ -124,7 +124,7 @@
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
        "rule": "il-pn-services@base",
-       "source": "https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm",
+       "source": null,
        "statutes": [
         "225 ILCS 45 (Funeral or Burial Funds Act)",
         "815 ILCS 390 (Illinois Pre-Need Cemetery Sales Act)"

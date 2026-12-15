@@ -108,7 +108,7 @@
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
        "retrieved": "2026-12-14",
        "rule": "wy-lot-sqft@base",
-       "source": "https://law.counselstack.com/statute/wy/8/35-8-103",
+       "source": null,
        "statutes": [
         "W.S. 35-8-103 (perpetual care fund)",
         "W.S. 35-8-404 (mausoleum and columbarium trust)",

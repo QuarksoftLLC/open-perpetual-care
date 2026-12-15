@@ -34,3 +34,9 @@ every case through both and fail if they disagree.
 ## Conduct
 
 Be kind and precise. Many of the people reading this run a cemetery on their own time.
+
+## Fetching sources
+
+Use official sources. Fetch with your tool's own user-agent, never a browser one. Check robots.txt first
+and honor Crawl-delay (one request per delay). If a site doesn't permit automated agents, find a permitted
+official source or mark the fact "not available".

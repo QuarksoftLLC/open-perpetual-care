@@ -11,7 +11,7 @@ perpetual_care:
   regulator:
     name: Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial
       Licensing Bureau
-    url: https://www.michigan.gov/lara/bureau-list/cscl/licensing/prof/cemeteries
+    url: null
   statutes:
   - cite: MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)
     url: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
@@ -87,7 +87,7 @@ perpetual_care:
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-3
     retrieved: '2026-12-14'
-  verified: true
+  verified: false
   notes: Cemetery merchandise trusts also exist under MCL 456.536(9)-(10). Vaults need the greater of $100 or 130%
     of cost. The Clayton Smart case (about $70 million in trust losses, 2004 to 2007) drove the 2008 reforms (secondary).
 preneed:
@@ -95,7 +95,7 @@ preneed:
   program_name: Prepaid Funeral and Cemetery Sales Act escrow
   regulator:
     name: Michigan Department of Licensing and Regulatory Affairs (LARA)
-    url: https://www.michigan.gov/lara/bureau-list/cscl/licensing/prof/prepaid
+    url: null
   statutes:
   - cite: MCL 328.222 (1986 PA 255, sec. 12)
     url: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
@@ -145,9 +145,9 @@ preneed:
       kind: fixed_date
       date: 07-01
       text: Prepared and dated on or before July 1 for the prior calendar year, on department forms.
-    form_url: https://www.michigan.gov/documents/lara/2017_Prepaid_report_LFC100_12-14_478972_7_611853_7.pdf
+    form_url: null
     cpa_audit: Michigan-licensed CPA report required.
-    verified: true
+    verified: false
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-report-annual-cpa-report-on-escrowed-funds
     retrieved: '2026-12-14'
@@ -163,7 +163,7 @@ preneed:
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-penalty-2
     retrieved: '2026-12-14'
-  verified: true
+  verified: false
   notes: Insurance-funded contracts reference assignment under MCL 500.2080. LARA guide pages returned HTTP 403.
 sources_checked:
 - https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
@@ -172,3 +172,12 @@ unverified_items:
 - LARA filing date practice (guide says June 30 or July 15; guide pages blocked with 403).
 - Exact day of month for perpetual care deposits.
 - Form URL currency (2017 LFC100).
+- 'Pending re-verification (2026-12-15): Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations,
+  Securities and Commercial Licensing Bureau. Its citation was removed because it was fetched from a site that does
+  not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): Michigan Department of Licensing and Regulatory Affairs (LARA). Its citation
+  was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from
+  an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): mi-pn-report-annual-cpa-report-on-escrowed-funds. Its citation was removed
+  because it was fetched from a site that does not permit automated agents. It will be re-sourced from an official
+  source that does, or marked not available.'

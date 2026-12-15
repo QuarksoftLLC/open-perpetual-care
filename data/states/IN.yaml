@@ -142,8 +142,6 @@ preneed:
   notes: Annual reporting duties not captured this pass.
 sources_checked:
 - https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
-- https://law.justia.com/codes/indiana/title-23/article-14/chapter-48/ (HTTP 403, bot challenge)
-- https://codes.findlaw.com/in/title-23-business-and-other-associations/in-code-sect-23-14-48-2.html (HTTP 403)
 - https://iga.in.gov/laws/2025/ic/titles/23 (JavaScript app, not readable)
 unverified_items:
 - Whether the 2020 Board compilation matches current code.

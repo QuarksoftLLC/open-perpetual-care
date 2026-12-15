@@ -69,7 +69,7 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care: regulator is Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing Bureau.",
+    "Perpetual care (some rules unverified): regulator is Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing Bureau.",
     "Keep the minimum fund: At least $50,000 deposited before any sale of burial, entombment or columbarium rights (since 2009-01-12).",
     "Deposit: At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
     "Deposit timing: Each month, covering proceeds received during the previous month. No day count stated.",
@@ -77,7 +77,7 @@
     "Penalty: Administrative fine up to $5,000 per violation.",
     "Penalty: Misdemeanor, fine up to $10,000. Individuals also face up to 1 year imprisonment.",
     "Penalty: Late registration filing fee of $10 per day after June 1.",
-    "Pre-need: regulator is Michigan Department of Licensing and Regulatory Affairs (LARA).",
+    "Pre-need (some rules unverified): regulator is Michigan Department of Licensing and Regulatory Affairs (LARA).",
     "Trust: All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
     "Trust: Registered cemeteries may instead escrow 80% of cemetery merchandise funds received after 2008-12-31.",
     "Deposit timing: When the escrow agent is not the payee, funds go to the escrow agent within 30 days of receipt.",
@@ -422,14 +422,14 @@
      "days_late": 0,
      "due": "2026-07-01",
      "due_text": "Prepared and dated on or before July 1 for the prior calendar year, on department forms.",
-     "form_url": "https://www.michigan.gov/documents/lara/2017_Prepaid_report_LFC100_12-14_478972_7_611853_7.pdf",
+     "form_url": null,
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual CPA report on escrowed funds",
      "rule": "mi-pn-report-annual-cpa-report-on-escrowed-funds@base",
      "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
      "status": "due_soon",
-     "verified": true
+     "verified": false
     }
    ]
   }

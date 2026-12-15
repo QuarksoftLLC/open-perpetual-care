@@ -73,7 +73,7 @@ preneed:
   program_name: Prepaid funeral contracts (26 V.S.A. chapter 21)
   regulator:
     name: Vermont Secretary of State, Office of Professional Regulation
-    url: https://sos.vermont.gov/funeral-service/
+    url: null
   statutes:
   - cite: 26 V.S.A. Section 1272
     url: https://legislature.vermont.gov/statutes/section/26/021/01272
@@ -123,3 +123,6 @@ unverified_items:
 - Perpetual care regulator, deadline, reports and penalties.
 - Prepaid escrow percentage and deadline under OPR rules.
 - Prepaid funeral regulator URL.
+- 'Pending re-verification (2026-12-15): Vermont Secretary of State, Office of Professional Regulation. Its citation
+  was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from
+  an official source that does, or marked not available.'

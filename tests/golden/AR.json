@@ -108,14 +108,14 @@
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
        "rule": "ar-ground@base",
-       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "source": null,
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "600.00",
@@ -144,14 +144,14 @@
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
        "rule": "ar-crypt@base",
-       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "source": null,
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "300.00",
@@ -180,14 +180,14 @@
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
        "rule": "ar-niche@base",
-       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "source": null,
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "AR",
@@ -197,7 +197,9 @@
     },
     "warnings": [
      "S4: no AR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AR: no per-interment deposit rule in the dataset."
+     "AR: no per-interment deposit rule in the dataset.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
     ]
    },
    "preneed": {
@@ -362,7 +364,7 @@
      "program": "preneed",
      "report": "Prepaid funeral annual report",
      "rule": "ar-pn-report-prepaid-funeral-annual-report@base",
-     "source": "https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/",
+     "source": null,
      "status": "late",
      "verified": false
     }

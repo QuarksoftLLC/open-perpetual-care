@@ -17,6 +17,14 @@ maintenance funds at 37 of 64 high-risk cemeteries it checked
 Small nonprofit cemetery boards, often volunteers, have no easy place to look the rules up. This project is that
 place, and it's free.
 
+
+## Sourcing policy
+
+- We cite official sources only: state legislatures, codes and regulator pages.
+- We fetch with an honest user-agent, check robots.txt first and honor Crawl-delay.
+- If a site doesn't permit automated agents, we don't use it. We find a permitted official source or mark the fact "not available".
+- On 2026-12-15 we found that part of the first research pass broke this policy. Some fetches used a browser user-agent, and some citations came from sites that don't permit automated agents. Those citations are removed, and the affected rules are marked unverified ("pending re-verification") until they're re-sourced. The amounts didn't change. Statutes are public law, so the problem was how we fetched them, not the facts.
+
 ## What's here
 
 | Path | What |

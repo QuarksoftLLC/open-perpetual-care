@@ -4,6 +4,9 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Sourcing: removed citations fetched from sites that don't permit automated agents (16 states:
+  AK AR AZ DC GA IL IN MI NJ NM NY OK PA VT WA WY). Those rules are unverified, pending re-verification from
+  official sources fetched under the README sourcing policy. Amounts and deadlines are unchanged.
 - 2026-12-14 Independent review fixes (pre-publication):
   - Rules that are alternatives no longer add up on one sale. They now carry a `variant`: KY underground crypt,
     KS/MO garden crypts and niches, MO lawn crypt, ND/SD child spaces, ND above-ground, NV/TN/NJ special items.
@@ -28,5 +31,14 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 PA: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 NY: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 NM: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 NJ: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 MI: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 IL: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 AR: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
+- 2026-12-15 AK: Traces only: source removed and verified=false for citations fetched from sites that don't permit automated agents. No amounts or dates changed.
 - 2026-12-14 All states: re-pinned before publication after the independent review fixes (see Unreleased). Added cases for each finding.
 - 2026-12-14 All states: pins rewritten before first publication after correcting retrieved and last_reviewed dates from 2026-12-15 to 2026-12-14 (research was done 2026-12-14 ET). No rule logic changed (lock ok).

@@ -9,7 +9,7 @@ perpetual_care:
   program_name: Endowed-care fund
   regulator:
     name: Arizona Department of Real Estate
-    url: https://azre.gov/
+    url: null
   statutes:
   - cite: A.R.S. 32-2194.28
     url: https://www.azleg.gov/ars/32/02194-28.htm
@@ -64,7 +64,7 @@ preneed:
   program_name: Prearranged funeral agreements funded by trust
   regulator:
     name: Department of Insurance and Financial Institutions
-    url: https://difi.az.gov/
+    url: null
   statutes:
   - cite: A.R.S. 32-1391.05
     url: https://www.azleg.gov/ars/32/01391-05.htm
@@ -110,3 +110,9 @@ unverified_items:
 - Pre-need annual report (A.R.S. 32-1391.16).
 - Pre-need cemetery merchandise trust rules.
 - Reports and penalties for endowed care.
+- 'Pending re-verification (2026-12-15): Arizona Department of Real Estate. Its citation was removed because it
+  was fetched from a site that does not permit automated agents. It will be re-sourced from an official source that
+  does, or marked not available.'
+- 'Pending re-verification (2026-12-15): Department of Insurance and Financial Institutions. Its citation was removed
+  because it was fetched from a site that does not permit automated agents. It will be re-sourced from an official
+  source that does, or marked not available.'

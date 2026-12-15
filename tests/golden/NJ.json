@@ -69,7 +69,7 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care: regulator is New Jersey Cemetery Board (Division of Consumer Affairs).",
+    "Perpetual care (some rules unverified): regulator is New Jersey Cemetery Board (Division of Consumer Affairs).",
     "Keep the minimum fund: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate of authority. Not required for certain managed cemeteries under P.L.2006, c.26.",
     "Deposit: 15% of the gross sales price on the initial sale of each grave.",
     "Deposit: 10% of the initial sales price of a crypt in a public mausoleum.",
@@ -113,16 +113,16 @@
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
        "rule": "nj-grave@base",
-       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "source": null,
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "1200.00",
@@ -151,16 +151,16 @@
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
        "rule": "nj-crypt@base",
-       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "source": null,
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "600.00",
@@ -189,16 +189,16 @@
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
        "rule": "nj-niche@base",
-       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "source": null,
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "1125.00",
@@ -221,16 +221,16 @@
        "math": "greater of (3% x $1,500.00 = $45.00, minimum $20.00 = $20.00) = $45.00, x 25 interments = $1,125.00",
        "retrieved": "2026-12-14",
        "rule": "nj-interment@base",
-       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "source": null,
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "NJ",
@@ -239,7 +239,9 @@
      "Maintenance and Preservation Fund": "3675.00"
     },
     "warnings": [
-     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'."
+     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
     ]
    },
    "preneed": {
@@ -406,9 +408,9 @@
      "program": "perpetual_care",
      "report": "Annual Report of Maintenance and Preservation Fund and Other Funds",
      "rule": "nj-pc-report-annual-report-of-maintenance-and-preserv@base",
-     "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/",
+     "source": null,
      "status": "late",
-     "verified": true
+     "verified": false
     }
    ]
   }
@@ -456,16 +458,16 @@
        "math": "15% x $3,000.00 = $450.00",
        "retrieved": "2026-12-14",
        "rule": "nj-grave@base",
-       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "source": null,
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
         "N.J.A.C. 13:44J-5.3"
        ],
-       "verified": true
+       "verified": false
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "NJ",
@@ -473,7 +475,10 @@
     "totals": {
      "Maintenance and Preservation Fund": "450.00"
     },
-    "warnings": []
+    "warnings": [
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
+    ]
    },
    "preneed": {
     "lines": [],

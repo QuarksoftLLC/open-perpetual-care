@@ -10,10 +10,10 @@ perpetual_care:
   regulator: null
   statutes:
   - cite: NMSA 1978 Section 58-17-6
-    url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
-    verified: true
+    url: null
+    verified: false
   - cite: NMSA 1978 Section 58-17-11
-    url: https://law.justia.com/codes/new-mexico/2019/chapter-58/article-17/section-58-17-11/
+    url: null
     verified: false
   applies_to: Endowed care cemeteries.
   exemptions: []
@@ -21,38 +21,38 @@ perpetual_care:
     amount: 25000
     text: $25,000 initial deposit to the care fund (58-17-11).
     verified: false
-    source: https://law.justia.com/codes/new-mexico/2019/chapter-58/article-17/section-58-17-11/
+    source: null
   deposits:
   - id: nm-grave
     item: ground
     description: 25% of the lot or land sales price unless the director approves less.
     percent: 25
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   - id: nm-crypt
     item: crypt
     description: 10% of the crypt sales price.
     percent: 10
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   - id: nm-niche
     item: niche
     description: 10% of the niche sales price.
     percent: 10
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
     text: Within 30 days after the close of the month a payment is received. Installments deposit the pro rata share.
-    verified: true
-    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
+    verified: false
+    source: null
     id: nm-pc-deposit-deadline
     retrieved: '2026-12-14'
   principal: Held in trust in perpetuity.
@@ -73,7 +73,7 @@ preneed:
     url: null
   statutes:
   - cite: NMSA 1978 Section 59A-49-6
-    url: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+    url: null
     verified: false
   applies_to: Sellers of prearranged funeral plans.
   trust_rules:
@@ -81,7 +81,7 @@ preneed:
     percent: 100
     description: All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).
     verified: false
-    source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+    source: null
     id: nm-pn-all
     retrieved: '2026-12-14'
   deposit_deadline: null
@@ -100,12 +100,34 @@ preneed:
     retrieved: '2026-12-14'
   verified: false
   notes: GAO 2011 table reported no trust rule for NM, which conflicts with 59A-49-6 excerpts.
-sources_checked:
-- https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
-- https://law.justia.com/codes/new-mexico/2019/chapter-58/article-17/section-58-17-6/ (blocked 403)
+sources_checked: []
 unverified_items:
 - Perpetual care regulator name.
 - $25,000 initial deposit (58-17-11).
 - Income-only rule and trustee type (58-17-9).
 - Perpetual care reports.
 - Pre-need trust percentage, deadline and penalties (59A-49-6).
+- 'Pending re-verification (2026-12-15): NMSA 1978 Section 58-17-6. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): NMSA 1978 Section 58-17-11. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): minimum_fund. Its citation was removed because it was fetched from a site
+  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
+  available.'
+- 'Pending re-verification (2026-12-15): nm-grave. Its citation was removed because it was fetched from a site that
+  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): nm-crypt. Its citation was removed because it was fetched from a site that
+  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): nm-niche. Its citation was removed because it was fetched from a site that
+  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): nm-pc-deposit-deadline. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): NMSA 1978 Section 59A-49-6. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): nm-pn-all. Its citation was removed because it was fetched from a site
+  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
+  available.'

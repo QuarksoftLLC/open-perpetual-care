@@ -10,7 +10,7 @@ perpetual_care:
   regulator: null
   statutes:
   - cite: AS 10.30 (cemetery associations, no perpetual care deposit found)
-    url: https://www.akleg.gov/basis/statutes.asp#10.30
+    url: null
     verified: false
   applies_to: null
   exemptions: []
@@ -25,7 +25,7 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Checked AS 10.30.010 to 10.30.990 on akleg.gov; only text found on trustees of associations.
+  notes: Statute text for AS 10.30 is pending re-verification from a source that permits automated agents (2026-12-15).
 preneed:
   status: required
   program_name: Prepaid funeral arrangements (AS 45.50.471(b)(24))
@@ -34,23 +34,23 @@ preneed:
     url: null
   statutes:
   - cite: AS 45.50.471(b)(24)
-    url: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
-    verified: true
+    url: null
+    verified: false
   applies_to: Anyone taking money for future funeral services or personal property, not cemetery lots and markers.
   trust_rules:
   - line: all
     percent: 100
     description: All money received goes into a separate trust in the person's name at an insured institution.
-    verified: true
-    source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+    verified: false
+    source: null
     id: ak-pn-all
     retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 5
     text: Within 5 days of receipt.
-    verified: true
-    source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+    verified: false
+    source: null
     id: ak-pn-deposit-deadline
     retrieved: '2026-12-14'
   seller_retention: None, but a separate disclosed fee for consultation or arrangement is allowed.
@@ -61,14 +61,23 @@ preneed:
   reports: []
   audit_thresholds: null
   penalties: []
-  verified: true
+  verified: false
   notes: Arrangements that are insurance contracts fall under AS 21. Source is the Division of CBPL mortuary statutes
     PDF.
-sources_checked:
-- https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
-- https://www.akleg.gov/basis/statutes.asp#08.42
-- https://www.akleg.gov/basis/statutes.asp#10.30
+sources_checked: []
 unverified_items:
 - Absence of any cemetery perpetual care law outside AS 10.30.
 - Enforcing agency for AS 45.50.471.
 - Penalties under the Unfair Trade Practices Act.
+- 'Pending re-verification (2026-12-15): AS 10.30 (cemetery associations, no perpetual care deposit found). Its
+  citation was removed because it was fetched from a site that does not permit automated agents. It will be re-sourced
+  from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): AS 45.50.471(b)(24). Its citation was removed because it was fetched from
+  a site that does not permit automated agents. It will be re-sourced from an official source that does, or marked
+  not available.'
+- 'Pending re-verification (2026-12-15): ak-pn-all. Its citation was removed because it was fetched from a site
+  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
+  available.'
+- 'Pending re-verification (2026-12-15): ak-pn-deposit-deadline. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'

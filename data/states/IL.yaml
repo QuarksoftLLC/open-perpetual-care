@@ -77,14 +77,14 @@ preneed:
     percent: 85
     description: Funeral contracts, 85% per GAO-12-91SP (2011). Not confirmed in statute.
     verified: false
-    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    source: null
     id: il-pn-services
     retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 50
     description: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.
     verified: false
-    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    source: null
     id: il-pn-cemetery-merchandise
     retrieved: '2026-12-14'
   deposit_deadline: null
@@ -132,8 +132,6 @@ sources_checked:
 - https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
 - https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
 - https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1057&ChapterID=61 (unreachable, TLS and connect failure)
-- https://law.justia.com/codes/illinois/chapter-760/act-760-ilcs-100/ (HTTP 403)
-- https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-3.html (HTTP 403)
 unverified_items:
 - Care fund deposit amounts per grave, crypt and niche (760 ILCS 100).
 - Care fund deposit deadline.
@@ -141,3 +139,9 @@ unverified_items:
 - Pre-need cemetery trust percentage (50% per GAO 2011).
 - Pre-need deposit deadlines.
 - Cancellation and seller retention rules.
+- 'Pending re-verification (2026-12-15): il-pn-services. Its citation was removed because it was fetched from a
+  site that does not permit automated agents. It will be re-sourced from an official source that does, or marked
+  not available.'
+- 'Pending re-verification (2026-12-15): il-pn-cemetery-merchandise. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'

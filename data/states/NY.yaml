@@ -118,7 +118,7 @@ preneed:
   program_name: Pre-need funeral trust (GBL 453)
   regulator:
     name: NY Department of Health, Bureau of Funeral Directing
-    url: https://www.health.ny.gov/professionals/funeral_directing/
+    url: null
   statutes:
   - cite: General Business Law Section 453
     url: https://www.nysenate.gov/legislation/laws/GBS/453
@@ -170,7 +170,7 @@ preneed:
     source: https://www.nysenate.gov/legislation/laws/GBS/453
     id: ny-pn-penalty-1
     retrieved: '2026-12-14'
-  verified: true
+  verified: false
   notes: Abandoned accounts are transferred by March 10 each year.
 sources_checked:
 - https://www.nysenate.gov/legislation/laws/NPC/1507
@@ -185,3 +185,6 @@ unverified_items:
   days.
 - Family cemetery status under Article 15.
 - Pre-need cemetery merchandise rules from the Division of Cemeteries.
+- 'Pending re-verification (2026-12-15): NY Department of Health, Bureau of Funeral Directing. Its citation was
+  removed because it was fetched from a site that does not permit automated agents. It will be re-sourced from an
+  official source that does, or marked not available.'

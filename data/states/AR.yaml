@@ -12,11 +12,11 @@ perpetual_care:
     url: null
   statutes:
   - cite: Ark. Code Ann. 20-17-1013
-    url: https://law.justia.com/codes/arkansas/2015/title-20/subtitle-2/chapter-17/subchapter-10/section-20-17-1013/
+    url: null
     verified: false
   - cite: Ark. Code Ann. 20-17-1016
-    url: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
-    verified: true
+    url: null
+    verified: false
   applies_to: Cemetery companies under the Arkansas Cemetery Act.
   exemptions: []
   minimum_fund: null
@@ -26,32 +26,32 @@ perpetual_care:
     description: 20% of gross proceeds of each lot or grave space sale, unless the board sets more by rule.
     percent: 20
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   - id: ar-crypt
     item: crypt
     description: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.
     percent: 5
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   - id: ar-niche
     item: niche
     description: 5% of gross proceeds of each niche sale.
     percent: 5
     basis: gross_price
-    verified: true
-    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    verified: false
+    source: null
     retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 45
     text: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts
       go to escrow first.
-    verified: true
-    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    verified: false
+    source: null
     id: ar-pc-deposit-deadline
     retrieved: '2026-12-14'
   principal: Preserved. Withdrawal for infrastructure no more than once every 10 years with board approval (unverified).
@@ -62,7 +62,7 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: FindLaw notes its copy may not be current.
+  notes: Pending re-verification from an official source that permits automated agents (2026-12-15).
 preneed:
   status: required
   program_name: Prepaid funeral benefits
@@ -71,7 +71,7 @@ preneed:
     url: https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/
   statutes:
   - cite: Ark. Code Ann. 23-40-101 et seq.
-    url: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
+    url: null
     verified: false
   applies_to: Sellers of prepaid funeral benefits contracts.
   trust_rules:
@@ -97,17 +97,14 @@ preneed:
     form_url: null
     cpa_audit: null
     verified: false
-    source: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
+    source: null
     id: ar-pn-report-prepaid-funeral-annual-report
     retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Insurance Department page returned 503 and Justia returned 403.
+  notes: Pending re-verification from an official source that permits automated agents (2026-12-15).
 sources_checked:
-- https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
-- https://law.justia.com/codes/arkansas/2018/title-20/subtitle-2/chapter-17/subchapter-10/section-20-17-1016/ (blocked
-  403)
 - https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/ (503)
 unverified_items:
 - Regulator name after board consolidation.
@@ -115,3 +112,25 @@ unverified_items:
 - Perpetual care annual report.
 - Prepaid trust percentage and deposit deadline.
 - Prepaid annual report March 15 date.
+- 'Pending re-verification (2026-12-15): Ark. Code Ann. 20-17-1013. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): Ark. Code Ann. 20-17-1016. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): ar-ground. Its citation was removed because it was fetched from a site
+  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
+  available.'
+- 'Pending re-verification (2026-12-15): ar-crypt. Its citation was removed because it was fetched from a site that
+  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): ar-niche. Its citation was removed because it was fetched from a site that
+  does not permit automated agents. It will be re-sourced from an official source that does, or marked not available.'
+- 'Pending re-verification (2026-12-15): ar-pc-deposit-deadline. Its citation was removed because it was fetched
+  from a site that does not permit automated agents. It will be re-sourced from an official source that does, or
+  marked not available.'
+- 'Pending re-verification (2026-12-15): Ark. Code Ann. 23-40-101 et seq.. Its citation was removed because it was
+  fetched from a site that does not permit automated agents. It will be re-sourced from an official source that
+  does, or marked not available.'
+- 'Pending re-verification (2026-12-15): ar-pn-report-prepaid-funeral-annual-report. Its citation was removed because
+  it was fetched from a site that does not permit automated agents. It will be re-sourced from an official source
+  that does, or marked not available.'

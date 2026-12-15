@@ -37,7 +37,7 @@ perpetual_care:
     description: At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).
     per_sqft: 0.9
     verified: false
-    source: https://law.counselstack.com/statute/wy/8/35-8-103
+    source: null
     retrieved: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
@@ -125,4 +125,7 @@ unverified_items:
 - Preneed trust percentage and deposit deadline (GAO 2011 says 100%).
 - W.S. 26-1-107 penalty text.
 - Insurance-funded preneed.
-notes: Justia (403) and counselstack (429) blocked statute pages. wyoleg.gov statute viewer returned no text.
+- 'Pending re-verification (2026-12-15): wy-lot-sqft. Its citation was removed because it was fetched from a site
+  that does not permit automated agents. It will be re-sourced from an official source that does, or marked not
+  available.'
+notes: Some sources were removed pending re-verification from official sites that permit automated agents (2026-12-15).
