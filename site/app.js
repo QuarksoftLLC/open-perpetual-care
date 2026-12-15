@@ -2,7 +2,8 @@
 "use strict";
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const link = (u, t) => (u && /^https?:\/\//i.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || "source")}</a>` : "");
+const srcLabel = (u) => (/^https?:\/\/[a-z]+\.public\.law\//i.test(u) ? "source (unofficial reprint)" : /raw\.githubusercontent\.com\/DCCouncil\//i.test(u) ? "source (DC Council open data)" : "source");
+const link = (u, t) => (u && /^https?:\/\//i.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || srcLabel(u))}</a>` : "");
 const vpill = (v) => (v ? '<span class="pill ok">✓ verified</span>' : '<span class="pill warn">unverified</span>');
 const STATUS = { required: "Required", partial: "Partial", none: "No state rule", unknown: "Not found yet" };
 const ITEMS = ["ground", "crypt", "niche", "scattering"];
