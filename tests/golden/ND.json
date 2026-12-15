@@ -1,0 +1,389 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is County recorder (license); district court (trust supervision).",
+    "Keep the minimum fund: $25,000 in cash before selling space ($5,000 for organizations operating on July 1, 1963).",
+    "Deposit: 10% of gross selling price, at least $20 per adult space.",
+    "Deposit: 10% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).",
+    "Deposit: 10% of gross price, at least $100 per mausoleum space or crypt.",
+    "Deposit: 10% of gross price, at least $10 per columbarium niche.",
+    "Deposit: 10% of gross price, at least $100 per crypt garden or other above-ground space.",
+    "Deposit timing: No deposit deadline found in chapter 23-21.1.",
+    "File: License renewal report to county recorder, By July 1 each year, with spaces sold, gross receipts and fund deposits.",
+    "File: Annual report to the district court, At least annually.",
+    "Penalty: Any violation is a class A misdemeanor; each day is a separate offense.",
+    "Pre-need: regulator is North Dakota Insurance Commissioner.",
+    "Trust: 100% of funds for professional services.",
+    "Trust: 100% of funds for personal property used in funeral services.",
+    "Trust: 50% of funds for cemetery merchandise.",
+    "Deposit timing: Within 10 days, at a North Dakota trust company or insured institution.",
+    "File: Annual pre-need report to the Insurance Commissioner, On or before January 31 for the prior calendar year, with a $15 fee. (for FYE 2025-12-31: 2026-01-31)",
+    "Penalty: Civil penalty up to $10,000 per violation, plus cease and desist orders.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "10% of gross selling price, at least $20 per adult space.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "nd-adult",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $20.00 = $20.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-adult@base",
+       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 23-21.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "500.00",
+      "basis": "10% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "nd-child",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $5.00 = $5.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-child@base",
+       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 23-21.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "10% of gross price, at least $100 per mausoleum space or crypt.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "nd-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-crypt@base",
+       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 23-21.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "10% of gross price, at least $100 per crypt garden or other above-ground space.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "nd-above-ground",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-above-ground@base",
+       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 23-21.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "10% of gross price, at least $10 per columbarium niche.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "nd-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (10% x $3,000.00 = $300.00, minimum $10.00 = $10.00) = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-niche@base",
+       "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 23-21.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "ND",
+    "total": "4000.00",
+    "totals": {
+     "Perpetual care fund": "4000.00"
+    },
+    "warnings": [
+     "S4: no ND deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "ND: no per-interment deposit rule in the dataset.",
+     "The deposit deadline for this state is not verified."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "100% of funds for professional services.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "nd-pn-services",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-pn-services@base",
+       "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 43-10.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "100% of funds for personal property used in funeral services.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "nd-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nd-pn-merchandise@base",
+       "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
+       "statutes": [
+        "N.D.C.C. chapter 43-10.1"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "ND",
+    "total": "10000.00",
+    "totals": {
+     "Pre-need trust": "10000.00"
+    },
+    "warnings": [
+     "P3: no ND trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no ND trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "By July 1 each year, with spaces sold, gross receipts and fund deposits.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "License renewal report to county recorder",
+     "rule": "nd-pc-report-license-renewal-report-to-county-recorde@base",
+     "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "At least annually.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual report to the district court",
+     "rule": "nd-pc-report-annual-report-to-the-district-court@base",
+     "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 150,
+     "due": "2026-01-31",
+     "due_text": "On or before January 31 for the prior calendar year, with a $15 fee.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual pre-need report to the Insurance Commissioner",
+     "rule": "nd-pn-report-annual-pre-need-report-to-the-insurance-@base",
+     "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

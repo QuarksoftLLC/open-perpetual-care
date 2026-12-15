@@ -1,0 +1,81 @@
+state: NH
+name: New Hampshire
+last_reviewed: '2026-12-15'
+summary: No state percentage for cemetery perpetual care was found. RSA 289:9 only lets cemetery corporations and
+  town trustees hold care funds in trust. Prepaid funeral money is deposited within 30 days in a separate account
+  held as mortuary trustee (RSA 325:45).
+perpetual_care:
+  status: partial
+  program_name: Cemetery trust funds (permissive)
+  regulator: null
+  statutes:
+  - cite: RSA 289:9
+    url: https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
+    verified: true
+  applies_to: Cemetery corporations and municipal trustees of trust funds.
+  exemptions: []
+  minimum_fund: null
+  deposits: []
+  deposit_deadline: null
+  principal: null
+  income: Trust income may be used for care, improvement or embellishment of the cemetery or a lot.
+  unitrust: null
+  trustee: Cemetery corporation or town trustees of trust funds.
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: RSA 289:9 sets no deposit amount. Other parts of RSA 289 and charitable trust rules were not checked.
+preneed:
+  status: required
+  program_name: Prepaid funeral funds (RSA 325:39 to 325:48)
+  regulator:
+    name: Board of Registration of Funeral Directors and Embalmers, Office of Professional Licensure and Certification
+    url: null
+  statutes:
+  - cite: RSA 325:45
+    url: https://gc.nh.gov/rsa/html/XXX/325/325-45.htm
+    verified: true
+  - cite: RSA 325:46-a
+    url: https://gc.nh.gov/rsa/html/XXX/325/325-46-a.htm
+    verified: true
+  applies_to: Anyone receiving money during a person's lifetime for a prepaid funeral.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: All money paid is deposited in a separate account held as mortuary trustee.
+    verified: true
+    source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+    id: nh-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt.
+    verified: true
+    source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+    id: nh-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: null
+  holders: NH bank, trust company, credit union, savings institution, licensed insurer, or bonded registered broker-dealer.
+  income: null
+  cancellation: 10-day rescission with full refund. Revocable contracts cancel 15 days after written notice.
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: null
+  penalties:
+  - text: Violating RSA 325 is a class B misdemeanor, or a felony for a non-natural person.
+    per_day: null
+    verified: true
+    source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+    id: nh-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Trustee gives the payor proof of deposit within 30 days. Excess at death is refunded to the estate.
+sources_checked:
+- https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
+- https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+unverified_items:
+- Whether any NH statute mandates a perpetual care deposit percentage.
+- Exact regulator name for prepaid funeral oversight.
+- Any annual prepaid funeral report.

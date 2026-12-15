@@ -1,0 +1,338 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Director of Commerce and Consumer Affairs (DCCA).",
+    "Deposit: Amount stated in contract, but not less than $1 per square foot of interment space.",
+    "Deposit: Not less than $50 per mausoleum crypt.",
+    "Deposit: Not less than $15 per niche.",
+    "Deposit timing: Not later than 30 days after receipt of final payment of the purchase price.",
+    "Pre-need (some rules unverified): regulator is Director of Commerce and Consumer Affairs (DCCA).",
+    "Trust: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
+    "Deposit timing: Not later than 30 days after receipt of payment.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "200.00",
+      "basis": "Amount stated in contract, but not less than $1 per square foot of interment space.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "hi-ground",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "$1.00/sq ft x 200 sq ft = $200.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-ground@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38",
+        "HRS 441-37 and 441-39"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "50.00",
+      "basis": "Not less than $50 per mausoleum crypt.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "hi-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "minimum $50.00 = $50.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-crypt@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38",
+        "HRS 441-37 and 441-39"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "30.00",
+      "basis": "Not less than $15 per niche.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "hi-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "minimum $15.00 = $15.00, x 2 units = $30.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-niche@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38",
+        "HRS 441-37 and 441-39"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "HI",
+    "total": "280.00",
+    "totals": {
+     "Perpetual care fund": "280.00"
+    },
+    "warnings": [
+     "S4: no HI deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "HI: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "4200.00",
+      "basis": "All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "hi-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "70% x $6,000.00 = $4,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-pn-all@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38(b)",
+        "HRS 441-39(b)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "2800.00",
+      "basis": "All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "hi-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "70% x $4,000.00 = $2,800.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-pn-all@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38(b)",
+        "HRS 441-39(b)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "560.00",
+      "basis": "All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "hi-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "70% x $800.00 = $560.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-pn-all@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38(b)",
+        "HRS 441-39(b)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1050.00",
+      "basis": "All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "hi-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "70% x $1,500.00 = $1,050.00",
+       "retrieved": "2026-12-15",
+       "rule": "hi-pn-all@base",
+       "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm",
+       "statutes": [
+        "HRS 441-38(b)",
+        "HRS 441-39(b)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "HI",
+    "total": "8610.00",
+    "totals": {
+     "Pre-need trust": "8610.00"
+    },
+    "warnings": []
+   },
+   "reports": []
+  }
+ }
+]

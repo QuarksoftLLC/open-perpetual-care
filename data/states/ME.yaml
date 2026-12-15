@@ -1,0 +1,99 @@
+state: ME
+name: Maine
+last_reviewed: '2026-12-15'
+summary: Cemeteries that sell lots put at least 30% of lot and plot sale proceeds into a perpetual care fund (13
+  MRSA 1306). Prepaid funeral money is deposited in full within 10 days in a separate account held as mortuary trustee
+  (32 MRSA 1401).
+perpetual_care:
+  status: required
+  program_name: Perpetual care fund
+  regulator: null
+  statutes:
+  - cite: 13 MRSA Section 1306
+    url: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+    verified: true
+  applies_to: Cemeteries selling lots and plots.
+  exemptions:
+  - Family burying grounds under 13 MRSA 1142.
+  - Sales under a perpetual care or general maintenance contract that sets aside at least 30%.
+  minimum_fund: null
+  deposits:
+  - id: me-lot
+    item: ground
+    description: At least 30% of proceeds received, in full and in installments, from the sale of lots and plots.
+    percent: 30
+    basis: payment
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Section 1306 sets no deposit deadline.
+    verified: false
+    source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+    id: me-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: Fund income must be used for maintenance of the cemetery.
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Section 1306 names no regulator, report or penalty. Other sections were not checked.
+preneed:
+  status: required
+  program_name: Prearranged funeral agreements
+  regulator:
+    name: Maine Board of Funeral Service
+    url: null
+  statutes:
+  - cite: 32 MRSA Section 1401
+    url: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+    verified: true
+  - cite: 32 MRSA Section 1402 (no solicitation)
+    url: https://www.legislature.maine.gov/statutes/32/title32sec1402.html
+    verified: true
+  applies_to: Anyone receiving money during a person's lifetime for future funeral goods or services.
+  trust_rules:
+  - line: all
+    percent: 100
+    wholesale_multiple: null
+    description: All money paid is deposited in a separate account held as mortuary trustee.
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+    id: me-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 10
+    text: Within 10 days after receipt.
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+    id: me-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Reasonable revocation fees as defined by board rule.
+  holders: Payee as mortuary trustee in a separate account.
+  income: null
+  cancellation: Revocable or irrevocable. Funds return to payor on written instruction if the contract permits.
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: null
+  penalties:
+  - text: Soliciting a prearranged funeral is a Class E crime.
+    per_day: null
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/32/title32sec1402.html
+    id: me-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: No periodic report found in the statute. Records open to board inspectors.
+sources_checked:
+- https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+- https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+- https://www.legislature.maine.gov/statutes/32/title32sec1402.html
+unverified_items:
+- Perpetual care regulator, deadline, reports and penalties.
+- Board of Funeral Service rules on prearranged agreements and revocation fees.

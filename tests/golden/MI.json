@@ -1,0 +1,413 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing Bureau.",
+    "Keep the minimum fund: At least $50,000 deposited before any sale of burial, entombment or columbarium rights (since 2009-01-12).",
+    "Deposit: At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+    "Deposit timing: Each month, covering proceeds received during the previous month. No day count stated.",
+    "File: Annual endowment and perpetual care trust fund report to LARA, Before July 1 each year. Extension up to 90 days on approval. (for FYE 2025-12-31: 2026-07-01) CPA: Beginning and ending balances, receipts, deposits and income use must be certified by a CPA.",
+    "Penalty: Administrative fine up to $5,000 per violation.",
+    "Penalty: Misdemeanor, fine up to $10,000. Individuals also face up to 1 year imprisonment.",
+    "Penalty: Late registration filing fee of $10 per day after June 1.",
+    "Pre-need: regulator is Michigan Department of Licensing and Regulatory Affairs (LARA).",
+    "Trust: All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
+    "Trust: Registered cemeteries may instead escrow 80% of cemetery merchandise funds received after 2008-12-31.",
+    "Deposit timing: When the escrow agent is not the payee, funds go to the escrow agent within 30 days of receipt.",
+    "File: Annual CPA report on escrowed funds, Prepared and dated on or before July 1 for the prior calendar year, on department forms. (for FYE 2025-12-31: 2026-07-01) CPA: Michigan-licensed CPA report required.",
+    "Penalty: Converting funds or failing to escrow is a felony, $5,000 fine or up to 5 years, or both, per violation.",
+    "Penalty: Other violations are misdemeanors, fine up to $1,000 or up to 1 year.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "due": null,
+      "fund": "Endowment and perpetual care trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "mi-rights-15pct",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-rights-15pct@base",
+       "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
+       "statutes": [
+        "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
+        "MCL 456.530 (exemptions)",
+        "MCL 456.538 and 456.541 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1800.00",
+      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "due": null,
+      "fund": "Endowment and perpetual care trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "mi-rights-15pct",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (15% x $12,000.00 = $1,800.00, minimum $20.00 = $20.00) = $1,800.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-rights-15pct@base",
+       "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
+       "statutes": [
+        "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
+        "MCL 456.530 (exemptions)",
+        "MCL 456.538 and 456.541 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "900.00",
+      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "due": null,
+      "fund": "Endowment and perpetual care trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "mi-rights-15pct",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (15% x $3,000.00 = $450.00, minimum $20.00 = $20.00) = $450.00, x 2 units = $900.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-rights-15pct@base",
+       "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
+       "statutes": [
+        "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
+        "MCL 456.530 (exemptions)",
+        "MCL 456.538 and 456.541 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "75.00",
+      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "due": null,
+      "fund": "Endowment and perpetual care trust fund",
+      "note": "",
+      "ref": "S4",
+      "rule_id": "mi-rights-15pct",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-01",
+       "inputs": {
+        "cost": null,
+        "item": "scattering",
+        "price": "500",
+        "quantity": 1,
+        "received": "2026-06-01",
+        "sqft": null
+       },
+       "math": "greater of (15% x $500.00 = $75.00, minimum $20.00 = $20.00) = $75.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-rights-15pct@base",
+       "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
+       "statutes": [
+        "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
+        "MCL 456.530 (exemptions)",
+        "MCL 456.538 and 456.541 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MI",
+    "total": "3525.00",
+    "totals": {
+     "Endowment and perpetual care trust fund": "3525.00"
+    },
+    "warnings": [
+     "MI: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "mi-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-pn-all@base",
+       "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
+       "statutes": [
+        "MCL 328.222 (1986 PA 255, sec. 12)",
+        "MCL 328.218 (annual CPA report)",
+        "MCL 328.232 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "mi-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-pn-all@base",
+       "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
+       "statutes": [
+        "MCL 328.222 (1986 PA 255, sec. 12)",
+        "MCL 328.218 (annual CPA report)",
+        "MCL 328.232 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "mi-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-pn-all@base",
+       "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
+       "statutes": [
+        "MCL 328.222 (1986 PA 255, sec. 12)",
+        "MCL 328.218 (annual CPA report)",
+        "MCL 328.232 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "mi-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "mi-pn-all@base",
+       "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
+       "statutes": [
+        "MCL 328.222 (1986 PA 255, sec. 12)",
+        "MCL 328.218 (annual CPA report)",
+        "MCL 328.232 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MI",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-07-01",
+     "due_text": "Before July 1 each year. Extension up to 90 days on approval.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment and perpetual care trust fund report to LARA",
+     "rule": "mi-pc-report-annual-endowment-and-perpetual-care-trus@base",
+     "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
+     "status": "due_soon",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": "2026-07-01",
+     "due_text": "Prepared and dated on or before July 1 for the prior calendar year, on department forms.",
+     "form_url": "https://www.michigan.gov/documents/lara/2017_Prepaid_report_LFC100_12-14_478972_7_611853_7.pdf",
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual CPA report on escrowed funds",
+     "rule": "mi-pn-report-annual-cpa-report-on-escrowed-funds@base",
+     "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
+     "status": "due_soon",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

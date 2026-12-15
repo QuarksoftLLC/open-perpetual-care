@@ -1,0 +1,173 @@
+state: ID
+name: Idaho
+last_reviewed: '2026-12-15'
+summary: Endowed care cemeteries start with a $50,000 trust, then deposit 10% of each adult grave sale (at least
+  $10), $5 per niche and $25 per crypt within 30 days of final payment. They file a CPA-prepared annual statement
+  with the Department of Finance. Preneed sellers trust 85% of most payments and 50% for markers and outer containers.
+perpetual_care:
+  status: required
+  program_name: Endowment Care Cemetery Act of 1963
+  regulator:
+    name: Idaho Department of Finance (Director as administrator)
+    url: https://www.finance.idaho.gov
+  statutes:
+  - cite: Idaho Code 27-407 (trust fund required before sale of lots)
+    url: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+    verified: true
+  - cite: Idaho Code 27-408 (trust instrument)
+    url: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    verified: true
+  - cite: Idaho Code 27-411 (annual registration statement)
+    url: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    verified: true
+  - cite: Idaho Code 27-423 (violations, misdemeanors)
+    url: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    verified: true
+  applies_to: Cemeteries selling lots with perpetual or endowed care, including family, religious and fraternal
+    cemeteries.
+  exemptions:
+  - Municipal cemetery districts, state and federal cemeteries (27-424).
+  minimum_fund:
+    amount: 50000
+    text: $50,000 cash in an irrevocable trust before selling. Withdrawable at $2,000 per $6,000 added once the
+      fund reaches $100,000.
+    verified: true
+    source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+  deposits:
+  - id: id-adult-grave
+    item: ground
+    description: 10% of the selling price of each adult ground burial space or $10, whichever is greater. Infant
+      spaces 10% of price.
+    percent: 10
+    basis: gross_price
+    min_amount: 10
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+    retrieved: '2026-12-15'
+  - id: id-niche
+    item: niche
+    description: $5 for each niche sold.
+    flat_amount: 5
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+    retrieved: '2026-12-15'
+  - id: id-crypt
+    item: crypt
+    description: $25 for each crypt sold.
+    flat_amount: 25
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 30
+    text: Not later than 30 days from receipt of the purchaser's final payment.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+    id: id-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Remains permanently intact. Only income is spent.
+  income: Used solely for care of lots sold with endowed care and related cemetery areas.
+  unitrust: null
+  trustee: Federally insured Idaho financial institution with trust powers, or the cemetery board of directors (each
+    director bonded $5,000). Fee up to the greater of $25 a quarter or 1.5% of principal a year.
+  reports:
+  - name: Annual registration statement to the administrator
+    due:
+      kind: fixed_date
+      date: 12-31
+      text: By December 31 each year, or within 30 days after a non-calendar fiscal year end. $150 filing fee.
+    form_url: null
+    cpa_audit: Prepared by an independent CPA (or Canadian chartered accountant).
+    verified: true
+    source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    id: id-pc-report-annual-registration-statement-to-the-adm
+    retrieved: '2026-12-15'
+  audit_thresholds: Every cemetery, every year (CPA-prepared).
+  penalties:
+  - text: Misdemeanor, each violation separate. Fine $100 to $300, or up to 6 months jail for a person, or both.
+    per_day: null
+    verified: true
+    source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    id: id-pc-penalty-1
+    retrieved: '2026-12-15'
+  - text: After 30 days notice of a missed report, the attorney general may seek an injunction or receiver. The
+      administrator may freeze the fund.
+    per_day: null
+    verified: true
+    source: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+    id: id-pc-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Text read from the official Title 27 Chapter 4 PDF on the legislature site.
+preneed:
+  status: required
+  program_name: Prearrangement trust (Idaho Code Title 54, Chapter 11)
+  regulator:
+    name: Idaho Board of Morticians (certificating authority)
+    url: null
+  statutes:
+  - cite: Idaho Code 54-1134 (prearrangement trust fund deposits)
+    url: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    verified: true
+  applies_to: Certified sellers of prepaid funeral or cemetery contracts.
+  trust_rules:
+  - line: outer_burial_container
+    percent: 50
+    description: 50% of payments for a marker, monument or secondary container. Seller may instead keep the first
+      25% of total price. None if bought and stored in a bonded warehouse.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    id: id-pn-outer-burial-container
+    retrieved: '2026-12-15'
+  - line: services
+    percent: 85
+    description: 85% of amounts received for all other funeral or cemetery merchandise or services.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    id: id-pn-services
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 85
+    description: 85% of amounts received for other funeral merchandise.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    id: id-pn-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 10
+    text: Within 10 business days of receipt.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    id: id-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: 15% of most payments. 50% for markers, monuments and secondary containers.
+  holders: A trustee that tracks each deposit by purchaser and beneficiary. May commingle for investment.
+  income: Interest allocated to each contract.
+  cancellation: null
+  insurance_funding_allowed: null
+  reports:
+  - name: Certified audit report per seller
+    due:
+      kind: other
+      text: At least annually.
+    form_url: null
+    cpa_audit: Certified audit report required.
+    verified: true
+    source: https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+    id: id-pn-report-certified-audit-report-per-seller
+    retrieved: '2026-12-15'
+  audit_thresholds: Every seller, at least annually.
+  penalties: []
+  verified: true
+  notes: Exemptions are in 54-1130(2), not read.
+sources_checked:
+- https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf
+- https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407
+- https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134
+unverified_items:
+- Preneed regulator name (statute says certificating authority; Board of Morticians assumed).
+- Preneed exemptions under 54-1130(2).
+- Preneed cancellation and insurance funding rules.
+- Preneed penalties.

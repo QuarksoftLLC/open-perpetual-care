@@ -1,0 +1,345 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Idaho Department of Finance (Director as administrator).",
+    "Keep the minimum fund: $50,000 cash in an irrevocable trust before selling. Withdrawable at $2,000 per $6,000 added once the fund reaches $100,000.",
+    "Deposit: 10% of the selling price of each adult ground burial space or $10, whichever is greater. Infant spaces 10% of price.",
+    "Deposit: $5 for each niche sold.",
+    "Deposit: $25 for each crypt sold.",
+    "Deposit timing: Not later than 30 days from receipt of the purchaser's final payment.",
+    "File: Annual registration statement to the administrator, By December 31 each year, or within 30 days after a non-calendar fiscal year end. $150 filing fee. (for FYE 2025-12-31: 2026-12-31) CPA: Prepared by an independent CPA (or Canadian chartered accountant).",
+    "Penalty: Misdemeanor, each violation separate. Fine $100 to $300, or up to 6 months jail for a person, or both.",
+    "Penalty: After 30 days notice of a missed report, the attorney general may seek an injunction or receiver. The administrator may freeze the fund.",
+    "Pre-need: regulator is Idaho Board of Morticians (certificating authority).",
+    "Trust: 50% of payments for a marker, monument or secondary container. Seller may instead keep the first 25% of total price. None if bought and stored in a bonded warehouse.",
+    "Trust: 85% of amounts received for all other funeral or cemetery merchandise or services.",
+    "Trust: 85% of amounts received for other funeral merchandise.",
+    "Deposit timing: Within 10 business days of receipt.",
+    "File: Certified audit report per seller, At least annually. CPA: Certified audit report required.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "10% of the selling price of each adult ground burial space or $10, whichever is greater. Infant spaces 10% of price.",
+      "due": null,
+      "fund": "Endowment Care Cemetery Act of 1963",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "id-adult-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $10.00 = $10.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-adult-grave@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
+       "statutes": [
+        "Idaho Code 27-407 (trust fund required before sale of lots)",
+        "Idaho Code 27-408 (trust instrument)",
+        "Idaho Code 27-411 (annual registration statement)",
+        "Idaho Code 27-423 (violations, misdemeanors)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "25.00",
+      "basis": "$25 for each crypt sold.",
+      "due": null,
+      "fund": "Endowment Care Cemetery Act of 1963",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "id-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "$25.00 flat = $25.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-crypt@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
+       "statutes": [
+        "Idaho Code 27-407 (trust fund required before sale of lots)",
+        "Idaho Code 27-408 (trust instrument)",
+        "Idaho Code 27-411 (annual registration statement)",
+        "Idaho Code 27-423 (violations, misdemeanors)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "10.00",
+      "basis": "$5 for each niche sold.",
+      "due": null,
+      "fund": "Endowment Care Cemetery Act of 1963",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "id-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "$5.00 flat = $5.00, x 2 units = $10.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-niche@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
+       "statutes": [
+        "Idaho Code 27-407 (trust fund required before sale of lots)",
+        "Idaho Code 27-408 (trust instrument)",
+        "Idaho Code 27-411 (annual registration statement)",
+        "Idaho Code 27-423 (violations, misdemeanors)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "ID",
+    "total": "535.00",
+    "totals": {
+     "Endowment Care Cemetery Act of 1963": "535.00"
+    },
+    "warnings": [
+     "S4: no ID deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "ID: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "5100.00",
+      "basis": "85% of amounts received for all other funeral or cemetery merchandise or services.",
+      "due": "2026-05-22",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "id-pn-services",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "85% x $6,000.00 = $5,100.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-pn-services@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
+       "statutes": [
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3400.00",
+      "basis": "85% of amounts received for other funeral merchandise.",
+      "due": "2026-05-22",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "id-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "85% x $4,000.00 = $3,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-pn-merchandise@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
+       "statutes": [
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "750.00",
+      "basis": "50% of payments for a marker, monument or secondary container. Seller may instead keep the first 25% of total price. None if bought and stored in a bonded warehouse.",
+      "due": "2026-07-03",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "id-pn-outer-burial-container",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "50% x $1,500.00 = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "id-pn-outer-burial-container@base",
+       "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
+       "statutes": [
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "ID",
+    "total": "9250.00",
+    "totals": {
+     "Pre-need trust": "9250.00"
+    },
+    "warnings": [
+     "P3: no ID trust rule in effect on 2026-06-25 for line 'cash_advance'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-12-31",
+     "due_text": "By December 31 each year, or within 30 days after a non-calendar fiscal year end. $150 filing fee.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual registration statement to the administrator",
+     "rule": "id-pc-report-annual-registration-statement-to-the-adm@base",
+     "source": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf",
+     "status": "upcoming",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "At least annually.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Certified audit report per seller",
+     "rule": "id-pn-report-certified-audit-report-per-seller@base",
+     "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
+     "status": "check",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

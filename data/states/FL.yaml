@@ -1,0 +1,147 @@
+state: FL
+name: Florida
+last_reviewed: '2026-12-15'
+summary: Licensed cemeteries put 10% of burial right payments (at least $25 per right) into a care and maintenance
+  trust within 30 days after month end. Pre-need sellers trust 70% of services, 100% of cash advances and the greater
+  of 30% or 110% of wholesale on merchandise.
+perpetual_care:
+  status: required
+  program_name: Care and maintenance trust fund
+  regulator:
+    name: Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board
+      of Funeral, Cemetery, and Consumer Services
+    url: https://www.myfloridacfo.com/division/funeralcemetery
+  statutes:
+  - cite: Fla. Stat. 497.268
+    url: https://www.flsenate.gov/Laws/Statutes/2025/497.268
+    verified: true
+  applies_to: Licensed cemetery companies under Chapter 497.
+  exemptions:
+  - Cemeteries exempt under Chapter 497 (religious, small and some others; list not confirmed)
+  minimum_fund: null
+  deposits:
+  - id: fl-burial-right
+    item: ground
+    fund: null
+    description: 10% of all payments for burial rights, at least $25 per burial right for sales after 1993-09-30.
+      Free burial rights deposit $25.
+    percent: 10
+    basis: payment
+    min_amount: 25
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
+    retrieved: '2026-12-15'
+  - id: fl-general-endowment
+    item: other
+    fund: null
+    description: General endowments for care of the cemetery are deposited in full when received.
+    percent: null
+    basis: null
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_end
+    days: 30
+    text: No later than 30 days after the close of the month the payment was received.
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
+    id: fl-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Held in trust. Converting exempt cemeteries make an initial deposit of the greater of $25 per sold
+    space or $50,000.
+  income: Income may pay trustee, custodian, adviser and allocation fees and taxes. The cemetery pays any shortfall.
+  unitrust: null
+  trustee: Trustee under a trust agreement. Special endowments may sit in a separate trust or a Florida bank or
+    S&L savings account.
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Burial rights priced separately are the only item subject to deposit; otherwise the full contract is, unless
+    records show the burial right price.
+preneed:
+  status: required
+  program_name: Preneed trust (Fla. Stat. 497.458)
+  regulator:
+    name: Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services
+    url: https://www.myfloridacfo.com/division/funeralcemetery
+  statutes:
+  - cite: Fla. Stat. 497.458
+    url: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    verified: true
+  applies_to: Anyone paid under a preneed contract for funeral or burial services or merchandise.
+  trust_rules:
+  - line: services
+    percent: 70
+    wholesale_multiple: null
+    description: 70% of the price collected for services sold and facilities rented.
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    id: fl-pn-services
+    retrieved: '2026-12-15'
+  - line: cash_advance
+    percent: 100
+    wholesale_multiple: null
+    description: 100% of the price collected for cash advance items.
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    id: fl-pn-cash-advance
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 30
+    wholesale_multiple: 1.1
+    description: Greater of 30% of price collected or 110% of wholesale cost, per item.
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    id: fl-pn-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_end
+    days: 30
+    text: Within 30 days after the end of the month the payment is received.
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    id: fl-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Seller keeps the untrusted share of the price. A 10% distribution under rule 69K-7.017 is not
+    confirmed.
+  holders: Revocable trust with a trust company, bank or S&L holding trust powers. Trust agreement approved by the
+    licensing authority before use.
+  income: Principal and change in fair market value stay intact. Trust operating costs may come from income.
+  cancellation: null
+  insurance_funding_allowed: null
+  reports:
+  - name: Trustee annual report to the Department
+    due:
+      kind: fixed_date
+      days: null
+      date: 04-01
+      text: On or before April 1 each year for the prior calendar year.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
+    id: fl-pn-report-trustee-annual-report-to-the-department
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: true
+  notes: Surety bond alternative (497.461) reported repealed in 2016 with grandfathering; not confirmed.
+sources_checked:
+- https://www.flsenate.gov/Laws/Statutes/2025/497.268
+- https://www.flsenate.gov/Laws/Statutes/2025/497.458
+unverified_items:
+- Perpetual care annual report and deadline.
+- Perpetual care penalties.
+- Cemetery exemption list.
+- Seller 10% distribution under rule 69K-7.017.
+- Whether insurance-funded pre-need is allowed.
+notes: null

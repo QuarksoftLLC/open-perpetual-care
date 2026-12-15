@@ -1,0 +1,118 @@
+state: DE
+name: Delaware
+last_reviewed: '2026-12-15'
+summary: For-profit sellers of burial lots with perpetual care must put at least one tenth of each lot's gross price
+  into a permanent lot care fund held by a bank trustee. There is no state trust regulator or annual report for
+  it. Preneed funeral payments are 100% trust funds deposited within 30 days and supervised by the State Bank Commissioner.
+perpetual_care:
+  status: partial
+  program_name: Permanent lot care fund
+  regulator: null
+  statutes:
+  - cite: 12 Del. C. 3554 (perpetual care burial lots)
+    url: https://delcode.delaware.gov/title12/c035/sc04/index.html
+    verified: true
+  - cite: 29 Del. C. Chapter 79A (cemetery registration and Distressed Cemetery Fund)
+    url: https://delcode.delaware.gov/title29/c079a/index.html
+    verified: true
+  applies_to: Persons or corporations selling burial lots with perpetual care for profit.
+  exemptions:
+  - Sellers that do not sell lots with perpetual care, and nonprofit sellers, fall outside 3554.
+  minimum_fund: null
+  deposits:
+  - id: de-lot
+    item: ground
+    description: At least one tenth of the gross sales price of each burial lot sold with perpetual care.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Statute sets no deposit deadline.
+    verified: true
+    source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+    id: de-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Permanent fund invested under 12 Del. C. Chapter 33.
+  income: Trustee pays net income at least semiannually to the seller for perpetual care of lots.
+  unitrust: null
+  trustee: Bank and trust company, trust company or national banking association with fiduciary powers.
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: true
+  notes: Sale records must be open to the Attorney General. All cemeteries register with the Cemetery Board every
+    5 years (29 Del. C. 7906A). Counties may set maintenance rules for for-profit cemeteries (9 Del. C. 1003).
+preneed:
+  status: required
+  program_name: Preneed funeral contract trust accounts
+  regulator:
+    name: State Bank Commissioner (Office of the State Bank Commissioner)
+    url: null
+  statutes:
+  - cite: 5 Del. C. 3402 (preneed payments are trust funds)
+    url: https://delcode.delaware.gov/title5/c034/index.html
+    verified: true
+  - cite: 5 Del. C. 3405 (deposit within 30 days)
+    url: https://delcode.delaware.gov/title5/c034/index.html
+    verified: true
+  - cite: 5 Del. C. 3408 and 3410 (reports and penalty)
+    url: https://delcode.delaware.gov/title5/c034/index.html
+    verified: true
+  applies_to: Anyone accepting payments on preneed burial contracts. Excludes cemetery lots, mausoleums and memorials.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: All payments are trust funds deposited in an insured institution. Burial insurance policies are
+      excluded.
+    verified: true
+    source: https://delcode.delaware.gov/title5/c034/index.html
+    id: de-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt.
+    verified: true
+    source: https://delcode.delaware.gov/title5/c034/index.html
+    id: de-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: None.
+  holders: Insured depository institution or insured credit union. Licensee files a $50,000 to $200,000 surety bond.
+  income: All earnings stay with principal.
+  cancellation: Revocable accounts refund all payments plus earnings on 15 days notice. Optional irrevocable trust
+    capped at $15,000.
+  insurance_funding_allowed: true
+  reports:
+  - name: Periodic reports to the State Bank Commissioner
+    due:
+      kind: other
+      days: null
+      text: At times the Commissioner requires.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://delcode.delaware.gov/title5/c034/index.html
+    id: de-pn-report-periodic-reports-to-the-state-bank-commi
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Willful violation fined $500 to $1,000.
+    verified: true
+    source: https://delcode.delaware.gov/title5/c034/index.html
+    id: de-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Sellers need a license from the Commissioner to accept preneed payments (5 Del. C. 3406).
+sources_checked:
+- https://delcode.delaware.gov/title12/c035/sc04/index.html
+- https://delcode.delaware.gov/title5/c034/index.html
+- https://delcode.delaware.gov/title29/c079a/index.html
+- https://delcode.delaware.gov/title9/c010/index.html
+unverified_items:
+- Whether any Delaware rule sets a perpetual care deposit deadline or report.
+- Preneed report schedule set by Commissioner regulation.
+- Delaware cemetery preneed merchandise trust rules (none found in Title 5 Chapter 34).

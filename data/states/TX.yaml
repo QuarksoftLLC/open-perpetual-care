@@ -1,0 +1,155 @@
+state: TX
+name: Texas
+last_reviewed: '2026-12-15'
+summary: Perpetual care cemeteries deposit the greater of $1.75 per sq ft or 15% for ground, $105 or 7% per crypt,
+  and $35 or 15% per niche, within 20 days after the month the sale is paid in full. Prepaid funeral sellers may
+  retain up to 10% of the contract price and trust the rest within 30 days of collection.
+perpetual_care:
+  status: required
+  program_name: Perpetual care trust fund
+  regulator:
+    name: Texas Department of Banking
+    url: https://www.dob.texas.gov/cemetery-prepaid-funeral-services
+  statutes:
+  - cite: Health and Safety Code Chapter 712
+    url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.712.htm
+    verified: true
+  - cite: Health and Safety Code Section 712.028
+    url: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+    verified: true
+  - cite: Health and Safety Code Section 712.029
+    url: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
+    verified: true
+  applies_to: Perpetual care cemeteries operated in Texas.
+  exemptions: []
+  minimum_fund:
+    amount: 50000
+    text: Not less than $50,000 per perpetual care cemetery for corporations chartered on or after 1993-09-01. Older
+      corporations may have $15,000.
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.004
+  deposits:
+  - id: tx-ground
+    item: ground
+    description: Greater of $1.75 per sq ft of ground conveyed or 15% of the ground price.
+    percent: 15
+    basis: gross_price
+    per_sqft: 1.75
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+    retrieved: '2026-12-15'
+  - id: tx-crypt
+    item: crypt
+    description: Greater of $105 per crypt interment right or 7% of its price. $60 minimum for a crypt reached only
+      through another crypt.
+    percent: 7
+    basis: gross_price
+    min_amount: 105
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+    retrieved: '2026-12-15'
+  - id: tx-niche
+    item: niche
+    description: Greater of $35 per niche interment right or 15% of its price.
+    percent: 15
+    basis: gross_price
+    min_amount: 35
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_paid_in_full
+    days: 20
+    text: Not later than the 20th day after the end of the month the purchase agreement is paid in full.
+    verified: true
+    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
+    id: tx-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Principal is held in trust. Only income is used for care (unverified detail).
+  income: null
+  unitrust: null
+  trustee: null
+  reports:
+  - name: Annual Statement of Perpetual Care Fund Activity
+    due:
+      kind: other
+      text: Annual, for the year ending December 31. Due date not confirmed.
+    form_url: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf
+    cpa_audit: null
+    verified: false
+    source: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf
+    id: tx-pc-report-annual-statement-of-perpetual-care-fund-
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Department lists Monthly Trust Requirement Recapitulations among perpetual care forms.
+preneed:
+  status: required
+  program_name: Prepaid funeral contracts (Finance Code Chapter 154)
+  regulator:
+    name: Texas Department of Banking
+    url: https://www.dob.texas.gov/cemetery-prepaid-funeral-services
+  statutes:
+  - cite: Finance Code Chapter 154
+    url: https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm
+    verified: true
+  - cite: Finance Code Section 154.252
+    url: https://texas.public.law/statutes/tex._fin._code_section_154.252
+    verified: true
+  - cite: Finance Code Section 154.253
+    url: https://texas.public.law/statutes/tex._fin._code_section_154.253
+    verified: true
+  applies_to: Sellers of trust-funded prepaid funeral benefits contracts.
+  trust_rules:
+  - line: all
+    percent: 90
+    description: Seller may retain up to half of each payment until it has kept 10% of the contract price. The rest
+      is trusted.
+    verified: true
+    source: https://texas.public.law/statutes/tex._fin._code_section_154.252
+    id: tx-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Not later than the 30th day after collection.
+    verified: true
+    source: https://texas.public.law/statutes/tex._fin._code_section_154.253
+    id: tx-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Up to 10% of the contract price, taken at no more than half of each payment.
+  holders: Federally insured interest-earning restricted account at a Texas institution, or a trust with a Texas
+    fiduciary.
+  income: null
+  cancellation: Purchaser generally gets 90% of payments plus half of interest (Department brochure, unverified).
+  insurance_funding_allowed: true
+  reports:
+  - name: Prepaid funeral annual report
+    due:
+      kind: fixed_date
+      date: 03-01
+      text: March 1 for the prior calendar year.
+    form_url: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/PFCTAR.pdf
+    cpa_audit: null
+    verified: false
+    source: https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm
+    id: tx-pn-report-prepaid-funeral-annual-report
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Insurance-funded contracts have a separate annual report form.
+sources_checked:
+- https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
+- https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
+- https://texas.public.law/statutes/tex._health_and_safety_code_section_712.004
+- https://texas.public.law/statutes/tex._fin._code_section_154.252
+- https://texas.public.law/statutes/tex._fin._code_section_154.253
+- https://www.dob.texas.gov/cemetery-prepaid-funeral-services
+unverified_items:
+- Perpetual care annual statement due date.
+- Prepaid funeral annual report March 1 date (Finance Code 154.052 not read).
+- Chapter 712 exemption list.
+- Cancellation refund of 90% plus half of interest.
+- Income-only use of perpetual care principal.

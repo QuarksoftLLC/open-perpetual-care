@@ -1,0 +1,402 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is State Real Estate Commission.",
+    "Keep the minimum fund: A new cemetery company deposits at least $25,000 with a qualified trustee before selling lots. Certain existing companies deposit $50,000. The initial sum may be returned once periodic deposits equal it.",
+    "Deposit: At least 15% of gross lot sales or $1 per square foot of each lot sold, whichever is greater.",
+    "Deposit: 15% of the construction cost of each crypt sold, or $50 per crypt, whichever is greater. Basis is construction cost, not price.",
+    "Deposit: 15% of the construction cost of each niche sold, or $25 per niche, whichever is greater. Basis is construction cost, not price.",
+    "Deposit timing: Set aside annually. No day count is given.",
+    "File: Trustee account in the court of common pleas (institutional trustee), Triennially and when the court directs.",
+    "File: Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company as trustee), On or before January 31 of each odd-numbered year. (for FYE 2025-12-31: 2026-01-31)",
+    "File: Interim report to the State Real Estate Commission (cemetery company as trustee), On or before January 31 of each even-numbered year. Lists contributions, withdrawals and lots deeded. (for FYE 2025-12-31: 2026-01-31)",
+    "Penalty: Officer or member operating in violation is guilty of a misdemeanor, fine up to $1,000, up to one year in prison, or both (9 Pa.C.S. 310).",
+    "Penalty: State Real Estate Commission may fine up to $1,000 or suspend or revoke registration (9 Pa.C.S. 312).",
+    "Pre-need: regulator is State Board of Funeral Directors (funeral); State Real Estate Commission (cemetery sellers).",
+    "Trust: Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
+    "Trust: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale price into a merchandise trust fund.",
+    "Trust: Same 70% rule applies to personal services sold for future need.",
+    "Deposit timing: 70% sellers deposit to the trust within 30 days after the end of the month of final payment, and hold payments in a special account at each month end until then. Funeral directors deposit forthwith.",
+    "File: Prepaid contract report to the State Board of Funeral Directors, Within 90 days of a contract. Fulfilled contracts reported within 30 days.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "At least 15% of gross lot sales or $1 per square foot of each lot sold, whichever is greater.",
+      "due": null,
+      "fund": "Permanent lot care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "pa-lot",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-lot@base",
+       "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+       "statutes": [
+        "9 Pa.C.S. Sections 301 to 312"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1050.00",
+      "basis": "15% of the construction cost of each crypt sold, or $50 per crypt, whichever is greater. Basis is construction cost, not price.",
+      "due": null,
+      "fund": "Permanent lot care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "pa-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (15% x $7,000.00 = $1,050.00, minimum $50.00 = $50.00) = $1,050.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-crypt@base",
+       "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+       "statutes": [
+        "9 Pa.C.S. Sections 301 to 312"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "50.00",
+      "basis": "15% of the construction cost of each niche sold, or $25 per niche, whichever is greater. Basis is construction cost, not price.",
+      "due": null,
+      "fund": "Permanent lot care fund",
+      "note": "pa-niche: construction cost missing, percent part skipped",
+      "ref": "S3",
+      "rule_id": "pa-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "minimum $25.00 = $25.00, x 2 units = $50.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-niche@base",
+       "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+       "statutes": [
+        "9 Pa.C.S. Sections 301 to 312"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "PA",
+    "total": "1850.00",
+    "totals": {
+     "Permanent lot care fund": "1850.00"
+    },
+    "warnings": [
+     "pa-niche: construction cost missing, percent part skipped",
+     "S4: no PA deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "PA: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "pa-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
+       "statutes": [
+        "63 P.S. 479.13(c) (Funeral Director Law)",
+        "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
+        "49 Pa. Code 13.224"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "pa-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
+       "statutes": [
+        "63 P.S. 479.13(c) (Funeral Director Law)",
+        "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
+        "49 Pa. Code 13.224"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "pa-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
+       "statutes": [
+        "63 P.S. 479.13(c) (Funeral Director Law)",
+        "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
+        "49 Pa. Code 13.224"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "pa-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "pa-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
+       "statutes": [
+        "63 P.S. 479.13(c) (Funeral Director Law)",
+        "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
+        "49 Pa. Code 13.224"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "PA",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Triennially and when the court directs.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Trustee account in the court of common pleas (institutional trustee)",
+     "rule": "pa-pc-report-trustee-account-in-the-court-of-common-p@base",
+     "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 150,
+     "due": "2026-01-31",
+     "due_text": "On or before January 31 of each odd-numbered year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company as trustee)",
+     "rule": "pa-pc-report-biennial-account-to-court-of-common-plea@base",
+     "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 150,
+     "due": "2026-01-31",
+     "due_text": "On or before January 31 of each even-numbered year. Lists contributions, withdrawals and lots deeded.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Interim report to the State Real Estate Commission (cemetery company as trustee)",
+     "rule": "pa-pc-report-interim-report-to-the-state-real-estate-@base",
+     "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within 90 days of a contract. Fulfilled contracts reported within 30 days.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Prepaid contract report to the State Board of Funeral Directors",
+     "rule": "pa-pn-report-prepaid-contract-report-to-the-state-boa@base",
+     "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
+     "status": "check",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

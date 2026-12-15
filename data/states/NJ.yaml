@@ -1,0 +1,173 @@
+state: NJ
+name: New Jersey
+last_reviewed: '2026-12-15'
+summary: Cemetery companies licensed by the NJ Cemetery Board put 15% of each grave sale and 10% of each crypt or
+  niche sale into an irrevocable Maintenance and Preservation Fund, monthly, and file an annual report within 120
+  days of fiscal year end. Pre-need funeral money goes 100% into a funeral trust or insurance within 30 days.
+perpetual_care:
+  status: required
+  program_name: Maintenance and Preservation Fund
+  regulator:
+    name: New Jersey Cemetery Board (Division of Consumer Affairs)
+    url: https://www.njconsumeraffairs.gov/cem
+  statutes:
+  - cite: N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)
+    url: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-12/
+    verified: true
+  - cite: N.J.S.A. 45:27-13 (deposits)
+    url: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    verified: true
+  - cite: N.J.S.A. 45:27-15 (annual report)
+    url: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/
+    verified: true
+  - cite: N.J.A.C. 13:44J-5.3
+    url: https://regulations.justia.com/states/new-jersey/title-13/chapter-44j/subchapter-5/section-13-44j-5-3
+    verified: false
+  applies_to: Cemetery companies under the Cemetery Act (N.J.S.A. 45:27).
+  exemptions:
+  - Religious corporations are not covered by the Board (Board site, unverified).
+  - Municipal cemeteries file no annual report under 45:27-15; other duties unverified.
+  minimum_fund:
+    amount: 75000
+    text: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate
+      of authority. Not required for certain managed cemeteries under P.L.2006, c.26.
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+  deposits:
+  - id: nj-grave
+    item: ground
+    description: 15% of the gross sales price on the initial sale of each grave.
+    percent: 15
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  - id: nj-crypt
+    item: crypt
+    description: 10% of the initial sales price of a crypt in a public mausoleum.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  - id: nj-niche
+    item: niche
+    description: 10% of the initial sales price of a niche in a public mausoleum or columbarium.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  - id: nj-interment
+    item: interment
+    description: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.
+    percent: 3
+    basis: interment_fee
+    min_amount: 20
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  - id: nj-foundation
+    item: other
+    description: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.
+    percent: 10
+    basis: gross_price
+    min_amount: 20
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  - id: nj-transfer
+    item: other
+    description: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less
+      amounts already paid in. Bulk sales pay on current retail price of comparable spaces.
+    percent: 15
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may
+      deposit when the deed issues or as payments come in.
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+    id: nj-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Irrevocable trust. Capital gains stay in principal unless Board rules say otherwise.
+  income: Only income is spent, for maintenance and preservation of the cemetery.
+  unitrust: null
+  trustee: A state or federally regulated financial institution with its principal place of business in New Jersey.
+    Invested under the Prudent Investor Act.
+  reports:
+  - name: Annual Report of Maintenance and Preservation Fund and Other Funds
+    due:
+      kind: days_after_fiscal_year_end
+      days: 120
+      text: Within 120 days after fiscal year end. A separate Building Maintenance Fund report for a public mausoleum
+        is due in the same window. The Board may extend for good cause.
+    form_url: https://www.njconsumeraffairs.gov/cem/Applications/Annual-Report-of-Maintenance-and-Preservation-Fund-and-Other-Funds.pdf
+    cpa_audit: Not required by 45:27-15.
+    verified: true
+    source: https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/
+    id: nj-pc-report-annual-report-of-maintenance-and-preserv
+    retrieved: '2026-12-15'
+  audit_thresholds: None in statute.
+  penalties: []
+  verified: true
+  notes: Statute text read on FindLaw (current as of 2024-01-01). Justia returned 403.
+preneed:
+  status: required
+  program_name: Prepaid funeral agreements
+  regulator:
+    name: New Jersey State Board of Mortuary Science
+    url: https://www.njconsumeraffairs.gov/mort
+  statutes:
+  - cite: N.J.A.C. 13:36-11.12
+    url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
+    verified: true
+  - cite: N.J.S.A. 45:7-82 to 45:7-89
+    url: null
+    verified: false
+  applies_to: Funeral providers taking money for a prepaid funeral agreement. Cemetery companies may not sell vaults
+    or memorials or run a funeral home (N.J.S.A. 45:27-16).
+  trust_rules:
+  - line: all
+    percent: 100
+    wholesale_multiple: null
+    description: All money received goes into a funeral trust or an insurance company. No commingling with business
+      or personal accounts.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
+    id: nj-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days of receipt. A temporary separate non-interest account may hold it until then.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
+    id: nj-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: None found.
+  holders: Funeral trust, pooled trust or insurance company.
+  income: null
+  cancellation: Irrevocable agreements for SSI and Medicaid recipients (13:36-11.6, unverified).
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: No periodic state report found in 13:36-11.12.
+  penalties: []
+  verified: true
+  notes: Purchaser must get evidence a funeral trust was set up, unless a pooled trust notifies them.
+sources_checked:
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-12/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/
+- https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-16/
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
+unverified_items:
+- Religious and municipal exemptions from the Cemetery Act.
+- Penalties for late fund deposits or reports.
+- Text of N.J.S.A. 45:7-82 to 45:7-89 (only the regulation was read).
+- Pre-need cancellation and irrevocability rules.
+notes: law.justia.com returned 403 for NJ statutes. The Board's statute PDF link returned 404.

@@ -1,0 +1,223 @@
+state: MD
+name: Maryland
+last_reviewed: '2026-12-15'
+summary: Non-exempt cemeteries keep a perpetual care trust fund with a $10,000 to $50,000 opening deposit and add
+  at least 10% of each lot, crypt or niche price within 30 days after the month of final payment. Cemetery preneed
+  sellers trust 55% of the contract price (80% for caskets and vaults). Funeral preneed trusts 100% within 10 days
+  (80% for caskets and vaults).
+perpetual_care:
+  status: required
+  program_name: Perpetual care trust fund
+  regulator:
+    name: Office of Cemetery Oversight (Director), Maryland Department of Labor
+    url: null
+  statutes:
+  - cite: Business Regulation 5-602 (exemptions)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-602
+    verified: true
+  - cite: Business Regulation 5-603 (perpetual care trust fund)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+    verified: true
+  - cite: Business Regulation 5-606 (records and annual report)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-606
+    verified: true
+  - cite: Business Regulation 5-607 and 5-610 (enforcement and penalties)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-610
+    verified: true
+  applies_to: Registered cemeterians, permit holders and others selling burial lots or rights with perpetual care
+    stated or implied.
+  exemptions:
+  - Cemeteries with less than 1 acre available for burial.
+  - Cemeteries owned and operated by a county, municipal corporation, church, synagogue or religious organization.
+  - Nonprofits created before 1900 by act of the General Assembly.
+  - Family cemeteries without public sales, and State veterans agency cemeteries.
+  - Sale of a below-ground earth-covered chamber.
+  minimum_fund:
+    amount: 10000
+    text: Initial deposit of $10,000 to $50,000 depending on developed acres and whether the cemetery is for-profit
+      or sells burial goods.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+  deposits:
+  - id: md-lot
+    item: ground
+    description: At least 10% of the actual selling price of each right of interment in a burial lot. 10% of fair
+      retail value if discounted or free. Not an add-on to the buyer.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+    retrieved: '2026-12-15'
+  - id: md-crypt
+    item: crypt
+    description: At least 10% of the selling price of each above-ground crypt.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+    retrieved: '2026-12-15'
+  - id: md-niche
+    item: niche
+    description: At least 10% of the selling price of each niche.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_paid_in_full
+    days: 30
+    text: Within 30 days after the end of the month when the buyer makes the final payment.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+    id: md-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Realized capital gains are added to principal.
+  income: Distributions are used only for perpetual care, not for care of memorials or monuments.
+  unitrust:
+    allowed: true
+    max_percent: 4
+    text: All net income, or up to 4% of the average end-of-year fair market value of the fund.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+  trustee: National bank, Maryland bank, federally insured savings bank or S&L, or a bonded person (5-604).
+  reports:
+  - name: Annual perpetual care trust report to the Director
+    due:
+      kind: days_after_fiscal_year_end
+      days: 150
+      text: Within 150 days after the close of the calendar or fiscal year.
+    form_url: null
+    cpa_audit: Report certified by a CPA retained by the cemetery, with the trustee's annual summary statement.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-606
+    id: md-pc-report-annual-perpetual-care-trust-report-to-th
+    retrieved: '2026-12-15'
+  audit_thresholds: Every report is CPA certified.
+  penalties:
+  - text: Civil penalty up to $5,000 through the Attorney General.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-607
+    id: md-pc-penalty-1
+    retrieved: '2026-12-15'
+  - text: Misdemeanor. Fines up to $5,000, $10,000 and $20,000 for first, second and later violations. Misappropriation
+      over $100 is a felony with up to $25,000 and 10 years.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-610
+    id: md-pc-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: No deposit on a second right of interment or resale when the deposit was already paid.
+preneed:
+  status: required
+  program_name: Preneed trust account (cemetery) and pre-need contract escrow or trust (funeral)
+  regulator:
+    name: Office of Cemetery Oversight (cemetery preneed); State Board of Morticians and Funeral Directors (funeral
+      preneed)
+    url: null
+  statutes:
+  - cite: Business Regulation 5-705 (cemetery preneed trust amounts)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-705
+    verified: true
+  - cite: Business Regulation 5-710 (records and annual report)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-710
+    verified: true
+  - cite: Business Regulation 5-712 (failure to deposit)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-712
+    verified: true
+  - cite: Health Occupations 7-405 (funeral pre-need contracts)
+    url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405
+    verified: true
+  applies_to: Sellers of preneed burial goods and services (cemetery), and licensed funeral establishments selling
+    pre-need contracts.
+  trust_rules:
+  - line: cemetery_merchandise
+    percent: 55
+    description: Second 50% of the contract price trusted as received, topped up to 55% within 30 days of the last
+      payment. Casket or casket vault 80%.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-705
+    id: md-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  - line: cemetery_services
+    percent: 55
+    description: Same 55% rule applies to preneed cemetery services.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-705
+    id: md-pn-cemetery-services
+    retrieved: '2026-12-15'
+  - line: services
+    percent: 100
+    description: Funeral pre-need. 100% of payments for services.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405
+    id: md-pn-services
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 100
+    description: Funeral pre-need. 100% for goods, except 80% of the selling price of a casket or casket vault.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405
+    id: md-pn-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 10
+    text: Funeral pre-need within 10 days of each payment. Cemetery preneed as payments are received, with the 55%
+      top-up within 30 days after the last payment.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405
+    id: md-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Cemetery seller keeps the first 50% of the price as received and 45% overall.
+  holders: Banks, trust institutions or bonded persons (cemetery). Federally insured bank or S&L in the buyer's
+    name (funeral).
+  income: Cemetery trust income stays in trust and compounds. Funeral escrow interest belongs to the buyer until
+    services are rendered.
+  cancellation: Cemetery buyer may cancel on a move over 75 miles, and may cancel a casket or vault purchase any
+    time before need.
+  insurance_funding_allowed: true
+  reports:
+  - name: Annual preneed trust report to the Director
+    due:
+      kind: days_after_fiscal_year_end
+      days: 150
+      text: Within 150 days after the close of the calendar or fiscal year.
+    form_url: null
+    cpa_audit: Report certified by a CPA retained by the seller.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-710
+    id: md-pn-report-annual-preneed-trust-report-to-the-direc
+    retrieved: '2026-12-15'
+  audit_thresholds: Every cemetery preneed report is CPA certified.
+  penalties:
+  - text: Failure to deposit is a misdemeanor. Fines up to $10,000, $15,000 and $20,000 for first, second and later
+      violations.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-712
+    id: md-pn-penalty-1
+    retrieved: '2026-12-15'
+  - text: Civil penalty up to $5,000 through the Attorney General.
+    verified: true
+    source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-711
+    id: md-pn-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Cemetery preneed rule does not apply to burial space or to items delivered within 120 days (5-702, 5-705).
+sources_checked:
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-602
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-604
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-606
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-607
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-610
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-702
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-705
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-709
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-710
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-711
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-712
+- https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405
+unverified_items:
+- Regulator web page URLs.
+- Funeral pre-need annual reporting duties under Health Occupations 7-405.

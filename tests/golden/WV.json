@@ -1,0 +1,352 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Keep the minimum fund: Cemeteries organized after 1973-07-01 deposit $10,000 before selling. It may be withdrawn after another $10,000 is added.",
+    "Deposit: Greater of $10 or 10% of gross sales proceeds of any burial right or lot.",
+    "Deposit: At least 5% of gross sales proceeds of any entombment right.",
+    "Deposit: At least 5% of gross sales proceeds of any columbarium right.",
+    "Deposit timing: Not later than 30 days after the month in which the entire gross sales proceeds are received.",
+    "Penalty: Misdemeanor, fine up to $1,000, up to 1 year in county jail, or both.",
+    "Pre-need (some rules unverified): regulator is Consumer Protection Division of the Office of the Attorney General.",
+    "Trust: All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
+    "Deposit timing: Within 30 days after receipt, deposited in West Virginia.",
+    "Penalty: Willfully concealing or embezzling preneed funds is a felony, at least 3 years and up to $10,000.",
+    "Penalty: Other violations are misdemeanors, $500 to $5,000 per occurrence, up to 1 year, or both.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "Greater of $10 or 10% of gross sales proceeds of any burial right or lot.",
+      "due": "2026-06-30",
+      "fund": "Permanent endowment care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "wv-lot",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $10.00 = $10.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-lot@base",
+       "source": "https://code.wvlegislature.gov/35-5A-4/",
+       "statutes": [
+        "W. Va. Code 35-5A-4",
+        "W. Va. Code 35-5A-3 (establishment)",
+        "W. Va. Code 35-5A-6 (exemptions)",
+        "W. Va. Code 35-5A-8 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "At least 5% of gross sales proceeds of any entombment right.",
+      "due": "2026-06-30",
+      "fund": "Permanent endowment care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "wv-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "5% x $12,000.00 = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-crypt@base",
+       "source": "https://code.wvlegislature.gov/35-5A-4/",
+       "statutes": [
+        "W. Va. Code 35-5A-4",
+        "W. Va. Code 35-5A-3 (establishment)",
+        "W. Va. Code 35-5A-6 (exemptions)",
+        "W. Va. Code 35-5A-8 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "At least 5% of gross sales proceeds of any columbarium right.",
+      "due": "2026-07-30",
+      "fund": "Permanent endowment care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "wv-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-niche@base",
+       "source": "https://code.wvlegislature.gov/35-5A-4/",
+       "statutes": [
+        "W. Va. Code 35-5A-4",
+        "W. Va. Code 35-5A-3 (establishment)",
+        "W. Va. Code 35-5A-6 (exemptions)",
+        "W. Va. Code 35-5A-8 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "WV",
+    "total": "1400.00",
+    "totals": {
+     "Permanent endowment care fund": "1400.00"
+    },
+    "warnings": [
+     "S4: no WV deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "WV: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "5400.00",
+      "basis": "All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "wv-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "90% x $6,000.00 = $5,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-pn-all@base",
+       "source": "https://code.wvlegislature.gov/47-14-5/",
+       "statutes": [
+        "W. Va. Code 47-14-5",
+        "W. Va. Code 47-14-2 (definitions)",
+        "W. Va. Code 47-14-13 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3600.00",
+      "basis": "All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "wv-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "90% x $4,000.00 = $3,600.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-pn-all@base",
+       "source": "https://code.wvlegislature.gov/47-14-5/",
+       "statutes": [
+        "W. Va. Code 47-14-5",
+        "W. Va. Code 47-14-2 (definitions)",
+        "W. Va. Code 47-14-13 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "720.00",
+      "basis": "All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "wv-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "90% x $800.00 = $720.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-pn-all@base",
+       "source": "https://code.wvlegislature.gov/47-14-5/",
+       "statutes": [
+        "W. Va. Code 47-14-5",
+        "W. Va. Code 47-14-2 (definitions)",
+        "W. Va. Code 47-14-13 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1350.00",
+      "basis": "All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "wv-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "90% x $1,500.00 = $1,350.00",
+       "retrieved": "2026-12-15",
+       "rule": "wv-pn-all@base",
+       "source": "https://code.wvlegislature.gov/47-14-5/",
+       "statutes": [
+        "W. Va. Code 47-14-5",
+        "W. Va. Code 47-14-2 (definitions)",
+        "W. Va. Code 47-14-13 (penalty)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "WV",
+    "total": "11070.00",
+    "totals": {
+     "Pre-need trust": "11070.00"
+    },
+    "warnings": []
+   },
+   "reports": []
+  }
+ }
+]

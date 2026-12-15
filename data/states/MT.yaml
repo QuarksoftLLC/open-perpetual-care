@@ -1,0 +1,136 @@
+state: MT
+name: Montana
+last_reviewed: '2026-12-15'
+summary: Cemetery companies deposit at least 15% of gross proceeds of each lot, grave, crypt, niche or burial right
+  sale into a perpetual care and maintenance trust fund. All money paid on a prearranged funeral contract is held
+  in trust and deposited within 10 business days. Both fall under the Board of Funeral Service.
+perpetual_care:
+  status: required
+  program_name: Cemetery perpetual care and maintenance fund
+  regulator:
+    name: Montana Board of Funeral Service
+    url: null
+  statutes:
+  - cite: MCA 37-19-822 (cemetery perpetual care and maintenance fund)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
+    verified: true
+  - cite: MCA 37-19-803 (application, exceptions)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0030/0370-0190-0080-0030.html
+    verified: true
+  - cite: MCA 35-20-310 (cemetery associations, 15% to permanent care fund)
+    url: null
+    verified: false
+  applies_to: All Montana cemeteries and burial grounds except those listed.
+  exemptions:
+  - Owned and operated by a church or religious organization.
+  - Owned by a municipality or county.
+  - Family burial grounds where lots are not sold.
+  - Community nonprofit associations where only the bookkeeper and maintenance crew are paid.
+  minimum_fund: null
+  deposits:
+  - id: mt-any-sale
+    item: any_sale
+    description: Not less than 15% of the gross proceeds of each sale of a lot, grave space, crypt, niche or burial
+      right.
+    percent: 15
+    basis: gross_price
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: No deadline in 37-19-822. May be set by board rule.
+    verified: false
+    source: null
+    id: mt-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Must remain intact and inviolate.
+  income: Net income used only for care and maintenance of the cemetery.
+  unitrust: null
+  trustee: null
+  reports:
+  - name: Accounting or audit on board request
+    due:
+      kind: other
+      text: When the board requires it.
+    form_url: null
+    cpa_audit: Board may require an audit.
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
+    id: mt-pc-report-accounting-or-audit-on-board-request
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Board permits and inspections are in 37-19-808 and 37-19-814 (titles only seen).
+preneed:
+  status: required
+  program_name: Prearranged funeral trust
+  regulator:
+    name: Montana Board of Funeral Service
+    url: null
+  statutes:
+  - cite: MCA 37-19-827 (prearranged funeral contract, trust requirement)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html
+    verified: true
+  - cite: MCA 37-19-828 (funeral trust fund, deposit of money)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0280/0370-0190-0080-0280.html
+    verified: true
+  - cite: MCA 37-19-829 (report of entity holding deposited money)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html
+    verified: true
+  applies_to: Anyone taking money under a prearranged funeral or related services contract. Insurance-funded contracts
+    are excluded.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: All money paid is held in trust until the contract is fulfilled or terminated. Lots, graves, crypts,
+      niches and burial rights are exempt if title passes at payment.
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html
+    id: mt-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 10
+    text: Within 10 business days of receipt.
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0280/0370-0190-0080-0280.html
+    id: mt-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: None.
+  holders: Banking institution, savings or building and loan association, or credit union, in a separate account
+    with the depositor as trustee.
+  income: Interest stays in the trust under the trust agreement and board rules.
+  cancellation: Trust ends if the contract is terminated by mutual consent and money is refunded.
+  insurance_funding_allowed: true
+  reports:
+  - name: Depository annual report to the department
+    due:
+      kind: fixed_date
+      date: 02-01
+      text: Before February 1 each year, by the bank, S&L or credit union holding the money.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html
+    id: mt-pn-report-depository-annual-report-to-the-departme
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: true
+  notes: null
+sources_checked:
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/sections_index.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0030/0370-0190-0080-0030.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0280/0370-0190-0080-0280.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html
+unverified_items:
+- Perpetual care deposit deadline.
+- Perpetual care trustee requirements and annual report.
+- Penalties for both programs.
+- MCA 35-20-310 text for cemetery associations.
+- Regulator web page URL.

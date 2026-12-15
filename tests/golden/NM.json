@@ -1,0 +1,337 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Keep the minimum fund: $25,000 initial deposit to the care fund (58-17-11).",
+    "Deposit: 25% of the lot or land sales price unless the director approves less.",
+    "Deposit: 10% of the crypt sales price.",
+    "Deposit: 10% of the niche sales price.",
+    "Deposit timing: Within 30 days after the close of the month a payment is received. Installments deposit the pro rata share.",
+    "Pre-need (some rules unverified): regulator is New Mexico Office of Superintendent of Insurance.",
+    "Trust: All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+    "Penalty: Misdemeanor, fine $100 to $1,000 (unverified).",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "1250.00",
+      "basis": "25% of the lot or land sales price unless the director approves less.",
+      "due": "2026-06-30",
+      "fund": "Endowed Care Cemetery Act",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "nm-grave",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "25% x $5,000.00 = $1,250.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-grave@base",
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
+       "statutes": [
+        "NMSA 1978 Section 58-17-6",
+        "NMSA 1978 Section 58-17-11"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "10% of the crypt sales price.",
+      "due": "2026-06-30",
+      "fund": "Endowed Care Cemetery Act",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "nm-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "10% x $12,000.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-crypt@base",
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
+       "statutes": [
+        "NMSA 1978 Section 58-17-6",
+        "NMSA 1978 Section 58-17-11"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "10% of the niche sales price.",
+      "due": "2026-07-30",
+      "fund": "Endowed Care Cemetery Act",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "nm-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-niche@base",
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
+       "statutes": [
+        "NMSA 1978 Section 58-17-6",
+        "NMSA 1978 Section 58-17-11"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NM",
+    "total": "3050.00",
+    "totals": {
+     "Endowed Care Cemetery Act": "3050.00"
+    },
+    "warnings": [
+     "S4: no NM deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "NM: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "nm-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-pn-all@base",
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
+       "statutes": [
+        "NMSA 1978 Section 59A-49-6"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "nm-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-pn-all@base",
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
+       "statutes": [
+        "NMSA 1978 Section 59A-49-6"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "800.00",
+      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "nm-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-pn-all@base",
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
+       "statutes": [
+        "NMSA 1978 Section 59A-49-6"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "1500.00",
+      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "nm-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "nm-pn-all@base",
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
+       "statutes": [
+        "NMSA 1978 Section 59A-49-6"
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
+    "state": "NM",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": [
+     "Some amounts use rules not yet checked against the statute (verified: false)."
+    ]
+   },
+   "reports": []
+  }
+ }
+]

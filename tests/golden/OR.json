@@ -1,0 +1,339 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Oregon Mortuary and Cemetery Board.",
+    "Deposit: At least 15% of gross sales price per grave, minimum $5.",
+    "Deposit: At least 9% of gross sales price for a grave sold with a grave liner installed at the time of sale.",
+    "Deposit: At least 5% of gross sales price per niche.",
+    "Deposit: At least 5% of gross sales price per crypt or private mausoleum.",
+    "Deposit timing: Within 30 days from receipt of a payment. Installment sales deposit the same percent of each payment.",
+    "Pre-need (some rules unverified): regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
+    "Trust: Guaranteed contracts. Deposit 90%, provider keeps 10%.",
+    "Deposit timing: Within five business days after the provider receives the funds.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "At least 15% of gross sales price per grave, minimum $5.",
+      "due": "2026-06-09",
+      "fund": "Endowed care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "or-grave",
+      "status": "late",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $5.00 = $5.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-grave@base",
+       "source": "https://oregon.public.law/statutes/ors_97.810",
+       "statutes": [
+        "ORS 97.810",
+        "ORS 97.820"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "At least 5% of gross sales price per crypt or private mausoleum.",
+      "due": "2026-06-09",
+      "fund": "Endowed care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "or-crypt",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "5% x $12,000.00 = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-crypt@base",
+       "source": "https://oregon.public.law/statutes/ors_97.810",
+       "statutes": [
+        "ORS 97.810",
+        "ORS 97.820"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "At least 5% of gross sales price per niche.",
+      "due": "2026-07-15",
+      "fund": "Endowed care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "or-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-niche@base",
+       "source": "https://oregon.public.law/statutes/ors_97.810",
+       "statutes": [
+        "ORS 97.810",
+        "ORS 97.820"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "OR",
+    "total": "1650.00",
+    "totals": {
+     "Endowed care fund": "1650.00"
+    },
+    "warnings": [
+     "S4: no OR deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "OR: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "5400.00",
+      "basis": "Guaranteed contracts. Deposit 90%, provider keeps 10%.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "or-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "90% x $6,000.00 = $5,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-pn-all@base",
+       "source": "https://oregon.public.law/statutes/ors_97.941",
+       "statutes": [
+        "ORS 97.941",
+        "ORS 97.933"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3600.00",
+      "basis": "Guaranteed contracts. Deposit 90%, provider keeps 10%.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "or-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "90% x $4,000.00 = $3,600.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-pn-all@base",
+       "source": "https://oregon.public.law/statutes/ors_97.941",
+       "statutes": [
+        "ORS 97.941",
+        "ORS 97.933"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "720.00",
+      "basis": "Guaranteed contracts. Deposit 90%, provider keeps 10%.",
+      "due": "2026-07-02",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "or-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "90% x $800.00 = $720.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-pn-all@base",
+       "source": "https://oregon.public.law/statutes/ors_97.941",
+       "statutes": [
+        "ORS 97.941",
+        "ORS 97.933"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1350.00",
+      "basis": "Guaranteed contracts. Deposit 90%, provider keeps 10%.",
+      "due": "2026-06-26",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "or-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "90% x $1,500.00 = $1,350.00",
+       "retrieved": "2026-12-15",
+       "rule": "or-pn-all@base",
+       "source": "https://oregon.public.law/statutes/ors_97.941",
+       "statutes": [
+        "ORS 97.941",
+        "ORS 97.933"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "OR",
+    "total": "11070.00",
+    "totals": {
+     "Pre-need trust": "11070.00"
+    },
+    "warnings": []
+   },
+   "reports": []
+  }
+ }
+]

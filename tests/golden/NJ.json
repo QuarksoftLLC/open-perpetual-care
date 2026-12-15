@@ -1,0 +1,394 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is New Jersey Cemetery Board (Division of Consumer Affairs).",
+    "Keep the minimum fund: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate of authority. Not required for certain managed cemeteries under P.L.2006, c.26.",
+    "Deposit: 15% of the gross sales price on the initial sale of each grave.",
+    "Deposit: 10% of the initial sales price of a crypt in a public mausoleum.",
+    "Deposit: 10% of the initial sales price of a niche in a public mausoleum or columbarium.",
+    "Deposit: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.",
+    "Deposit: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.",
+    "Deposit: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts already paid in. Bulk sales pay on current retail price of comparable spaces.",
+    "Deposit timing: Paid monthly, by the last day of the month after the month the money was received. Installment sales may deposit when the deed issues or as payments come in.",
+    "File: Annual Report of Maintenance and Preservation Fund and Other Funds, Within 120 days after fiscal year end. A separate Building Maintenance Fund report for a public mausoleum is due in the same window. The Board may extend for good cause. (for FYE 2025-12-31: 2026-04-30) CPA: Not required by 45:27-15.",
+    "Pre-need: regulator is New Jersey State Board of Mortuary Science.",
+    "Trust: All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
+    "Deposit timing: Within 30 days of receipt. A temporary separate non-interest account may hold it until then.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of the gross sales price on the initial sale of each grave.",
+      "due": null,
+      "fund": "Maintenance and Preservation Fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "nj-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "15% x $5,000.00 = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-grave@base",
+       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "statutes": [
+        "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
+        "N.J.S.A. 45:27-13 (deposits)",
+        "N.J.S.A. 45:27-15 (annual report)",
+        "N.J.A.C. 13:44J-5.3"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "10% of the initial sales price of a crypt in a public mausoleum.",
+      "due": null,
+      "fund": "Maintenance and Preservation Fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "nj-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "10% x $12,000.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-crypt@base",
+       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "statutes": [
+        "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
+        "N.J.S.A. 45:27-13 (deposits)",
+        "N.J.S.A. 45:27-15 (annual report)",
+        "N.J.A.C. 13:44J-5.3"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "10% of the initial sales price of a niche in a public mausoleum or columbarium.",
+      "due": null,
+      "fund": "Maintenance and Preservation Fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "nj-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-niche@base",
+       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "statutes": [
+        "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
+        "N.J.S.A. 45:27-13 (deposits)",
+        "N.J.S.A. 45:27-15 (annual report)",
+        "N.J.A.C. 13:44J-5.3"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1125.00",
+      "basis": "Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.",
+      "due": null,
+      "fund": "Maintenance and Preservation Fund",
+      "note": "",
+      "ref": "25 interments",
+      "rule_id": "nj-interment",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-30",
+       "inputs": {
+        "interment_fee": "1500",
+        "interments": 25
+       },
+       "math": "greater of (3% x $1,500.00 = $45.00, minimum $20.00 = $20.00) = $45.00, x 25 interments = $1,125.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-interment@base",
+       "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/",
+       "statutes": [
+        "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
+        "N.J.S.A. 45:27-13 (deposits)",
+        "N.J.S.A. 45:27-15 (annual report)",
+        "N.J.A.C. 13:44J-5.3"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NJ",
+    "total": "3675.00",
+    "totals": {
+     "Maintenance and Preservation Fund": "3675.00"
+    },
+    "warnings": [
+     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "nj-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
+       "statutes": [
+        "N.J.A.C. 13:36-11.12",
+        "N.J.S.A. 45:7-82 to 45:7-89"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "nj-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
+       "statutes": [
+        "N.J.A.C. 13:36-11.12",
+        "N.J.S.A. 45:7-82 to 45:7-89"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "nj-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
+       "statutes": [
+        "N.J.A.C. 13:36-11.12",
+        "N.J.S.A. 45:7-82 to 45:7-89"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "nj-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "nj-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
+       "statutes": [
+        "N.J.A.C. 13:36-11.12",
+        "N.J.S.A. 45:7-82 to 45:7-89"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NJ",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 61,
+     "due": "2026-04-30",
+     "due_text": "Within 120 days after fiscal year end. A separate Building Maintenance Fund report for a public mausoleum is due in the same window. The Board may extend for good cause.",
+     "form_url": "https://www.njconsumeraffairs.gov/cem/Applications/Annual-Report-of-Maintenance-and-Preservation-Fund-and-Other-Funds.pdf",
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual Report of Maintenance and Preservation Fund and Other Funds",
+     "rule": "nj-pc-report-annual-report-of-maintenance-and-preserv@base",
+     "source": "https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

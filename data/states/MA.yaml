@@ -1,0 +1,120 @@
+state: MA
+name: Massachusetts
+last_reviewed: '2026-12-15'
+summary: No fixed share of ordinary lot sales is required for perpetual care. Community mausoleums built since 1936
+  put at least 30% of crypt sales into a separate fund. Pre-need funeral money goes into a trust or insurance within
+  5 business days after the cooling-off period.
+perpetual_care:
+  status: partial
+  program_name: Permanent care and improvement fund
+  regulator: null
+  statutes:
+  - cite: M.G.L. c. 114, Sec. 43C
+    url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
+    verified: true
+  - cite: M.G.L. c. 114, Sec. 43J (community mausoleums)
+    url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
+    verified: true
+  - cite: M.G.L. c. 114, Sec. 25 (town cemeteries)
+    url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section25
+    verified: true
+  applies_to: Private cemeteries established on or after July 1, 1936. Community mausoleums established on or after
+    July 1, 1936.
+  exemptions:
+  - Cemeteries established before July 1, 1936 (Sec. 43C).
+  - Cemeteries owned and operated by a church or religious society (Sec. 43C).
+  - Town cemeteries pay lot proceeds into the town treasury instead (Sec. 25).
+  minimum_fund: null
+  deposits:
+  - id: ma-crypt
+    item: crypt
+    fund: Community mausoleum fund (separate from the cemetery permanent care fund)
+    description: At least 30% of the proceeds of crypt sales in a community mausoleum, paid in full or in installments.
+    percent: 30
+    basis: payment
+    verified: true
+    source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
+    retrieved: '2026-12-15'
+  - id: ma-lot
+    item: other
+    description: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt
+      is paid goes to the permanent care and improvement fund.
+    verified: true
+    source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
+    retrieved: '2026-12-15'
+  deposit_deadline: null
+  principal: null
+  income: Mausoleum fund income goes to care, maintenance and improvement of the mausoleum.
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: No reporting or penalty rule was found in the sections read.
+preneed:
+  status: required
+  program_name: Pre-need funeral contracts (239 CMR 4.00)
+  regulator:
+    name: Board of Registration in Embalming and Funeral Directing
+    url: https://www.mass.gov/regulations/239-CMR-400-pre-need-funeral-contracts-and-arrangements
+  statutes:
+  - cite: 239 CMR 4.08 and 4.09
+    url: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
+    verified: true
+  - cite: M.G.L. c. 112, Sec. 84B
+    url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section84B
+    verified: false
+  applies_to: Licensed funeral establishments selling pre-need funeral contracts.
+  trust_rules:
+  - line: all
+    percent: 100
+    wholesale_multiple: null
+    description: All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance
+      policy or annuity. Not usable for operating costs, loans or collateral.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
+    id: ma-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14
+      days.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
+    id: ma-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: None found. Surplus kept by the firm only for cost-protected categories.
+  holders: A federal or state chartered bank with trust powers, or a trust company, in Massachusetts. Managed under
+    M.G.L. c. 203C.
+  income: null
+  cancellation: Refund on written cancellation to the extent 239 CMR 4.07 allows (not read).
+  insurance_funding_allowed: true
+  reports:
+  - name: Massachusetts State Board Pre-Need Funeral Contract Report
+    due:
+      kind: other
+      text: Form exists on mass.gov. Due date not confirmed.
+    form_url: https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report
+    verified: false
+    source: https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report
+    id: ma-pn-report-massachusetts-state-board-pre-need-funer
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Report form was not read, so the section is not fully verified.
+sources_checked:
+- https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section25
+- https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
+- https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
+- https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
+- https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
+unverified_items:
+- Length of the pre-need cooling-off period (239 CMR 4.07).
+- Pre-need contract report due date and content.
+- Enabling statute for 239 CMR 4.00.
+- Pre-need cemetery merchandise rules.
+- Any reporting or penalty rule for cemetery permanent care funds.
+notes: null

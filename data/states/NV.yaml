@@ -1,0 +1,173 @@
+state: NV
+name: Nevada
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries hold a permit from the Commissioner of Insurance and deposit $5 per square foot
+  of grave, $40 per niche and $125 per adult crypt within 30 days after the month of final payment. Pre-need funeral
+  and cemetery trusts must hold 125% of trust liabilities, with deposits due 15 days after month end.
+perpetual_care:
+  status: required
+  program_name: Endowment care fund
+  regulator:
+    name: Commissioner of Insurance (Administrator), Nevada Division of Insurance
+    url: https://doi.nv.gov/
+  statutes:
+  - cite: NRS 452.120
+    url: https://www.leg.state.nv.us/nrs/nrs-452.html
+    verified: true
+  - cite: NRS 452.130
+    url: https://www.leg.state.nv.us/nrs/nrs-452.html
+    verified: true
+  - cite: NRS 452.160
+    url: https://www.leg.state.nv.us/nrs/nrs-452.html
+    verified: true
+  - cite: NRS 452.165
+    url: https://www.leg.state.nv.us/nrs/nrs-452.html
+    verified: true
+  applies_to: Cemeteries holding an endowment care permit under NRS 452.050.
+  exemptions: []
+  minimum_fund:
+    amount: 25000
+    text: A new cemetery deposits an extra $25,000 before selling. It may be withdrawn at $75,000. Fund may not
+      fall below $50,000 once reached.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+  deposits:
+  - id: nv-grave
+    item: ground
+    description: $5 per square foot per grave or lawn crypt space.
+    per_sqft: 5
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  - id: nv-niche
+    item: niche
+    description: $40 per single niche in a columbarium or mausoleum.
+    flat_amount: 40
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  - id: nv-lawn-niche
+    item: other
+    description: $10 per square foot per lawn space niche.
+    per_sqft: 10
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  - id: nv-crypt
+    item: crypt
+    description: $125 per single adult crypt. Tandem crypts $125 first, $100 each added. Small crypts $60.
+    flat_amount: 125
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  - id: nv-private-mausoleum
+    item: other
+    description: 20% of the cost of each privately built mausoleum crypt.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  - id: nv-marker
+    item: other
+    description: 12 cents per square inch of top face for markers and monument foundations.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_end
+    days: 30
+    text: No later than 30 days after the end of the month in which final payment is received.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    id: nv-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Fund may not be reduced below $50,000 once reached.
+  income: Trustee compensation may not exceed 5% of annual fund income.
+  unitrust:
+    allowed: true
+    max_percent: 5
+    text: Up to 5% of start-of-year value, not leaving the fund below 80% of prior year-end value.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+  trustee: null
+  reports:
+  - name: Annual financial statement to the Administrator
+    due:
+      kind: other
+      days: null
+      text: Annually on the prescribed form with a $10 fee. Due date not captured.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    id: nv-pc-report-annual-financial-statement-to-the-admini
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Certificate of authority may be revoked after 10 days notice if the annual statement is not received.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-452.html
+    id: nv-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Pet cemeteries have separate rules under NRS 452.685 to 452.720.
+preneed:
+  status: required
+  program_name: Preneed funeral and cemetery trusts (NRS 689)
+  regulator:
+    name: Commissioner of Insurance, Nevada Division of Insurance
+    url: https://doi.nv.gov/
+  statutes:
+  - cite: NRS 689.305 to 689.325 (funeral)
+    url: https://www.leg.state.nv.us/nrs/nrs-689.html
+    verified: true
+  - cite: NRS 689.560 to 689.565 (cemetery)
+    url: https://www.leg.state.nv.us/nrs/nrs-689.html
+    verified: true
+  applies_to: Sellers of preneed funeral and cemetery contracts funded by trust.
+  trust_rules:
+  - line: services
+    percent: 75
+    description: Price less sales commission (capped at 25%) is deposited. Trust must hold 125% of trust liabilities.
+    verified: false
+    source: https://www.leg.state.nv.us/nrs/nrs-689.html
+    id: nv-pn-services
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_end
+    days: 15
+    text: Within 15 days after the end of the month in which payment was received, after deducting commission.
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-689.html
+    id: nv-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Sales commission up to 25% of price (funeral). Up to 75% (funeral) or 60% (cemetery) of earnings
+    may go to the seller.
+  holders: null
+  income: Retained earnings build a reserve to 25% (funeral) or 40% (cemetery) of trust liabilities.
+  cancellation: null
+  insurance_funding_allowed: null
+  reports:
+  - name: Quarterly trust financial statement
+    due:
+      kind: other
+      days: null
+      text: Within 15 days after the first day of each calendar quarter, with a $10 fee.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-689.html
+    id: nv-pn-report-quarterly-trust-financial-statement
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Trust percent is derived from the commission cap and is not stated directly.
+sources_checked:
+- https://www.leg.state.nv.us/nrs/nrs-452.html
+- https://www.leg.state.nv.us/nrs/nrs-689.html
+unverified_items:
+- Pre-need trust percent (derived as 100% less up to 25% commission).
+- Cemetery pre-need commission cap.
+- Endowment care annual statement due date.

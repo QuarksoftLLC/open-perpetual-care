@@ -1,0 +1,214 @@
+state: KS
+name: Kansas
+last_reviewed: '2026-12-15'
+summary: Kansas cemetery corporations put 15% of each lot price (min $25), 10% of each community mausoleum crypt
+  (min $100) and 5% of each garden crypt or niche (min $50) into a permanent maintenance fund within 30 days after
+  month end, with quarterly reports to the Secretary of State. Pre-need funeral money is 100% deposited. Cemetery
+  merchandise trusts hold 50% of retail for merchandise and 100% for burial products and services.
+perpetual_care:
+  status: required
+  program_name: Permanent maintenance fund
+  regulator:
+    name: Kansas Secretary of State
+    url: https://sos.ks.gov
+  statutes:
+  - cite: K.S.A. 17-1301c (funding requirement)
+    url: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+    verified: true
+  - cite: K.S.A. 17-1311
+    url: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011.html
+    verified: true
+  - cite: K.S.A. 17-1312 and 17-1312a to 17-1312g
+    url: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
+    verified: true
+  - cite: K.S.A. 17-1308 (initial deposit before selling lots)
+    url: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0008.html
+    verified: true
+  applies_to: Cemetery corporations and any person or firm selling land for cemetery purposes.
+  exemptions:
+  - Municipalities and bodies that can issue tax-backed bonds (K.S.A. 17-1312f).
+  - Church cemeteries selling only to members and their relatives.
+  - Nonprofit cemeteries in a county designated urban on or before March 1, 1968.
+  - Cemeteries organized before 1900 with a fund under $10,000.
+  minimum_fund:
+    amount: 10000
+    text: $10,000 plus $500 per acre over 20 acres, capped at $35,000, before selling newly acquired land.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0008.html
+  deposits:
+  - id: ks-lot
+    item: ground
+    description: 15% of the purchase price of a burial lot, not less than $25.
+    percent: 15
+    basis: gross_price
+    min_amount: 25
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+    retrieved: '2026-12-15'
+  - id: ks-community-crypt
+    item: crypt
+    description: 10% of the purchase price of a community mausoleum crypt, not less than $100.
+    percent: 10
+    basis: gross_price
+    min_amount: 100
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+    retrieved: '2026-12-15'
+  - id: ks-garden-crypt
+    item: crypt
+    description: 5% of the purchase price of a garden mausoleum crypt, not less than $50.
+    percent: 5
+    basis: gross_price
+    min_amount: 50
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+    retrieved: '2026-12-15'
+  - id: ks-niche
+    item: niche
+    description: 5% of the purchase price of a niche, not less than $50.
+    percent: 5
+    basis: gross_price
+    min_amount: 50
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_end
+    days: 30
+    text: Within 30 days following each calendar month end after the money is received.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011.html
+    id: ks-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: No part of principal may be used except for investment.
+  income: Trustee pays net income to the cemetery at least annually and reports the calculation within 30 days.
+  unitrust: null
+  trustee: Funds under $100,000 may sit in a segregated FDIC-insured CD or savings account at a Kansas institution.
+    At $100,000 or more, an irrevocable trust with a trustee is required.
+  reports:
+  - name: Quarterly report of burial space sales (cemetery to trustee and Secretary of State)
+    due:
+      kind: other
+      text: Within 30 days after each quarter end, including a no-sales report.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
+    id: ks-pc-report-quarterly-report-of-burial-space-sales-c
+    retrieved: '2026-12-15'
+  - name: Quarterly trustee report of deposits and distributions
+    due:
+      kind: other
+      text: Within 30 days after each quarter end.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
+    id: ks-pc-report-quarterly-trustee-report-of-deposits-and
+    retrieved: '2026-12-15'
+  audit_thresholds: Secretary of State may audit any cemetery at the cemetery's expense.
+  penalties:
+  - text: Misuse of the permanent maintenance fund is a severity level 7, nonperson felony.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011a.html
+    id: ks-pc-penalty-1
+    retrieved: '2026-12-15'
+  - text: Failure to register with the Secretary of State, civil penalty up to $1,000.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
+    id: ks-pc-penalty-2
+    retrieved: '2026-12-15'
+  - text: Failure to keep the fund 60 days after demand forfeits the cemetery corporation.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012d.html
+    id: ks-pc-penalty-3
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Secretary of State may charge a fee up to $30 per interment sold (K.S.A. 17-1312a(g)).
+preneed:
+  status: required
+  program_name: Prearranged funeral agreements and cemetery merchandise trust
+  regulator:
+    name: Kansas Secretary of State; Kansas State Board of Mortuary Arts
+    url: https://sos.ks.gov
+  statutes:
+  - cite: K.S.A. 16-301 to 16-305
+    url: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0002.html
+    verified: true
+  - cite: K.S.A. 16-320 to 16-323 (cemetery merchandise)
+    url: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0021.html
+    verified: true
+  applies_to: Sellers of prearranged funeral agreements and cemetery corporations selling preneed merchandise.
+  trust_rules:
+  - line: services
+    percent: 100
+    description: All money paid under a prearranged funeral agreement is deposited.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html
+    id: ks-pn-services
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 100
+    description: All money paid for funeral merchandise such as caskets and vaults is deposited.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html
+    id: ks-pn-merchandise
+    retrieved: '2026-12-15'
+  - line: cemetery_merchandise
+    percent: 50
+    description: 50% of retail price of preneed cemetery merchandise (markers, vaults, urns, undeveloped crypts).
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
+    id: ks-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  - line: cemetery_services
+    percent: 100
+    description: 100% of retail price of preneed burial products or services.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
+    id: ks-pn-cemetery-services
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 7
+    text: Funeral payments within 7 business days (30 days if the seller carries $100,000 employee dishonesty insurance).
+      Cemetery merchandise deposits within 30 days after month end.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0002.html
+    id: ks-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Cemetery installment contracts may keep payments until 25% of the merchandise price is received.
+  holders: Bank, credit union or savings and loan in a separate account; cemetery merchandise with a trustee.
+  income: Earnings stay with the funeral account until death or refund.
+  cancellation: Revocable on purchaser demand, except casket, urn, container and an indexed first $10,000 may be
+    irrevocable.
+  insurance_funding_allowed: true
+  reports:
+  - name: Quarterly cemetery merchandise report to trustee and Secretary of State
+    due:
+      kind: other
+      text: Within 30 days after each quarter end.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0021.html
+    id: ks-pn-report-quarterly-cemetery-merchandise-report-to
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Violations are misdemeanors fined $100 to $500; misappropriation of $25,000 or more is a level 7 felony.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0005.html
+    id: ks-pn-penalty-1
+    retrieved: '2026-12-15'
+  - text: Misuse of the cemetery merchandise trust fund is a severity level 7, nonperson felony.
+    verified: true
+    source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0023.html
+    id: ks-pn-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: null
+sources_checked:
+- https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
+- https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0011.html
+- https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html
+- https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0002.html
+- https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
+unverified_items:
+- Annual reporting by funeral homes to the Board of Mortuary Arts beyond K.S.A. 16-302(d).

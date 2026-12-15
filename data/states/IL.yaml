@@ -1,0 +1,143 @@
+state: IL
+name: Illinois
+last_reviewed: '2026-12-15'
+summary: The Comptroller licenses privately operated cemeteries holding care funds under the Cemetery Care Act.
+  Annual reports are due 75 days after fiscal year end, with a $5 per day late penalty. Deposit percentages could
+  not be read because the ILGA statute site was unreachable. Pre-need funeral and cemetery trusts are also Comptroller
+  licensed; trust percentages are unverified.
+perpetual_care:
+  status: required
+  program_name: Cemetery care fund (Cemetery Care Act)
+  regulator:
+    name: Illinois Office of the Comptroller
+    url: https://illinoiscomptroller.gov/constituent-services/public-services-community-programs/place
+  statutes:
+  - cite: 760 ILCS 100 (Cemetery Care Act)
+    url: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1057&ChapterID=61
+    verified: false
+  - cite: 760 ILCS 100/12
+    url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    verified: true
+  applies_to: Licensed cemeteries that accept care funds.
+  exemptions:
+  - Licensees holding under $15,000 in care funds are excused from the bond (760 ILCS 100/9(c)).
+  minimum_fund: null
+  deposits: []
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Not captured. Statute site unreachable.
+    verified: false
+    source: null
+    id: il-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: Funds over $500,000 must be held by independent trustee(s) (760 ILCS 100/3). Fidelity bond or letter
+    of credit of the greater of 10% of care funds (excluding the first $15,000) or $1,000.
+  reports:
+  - name: Illinois Cemetery Care Act Annual Report PLUS Bank Confirmation
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: 75 days after fiscal year end. 60 day extension on written request. $10 fee.
+    form_url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    cpa_audit: null
+    verified: true
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    id: il-pc-report-illinois-cemetery-care-act-annual-report
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: $5 for each day the annual report is late (760 ILCS 100/12).
+    per_day: 5
+    verified: true
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    id: il-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: false
+  notes: Cemetery Oversight Act (225 ILCS 411, IDFPR) covers operations, not trust money (lead only).
+preneed:
+  status: required
+  program_name: Funeral or Burial Funds Act and Pre-Need Cemetery Sales Act
+  regulator:
+    name: Illinois Office of the Comptroller
+    url: https://illinoiscomptroller.gov/constituent-services/public-services-community-programs/place
+  statutes:
+  - cite: 225 ILCS 45 (Funeral or Burial Funds Act)
+    url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    verified: true
+  - cite: 815 ILCS 390 (Illinois Pre-Need Cemetery Sales Act)
+    url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    verified: true
+  applies_to: Funeral and burial fund licensees and pre-need cemetery sellers.
+  trust_rules:
+  - line: services
+    percent: 85
+    description: Funeral contracts, 85% per GAO-12-91SP (2011). Not confirmed in statute.
+    verified: false
+    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    id: il-pn-services
+    retrieved: '2026-12-15'
+  - line: cemetery_merchandise
+    percent: 50
+    description: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.
+    verified: false
+    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    id: il-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline: null
+  seller_retention: null
+  holders: Corporate fiduciary or trustee with a written agreement with the licensee.
+  income: null
+  cancellation: null
+  insurance_funding_allowed: true
+  reports:
+  - name: Funeral or Burial Funds Act Annual Report PLUS Bank Confirmation
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: 75 days after fiscal year end, 60 day extension on request.
+    form_url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    cpa_audit: null
+    verified: true
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    id: il-pn-report-funeral-or-burial-funds-act-annual-repor
+    retrieved: '2026-12-15'
+  - name: Illinois Pre-Need Cemetery Sales Act Annual Report PLUS Bank Confirmation
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: 75 days after fiscal year end, 60 day extension on request.
+    form_url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    cpa_audit: null
+    verified: true
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    id: il-pn-report-illinois-pre-need-cemetery-sales-act-ann
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Late report. $5 per day for days 1 to 15, $10 for 16 to 30, $15 for 31 to 45, $20 from day 46 (225 ILCS
+      45/3, 815 ILCS 390/20).
+    per_day: 5
+    verified: true
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    id: il-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: false
+  notes: The pre-need cemetery form references 50% performance bonds for pre-construction trust funds.
+sources_checked:
+- https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+- https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/FuneralBurialFundsAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+- https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+- https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1057&ChapterID=61 (unreachable, TLS and connect failure)
+- https://law.justia.com/codes/illinois/chapter-760/act-760-ilcs-100/ (HTTP 403)
+- https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-3.html (HTTP 403)
+unverified_items:
+- Care fund deposit amounts per grave, crypt and niche (760 ILCS 100).
+- Care fund deposit deadline.
+- Funeral pre-need trust percentage (85% per GAO 2011).
+- Pre-need cemetery trust percentage (50% per GAO 2011).
+- Pre-need deposit deadlines.
+- Cancellation and seller retention rules.

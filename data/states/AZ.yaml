@@ -1,0 +1,112 @@
+state: AZ
+name: Arizona
+last_reviewed: '2026-12-15'
+summary: Endowed-care cemeteries deposit $2.75 per square foot of grave, $36 per niche and $120 per crypt within
+  30 days after the contract is paid in full, and may add up to 15% voluntarily. Prearranged funeral money funded
+  by trust is deposited within five business days.
+perpetual_care:
+  status: required
+  program_name: Endowed-care fund
+  regulator:
+    name: Arizona Department of Real Estate
+    url: https://azre.gov/
+  statutes:
+  - cite: A.R.S. 32-2194.28
+    url: https://www.azleg.gov/ars/32/02194-28.htm
+    verified: true
+  - cite: A.R.S. 32-2194.26 (initial deposit)
+    url: https://azleg.gov/ars/32/02194-26.htm
+    verified: false
+  applies_to: Perpetual or endowed-care cemeteries.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: az-grave
+    item: ground
+    description: $2.75 per square foot per grave.
+    per_sqft: 2.75
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-28.htm
+    retrieved: '2026-12-15'
+  - id: az-niche
+    item: niche
+    description: $36 per niche.
+    flat_amount: 36
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-28.htm
+    retrieved: '2026-12-15'
+  - id: az-crypt
+    item: crypt
+    description: $120 per crypt.
+    flat_amount: 120
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-28.htm
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 30
+    text: Within 30 days after the purchase contract is paid in full.
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-28.htm
+    id: az-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Trust stays permanently intact. Only income is spent on care (A.R.S. 32-2194.27, unverified).
+  income: null
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: A cemetery may voluntarily deposit up to 15% of gross price.
+preneed:
+  status: required
+  program_name: Prearranged funeral agreements funded by trust
+  regulator:
+    name: Department of Insurance and Financial Institutions
+    url: https://difi.az.gov/
+  statutes:
+  - cite: A.R.S. 32-1391.05
+    url: https://www.azleg.gov/ars/32/01391-05.htm
+    verified: true
+  - cite: A.R.S. 32-1391.06 (service fees)
+    url: https://www.azleg.gov/ars/32/01391-06.htm
+    verified: false
+  applies_to: Funeral establishments selling prearranged funeral agreements funded by trust.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply
+      (unverified).
+    verified: true
+    source: https://www.azleg.gov/ars/32/01391-05.htm
+    id: az-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 5
+    text: Within five business days. Fixed-price agreements within 21 calendar days or 15 business days, whichever
+      is shorter.
+    verified: true
+    source: https://www.azleg.gov/ars/32/01391-05.htm
+    id: az-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Initial service fee up to 15% of total (A.R.S. 32-1391.06, unverified).
+  holders: Federally insured accounts up to the insurance limit, or direct US government obligations.
+  income: null
+  cancellation: null
+  insurance_funding_allowed: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Annual report under A.R.S. 32-1391.16 not read.
+sources_checked:
+- https://www.azleg.gov/ars/32/02194-28.htm
+- https://www.azleg.gov/ars/32/01391-05.htm
+unverified_items:
+- Initial endowed-care fund deposit (A.R.S. 32-2194.26).
+- Pre-need 15% service fee (A.R.S. 32-1391.06).
+- Pre-need annual report (A.R.S. 32-1391.16).
+- Pre-need cemetery merchandise trust rules.
+- Reports and penalties for endowed care.

@@ -1,0 +1,112 @@
+state: HI
+name: Hawaii
+last_reviewed: '2026-12-15'
+summary: Hawaii cemetery authorities selling perpetual care transfer at least $1 per square foot of interment space,
+  $50 per crypt and $15 per niche to a trustee within 30 days of final payment. Pre-need sellers trust all payments
+  after acquisition costs (at most 30% of price) within 30 days. Licensed by the DCCA director.
+perpetual_care:
+  status: required
+  program_name: Perpetual care fund
+  regulator:
+    name: Director of Commerce and Consumer Affairs (DCCA)
+    url: https://cca.hawaii.gov/pvl/
+  statutes:
+  - cite: HRS 441-38
+    url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    verified: true
+  - cite: HRS 441-37 and 441-39
+    url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0037.htm
+    verified: true
+  applies_to: Cemetery authorities selling perpetual care.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: hi-ground
+    item: ground
+    description: Amount stated in contract, but not less than $1 per square foot of interment space.
+    per_sqft: 1
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    retrieved: '2026-12-15'
+  - id: hi-crypt
+    item: crypt
+    description: Not less than $50 per mausoleum crypt.
+    min_amount: 50
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    retrieved: '2026-12-15'
+  - id: hi-niche
+    item: niche
+    description: Not less than $15 per niche.
+    min_amount: 15
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 30
+    text: Not later than 30 days after receipt of final payment of the purchase price.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    id: hi-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Principal invested and never reduced.
+  income: Paid to the cemetery on vouchers for reasonable care costs; reserves allowed; surplus becomes principal.
+  unitrust: null
+  trustee: Bank or trust company authorized in Hawaii, or an unaffiliated board of trustees with a $100,000 bond.
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: A $50,000 license bond is required (HRS 441-22).
+preneed:
+  status: required
+  program_name: Pre-need trust
+  regulator:
+    name: Director of Commerce and Consumer Affairs (DCCA)
+    url: https://cca.hawaii.gov/pvl/
+  statutes:
+  - cite: HRS 441-38(b)
+    url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    verified: true
+  - cite: HRS 441-39(b)
+    url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
+    verified: true
+  applies_to: Cemetery authorities selling pre-need interment and pre-need funeral authorities.
+  trust_rules:
+  - line: all
+    percent: 70
+    description: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus
+      cost. At least 70% of price is trusted.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    id: hi-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Not later than 30 days after receipt of payment.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+    id: hi-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Lesser of 30% of contract price or contract price minus cost of services.
+  holders: Bank or trust company in Hawaii, or a qualified board of trustees.
+  income: null
+  cancellation: Principal withdrawn only for services provided or contractual refund.
+  insurance_funding_allowed: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: capitol.hawaii.gov blocked the fetch (Cloudflare); data.capitol.hawaii.gov mirror used.
+sources_checked:
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0022.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0037.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
+unverified_items:
+- Annual report requirements and due dates (perpetual care and pre-need).
+- Penalties under HRS 441.
+- Exemptions from HRS 441.
+- Whether insurance-funded pre-need is allowed.

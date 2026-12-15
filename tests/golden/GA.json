@@ -1,0 +1,343 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
+    "Keep the minimum fund: Initial deposit of $10,000 to the irrevocable trust (older code text).",
+    "Deposit: 15% of the sales price of each burial right. Statute minimum $50, CPI-indexed by the Secretary of State (reported $75).",
+    "Deposit: 7.5% of the total sales price of mausoleums and crypts.",
+    "Deposit: 7.5% of the total sales price of niches, columbaria and urns.",
+    "Deposit timing: Not later than 30 days after the last day of the month of payment. Installment deposits completed within six years.",
+    "File: Trustee annual financial report to the Secretary of State, Yearly; due date not confirmed.",
+    "Pre-need (some rules unverified): regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
+    "Trust: 100% of the sales price of preneed funeral services.",
+    "Trust: Full amount of cash advance items.",
+    "Trust: Caskets: at least 100% of sales price and not less than 110% of wholesale.",
+    "Trust: Monuments and other non-casket merchandise: at least 35% of price, not less than 120% of wholesale. Installation cost 100%.",
+    "Trust: Preneed burial services: at least 35% of sales price.",
+    "Deposit timing: Not later than 30 days after the last day of the month the payment is received.",
+    "File: Trustee annual financial report to the Secretary of State, Yearly; due date not confirmed.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of the sales price of each burial right. Statute minimum $50, CPI-indexed by the Secretary of State (reported $75).",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "ga-burial-right",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $50.00 = $50.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-burial-right@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
+       "statutes": [
+        "O.C.G.A. 10-14-6",
+        "Ga. Comp. R. & Regs. r. 590-3-3-.05"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "900.00",
+      "basis": "7.5% of the total sales price of mausoleums and crypts.",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ga-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "7.5% x $12,000.00 = $900.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-crypt@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
+       "statutes": [
+        "O.C.G.A. 10-14-6",
+        "Ga. Comp. R. & Regs. r. 590-3-3-.05"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "450.00",
+      "basis": "7.5% of the total sales price of niches, columbaria and urns.",
+      "due": "2026-07-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "ga-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "7.5% x $3,000.00 = $225.00, x 2 units = $450.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-niche@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
+       "statutes": [
+        "O.C.G.A. 10-14-6",
+        "Ga. Comp. R. & Regs. r. 590-3-3-.05"
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
+    "state": "GA",
+    "total": "2100.00",
+    "totals": {
+     "Perpetual care trust fund": "2100.00"
+    },
+    "warnings": [
+     "S4: no GA deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "GA: no per-interment deposit rule in the dataset.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "100% of the sales price of preneed funeral services.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ga-pn-services",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-pn-services@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
+       "statutes": [
+        "O.C.G.A. 10-14-7"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "4000.00",
+      "basis": "Caskets: at least 100% of sales price and not less than 110% of wholesale.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ga-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "greater of (100% x $4,000.00 = $4,000.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-pn-merchandise@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
+       "statutes": [
+        "O.C.G.A. 10-14-7"
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "800.00",
+      "basis": "Full amount of cash advance items.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ga-pn-cash-advance",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ga-pn-cash-advance@base",
+       "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
+       "statutes": [
+        "O.C.G.A. 10-14-7"
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
+    "state": "GA",
+    "total": "10800.00",
+    "totals": {
+     "Pre-need trust": "10800.00"
+    },
+    "warnings": [
+     "P4: no GA trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Yearly; due date not confirmed.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Trustee annual financial report to the Secretary of State",
+     "rule": "ga-pc-report-trustee-annual-financial-report-to-the-s@base",
+     "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
+     "status": "check",
+     "verified": false
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Yearly; due date not confirmed.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Trustee annual financial report to the Secretary of State",
+     "rule": "ga-pn-report-trustee-annual-financial-report-to-the-s@base",
+     "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
+     "status": "check",
+     "verified": false
+    }
+   ]
+  }
+ }
+]

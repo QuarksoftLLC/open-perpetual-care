@@ -1,0 +1,153 @@
+state: WV
+name: West Virginia
+last_reviewed: '2026-12-15'
+summary: 'West Virginia perpetual care cemeteries keep a permanent endowment care fund: the greater of $10 or 10%
+  of each burial right or lot sale, and at least 5% of entombment and columbarium rights, within 30 days after the
+  month the full price is received. Preneed funeral funds are deposited within 30 days, less up to 10% the seller
+  may keep. The Attorney General''s Consumer Protection Division administers preneed.'
+perpetual_care:
+  status: required
+  program_name: Permanent endowment care fund
+  regulator: null
+  statutes:
+  - cite: W. Va. Code 35-5A-4
+    url: https://code.wvlegislature.gov/35-5A-4/
+    verified: true
+  - cite: W. Va. Code 35-5A-3 (establishment)
+    url: https://code.wvlegislature.gov/35-5A-3/
+    verified: true
+  - cite: W. Va. Code 35-5A-6 (exemptions)
+    url: https://code.wvlegislature.gov/35-5A-6/
+    verified: true
+  - cite: W. Va. Code 35-5A-8 (penalties)
+    url: https://code.wvlegislature.gov/35-5A-8/
+    verified: true
+  applies_to: Perpetual care cemeteries in West Virginia.
+  exemptions:
+  - Private or family cemeteries not offering lots for public sale.
+  - Cemeteries owned and operated entirely by churches, religious societies, established fraternal organizations,
+    municipalities or other subdivisions of the state.
+  - National cemeteries.
+  minimum_fund:
+    amount: 10000
+    text: Cemeteries organized after 1973-07-01 deposit $10,000 before selling. It may be withdrawn after another
+      $10,000 is added.
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-3/
+  deposits:
+  - id: wv-lot
+    item: ground
+    description: Greater of $10 or 10% of gross sales proceeds of any burial right or lot.
+    percent: 10
+    basis: gross_price
+    min_amount: 10
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-4/
+    retrieved: '2026-12-15'
+  - id: wv-crypt
+    item: crypt
+    description: At least 5% of gross sales proceeds of any entombment right.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-4/
+    retrieved: '2026-12-15'
+  - id: wv-niche
+    item: niche
+    description: At least 5% of gross sales proceeds of any columbarium right.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-4/
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_paid_in_full
+    days: 30
+    text: Not later than 30 days after the month in which the entire gross sales proceeds are received.
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-4/
+    id: wv-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Invested by the trustee to produce income.
+  income: Used for maintenance, improvement and preservation of the grounds, lots, buildings and equipment.
+  unitrust: null
+  trustee: A federally insured trust company or bank with trust powers. Nonresident trustees must post bond.
+  reports: []
+  audit_thresholds: null
+  penalties:
+  - text: Misdemeanor, fine up to $1,000, up to 1 year in county jail, or both.
+    verified: true
+    source: https://code.wvlegislature.gov/35-5A-8/
+    id: wv-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: false
+  notes: Article 35-5A names no state regulator or report. Section left unverified because no report rule was found.
+preneed:
+  status: required
+  program_name: Preneed funeral contracts (W. Va. Code 47-14)
+  regulator:
+    name: Consumer Protection Division of the Office of the Attorney General
+    url: https://ago.wv.gov/consumerprotection
+  statutes:
+  - cite: W. Va. Code 47-14-5
+    url: https://code.wvlegislature.gov/47-14-5/
+    verified: true
+  - cite: W. Va. Code 47-14-2 (definitions)
+    url: https://code.wvlegislature.gov/47-14-2/
+    verified: true
+  - cite: W. Va. Code 47-14-13 (penalty)
+    url: https://code.wvlegislature.gov/47-14-13/
+    verified: true
+  applies_to: Preneed funeral contracts entered after 1983-06-07.
+  trust_rules:
+  - line: all
+    percent: 90
+    wholesale_multiple: null
+    description: All funds collected, less up to 10% of the original contract amount the seller may keep for selling
+      costs and overhead.
+    verified: true
+    source: https://code.wvlegislature.gov/47-14-5/
+    id: wv-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt, deposited in West Virginia.
+    verified: true
+    source: https://code.wvlegislature.gov/47-14-5/
+    id: wv-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Up to 10% of the total original contract amount, exempt from trust and refund.
+  holders: Insured bank, savings institution, building and loan or credit union in WV, or a WV bank or trust company
+    under a trust instrument.
+  income: Covered by W. Va. Code 47-14-7 (not read).
+  cancellation: Not captured.
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: Accounts subject to periodic examination by the Division of Banking.
+  penalties:
+  - text: Willfully concealing or embezzling preneed funds is a felony, at least 3 years and up to $10,000.
+    verified: true
+    source: https://code.wvlegislature.gov/47-14-13/
+    id: wv-pn-penalty-1
+    retrieved: '2026-12-15'
+  - text: Other violations are misdemeanors, $500 to $5,000 per occurrence, up to 1 year, or both.
+    verified: true
+    source: https://code.wvlegislature.gov/47-14-13/
+    id: wv-pn-penalty-2
+    retrieved: '2026-12-15'
+  verified: false
+  notes: Annual report duties likely sit in Division legislative rules, not read this pass.
+sources_checked:
+- https://code.wvlegislature.gov/35-5A-3/
+- https://code.wvlegislature.gov/35-5A-4/
+- https://code.wvlegislature.gov/35-5A-5/
+- https://code.wvlegislature.gov/35-5A-6/
+- https://code.wvlegislature.gov/35-5A-8/
+- https://code.wvlegislature.gov/47-14-2/
+- https://code.wvlegislature.gov/47-14-5/
+- https://code.wvlegislature.gov/47-14-13/
+unverified_items:
+- Any state regulator or annual report for perpetual care funds.
+- Preneed annual report and rules (W. Va. Code 47-14-9 legislative rules).
+- Preneed income and cancellation terms (47-14-6, 47-14-7).

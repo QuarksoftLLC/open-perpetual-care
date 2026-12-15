@@ -1,0 +1,122 @@
+state: OR
+name: Oregon
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries deposit 15% of each grave sale (minimum $5), 9% if sold with a grave liner, and
+  5% for niches, crypts and private mausoleums, within 30 days of each payment. Pre-need sellers trust 90% of guaranteed
+  contracts and 100% of nonguaranteed contracts within five business days.
+perpetual_care:
+  status: required
+  program_name: Endowed care fund
+  regulator:
+    name: Oregon Mortuary and Cemetery Board
+    url: https://www.oregon.gov/mortbd/
+  statutes:
+  - cite: ORS 97.810
+    url: https://oregon.public.law/statutes/ors_97.810
+    verified: true
+  - cite: ORS 97.820
+    url: https://oregon.public.law/statutes/ors_97.820
+    verified: true
+  applies_to: Endowed care cemeteries.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: or-grave
+    item: ground
+    description: At least 15% of gross sales price per grave, minimum $5.
+    percent: 15
+    basis: gross_price
+    min_amount: 5
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.810
+    retrieved: '2026-12-15'
+  - id: or-grave-liner
+    item: other
+    description: At least 9% of gross sales price for a grave sold with a grave liner installed at the time of sale.
+    percent: 9
+    basis: gross_price
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.810
+    retrieved: '2026-12-15'
+  - id: or-niche
+    item: niche
+    description: At least 5% of gross sales price per niche.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.810
+    retrieved: '2026-12-15'
+  - id: or-crypt
+    item: crypt
+    description: At least 5% of gross sales price per crypt or private mausoleum.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.810
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days from receipt of a payment. Installment sales deposit the same percent of each payment.
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.810
+    id: or-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: All endowed care funds are held solely by a trustee or custodian.
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: null
+preneed:
+  status: required
+  program_name: Prearrangement and preconstruction trust
+  regulator:
+    name: Oregon Department of Consumer and Business Services, Division of Financial Regulation
+    url: https://dfr.oregon.gov/
+  statutes:
+  - cite: ORS 97.941
+    url: https://oregon.public.law/statutes/ors_97.941
+    verified: true
+  - cite: ORS 97.933
+    url: https://oregon.public.law/statutes/ors_97.933
+    verified: true
+  applies_to: Certified providers selling prearrangement or preconstruction contracts.
+  trust_rules:
+  - line: all
+    percent: 90
+    description: Guaranteed contracts. Deposit 90%, provider keeps 10%.
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.941
+    id: or-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 5
+    text: Within five business days after the provider receives the funds.
+    verified: true
+    source: https://oregon.public.law/statutes/ors_97.941
+    id: or-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: 10% on guaranteed contracts. None on nonguaranteed contracts, which trust 100% of amounts received.
+  holders: Master trustee or depository.
+  income: null
+  cancellation: null
+  insurance_funding_allowed: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: ORS 97.933 requires an annual report; due date not captured.
+sources_checked:
+- https://oregon.public.law/statutes/ors_97.810
+- https://oregon.public.law/statutes/ors_97.820
+- https://oregon.public.law/statutes/ors_97.941
+- https://oregon.public.law/statutes/ors_97.933
+unverified_items:
+- Regulator for pre-need trusts (DFR name is from memory, not confirmed on a page).
+- Endowed care reports and penalties.
+- Pre-need annual report due date and penalties.

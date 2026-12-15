@@ -1,0 +1,224 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: no state trust rule in the dataset (none). Confirm with the regulator.",
+    "Pre-need: regulator is Alaska Department of Law, Consumer Protection Unit.",
+    "Trust: All money received goes into a separate trust in the person's name at an insured institution.",
+    "Deposit timing: Within 5 days of receipt.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [],
+    "state": "AK",
+    "total": "0.00",
+    "totals": {},
+    "warnings": [
+     "Alaska: no state perpetual care trust rule in the dataset (status none)."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All money received goes into a separate trust in the person's name at an insured institution.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ak-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ak-pn-all@base",
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
+       "statutes": [
+        "AS 45.50.471(b)(24)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All money received goes into a separate trust in the person's name at an insured institution.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ak-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ak-pn-all@base",
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
+       "statutes": [
+        "AS 45.50.471(b)(24)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "All money received goes into a separate trust in the person's name at an insured institution.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ak-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ak-pn-all@base",
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
+       "statutes": [
+        "AS 45.50.471(b)(24)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "All money received goes into a separate trust in the person's name at an insured institution.",
+      "due": "2026-06-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "ak-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "ak-pn-all@base",
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
+       "statutes": [
+        "AS 45.50.471(b)(24)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "AK",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": []
+  }
+ }
+]

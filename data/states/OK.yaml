@@ -1,0 +1,114 @@
+state: OK
+name: Oklahoma
+last_reviewed: '2026-12-15'
+summary: For-profit perpetual care cemeteries trust at least 10% of each burial space price within 30 days after
+  the month of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid
+  funeral benefits are also permitted by the Department, but the trust percentage was not confirmed.
+perpetual_care:
+  status: required
+  program_name: Perpetual Care Fund Act
+  regulator:
+    name: Oklahoma Insurance Department
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+  statutes:
+  - cite: 36 O.S. Sections 7101 to 7112
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    verified: true
+  - cite: 36 O.S. Section 7103
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    verified: true
+  applies_to: Cemeteries selling burial spaces with perpetual care, other than exempt entities.
+  exemptions:
+  - Municipal, religious, fraternal or nonprofit entities
+  - Free community burial grounds and county cemetery associations
+  - Indian tribal cemeteries on tribal land
+  - Charitable or eleemosynary institutions
+  minimum_fund: null
+  deposits:
+  - id: ok-burial-space
+    item: any_sale
+    description: Not less than 10% of the purchase price of each burial space.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 30
+    text: Within 30 days after the end of the month the final payment on the burial space is received.
+    verified: true
+    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    id: ok-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: Invested under the Oklahoma Trust Act (36 O.S. 7105).
+  reports:
+  - name: Perpetual care annual report
+    due:
+      kind: fixed_date
+      date: 03-15
+      text: March 15, filed electronically, covering January to December. $200 fee.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    id: ok-pc-report-perpetual-care-annual-report
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Fines up to $1,000 per occurrence after a hearing (36 O.S. 7112(B)).
+    verified: true
+    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    id: ok-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Formerly 8 O.S. 161 et seq., renumbered to Title 36 in 2010.
+preneed:
+  status: required
+  program_name: Prepaid funeral benefits permit
+  regulator:
+    name: Oklahoma Insurance Department
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+  statutes:
+  - cite: 36 O.S. Sections 6121 to 6136.18
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+    verified: true
+  - cite: OAC 365:25-9-1 to 365:25-9-8
+    url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+    verified: true
+  applies_to: Sellers of prepaid funeral benefits.
+  trust_rules: []
+  deposit_deadline: null
+  seller_retention: null
+  holders: Financial institution under a trust agreement. Cash bond, fidelity bond or letter of credit of $300,000
+    or 15% of funds collected, whichever is less.
+  income: null
+  cancellation: null
+  insurance_funding_allowed: true
+  reports:
+  - name: Prepaid funeral annual report
+    due:
+      kind: with_license_renewal
+      text: Filed at permit renewal (36 O.S. 6129).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+    id: ok-pn-report-prepaid-funeral-annual-report
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Disposition of funds is in 36 O.S. 6125, which was blocked (403) at Justia and 503 at FindLaw.
+sources_checked:
+- https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+- https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+- https://law.justia.com/codes/oklahoma/title-36/section-36-7103/ (blocked 403)
+- https://law.justia.com/codes/oklahoma/title-36/section-36-6125/ (blocked 403)
+unverified_items:
+- Prepaid funeral trust percentage and deposit deadline (36 O.S. 6125).
+- Perpetual care minimum fund.
+- Perpetual care principal and income rules.

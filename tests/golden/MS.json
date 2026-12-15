@@ -1,0 +1,342 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Mississippi Secretary of State.",
+    "Keep the minimum fund: New cemeteries after July 1, 2009 deposit $25,000 before first sale or burial, refunded once deposits reach $50,000.",
+    "Deposit: 15% of sale price or 40 cents per square foot, whichever is greater.",
+    "Deposit: Community mausoleum crypt, 5% of sale price or $50, whichever is greater.",
+    "Deposit: Community columbarium niche, 5% of sale price or $10, whichever is greater.",
+    "Deposit: Private mausoleum, 15% of the ground price plus 5% of the mausoleum invoice price.",
+    "Deposit timing: By the fifth day of the month after funds are received. Installments trusted on each payment.",
+    "File: Cemetery annual report to the Secretary of State, By March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31) CPA: Independent audit before any sale or transfer of the cemetery.",
+    "File: Trustee accounting of the perpetual care fund, By March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31)",
+    "Penalty: $10 per day late fee for late reports.",
+    "Penalty: Up to $1,000 per occurrence for any violation (41-43-7).",
+    "Pre-need: regulator is Mississippi Secretary of State.",
+    "Trust: At least 85% of funds received for funeral services.",
+    "Trust: At least 85% of funds received for funeral merchandise.",
+    "Deposit timing: By the fifth day of the month after funds are received.",
+    "File: Preneed establishment annual sales report, By March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31)",
+    "File: Trust institution statement of trust activity, By March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31)",
+    "Penalty: $100 per day for a late establishment report.",
+    "Penalty: Trust institution late statement penalty up to $500 per year.",
+    "Penalty: Administrative penalty up to $1,000 per violation, $10,000 total per proceeding (75-63-69).",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of sale price or 40 cents per square foot, whichever is greater.",
+      "due": "2026-06-05",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "ms-ground",
+      "status": "late",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, $0.40/sq ft x 200 sq ft = $80.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "ms-ground@base",
+       "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
+       "statutes": [
+        "Miss. Code Ann. Section 41-43-37",
+        "Miss. Code Ann. Section 41-43-38"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "Community mausoleum crypt, 5% of sale price or $50, whichever is greater.",
+      "due": "2026-06-05",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ms-crypt",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "ms-crypt@base",
+       "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
+       "statutes": [
+        "Miss. Code Ann. Section 41-43-37",
+        "Miss. Code Ann. Section 41-43-38"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "Community columbarium niche, 5% of sale price or $10, whichever is greater.",
+      "due": "2026-07-05",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "ms-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (5% x $3,000.00 = $150.00, minimum $10.00 = $10.00) = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "ms-niche@base",
+       "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
+       "statutes": [
+        "Miss. Code Ann. Section 41-43-37",
+        "Miss. Code Ann. Section 41-43-38"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MS",
+    "total": "1650.00",
+    "totals": {
+     "Perpetual care trust fund": "1650.00"
+    },
+    "warnings": [
+     "S4: no MS deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "MS: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "5100.00",
+      "basis": "At least 85% of funds received for funeral services.",
+      "due": "2026-06-05",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ms-pn-services",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "85% x $6,000.00 = $5,100.00",
+       "retrieved": "2026-12-15",
+       "rule": "ms-pn-services@base",
+       "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
+       "statutes": [
+        "Miss. Code Ann. Section 75-63-59",
+        "Miss. Code Ann. Section 75-63-67"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3400.00",
+      "basis": "At least 85% of funds received for funeral merchandise.",
+      "due": "2026-06-05",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ms-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "85% x $4,000.00 = $3,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "ms-pn-merchandise@base",
+       "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
+       "statutes": [
+        "Miss. Code Ann. Section 75-63-59",
+        "Miss. Code Ann. Section 75-63-67"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MS",
+    "total": "8500.00",
+    "totals": {
+     "Pre-need trust": "8500.00"
+    },
+    "warnings": [
+     "P3: no MS trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no MS trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "By March 31 for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": "910.00",
+     "program": "perpetual_care",
+     "report": "Cemetery annual report to the Secretary of State",
+     "rule": "ms-pc-report-cemetery-annual-report-to-the-secretary-@base",
+     "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "By March 31 for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": "910.00",
+     "program": "perpetual_care",
+     "report": "Trustee accounting of the perpetual care fund",
+     "rule": "ms-pc-report-trustee-accounting-of-the-perpetual-care@base",
+     "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "By March 31 for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": "9100.00",
+     "program": "preneed",
+     "report": "Preneed establishment annual sales report",
+     "rule": "ms-pn-report-preneed-establishment-annual-sales-repor@base",
+     "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "By March 31 for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": "9100.00",
+     "program": "preneed",
+     "report": "Trust institution statement of trust activity",
+     "rule": "ms-pn-report-trust-institution-statement-of-trust-act@base",
+     "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

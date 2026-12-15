@@ -1,0 +1,175 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Wyoming Department of Insurance.",
+    "Keep the minimum fund: Initial $10,000 cash. After the fund reaches $20,000, $1,000 may be withdrawn per $2,000 added, with commissioner approval.",
+    "Deposit: At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).",
+    "Deposit timing: Within 30 days after the close of the month the payment was received. Pro rata on installments.",
+    "File: Privately Owned Cemetery Annual Report, On or before March 1 each year. 30-day extension on written request. $60 renewal fee. (for FYE 2025-12-31: 2026-03-01)",
+    "Penalty: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).",
+    "Pre-need (some rules unverified): regulator is Wyoming Department of Insurance.",
+    "File: Preneed annual trust report and license renewal, No later than March 1 each year. 30-day extension on written request. (for FYE 2025-12-31: 2026-03-01)",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "180.00",
+      "basis": "At least 90 cents per square foot of lot sold (secondary text of W.S. 35-8-103, not confirmed).",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund (privately owned cemeteries)",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "wy-lot-sqft",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "$0.90/sq ft x 200 sq ft = $180.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-lot-sqft@base",
+       "source": "https://law.counselstack.com/statute/wy/8/35-8-103",
+       "statutes": [
+        "W.S. 35-8-103 (perpetual care fund)",
+        "W.S. 35-8-404 (mausoleum and columbarium trust)",
+        "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
+    "state": "WY",
+    "total": "180.00",
+    "totals": {
+     "Perpetual care trust fund (privately owned cemeteries)": "180.00"
+    },
+    "warnings": [
+     "S2: no WY deposit rule in effect on 2026-05-10 for item 'crypt'.",
+     "S3: no WY deposit rule in effect on 2026-06-15 for item 'niche'.",
+     "S4: no WY deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "WY: no per-interment deposit rule in the dataset.",
+     "Some amounts use rules not yet checked against the statute (verified: false)."
+    ]
+   },
+   "preneed": {
+    "lines": [],
+    "state": "WY",
+    "total": "0.00",
+    "totals": {},
+    "warnings": [
+     "P1: no WY trust rule in effect on 2026-05-10 for line 'services'.",
+     "P2: no WY trust rule in effect on 2026-05-10 for line 'merchandise'.",
+     "P3: no WY trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no WY trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "On or before March 1 each year. 30-day extension on written request. $60 renewal fee.",
+     "form_url": "https://doi.wyo.gov/companies/cemeteries",
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Privately Owned Cemetery Annual Report",
+     "rule": "wy-pc-report-privately-owned-cemetery-annual-report@base",
+     "source": "https://doi.wyo.gov/companies/cemeteries",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "No later than March 1 each year. 30-day extension on written request.",
+     "form_url": "https://doi.wyo.gov/companies/pre-need-funeral",
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Preneed annual trust report and license renewal",
+     "rule": "wy-pn-report-preneed-annual-trust-report-and-license-@base",
+     "source": "https://doi.wyo.gov/companies/pre-need-funeral",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

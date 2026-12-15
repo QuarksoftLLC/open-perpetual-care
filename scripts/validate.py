@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Validate every data/states/*.yaml against data/schema.json plus a few cross-field checks.
+
+Usage: python3 scripts/validate.py [STATE ...]
+Exit code 0 when every file passes.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import jsonschema
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA = json.loads((ROOT / "data" / "schema.json").read_text())
+STATES = ROOT / "data" / "states"
+
+
+def extra_checks(code: str, rec: dict) -> list[str]:
+    errs: list[str] = []
+    if rec.get("state") != code:
+        errs.append(f"state field {rec.get('state')!r} does not match file name {code}")
+    for part in ("perpetual_care", "preneed"):
+        sec = rec.get(part) or {}
+        if sec.get("verified"):
+            # A section may only be verified when its core facts are verified.
+            if not any(s.get("verified") for s in sec.get("statutes", [])):
+                errs.append(f"{part}: verified=true but no statute is verified")
+            rules = sec.get("deposits") if part == "perpetual_care" else sec.get("trust_rules")
+            if any(not r.get("verified") for r in rules or []):
+                errs.append(f"{part}: verified=true but a deposit/trust rule is unverified")
+        ids = [d.get("id") for d in sec.get("deposits", []) or []]
+        if len(ids) != len(set(ids)):
+            errs.append(f"{part}: duplicate deposit ids")
+        for d in sec.get("deposits", []) or []:
+            amounts = [d.get(k) for k in ("percent", "flat_amount", "min_amount", "per_sqft")]
+            if d.get("item") != "other" and all(a is None for a in amounts):
+                errs.append(f"{part}: deposit {d.get('id')} has no amount fields "
+                            "(use item 'other' if the rule is truly non-numeric)")
+        for r in sec.get("reports", []) or []:
+            due = r.get("due", {})
+            if due.get("kind") == "days_after_fiscal_year_end" and due.get("days") is None:
+                errs.append(f"{part}: report {r.get('name')!r} needs due.days")
+            if due.get("kind") == "fixed_date" and not due.get("date"):
+                errs.append(f"{part}: report {r.get('name')!r} needs due.date (MM-DD)")
+        dls = sec.get("deposit_deadline")
+        for dl in (dls if isinstance(dls, list) else [dls] if dls else []):
+            if dl.get("kind") != "other" and dl.get("days") is None:
+                errs.append(f"{part}: deposit_deadline kind {dl.get('kind')} needs days")
+        for kind in ("deposits", "trust_rules", "reports"):
+            items = sec.get(kind) or []
+            for a in items:
+                for b in items:
+                    if a is not b and a.get("id") and a.get("id") == b.get("id") \
+                            and a.get("effective_from") == b.get("effective_from"):
+                        errs.append(f"{part}: two versions of {a['id']} share effective_from")
+                if a.get("effective_from") and a.get("effective_to") and a["effective_to"] <= a["effective_from"]:
+                    errs.append(f"{part}: {a.get('id')} effective_to is not after effective_from")
+    return errs
+
+
+def main(argv: list[str]) -> int:
+    files = sorted(STATES.glob("*.yaml"))
+    if argv:
+        want = {a.upper() for a in argv}
+        files = [f for f in files if f.stem in want]
+    validator = jsonschema.Draft202012Validator(SCHEMA)
+    bad = 0
+    for f in files:
+        try:
+            rec = yaml.safe_load(f.read_text())
+        except yaml.YAMLError as e:
+            print(f"FAIL {f.name}: YAML error: {e}")
+            bad += 1
+            continue
+        errs = [f"{'/'.join(map(str, e.absolute_path))}: {e.message}" for e in validator.iter_errors(rec)]
+        if not errs:
+            errs = extra_checks(f.stem, rec)
+        if errs:
+            bad += 1
+            print(f"FAIL {f.name}")
+            for e in errs[:20]:
+                print(f"  - {e}")
+        else:
+            print(f"ok   {f.name}")
+    print(f"{len(files) - bad}/{len(files)} valid")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

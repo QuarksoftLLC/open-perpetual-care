@@ -1,0 +1,314 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Cemetery Board (Department of Safety and Professional Services).",
+    "Deposit: 15% of each payment of principal on a lot. Total must equal 15% of all principal paid, but not less than $25.",
+    "Deposit: Public mausoleum space. At least 25% of each principal payment until the fund equals 25% of construction cost. 15% until 10% of cost if covered by the cemetery care fund since 1933-06-15.",
+    "Deposit: Religious association columbarium. At least 25% of each niche payment within 30 days, until 25% of construction cost.",
+    "Deposit timing: Within 30 business days after the last day of the month the payment is received (mausoleums 30 days).",
+    "File: Cemetery authority annual report to the Cemetery Board, Due the 60th day after the reporting period, calendar year by default. (for FYE 2025-12-31: 2026-03-01)",
+    "Pre-need (some rules unverified): regulator is Cemetery Board (cemetery preneed) and Funeral Directors Examining Board (funeral).",
+    "Trust: Greater of 40% of each principal payment or the wholesale cost ratio times the payment.",
+    "Trust: Funeral burial agreements. All payments are trust funds until death.",
+    "Trust: Caskets and outer burial containers under funeral burial agreements. All payments trusted.",
+    "Deposit timing: Cemetery preneed within 30 business days after the month end of payment. Funeral deadline not captured.",
+    "File: Preneed seller annual report to the Cemetery Board, On or before the 60th day after the reporting period. (for FYE 2025-12-31: 2026-03-01)",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of each payment of principal on a lot. Total must equal 15% of all principal paid, but not less than $25.",
+      "due": null,
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "wi-lot",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "wi-lot@base",
+       "source": "https://docs.legis.wisconsin.gov/document/statutes/157.11",
+       "statutes": [
+        "Wis. Stat. 157.11(9g)",
+        "Wis. Stat. 157.12(3)",
+        "Wis. Stat. 157.19",
+        "Wis. Stat. 157.62"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3000.00",
+      "basis": "Public mausoleum space. At least 25% of each principal payment until the fund equals 25% of construction cost. 15% until 10% of cost if covered by the cemetery care fund since 1933-06-15.",
+      "due": null,
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "wi-mausoleum",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "25% x $12,000.00 = $3,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wi-mausoleum@base",
+       "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
+       "statutes": [
+        "Wis. Stat. 157.11(9g)",
+        "Wis. Stat. 157.12(3)",
+        "Wis. Stat. 157.19",
+        "Wis. Stat. 157.62"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "Religious association columbarium. At least 25% of each niche payment within 30 days, until 25% of construction cost.",
+      "due": null,
+      "fund": "Care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "wi-church-columbarium",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "25% x $3,000.00 = $750.00, x 2 units = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "wi-church-columbarium@base",
+       "source": "https://docs.legis.wisconsin.gov/document/statutes/157.12",
+       "statutes": [
+        "Wis. Stat. 157.11(9g)",
+        "Wis. Stat. 157.12(3)",
+        "Wis. Stat. 157.19",
+        "Wis. Stat. 157.62"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "WI",
+    "total": "5250.00",
+    "totals": {
+     "Care fund": "5250.00"
+    },
+    "warnings": [
+     "S4: no WI deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "WI: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "Funeral burial agreements. All payments are trust funds until death.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "wi-pn-services",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wi-pn-services@base",
+       "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
+       "statutes": [
+        "Wis. Stat. 440.92",
+        "Wis. Stat. 445.125"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "Caskets and outer burial containers under funeral burial agreements. All payments trusted.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "wi-pn-merchandise",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wi-pn-merchandise@base",
+       "source": "https://docs.legis.wisconsin.gov/document/statutes/445.125",
+       "statutes": [
+        "Wis. Stat. 440.92",
+        "Wis. Stat. 445.125"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "WI",
+    "total": "10000.00",
+    "totals": {
+     "Pre-need trust": "10000.00"
+    },
+    "warnings": [
+     "P3: no WI trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no WI trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "Due the 60th day after the reporting period, calendar year by default.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Cemetery authority annual report to the Cemetery Board",
+     "rule": "wi-pc-report-cemetery-authority-annual-report-to-the-@base",
+     "source": "https://docs.legis.wisconsin.gov/document/statutes/157.62",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "On or before the 60th day after the reporting period.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Preneed seller annual report to the Cemetery Board",
+     "rule": "wi-pn-report-preneed-seller-annual-report-to-the-ceme@base",
+     "source": "https://docs.legis.wisconsin.gov/document/statutes/440.92",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

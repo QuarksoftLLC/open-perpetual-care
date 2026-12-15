@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Perpetual Care: cemetery and pre-need trust rules by state</title>
+<meta name="description" content="Free, open data on US cemetery perpetual care and pre-need trust rules, with a deposit and deadline calculator. Reference only, not legal advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brandrow"><img src="assets/quarksoft-logo.png" alt="Quarksoft"><span class="eyebrow">Open data from Quarksoft</span></div>
+  <div class="bar"></div>
+  <h1 class="title">Open Perpetual Care</h1>
+  <p class="sub">Cemetery perpetual care and pre-need trust rules for every US state, as open data, with a free calculator.</p>
+  <nav class="tabs">
+    <a href="#states">Rules by state</a><a href="#calc">Calculator</a><a href="#history">Rule history</a>
+    <a href="#about">About the data</a><a href="#help">Compliance help</a>
+  </nav>
+</header>
+
+<div class="callout warn"><b>Reference only, not legal advice.</b> Built from public statutes and regulator pages. Laws change and we make mistakes.
+Every rule links its source and says whether we've checked it against the statute (<span class="pill ok">✓ verified</span> or <span class="pill warn">unverified</span>).
+Check the statute and your regulator before you rely on a number, and <a href="#about">tell us</a> when we're wrong.</div>
+
+<section id="states">
+  <h2>Rules by state</h2>
+  <div class="tiles" id="tiles"></div>
+  <div class="legend"><span><span class="dot v"></span>both programs verified</span><span><span class="dot p"></span>partly verified</span><span><span class="dot n"></span>not verified yet</span></div>
+  <div class="grid" id="grid"></div>
+  <div id="detail"></div>
+</section>
+
+<section id="calc">
+  <h2>Calculator</h2>
+  <p class="muted">Enter your sales and pre-need payments. Each line is worked out under the rules in effect on the date it was received, with the math, rule version and source shown. Nothing you type leaves your browser.</p>
+  <div class="row">
+    <div><label>State</label><select id="c-state"></select></div>
+    <div><label>As of (today, or a past date)</label><input type="date" id="c-asof"></div>
+    <div><label>Fiscal year end</label><input type="date" id="c-fye"></div>
+    <div><label>Interments this period</label><input type="number" id="c-int" min="0" value="0"></div>
+    <div><label>Interment fee (if % based)</label><input type="number" id="c-ifee" min="0" step="0.01"></div>
+  </div>
+  <h3>Cemetery sales</h3>
+  <table id="sales"><thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Sq ft</th><th>Construction cost</th><th>Received</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table>
+  <button class="btn ghost" id="add-sale">Add sale</button>
+  <h3>Pre-need payments</h3>
+  <table id="pays"><thead><tr><th>Line</th><th>Amount</th><th>Wholesale cost</th><th>Received</th><th>Deposited</th><th></th></tr></thead><tbody></tbody></table>
+  <button class="btn ghost" id="add-pay">Add payment</button>
+  <p><button class="btn" id="run">Calculate</button></p>
+  <div id="out"></div>
+</section>
+
+<section id="history">
+  <h2>Rule history</h2>
+  <p class="muted">Every rule is versioned with the dates it applies. When a law changes we add a new version and keep the old one, so past answers don't move. Below: the versions on file for the selected state, and every change we've made to its data.</p>
+  <div class="row"><div style="max-width:260px"><label>State</label><select id="h-state"></select></div></div>
+  <div id="hist"></div>
+</section>
+
+<section id="about">
+  <h2>About the data</h2>
+  <div class="cols">
+    <div>
+      <h3>What's covered</h3>
+      <p>For each state and DC: whether a perpetual care (endowment care) trust is required, deposit percentages, per-unit floors and caps, deposit deadlines, pre-need trust shares by contract line, who may hold the money, required reports and when they're due, penalties, the regulator, and links to the statutes.</p>
+      <p>Research started from statute text and regulator pages in December 2026. Each state lists the points we couldn't confirm yet.</p>
+    </div>
+    <div>
+      <h3>Send a correction</h3>
+      <p>Cemetery boards, associations, trustees and accountants know these rules best. If something's wrong or out of date, send the state, what it should say, and a link to the statute or regulator page. Corrections go in as reviewed changes with a public changelog.</p>
+      <p>The data and code are MIT licensed. Use them in your own tools.</p>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <h2>Compliance help, coming soon</h2>
+  <p>The data and calculator stay free. We're considering a small paid service for cemeteries and funeral homes that want the work done for them:</p>
+  <div class="offer">
+    <div class="card"><h3>Rule-change alerts</h3><p>We watch the statutes and regulator pages for your state and tell you in plain words when a rule, form or deadline changes.</p></div>
+    <div class="card"><h3>Deadline calendar</h3><p>Your deposit and report due dates for the year, with reminders before each one.</p></div>
+    <div class="card"><h3>Report worksheets</h3><p>Send your sales, interments and trustee statements. We prepare the deposit and annual report worksheets for your accountant to review.</p></div>
+  </div>
+  <div class="card" style="max-width:560px">
+    <h3>Join the waitlist</h3>
+    <p class="muted">The waitlist isn't open yet. This form doesn't send anything.</p>
+    <div class="row"><div><label>Organization</label><input disabled placeholder="Cemetery or funeral home"></div><div><label>State</label><input disabled placeholder="NY"></div></div>
+    <div class="row"><div><label>Email</label><input disabled placeholder="you@example.org"></div></div>
+    <button class="btn" disabled>Not open yet</button>
+  </div>
+</section>
+
+<footer>
+  <div class="bar"></div>
+  Open Perpetual Care is maintained by <a href="https://quarksoft.com">Quarksoft, LLC</a>. Code and data MIT licensed.
+  This site is a reference, not legal, tax or accounting advice. Statutes and regulators are the authority.
+  <span id="built"></span>
+</footer>
+</div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

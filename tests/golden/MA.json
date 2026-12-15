@@ -1,0 +1,286 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Deposit: At least 30% of the proceeds of crypt sales in a community mausoleum, paid in full or in installments.",
+    "Deposit: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt is paid goes to the permanent care and improvement fund.",
+    "Pre-need (some rules unverified): regulator is Board of Registration in Embalming and Funeral Directing.",
+    "Trust: All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
+    "Deposit timing: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14 days.",
+    "File: Massachusetts State Board Pre-Need Funeral Contract Report, Form exists on mass.gov. Due date not confirmed.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "3600.00",
+      "basis": "At least 30% of the proceeds of crypt sales in a community mausoleum, paid in full or in installments.",
+      "due": null,
+      "fund": "Community mausoleum fund (separate from the cemetery permanent care fund)",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ma-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "30% x $12,000.00 = $3,600.00",
+       "retrieved": "2026-12-15",
+       "rule": "ma-crypt@base",
+       "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J",
+       "statutes": [
+        "M.G.L. c. 114, Sec. 43C",
+        "M.G.L. c. 114, Sec. 43J (community mausoleums)",
+        "M.G.L. c. 114, Sec. 25 (town cemeteries)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MA",
+    "total": "3600.00",
+    "totals": {
+     "Community mausoleum fund (separate from the cemetery permanent care fund)": "3600.00"
+    },
+    "warnings": [
+     "S1: no MA deposit rule in effect on 2026-05-10 for item 'ground'.",
+     "S3: no MA deposit rule in effect on 2026-06-15 for item 'niche'.",
+     "S4: no MA deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "MA: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ma-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
+       "statutes": [
+        "239 CMR 4.08 and 4.09",
+        "M.G.L. c. 112, Sec. 84B"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ma-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
+       "statutes": [
+        "239 CMR 4.08 and 4.09",
+        "M.G.L. c. 112, Sec. 84B"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ma-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
+       "statutes": [
+        "239 CMR 4.08 and 4.09",
+        "M.G.L. c. 112, Sec. 84B"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "ma-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@base",
+       "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
+       "statutes": [
+        "239 CMR 4.08 and 4.09",
+        "M.G.L. c. 112, Sec. 84B"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MA",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Form exists on mass.gov. Due date not confirmed.",
+     "form_url": "https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report",
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Massachusetts State Board Pre-Need Funeral Contract Report",
+     "rule": "ma-pn-report-massachusetts-state-board-pre-need-funer@base",
+     "source": "https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report",
+     "status": "check",
+     "verified": false
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,125 @@
+state: VT
+name: Vermont
+last_reviewed: '2026-12-15'
+summary: Cemetery associations formed after June 1, 1933 put at least 20% of each lot sale into a perpetual care
+  fund. Community mausoleums add $100 per crypt and 10% of rooms and niches. Prepaid funeral money goes to escrow
+  at a federally insured depository, backed by a $6 per funeral Funeral Services Trust Account.
+perpetual_care:
+  status: required
+  program_name: Perpetual care fund
+  regulator: null
+  statutes:
+  - cite: 18 V.S.A. Section 5436
+    url: https://legislature.vermont.gov/statutes/section/18/121/05436
+    verified: true
+  - cite: 18 V.S.A. Section 5578
+    url: https://legislature.vermont.gov/statutes/section/18/121/05578
+    verified: true
+  applies_to: Cemetery associations established after June 1, 1933, and community mausoleums and columbaria.
+  exemptions:
+  - Associations formed before June 1, 1933 may fund from surplus or gifts.
+  minimum_fund: null
+  deposits:
+  - id: vt-lot
+    item: ground
+    description: Not less than 20% of the sale price of each lot or space.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://legislature.vermont.gov/statutes/section/18/121/05436
+    retrieved: '2026-12-15'
+  - id: vt-crypt
+    item: crypt
+    description: Not less than $100 from each community mausoleum crypt sale.
+    min_amount: 100
+    verified: true
+    source: https://legislature.vermont.gov/statutes/section/18/121/05578
+    retrieved: '2026-12-15'
+  - id: vt-niche
+    item: niche
+    description: 10% of the sale price of each niche.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://legislature.vermont.gov/statutes/section/18/121/05578
+    retrieved: '2026-12-15'
+  - id: vt-room
+    item: other
+    description: 10% of proceeds of each mausoleum room sale.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://legislature.vermont.gov/statutes/section/18/121/05578
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Deposit from initial sale proceeds. Installments pay the same share of each payment. No day count found.
+    verified: false
+    source: null
+    id: vt-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Separate accounts required (18 V.S.A. 5438), not fetched.
+preneed:
+  status: required
+  program_name: Prepaid funeral contracts (26 V.S.A. chapter 21)
+  regulator:
+    name: Vermont Secretary of State, Office of Professional Regulation
+    url: https://sos.vermont.gov/funeral-service/
+  statutes:
+  - cite: 26 V.S.A. Section 1272
+    url: https://legislature.vermont.gov/statutes/section/26/021/01272
+    verified: true
+  applies_to: Funeral directors and establishments selling prepaid funeral arrangements.
+  trust_rules:
+  - line: all
+    percent: null
+    description: Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.
+    verified: false
+    source: https://legislature.vermont.gov/statutes/section/26/021/01272
+    id: vt-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Director's rules govern timely escrow. Not confirmed.
+    verified: false
+    source: null
+    id: vt-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: null
+  holders: Federally insured depository institution.
+  income: Reasonable admin costs, taxes and bank fees may come out of escrow income.
+  cancellation: null
+  insurance_funding_allowed: null
+  reports:
+  - name: Annual account information to the buyer
+    due:
+      kind: other
+      text: Annually, in a format set by the Director.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://legislature.vermont.gov/statutes/section/26/021/01272
+    id: vt-pn-report-annual-account-information-to-the-buyer
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: $6 per funeral fee funds the Funeral Services Trust Account, waived when it holds $200,000 or more.
+sources_checked:
+- https://legislature.vermont.gov/statutes/section/18/121/05436
+- https://legislature.vermont.gov/statutes/section/18/121/05578
+- https://legislature.vermont.gov/statutes/section/26/021/01272
+unverified_items:
+- Perpetual care regulator, deadline, reports and penalties.
+- Prepaid escrow percentage and deadline under OPR rules.
+- Prepaid funeral regulator URL.

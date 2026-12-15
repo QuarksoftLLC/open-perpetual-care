@@ -1,0 +1,400 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Commissioner of Commerce and Insurance (Burial Services Section).",
+    "Deposit: Greater of 20% of the land transaction amount or $1 per square foot. Excludes lawn crypts and free land for a child under 18.",
+    "Deposit: Lawn crypt. Greater of 20% of the land amount excluding the lawn crypt, or $50.",
+    "Deposit: Mausoleum or crypt. At least 10% of the transaction amount.",
+    "Deposit: Niche. At least 10% of the transaction amount.",
+    "Deposit: Special care of a lot, grave, crypt, niche, mausoleum or memorial, and memorial care of a commodity. Full amount received.",
+    "Deposit timing: No later than 30 days after the close of the month in which the final payment is received.",
+    "File: Annual report of condition to the commissioner, Within 75 days after the end of the calendar or fiscal year. (for FYE 2025-12-31: 2026-03-16) CPA: Commissioner may require CPA-prepared statements by rule.",
+    "Penalty: Late report penalty up to $100 for each month or part of a month late.",
+    "Penalty: Willful failure to file a required report is a Class A misdemeanor.",
+    "Pre-need: regulator is Commissioner of Commerce and Insurance (Burial Services Section).",
+    "Trust: Procurement cost plus 20%.",
+    "Trust: Procurement cost plus 20%.",
+    "Trust: Funeral pre-need contracts funded by trust. All funds deposited with the trustee.",
+    "Deposit timing: Cemetery preneed by the 20th of the month after receipt. Funeral trust within 15 calendar days of receipt.",
+    "File: Cemetery pre-need trust account report, Within 75 days after fiscal year end. (for FYE 2025-12-31: 2026-03-16)",
+    "File: Funeral pre-need seller and trustee annual report, Within 75 days after the seller's fiscal year end. (for FYE 2025-12-31: 2026-03-16) CPA: Commissioner requires an annual examination of sellers (62-5-411).",
+    "Penalty: Failing to deposit or keep cemetery preneed money on deposit is a Class E felony.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "1000.00",
+      "basis": "Greater of 20% of the land transaction amount or $1 per square foot. Excludes lawn crypts and free land for a child under 18.",
+      "due": "2026-06-30",
+      "fund": "Improvement care trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "tn-land",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (20% x $5,000.00 = $1,000.00, $1.00/sq ft x 200 sq ft = $200.00) = $1,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-land@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
+        "Tenn. Code Ann. 46-1-215 (financial reports)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "Mausoleum or crypt. At least 10% of the transaction amount.",
+      "due": "2026-06-30",
+      "fund": "Improvement care trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "tn-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "10% x $12,000.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-crypt@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
+        "Tenn. Code Ann. 46-1-215 (financial reports)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "Niche. At least 10% of the transaction amount.",
+      "due": "2026-07-30",
+      "fund": "Improvement care trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "tn-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-niche@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
+        "Tenn. Code Ann. 46-1-215 (financial reports)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "TN",
+    "total": "2800.00",
+    "totals": {
+     "Improvement care trust fund": "2800.00"
+    },
+    "warnings": [
+     "S4: no TN deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "TN: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "Funeral pre-need contracts funded by trust. All funds deposited with the trustee.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "tn-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-pn-all@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-207 (pre-need trust accounts)",
+        "Tenn. Code Ann. 46-1-214 (trust account reports)",
+        "Tenn. Code Ann. 46-1-307 (violations)",
+        "Tenn. Code Ann. 62-5-407 (pre-need funeral contracts funded by trusts)",
+        "Tenn. Code Ann. 62-5-405 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "Funeral pre-need contracts funded by trust. All funds deposited with the trustee.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "tn-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-pn-all@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-207 (pre-need trust accounts)",
+        "Tenn. Code Ann. 46-1-214 (trust account reports)",
+        "Tenn. Code Ann. 46-1-307 (violations)",
+        "Tenn. Code Ann. 62-5-407 (pre-need funeral contracts funded by trusts)",
+        "Tenn. Code Ann. 62-5-405 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "Funeral pre-need contracts funded by trust. All funds deposited with the trustee.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "tn-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-pn-all@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-207 (pre-need trust accounts)",
+        "Tenn. Code Ann. 46-1-214 (trust account reports)",
+        "Tenn. Code Ann. 46-1-307 (violations)",
+        "Tenn. Code Ann. 62-5-407 (pre-need funeral contracts funded by trusts)",
+        "Tenn. Code Ann. 62-5-405 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "Funeral pre-need contracts funded by trust. All funds deposited with the trustee.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "tn-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "tn-pn-all@base",
+       "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html",
+       "statutes": [
+        "Tenn. Code Ann. 46-1-207 (pre-need trust accounts)",
+        "Tenn. Code Ann. 46-1-214 (trust account reports)",
+        "Tenn. Code Ann. 46-1-307 (violations)",
+        "Tenn. Code Ann. 62-5-407 (pre-need funeral contracts funded by trusts)",
+        "Tenn. Code Ann. 62-5-405 (annual report)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "TN",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "Within 75 days after the end of the calendar or fiscal year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual report of condition to the commissioner",
+     "rule": "tn-pc-report-annual-report-of-condition-to-the-commis@base",
+     "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "Within 75 days after fiscal year end.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Cemetery pre-need trust account report",
+     "rule": "tn-pn-report-cemetery-pre-need-trust-account-report@base",
+     "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "Within 75 days after the seller's fiscal year end.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Funeral pre-need seller and trustee annual report",
+     "rule": "tn-pn-report-funeral-pre-need-seller-and-trustee-annu@base",
+     "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

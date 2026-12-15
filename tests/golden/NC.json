@@ -1,0 +1,398 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is North Carolina Cemetery Commission.",
+    "Deposit: Greater of $100 or 10% of retail price per grave space (condition to advertise perpetual care).",
+    "Deposit: Greater of $100 or 10% of retail price per niche.",
+    "Deposit: Greater of $100 or 10% of retail price per mausoleum crypt.",
+    "Deposit timing: By the last day of the month after the month final payment is received; full amount within four years of the contract.",
+    "File: Trustee financial report to the Commission, Within 60 days after calendar or fiscal year end. (for FYE 2025-12-31: 2026-03-01)",
+    "File: Cemetery care and maintenance work report, Within 60 days after calendar or fiscal year end. (for FYE 2025-12-31: 2026-03-01)",
+    "Penalty: Late deposit fee of $1 per day per grave space, niche or crypt sold.",
+    "Penalty: Violation is a Class 1 misdemeanor; each missed deposit is a separate offense; delinquent deposits of $20,000 or more are a Class I felony.",
+    "Pre-need: regulator is North Carolina Board of Funeral Service.",
+    "Trust: All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure, so at least 90% is trusted.",
+    "Trust: 60% of proceeds from preneed cemetery personal property into a trust or escrow account (G.S. 65-66).",
+    "Trust: 60% of proceeds from preneed cemetery services (G.S. 65-66).",
+    "Deposit timing: Funeral: within 5 business days. Cemetery merchandise (65-66): by the last day of the month after receipt.",
+    "File: Preneed licensee annual report to the Board, On or before March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31)",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "Greater of $100 or 10% of retail price per grave space (condition to advertise perpetual care).",
+      "due": null,
+      "fund": "Care and maintenance trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "nc-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $100.00 = $100.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-grave@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
+       "statutes": [
+        "G.S. 65-61",
+        "G.S. 65-63",
+        "G.S. 65-64",
+        "G.S. 65-65",
+        "G.S. 65-47"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "Greater of $100 or 10% of retail price per mausoleum crypt.",
+      "due": null,
+      "fund": "Care and maintenance trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "nc-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-crypt@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
+       "statutes": [
+        "G.S. 65-61",
+        "G.S. 65-63",
+        "G.S. 65-64",
+        "G.S. 65-65",
+        "G.S. 65-47"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "Greater of $100 or 10% of retail price per niche.",
+      "due": null,
+      "fund": "Care and maintenance trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "nc-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (10% x $3,000.00 = $300.00, minimum $100.00 = $100.00) = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-niche@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html",
+       "statutes": [
+        "G.S. 65-61",
+        "G.S. 65-63",
+        "G.S. 65-64",
+        "G.S. 65-65",
+        "G.S. 65-47"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NC",
+    "total": "2300.00",
+    "totals": {
+     "Care and maintenance trust fund": "2300.00"
+    },
+    "warnings": [
+     "S4: no NC deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "NC: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "5400.00",
+      "basis": "All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure, so at least 90% is trusted.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "nc-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "90% x $6,000.00 = $5,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-pn-all@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
+       "statutes": [
+        "G.S. 90-210.61",
+        "G.S. 90-210.68",
+        "G.S. 65-66"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3600.00",
+      "basis": "All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure, so at least 90% is trusted.",
+      "due": "2026-05-15",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "nc-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "90% x $4,000.00 = $3,600.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-pn-all@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
+       "statutes": [
+        "G.S. 90-210.61",
+        "G.S. 90-210.68",
+        "G.S. 65-66"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "720.00",
+      "basis": "All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure, so at least 90% is trusted.",
+      "due": "2026-07-02",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "nc-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "90% x $800.00 = $720.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-pn-all@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
+       "statutes": [
+        "G.S. 90-210.61",
+        "G.S. 90-210.68",
+        "G.S. 65-66"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1350.00",
+      "basis": "All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure, so at least 90% is trusted.",
+      "due": "2026-06-26",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "nc-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "90% x $1,500.00 = $1,350.00",
+       "retrieved": "2026-12-15",
+       "rule": "nc-pn-all@base",
+       "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html",
+       "statutes": [
+        "G.S. 90-210.61",
+        "G.S. 90-210.68",
+        "G.S. 65-66"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "NC",
+    "total": "11070.00",
+    "totals": {
+     "Pre-need trust": "11070.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "Within 60 days after calendar or fiscal year end.",
+     "form_url": null,
+     "penalty_estimate": "121.00",
+     "program": "perpetual_care",
+     "report": "Trustee financial report to the Commission",
+     "rule": "nc-pc-report-trustee-financial-report-to-the-commissi@base",
+     "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-65.html",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "Within 60 days after calendar or fiscal year end.",
+     "form_url": null,
+     "penalty_estimate": "121.00",
+     "program": "perpetual_care",
+     "report": "Cemetery care and maintenance work report",
+     "rule": "nc-pc-report-cemetery-care-and-maintenance-work-repor@base",
+     "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-62.html",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "On or before March 31 for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Preneed licensee annual report to the Board",
+     "rule": "nc-pn-report-preneed-licensee-annual-report-to-the-bo@base",
+     "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.68.html",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

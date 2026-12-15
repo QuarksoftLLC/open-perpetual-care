@@ -1,0 +1,194 @@
+state: AL
+name: Alabama
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries deposit 15% of net price per grave or lawn crypt and 5% per mausoleum crypt or
+  niche within four months after the month of final payment. Preneed sellers trust 75% of funeral goods and services,
+  60% of outer burial containers, 100% of cash advances. Regulator is the Alabama Board of Funeral Service.
+perpetual_care:
+  status: required
+  program_name: Endowment care fund
+  regulator:
+    name: Alabama Board of Funeral Service
+    url: https://fsb.alabama.gov/
+  statutes:
+  - cite: Ala. Code 34-13-265 to 34-13-277
+    url: null
+    verified: false
+  - cite: Ala. Code 34-13-269
+    url: null
+    verified: false
+  applies_to: Cemeteries that qualify as endowment care cemeteries (Ala. Code 34-13-266).
+  exemptions: []
+  minimum_fund:
+    amount: 25000
+    text: New cemeteries after 2002-05-01 deposit $25,000 before selling lots or the first burial.
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+  deposits:
+  - id: al-grave
+    item: ground
+    fund: null
+    description: 15% of the net sales price of each grave or lawn crypt space.
+    percent: 15
+    basis: net_price
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    retrieved: '2026-12-15'
+  - id: al-crypt
+    item: crypt
+    fund: null
+    description: 5% of the net sales price of each mausoleum crypt.
+    percent: 5
+    basis: net_price
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    retrieved: '2026-12-15'
+  - id: al-niche
+    item: niche
+    fund: null
+    description: 5% of the net sales price of each niche.
+    percent: 5
+    basis: net_price
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    retrieved: '2026-12-15'
+  - id: al-free-space
+    item: other
+    fund: null
+    description: At least $50 to the fund for each free space or niche given.
+    percent: null
+    basis: null
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Not more than four months after the close of the month the total or final payment was received.
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    id: al-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: A financial institution with trust powers, or a board of at least three trustees residing in Alabama.
+  reports:
+  - name: Annual endowment care trust activity report
+    due:
+      kind: fixed_date
+      days: null
+      date: 04-01
+      text: 'Statute: within 90 days of calendar year end. Board deadline April 1.'
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+    id: al-pc-report-annual-endowment-care-trust-activity-rep
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Deposit facts from the regulator page quoting the statute; statute text itself not read (ALISON code site
+    needs JavaScript).
+preneed:
+  status: required
+  program_name: Alabama Preneed Funeral and Cemetery Act of 2023
+  regulator:
+    name: Alabama Board of Funeral Service
+    url: https://fsb.alabama.gov/
+  statutes:
+  - cite: Ala. Code 34-13-231
+    url: null
+    verified: false
+  - cite: Ala. Code 34-13-171
+    url: null
+    verified: false
+  applies_to: Preneed certificate holders selling funeral or cemetery goods and services.
+  trust_rules:
+  - line: services
+    percent: 75
+    wholesale_multiple: null
+    description: 75% of amount collected for funeral services and funeral merchandise (other than outer burial containers).
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-services
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 75
+    wholesale_multiple: null
+    description: 75% of amount collected for funeral merchandise.
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-merchandise
+    retrieved: '2026-12-15'
+  - line: outer_burial_container
+    percent: 60
+    wholesale_multiple: null
+    description: 60% of amount collected on outer burial containers.
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-outer-burial-container
+    retrieved: '2026-12-15'
+  - line: cemetery_merchandise
+    percent: null
+    wholesale_multiple: 1.1
+    description: 'Memorials: 110% of wholesale cost.'
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  - line: cash_advance
+    percent: 100
+    wholesale_multiple: null
+    description: 100% of amount collected for cash advance items.
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-cash-advance
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_paid_in_full
+    days: 30
+    text: Within 30 days after the end of the month the contract is paid in full. Installment contracts since 2015-01-01
+      deposit within 30 days after each month once collections pass the non-trust share.
+    verified: true
+    source: https://fsb.alabama.gov/preneed-funding-vehicle-types/
+    id: al-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Untrusted share of the price (25% of funeral goods and services, 40% of outer burial containers).
+  holders: Trust; surety bond or evergreen letter of credit also allowed with Board approval.
+  income: Principal and income remain intact, less trust operating costs.
+  cancellation: null
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Insurance or annuity funding allowed under 34-13-171; premium remitted within 10 business days.
+sources_checked:
+- https://fsb.alabama.gov/cemeteries/endowment-care-information/
+- https://fsb.alabama.gov/preneed-funding-vehicle-types/
+- https://alison.legislature.state.al.us/code-of-alabama (JavaScript app, statute text not readable)
+unverified_items:
+- Statute text of Ala. Code 34-13-231, 34-13-269 (read via regulator pages only).
+- Cemetery preneed merchandise and services trust percentages.
+- Preneed annual report due date.
+- Penalties.
+- Endowment care exemptions.
+notes: null

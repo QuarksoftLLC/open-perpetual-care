@@ -1,0 +1,426 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Iowa Insurance Commissioner (Iowa Insurance Division).",
+    "Keep the minimum fund: Cemeteries starting on or after 2005-07-01 need a $25,000 cash care fund before selling spaces.",
+    "Deposit: Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
+    "Deposit timing: No later than the 15th day after the close of the month when final payment is received.",
+    "File: Perpetual care cemetery annual report, Within four months after the end of the reporting period. $10 exam fee per certificate of interment rights.",
+    "Penalty: Late fee of $5 per day after April 30, max $500.",
+    "Penalty: Civil penalty up to $10,000 per violation; each day of a continuing violation counts separately.",
+    "Pre-need: regulator is Iowa Insurance Commissioner (Iowa Insurance Division).",
+    "Trust: Guaranteed purchase agreement. At least 80% of all payments.",
+    "Trust: Nonguaranteed purchase agreement. 100% of all payments.",
+    "Deposit timing: Within 15 days following receipt of the funds.",
+    "File: Preneed seller annual report, By April 15. $10 filing fee per agreement sold. (for FYE 2025-12-31: 2026-04-15)",
+    "File: Financial institution annual report, By March 1, showing all seller deposits for the prior year. (for FYE 2025-12-31: 2026-03-01)",
+    "Penalty: Late fee of $5 per day after April 15, max $500.",
+    "Penalty: Civil penalty up to $1,000 per violation, up to $10,000 per six months.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "1000.00",
+      "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
+      "due": null,
+      "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "ia-interment-rights",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $50.00 = $50.00) = $1,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-interment-rights@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
+       "statutes": [
+        "Iowa Code 523I.805",
+        "Iowa Code 523I.807",
+        "Iowa Code 523I.813"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "2400.00",
+      "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
+      "due": null,
+      "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ia-interment-rights",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $50.00 = $50.00) = $2,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-interment-rights@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
+       "statutes": [
+        "Iowa Code 523I.805",
+        "Iowa Code 523I.807",
+        "Iowa Code 523I.813"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
+      "due": null,
+      "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "ia-interment-rights",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (20% x $3,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00, x 2 units = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-interment-rights@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
+       "statutes": [
+        "Iowa Code 523I.805",
+        "Iowa Code 523I.807",
+        "Iowa Code 523I.813"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "100.00",
+      "basis": "Greater of $50 or 20% of the gross selling price of each sale of interment rights.",
+      "due": null,
+      "fund": "Perpetual care cemetery care fund (Iowa Cemetery Act)",
+      "note": "",
+      "ref": "S4",
+      "rule_id": "ia-interment-rights",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-01",
+       "inputs": {
+        "cost": null,
+        "item": "scattering",
+        "price": "500",
+        "quantity": 1,
+        "received": "2026-06-01",
+        "sqft": null
+       },
+       "math": "greater of (20% x $500.00 = $100.00, minimum $50.00 = $50.00) = $100.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-interment-rights@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
+       "statutes": [
+        "Iowa Code 523I.805",
+        "Iowa Code 523I.807",
+        "Iowa Code 523I.813"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "IA",
+    "total": "4700.00",
+    "totals": {
+     "Perpetual care cemetery care fund (Iowa Cemetery Act)": "4700.00"
+    },
+    "warnings": [
+     "IA: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "4800.00",
+      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "due": "2026-05-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ia-pn-all-guaranteed",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "80% x $6,000.00 = $4,800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-pn-all-guaranteed@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+       "statutes": [
+        "Iowa Code 523A.201",
+        "Iowa Code 523A.202",
+        "Iowa Code 523A.204"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3200.00",
+      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "due": "2026-05-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ia-pn-all-guaranteed",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "80% x $4,000.00 = $3,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-pn-all-guaranteed@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+       "statutes": [
+        "Iowa Code 523A.201",
+        "Iowa Code 523A.202",
+        "Iowa Code 523A.204"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "640.00",
+      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "due": "2026-07-10",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ia-pn-all-guaranteed",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "80% x $800.00 = $640.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-pn-all-guaranteed@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+       "statutes": [
+        "Iowa Code 523A.201",
+        "Iowa Code 523A.202",
+        "Iowa Code 523A.204"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "Guaranteed purchase agreement. At least 80% of all payments.",
+      "due": "2026-07-05",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "ia-pn-all-guaranteed",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "80% x $1,500.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "ia-pn-all-guaranteed@base",
+       "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+       "statutes": [
+        "Iowa Code 523A.201",
+        "Iowa Code 523A.202",
+        "Iowa Code 523A.204"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "IA",
+    "total": "9840.00",
+    "totals": {
+     "Pre-need trust": "9840.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within four months after the end of the reporting period. $10 exam fee per certificate of interment rights.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Perpetual care cemetery annual report",
+     "rule": "ia-pc-report-perpetual-care-cemetery-annual-report@base",
+     "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 76,
+     "due": "2026-04-15",
+     "due_text": "By April 15. $10 filing fee per agreement sold.",
+     "form_url": null,
+     "penalty_estimate": "380.00",
+     "program": "preneed",
+     "report": "Preneed seller annual report",
+     "rule": "ia-pn-report-preneed-seller-annual-report@base",
+     "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 121,
+     "due": "2026-03-01",
+     "due_text": "By March 1, showing all seller deposits for the prior year.",
+     "form_url": null,
+     "penalty_estimate": "605.00",
+     "program": "preneed",
+     "report": "Financial institution annual report",
+     "rule": "ia-pn-report-financial-institution-annual-report@base",
+     "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

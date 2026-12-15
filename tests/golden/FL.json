@@ -1,0 +1,254 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board of Funeral, Cemetery, and Consumer Services.",
+    "Deposit: 10% of all payments for burial rights, at least $25 per burial right for sales after 1993-09-30. Free burial rights deposit $25.",
+    "Deposit: General endowments for care of the cemetery are deposited in full when received.",
+    "Deposit timing: No later than 30 days after the close of the month the payment was received.",
+    "Pre-need: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services.",
+    "Trust: 70% of the price collected for services sold and facilities rented.",
+    "Trust: 100% of the price collected for cash advance items.",
+    "Trust: Greater of 30% of price collected or 110% of wholesale cost, per item.",
+    "Deposit timing: Within 30 days after the end of the month the payment is received.",
+    "File: Trustee annual report to the Department, On or before April 1 each year for the prior calendar year. (for FYE 2025-12-31: 2026-04-01)",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "10% of all payments for burial rights, at least $25 per burial right for sales after 1993-09-30. Free burial rights deposit $25.",
+      "due": "2026-06-30",
+      "fund": "Care and maintenance trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "fl-burial-right",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (10% x $5,000.00 = $500.00, minimum $25.00 = $25.00) = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "fl-burial-right@base",
+       "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
+       "statutes": [
+        "Fla. Stat. 497.268"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "FL",
+    "total": "500.00",
+    "totals": {
+     "Care and maintenance trust fund": "500.00"
+    },
+    "warnings": [
+     "S2: no FL deposit rule in effect on 2026-05-10 for item 'crypt'.",
+     "S3: no FL deposit rule in effect on 2026-06-15 for item 'niche'.",
+     "S4: no FL deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "FL: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "4200.00",
+      "basis": "70% of the price collected for services sold and facilities rented.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "fl-pn-services",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "70% x $6,000.00 = $4,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "fl-pn-services@base",
+       "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
+       "statutes": [
+        "Fla. Stat. 497.458"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1650.00",
+      "basis": "Greater of 30% of price collected or 110% of wholesale cost, per item.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "fl-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "greater of (30% x $4,000.00 = $1,200.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $1,650.00",
+       "retrieved": "2026-12-15",
+       "rule": "fl-pn-merchandise@base",
+       "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
+       "statutes": [
+        "Fla. Stat. 497.458"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "100% of the price collected for cash advance items.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "fl-pn-cash-advance",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "fl-pn-cash-advance@base",
+       "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
+       "statutes": [
+        "Fla. Stat. 497.458"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "FL",
+    "total": "6650.00",
+    "totals": {
+     "Pre-need trust": "6650.00"
+    },
+    "warnings": [
+     "P4: no FL trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 90,
+     "due": "2026-04-01",
+     "due_text": "On or before April 1 each year for the prior calendar year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Trustee annual report to the Department",
+     "rule": "fl-pn-report-trustee-annual-report-to-the-department@base",
+     "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

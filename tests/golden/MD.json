@@ -1,0 +1,324 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Office of Cemetery Oversight (Director), Maryland Department of Labor.",
+    "Keep the minimum fund: Initial deposit of $10,000 to $50,000 depending on developed acres and whether the cemetery is for-profit or sells burial goods.",
+    "Deposit: At least 10% of the actual selling price of each right of interment in a burial lot. 10% of fair retail value if discounted or free. Not an add-on to the buyer.",
+    "Deposit: At least 10% of the selling price of each above-ground crypt.",
+    "Deposit: At least 10% of the selling price of each niche.",
+    "Deposit timing: Within 30 days after the end of the month when the buyer makes the final payment.",
+    "File: Annual perpetual care trust report to the Director, Within 150 days after the close of the calendar or fiscal year. (for FYE 2025-12-31: 2026-05-30) CPA: Report certified by a CPA retained by the cemetery, with the trustee's annual summary statement.",
+    "Penalty: Civil penalty up to $5,000 through the Attorney General.",
+    "Penalty: Misdemeanor. Fines up to $5,000, $10,000 and $20,000 for first, second and later violations. Misappropriation over $100 is a felony with up to $25,000 and 10 years.",
+    "Pre-need: regulator is Office of Cemetery Oversight (cemetery preneed); State Board of Morticians and Funeral Directors (funeral preneed).",
+    "Trust: Second 50% of the contract price trusted as received, topped up to 55% within 30 days of the last payment. Casket or casket vault 80%.",
+    "Trust: Same 55% rule applies to preneed cemetery services.",
+    "Trust: Funeral pre-need. 100% of payments for services.",
+    "Trust: Funeral pre-need. 100% for goods, except 80% of the selling price of a casket or casket vault.",
+    "Deposit timing: Funeral pre-need within 10 days of each payment. Cemetery preneed as payments are received, with the 55% top-up within 30 days after the last payment.",
+    "File: Annual preneed trust report to the Director, Within 150 days after the close of the calendar or fiscal year. (for FYE 2025-12-31: 2026-05-30) CPA: Report certified by a CPA retained by the seller.",
+    "Penalty: Failure to deposit is a misdemeanor. Fines up to $10,000, $15,000 and $20,000 for first, second and later violations.",
+    "Penalty: Civil penalty up to $5,000 through the Attorney General.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "500.00",
+      "basis": "At least 10% of the actual selling price of each right of interment in a burial lot. 10% of fair retail value if discounted or free. Not an add-on to the buyer.",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "md-lot",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "10% x $5,000.00 = $500.00",
+       "retrieved": "2026-12-15",
+       "rule": "md-lot@base",
+       "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
+       "statutes": [
+        "Business Regulation 5-602 (exemptions)",
+        "Business Regulation 5-603 (perpetual care trust fund)",
+        "Business Regulation 5-606 (records and annual report)",
+        "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "At least 10% of the selling price of each above-ground crypt.",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "md-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "10% x $12,000.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "md-crypt@base",
+       "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
+       "statutes": [
+        "Business Regulation 5-602 (exemptions)",
+        "Business Regulation 5-603 (perpetual care trust fund)",
+        "Business Regulation 5-606 (records and annual report)",
+        "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "At least 10% of the selling price of each niche.",
+      "due": "2026-07-30",
+      "fund": "Perpetual care trust fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "md-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "md-niche@base",
+       "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
+       "statutes": [
+        "Business Regulation 5-602 (exemptions)",
+        "Business Regulation 5-603 (perpetual care trust fund)",
+        "Business Regulation 5-606 (records and annual report)",
+        "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MD",
+    "total": "2300.00",
+    "totals": {
+     "Perpetual care trust fund": "2300.00"
+    },
+    "warnings": [
+     "S4: no MD deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "MD: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "Funeral pre-need. 100% of payments for services.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "md-pn-services",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "md-pn-services@base",
+       "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
+       "statutes": [
+        "Business Regulation 5-705 (cemetery preneed trust amounts)",
+        "Business Regulation 5-710 (records and annual report)",
+        "Business Regulation 5-712 (failure to deposit)",
+        "Health Occupations 7-405 (funeral pre-need contracts)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "Funeral pre-need. 100% for goods, except 80% of the selling price of a casket or casket vault.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "md-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "md-pn-merchandise@base",
+       "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
+       "statutes": [
+        "Business Regulation 5-705 (cemetery preneed trust amounts)",
+        "Business Regulation 5-710 (records and annual report)",
+        "Business Regulation 5-712 (failure to deposit)",
+        "Health Occupations 7-405 (funeral pre-need contracts)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "MD",
+    "total": "10000.00",
+    "totals": {
+     "Pre-need trust": "10000.00"
+    },
+    "warnings": [
+     "P3: no MD trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no MD trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 31,
+     "due": "2026-05-30",
+     "due_text": "Within 150 days after the close of the calendar or fiscal year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual perpetual care trust report to the Director",
+     "rule": "md-pc-report-annual-perpetual-care-trust-report-to-th@base",
+     "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-606",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 31,
+     "due": "2026-05-30",
+     "due_text": "Within 150 days after the close of the calendar or fiscal year.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual preneed trust report to the Director",
+     "rule": "md-pn-report-annual-preneed-trust-report-to-the-direc@base",
+     "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-710",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,372 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is Kansas Secretary of State.",
+    "Keep the minimum fund: $10,000 plus $500 per acre over 20 acres, capped at $35,000, before selling newly acquired land.",
+    "Deposit: 15% of the purchase price of a burial lot, not less than $25.",
+    "Deposit: 10% of the purchase price of a community mausoleum crypt, not less than $100.",
+    "Deposit: 5% of the purchase price of a garden mausoleum crypt, not less than $50.",
+    "Deposit: 5% of the purchase price of a niche, not less than $50.",
+    "Deposit timing: Within 30 days following each calendar month end after the money is received.",
+    "File: Quarterly report of burial space sales (cemetery to trustee and Secretary of State), Within 30 days after each quarter end, including a no-sales report.",
+    "File: Quarterly trustee report of deposits and distributions, Within 30 days after each quarter end.",
+    "Penalty: Misuse of the permanent maintenance fund is a severity level 7, nonperson felony.",
+    "Penalty: Failure to register with the Secretary of State, civil penalty up to $1,000.",
+    "Penalty: Failure to keep the fund 60 days after demand forfeits the cemetery corporation.",
+    "Pre-need: regulator is Kansas Secretary of State; Kansas State Board of Mortuary Arts.",
+    "Trust: All money paid under a prearranged funeral agreement is deposited.",
+    "Trust: All money paid for funeral merchandise such as caskets and vaults is deposited.",
+    "Trust: 50% of retail price of preneed cemetery merchandise (markers, vaults, urns, undeveloped crypts).",
+    "Trust: 100% of retail price of preneed burial products or services.",
+    "Deposit timing: Funeral payments within 7 business days (30 days if the seller carries $100,000 employee dishonesty insurance). Cemetery merchandise deposits within 30 days after month end.",
+    "File: Quarterly cemetery merchandise report to trustee and Secretary of State, Within 30 days after each quarter end.",
+    "Penalty: Violations are misdemeanors fined $100 to $500; misappropriation of $25,000 or more is a level 7 felony.",
+    "Penalty: Misuse of the cemetery merchandise trust fund is a severity level 7, nonperson felony.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of the purchase price of a burial lot, not less than $25.",
+      "due": "2026-06-30",
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "ks-lot",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-lot@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
+       "statutes": [
+        "K.S.A. 17-1301c (funding requirement)",
+        "K.S.A. 17-1311",
+        "K.S.A. 17-1312 and 17-1312a to 17-1312g",
+        "K.S.A. 17-1308 (initial deposit before selling lots)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "10% of the purchase price of a community mausoleum crypt, not less than $100.",
+      "due": "2026-06-30",
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ks-community-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-community-crypt@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
+       "statutes": [
+        "K.S.A. 17-1301c (funding requirement)",
+        "K.S.A. 17-1311",
+        "K.S.A. 17-1312 and 17-1312a to 17-1312g",
+        "K.S.A. 17-1308 (initial deposit before selling lots)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "5% of the purchase price of a garden mausoleum crypt, not less than $50.",
+      "due": "2026-06-30",
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ks-garden-crypt",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-garden-crypt@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
+       "statutes": [
+        "K.S.A. 17-1301c (funding requirement)",
+        "K.S.A. 17-1311",
+        "K.S.A. 17-1312 and 17-1312a to 17-1312g",
+        "K.S.A. 17-1308 (initial deposit before selling lots)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "5% of the purchase price of a niche, not less than $50.",
+      "due": "2026-07-30",
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "ks-niche",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "greater of (5% x $3,000.00 = $150.00, minimum $50.00 = $50.00) = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-niche@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
+       "statutes": [
+        "K.S.A. 17-1301c (funding requirement)",
+        "K.S.A. 17-1311",
+        "K.S.A. 17-1312 and 17-1312a to 17-1312g",
+        "K.S.A. 17-1308 (initial deposit before selling lots)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "KS",
+    "total": "2850.00",
+    "totals": {
+     "Permanent maintenance fund": "2850.00"
+    },
+    "warnings": [
+     "S4: no KS deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "KS: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "All money paid under a prearranged funeral agreement is deposited.",
+      "due": "2026-05-19",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ks-pn-services",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-pn-services@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
+       "statutes": [
+        "K.S.A. 16-301 to 16-305",
+        "K.S.A. 16-320 to 16-323 (cemetery merchandise)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "All money paid for funeral merchandise such as caskets and vaults is deposited.",
+      "due": "2026-05-19",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ks-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ks-pn-merchandise@base",
+       "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
+       "statutes": [
+        "K.S.A. 16-301 to 16-305",
+        "K.S.A. 16-320 to 16-323 (cemetery merchandise)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "KS",
+    "total": "10000.00",
+    "totals": {
+     "Pre-need trust": "10000.00"
+    },
+    "warnings": [
+     "P3: no KS trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "P4: no KS trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within 30 days after each quarter end, including a no-sales report.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Quarterly report of burial space sales (cemetery to trustee and Secretary of State)",
+     "rule": "ks-pc-report-quarterly-report-of-burial-space-sales-c@base",
+     "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within 30 days after each quarter end.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Quarterly trustee report of deposits and distributions",
+     "rule": "ks-pc-report-quarterly-trustee-report-of-deposits-and@base",
+     "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within 30 days after each quarter end.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Quarterly cemetery merchandise report to trustee and Secretary of State",
+     "rule": "ks-pn-report-quarterly-cemetery-merchandise-report-to@base",
+     "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0021.html",
+     "status": "check",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

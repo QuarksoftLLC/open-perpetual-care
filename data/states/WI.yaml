@@ -1,0 +1,164 @@
+state: WI
+name: Wisconsin
+last_reviewed: '2026-12-15'
+summary: Cemetery authorities selling lots put 15% of each principal payment (at least $25 total) into a care fund
+  within 30 business days after month end. Mausoleums fund 15% or 25% until a cap. Cemetery preneed merchandise
+  trusts 40% or the wholesale cost ratio. Funeral burial agreements trust all payments.
+perpetual_care:
+  status: required
+  program_name: Care fund
+  regulator:
+    name: Cemetery Board (Department of Safety and Professional Services)
+    url: https://dsps.wi.gov
+  statutes:
+  - cite: Wis. Stat. 157.11(9g)
+    url: https://docs.legis.wisconsin.gov/document/statutes/157.11
+    verified: true
+  - cite: Wis. Stat. 157.12(3)
+    url: https://docs.legis.wisconsin.gov/document/statutes/157.12
+    verified: true
+  - cite: Wis. Stat. 157.19
+    url: https://docs.legis.wisconsin.gov/document/statutes/157.19
+    verified: true
+  - cite: Wis. Stat. 157.62
+    url: https://docs.legis.wisconsin.gov/document/statutes/157.62
+    verified: true
+  applies_to: Cemetery authorities selling lots on or after 1991-11-01, and public mausoleum operators.
+  exemptions:
+  - Exceptions in 157.11(11) not captured.
+  minimum_fund: null
+  deposits:
+  - id: wi-lot
+    item: ground
+    description: 15% of each payment of principal on a lot. Total must equal 15% of all principal paid, but not
+      less than $25.
+    percent: 15
+    basis: payment
+    min_amount: 25
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/157.11
+    retrieved: '2026-12-15'
+  - id: wi-mausoleum
+    item: crypt
+    description: Public mausoleum space. At least 25% of each principal payment until the fund equals 25% of construction
+      cost. 15% until 10% of cost if covered by the cemetery care fund since 1933-06-15.
+    percent: 25
+    basis: payment
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/157.12
+    retrieved: '2026-12-15'
+  - id: wi-church-columbarium
+    item: niche
+    description: Religious association columbarium. At least 25% of each niche payment within 30 days, until 25%
+      of construction cost.
+    percent: 25
+    basis: payment
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/157.12
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Within 30 business days after the last day of the month the payment is received (mausoleums 30 days).
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/157.11
+    id: wi-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Trustee may not release principal without written Cemetery Board approval.
+  income: null
+  unitrust: null
+  trustee: Financial institution in Wisconsin, invested under s. 881.01.
+  reports:
+  - name: Cemetery authority annual report to the Cemetery Board
+    due:
+      kind: days_after_fiscal_year_end
+      days: 60
+      text: Due the 60th day after the reporting period, calendar year by default.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/157.62
+    id: wi-pc-report-cemetery-authority-annual-report-to-the-
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: true
+  notes: Resold abandoned lots may retain up to 50% of proceeds for expenses before the care fund deposit.
+preneed:
+  status: required
+  program_name: Cemetery preneed trust fund and funeral burial agreements
+  regulator:
+    name: Cemetery Board (cemetery preneed) and Funeral Directors Examining Board (funeral)
+    url: https://dsps.wi.gov
+  statutes:
+  - cite: Wis. Stat. 440.92
+    url: https://docs.legis.wisconsin.gov/document/statutes/440.92
+    verified: true
+  - cite: Wis. Stat. 445.125
+    url: https://docs.legis.wisconsin.gov/document/statutes/445.125
+    verified: true
+  applies_to: Cemetery preneed sellers and sellers of funeral or burial merchandise and services.
+  trust_rules:
+  - line: cemetery_merchandise
+    percent: 40
+    wholesale_multiple: 1
+    description: Greater of 40% of each principal payment or the wholesale cost ratio times the payment.
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/440.92
+    id: wi-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  - line: services
+    percent: 100
+    description: Funeral burial agreements. All payments are trust funds until death.
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/445.125
+    id: wi-pn-services
+    retrieved: '2026-12-15'
+  - line: merchandise
+    percent: 100
+    description: Caskets and outer burial containers under funeral burial agreements. All payments trusted.
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/445.125
+    id: wi-pn-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Cemetery preneed within 30 business days after the month end of payment. Funeral deadline not captured.
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/440.92
+    id: wi-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Cemetery merchandise keeps up to 60% subject to the wholesale ratio.
+  holders: Wisconsin financial institution as trustee (157.19). Funeral funds in insured Wisconsin bank, S&L or
+    credit union.
+  income: null
+  cancellation: Cemetery contracts voidable within 10 days of first payment with refund in 30 days. Funeral agreements
+    irrevocable up to $3,000.
+  insurance_funding_allowed: true
+  reports:
+  - name: Preneed seller annual report to the Cemetery Board
+    due:
+      kind: days_after_fiscal_year_end
+      days: 60
+      text: On or before the 60th day after the reporting period.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://docs.legis.wisconsin.gov/document/statutes/440.92
+    id: wi-pn-report-preneed-seller-annual-report-to-the-ceme
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Funeral deposit deadline not found in 445.125 text read.
+sources_checked:
+- https://docs.legis.wisconsin.gov/document/statutes/157.11
+- https://docs.legis.wisconsin.gov/document/statutes/157.12
+- https://docs.legis.wisconsin.gov/document/statutes/440.92
+- https://docs.legis.wisconsin.gov/document/statutes/445.125
+unverified_items:
+- Funeral burial agreement deposit deadline.
+- Cemetery services preneed trust rule.
+- Penalties for care fund and preneed violations.
+- 157.11(11) exemptions.

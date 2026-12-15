@@ -1,0 +1,132 @@
+state: CA
+name: California
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150
+  niche or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale
+  (rule operative 2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve
+  of up to 10%.
+perpetual_care:
+  status: required
+  program_name: Endowment care fund
+  regulator:
+    name: Cemetery and Funeral Bureau, Department of Consumer Affairs
+    url: https://www.cfb.ca.gov/
+  statutes:
+  - cite: Health and Safety Code Section 8738
+    url: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    verified: true
+  applies_to: Endowment care cemeteries under Health and Safety Code Division 8.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: ca-grave
+    effective_from: '2024-01-01'
+    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    item: ground
+    description: Greater of 10% of net price or $250 per grave, capped at $10,000.
+    percent: 10
+    basis: net_price
+    min_amount: 250
+    cap: 10000
+    verified: true
+    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    retrieved: '2026-12-15'
+  - id: ca-niche
+    effective_from: '2024-01-01'
+    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    item: niche
+    description: Greater of 10% of net price or $150 per niche, capped at $10,000.
+    percent: 10
+    basis: net_price
+    min_amount: 150
+    cap: 10000
+    verified: true
+    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    retrieved: '2026-12-15'
+  - id: ca-crypt
+    effective_from: '2024-01-01'
+    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    item: crypt
+    description: Greater of 10% of net price or $250 per crypt, capped at $10,000.
+    percent: 10
+    basis: net_price
+    min_amount: 250
+    cap: 10000
+    verified: true
+    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    retrieved: '2026-12-15'
+  - id: ca-scattering
+    effective_from: '2024-01-01'
+    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    item: scattering
+    description: Greater of 10% of net price or $150 for scattering in a garden or open area. No cap stated.
+    percent: 10
+    basis: net_price
+    min_amount: 150
+    verified: true
+    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: At the time of or not later than completion of the initial sale.
+    verified: true
+    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    id: ca-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: null
+  income: null
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Official leginfo.legislature.ca.gov returned 403; text read on california.public.law.
+preneed:
+  status: required
+  program_name: Preneed funeral trust
+  regulator:
+    name: Cemetery and Funeral Bureau, Department of Consumer Affairs
+    url: https://www.cfb.ca.gov/
+  statutes:
+  - cite: Business and Professions Code Section 7735
+    url: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
+    verified: true
+  applies_to: Funeral establishments taking money for future funeral services or merchandise.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation
+      fee.
+    verified: true
+    source: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
+    id: ca-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Deposit deadline not captured in this pass.
+    verified: false
+    source: null
+    id: ca-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions
+    or expenses.
+  holders: null
+  income: Income may pay a reasonable annual administration fee and taxes on earnings. The rest accumulates in trust.
+  cancellation: Revocable, less a revocation reserve of up to 10% of corpus.
+  insurance_funding_allowed: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Pre-need cemetery merchandise and services trusts were not researched in this pass.
+sources_checked:
+- https://california.public.law/codes/ca_health_and_safety_code_section_8738
+- https://california.public.law/codes/ca_bus_and_prof_code_section_7735
+unverified_items:
+- Endowment care deposit and annual report rules beyond H&SC 8738.
+- Pre-need funeral deposit deadline.
+- Pre-need cemetery merchandise and services trust rules.
+- Reports and penalties for both programs.

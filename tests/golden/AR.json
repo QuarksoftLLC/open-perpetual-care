@@ -1,0 +1,350 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Arkansas State Board of Embalmers, Funeral Directors, Cemeteries, and Burial Services.",
+    "Deposit: 20% of gross proceeds of each lot or grave space sale, unless the board sets more by rule.",
+    "Deposit: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.",
+    "Deposit: 5% of gross proceeds of each niche sale.",
+    "Deposit timing: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts go to escrow first.",
+    "Pre-need (some rules unverified): regulator is Arkansas Insurance Department.",
+    "Trust: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+    "File: Prepaid funeral annual report, On or before March 15 each year (23-40-119). (for FYE 2025-12-31: 2026-03-15)",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "1000.00",
+      "basis": "20% of gross proceeds of each lot or grave space sale, unless the board sets more by rule.",
+      "due": null,
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "ar-ground",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "20% x $5,000.00 = $1,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-ground@base",
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "statutes": [
+        "Ark. Code Ann. 20-17-1013",
+        "Ark. Code Ann. 20-17-1016"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.",
+      "due": null,
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "ar-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "5% x $12,000.00 = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-crypt@base",
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "statutes": [
+        "Ark. Code Ann. 20-17-1013",
+        "Ark. Code Ann. 20-17-1016"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "5% of gross proceeds of each niche sale.",
+      "due": null,
+      "fund": "Permanent maintenance fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "ar-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-niche@base",
+       "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
+       "statutes": [
+        "Ark. Code Ann. 20-17-1013",
+        "Ark. Code Ann. 20-17-1016"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "AR",
+    "total": "1900.00",
+    "totals": {
+     "Permanent maintenance fund": "1900.00"
+    },
+    "warnings": [
+     "S4: no AR deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "AR: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ar-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-pn-all@base",
+       "source": null,
+       "statutes": [
+        "Ark. Code Ann. 23-40-101 et seq."
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "4000.00",
+      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ar-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-pn-all@base",
+       "source": null,
+       "statutes": [
+        "Ark. Code Ann. 23-40-101 et seq."
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "800.00",
+      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ar-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-pn-all@base",
+       "source": null,
+       "statutes": [
+        "Ark. Code Ann. 23-40-101 et seq."
+       ],
+       "verified": false
+      },
+      "verified": false
+     },
+     {
+      "amount": "1500.00",
+      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "ar-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "ar-pn-all@base",
+       "source": null,
+       "statutes": [
+        "Ark. Code Ann. 23-40-101 et seq."
+       ],
+       "verified": false
+      },
+      "verified": false
+     }
+    ],
+    "state": "AR",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": [
+     "Some amounts use rules not yet checked against the statute (verified: false)."
+    ]
+   },
+   "reports": [
+    {
+     "days_late": 107,
+     "due": "2026-03-15",
+     "due_text": "On or before March 15 each year (23-40-119).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Prepaid funeral annual report",
+     "rule": "ar-pn-report-prepaid-funeral-annual-report@base",
+     "source": "https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/",
+     "status": "late",
+     "verified": false
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,381 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care: regulator is the state regulator.",
+    "Keep the minimum fund: Before operating, $10,000 to $25,000 on deposit depending on population within 20 miles. $10,000 for 10,000 people or less, $25,000 for 25,000 or more.",
+    "Deposit: At least 15% of the sales price of a grave space (Plan A), or 15% of payments received (Plan B).",
+    "Deposit: At least 10% of the sales price of a crypt, or of payments received.",
+    "Deposit: At least 10% of the sales price of a niche, or of payments received.",
+    "Deposit timing: Plan A within 30 days after a sale is completed. Plan B within 30 days after the end of the fiscal year the payments were received. Plan C (mausoleums) within 13 months after fiscal year end.",
+    "File: Annual endowment care fund report kept on file, Within three months after fiscal year end. Kept on file. No filing agency named. (for FYE 2025-12-31: 2026-03-31) CPA: Attested by the accountant, auditor or other person preparing it. No CPA requirement stated.",
+    "Penalty: Any violation of article 24 is a class 2 misdemeanor. Facts may be certified to the district attorney.",
+    "Pre-need: regulator is Colorado Division of Insurance (Commissioner of Insurance).",
+    "Trust: Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts up to 25% of the price.",
+    "Deposit timing: Funds above 25% of the total price deposited within 45 days after receipt.",
+    "File: Preneed annual report to the commissioner, By March 31 each year, calendar year basis, on the commissioner's form. Licenses expire June 30. (for FYE 2025-12-31: 2026-03-31)",
+    "Penalty: Late annual report may be charged a late fee of up to $100 per day.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "At least 15% of the sales price of a grave space (Plan A), or 15% of payments received (Plan B).",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "co-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "15% x $5,000.00 = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-grave@base",
+       "source": "https://colorado.public.law/statutes/crs_6-24-106",
+       "statutes": [
+        "C.R.S. 6-24-106 (endowment care fund)",
+        "C.R.S. 6-24-107 (reports)",
+        "C.R.S. 6-24-111 (violations, penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "At least 10% of the sales price of a crypt, or of payments received.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "co-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "10% x $12,000.00 = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-crypt@base",
+       "source": "https://colorado.public.law/statutes/crs_6-24-106",
+       "statutes": [
+        "C.R.S. 6-24-106 (endowment care fund)",
+        "C.R.S. 6-24-107 (reports)",
+        "C.R.S. 6-24-111 (violations, penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "At least 10% of the sales price of a niche, or of payments received.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "co-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-niche@base",
+       "source": "https://colorado.public.law/statutes/crs_6-24-106",
+       "statutes": [
+        "C.R.S. 6-24-106 (endowment care fund)",
+        "C.R.S. 6-24-107 (reports)",
+        "C.R.S. 6-24-111 (violations, penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "CO",
+    "total": "2550.00",
+    "totals": {
+     "Endowment care fund": "2550.00"
+    },
+    "warnings": [
+     "S4: no CO deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "CO: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "4500.00",
+      "basis": "Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts up to 25% of the price.",
+      "due": "2026-06-24",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "co-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "75% x $6,000.00 = $4,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-pn-all@base",
+       "source": "https://colorado.public.law/statutes/crs_10-15-107",
+       "statutes": [
+        "C.R.S. 10-15-107 (deposit of funds with trustee)",
+        "C.R.S. 10-15-103 (license, annual report)",
+        "C.R.S. 10-15-104 (annual report)",
+        "C.R.S. 10-15-123 (repeal September 1, 2029)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3000.00",
+      "basis": "Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts up to 25% of the price.",
+      "due": "2026-06-24",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "co-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "75% x $4,000.00 = $3,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-pn-all@base",
+       "source": "https://colorado.public.law/statutes/crs_10-15-107",
+       "statutes": [
+        "C.R.S. 10-15-107 (deposit of funds with trustee)",
+        "C.R.S. 10-15-103 (license, annual report)",
+        "C.R.S. 10-15-104 (annual report)",
+        "C.R.S. 10-15-123 (repeal September 1, 2029)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts up to 25% of the price.",
+      "due": "2026-08-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "co-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "75% x $800.00 = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-pn-all@base",
+       "source": "https://colorado.public.law/statutes/crs_10-15-107",
+       "statutes": [
+        "C.R.S. 10-15-107 (deposit of funds with trustee)",
+        "C.R.S. 10-15-103 (license, annual report)",
+        "C.R.S. 10-15-104 (annual report)",
+        "C.R.S. 10-15-123 (repeal September 1, 2029)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1125.00",
+      "basis": "Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts up to 25% of the price.",
+      "due": "2026-08-04",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "co-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "75% x $1,500.00 = $1,125.00",
+       "retrieved": "2026-12-15",
+       "rule": "co-pn-all@base",
+       "source": "https://colorado.public.law/statutes/crs_10-15-107",
+       "statutes": [
+        "C.R.S. 10-15-107 (deposit of funds with trustee)",
+        "C.R.S. 10-15-103 (license, annual report)",
+        "C.R.S. 10-15-104 (annual report)",
+        "C.R.S. 10-15-123 (repeal September 1, 2029)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "CO",
+    "total": "9225.00",
+    "totals": {
+     "Pre-need trust": "9225.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "Within three months after fiscal year end. Kept on file. No filing agency named.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment care fund report kept on file",
+     "rule": "co-pc-report-annual-endowment-care-fund-report-kept-o@base",
+     "source": "https://colorado.public.law/statutes/crs_6-24-107",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "By March 31 each year, calendar year basis, on the commissioner's form. Licenses expire June 30.",
+     "form_url": null,
+     "penalty_estimate": "9100.00",
+     "program": "preneed",
+     "report": "Preneed annual report to the commissioner",
+     "rule": "co-pn-report-preneed-annual-report-to-the-commissione@base",
+     "source": "https://colorado.public.law/statutes/crs_10-15-103",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

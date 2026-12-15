@@ -1,0 +1,67 @@
+"""Rule version identity, fingerprints and history.
+
+Every rule version (a deposit rule, trust rule, deposit deadline, report or penalty) has a key
+``STATE/section/kind/id@effective_from``. Its *logic fingerprint* hashes only the fields that change
+an answer (percentages, amounts, deadlines). ``data/rules.lock.json`` pins every fingerprint, so
+editing a published version in place fails the tests: a change in the law gets a new version
+with its own effective_from; a fix to our own transcription error is an explicit, logged correction.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+from typing import Iterator
+
+LOGIC_FIELDS = {
+    "deposits": ("item", "fund", "percent", "basis", "min_amount", "per_sqft", "flat_amount", "cap",
+                 "effective_from", "effective_to"),
+    "trust_rules": ("line", "percent", "wholesale_multiple", "effective_from", "effective_to"),
+    "deposit_deadline": ("kind", "days", "effective_from", "effective_to"),
+    "reports": ("name", "due", "effective_from", "effective_to"),
+    "penalties": ("per_day", "effective_from", "effective_to"),
+}
+SECTIONS = ("perpetual_care", "preneed")
+
+
+def iter_versions(state: dict) -> Iterator[tuple[str, dict, str]]:
+    """Yield (key, rule, kind) for every versioned rule in a state record."""
+    for sec in SECTIONS:
+        body = state.get(sec) or {}
+        for kind in LOGIC_FIELDS:
+            val = body.get(kind)
+            if val is None:
+                continue
+            items = val if isinstance(val, list) else [val]
+            for r in items:
+                ver = r.get("effective_from") or "base"
+                yield f"{state['state']}/{sec}/{kind}/{r.get('id', '?')}@{ver}", r, kind
+
+
+def fingerprint(rule: dict, kind: str) -> str:
+    logic = {k: rule.get(k) for k in LOGIC_FIELDS[kind]}
+    blob = json.dumps(logic, sort_keys=True, default=str)
+    return hashlib.sha256(blob.encode()).hexdigest()[:16]
+
+
+def fingerprints(states: dict[str, dict]) -> dict[str, str]:
+    out: dict[str, str] = {}
+    for st in states.values():
+        for key, rule, kind in iter_versions(st):
+            if key in out:
+                raise ValueError(f"duplicate rule version key {key}")
+            out[key] = fingerprint(rule, kind)
+    return dict(sorted(out.items()))
+
+
+def timeline(state: dict) -> list[dict]:
+    """Every rule version in a state, sorted by effective date, for the site's history view."""
+    rows = []
+    for key, r, kind in iter_versions(state):
+        rows.append({
+            "key": key, "kind": kind, "id": r.get("id"),
+            "effective_from": r.get("effective_from"), "effective_to": r.get("effective_to"),
+            "retrieved": r.get("retrieved"), "change_note": r.get("change_note"),
+            "text": r.get("description") or r.get("text") or r.get("name"),
+            "verified": bool(r.get("verified")), "source": r.get("source"),
+        })
+    return sorted(rows, key=lambda x: (x["effective_from"] or "0000", x["key"]))

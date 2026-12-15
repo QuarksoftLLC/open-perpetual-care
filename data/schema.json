@@ -1,0 +1,813 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/QuarksoftLLC/open-perpetual-care/data/schema.json",
+  "title": "Open Perpetual Care state record",
+  "type": "object",
+  "required": [
+    "state",
+    "name",
+    "last_reviewed",
+    "summary",
+    "perpetual_care",
+    "preneed",
+    "sources_checked",
+    "unverified_items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "state": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "last_reviewed": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "perpetual_care": {
+      "$ref": "#/$defs/perpetual_care"
+    },
+    "preneed": {
+      "$ref": "#/$defs/preneed"
+    },
+    "sources_checked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unverified_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "status": {
+      "enum": [
+        "required",
+        "partial",
+        "none",
+        "unknown"
+      ]
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_fields": {
+      "verified": {
+        "type": "boolean"
+      },
+      "source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "regulator": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        }
+      }
+    },
+    "statute": {
+      "type": "object",
+      "required": [
+        "cite",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cite": {
+          "type": "string"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "deadline": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "kind",
+        "text",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "days_after_month_end",
+            "days_after_receipt",
+            "business_days_after_receipt",
+            "days_after_month_paid_in_full",
+            "other"
+          ]
+        },
+        "days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "text": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/url"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retrieved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      }
+    },
+    "report": {
+      "type": "object",
+      "required": [
+        "name",
+        "due",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "due": {
+          "type": "object",
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "days_after_fiscal_year_end",
+                "fixed_date",
+                "with_license_renewal",
+                "other"
+              ]
+            },
+            "days": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{2}-\\d{2}$"
+            },
+            "text": {
+              "type": "string"
+            }
+          }
+        },
+        "form_url": {
+          "$ref": "#/$defs/url"
+        },
+        "cpa_audit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/url"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retrieved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      }
+    },
+    "penalty": {
+      "type": "object",
+      "required": [
+        "text",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "per_day": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/url"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retrieved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      }
+    },
+    "pc_deposit": {
+      "type": "object",
+      "required": [
+        "id",
+        "item",
+        "description",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "item": {
+          "enum": [
+            "ground",
+            "crypt",
+            "niche",
+            "scattering",
+            "interment",
+            "any_sale",
+            "other"
+          ]
+        },
+        "fund": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "percent": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 200
+        },
+        "basis": {
+          "enum": [
+            "gross_price",
+            "net_price",
+            "payment",
+            "construction_cost",
+            "interment_fee",
+            null
+          ]
+        },
+        "min_amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "per_sqft": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "flat_amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cap": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/url"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retrieved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "pn_rule": {
+      "type": "object",
+      "required": [
+        "line",
+        "description",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "line": {
+          "enum": [
+            "services",
+            "merchandise",
+            "cash_advance",
+            "outer_burial_container",
+            "cemetery_merchandise",
+            "cemetery_services",
+            "all"
+          ]
+        },
+        "percent": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 200
+        },
+        "wholesale_multiple": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "description": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/url"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retrieved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "change_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      }
+    },
+    "perpetual_care": {
+      "type": "object",
+      "required": [
+        "status",
+        "regulator",
+        "statutes",
+        "deposits",
+        "deposit_deadline",
+        "reports",
+        "penalties",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "program_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regulator": {
+          "$ref": "#/$defs/regulator"
+        },
+        "statutes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statute"
+          }
+        },
+        "applies_to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exemptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "minimum_fund": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "amount",
+            "text",
+            "verified"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "amount": {
+              "type": "number",
+              "minimum": 0
+            },
+            "text": {
+              "type": "string"
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "source": {
+              "$ref": "#/$defs/url"
+            }
+          }
+        },
+        "deposits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pc_deposit"
+          }
+        },
+        "deposit_deadline": {
+          "$ref": "#/$defs/deadline_or_list"
+        },
+        "principal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "income": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unitrust": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "allowed",
+            "text",
+            "verified"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "allowed": {
+              "type": "boolean"
+            },
+            "max_percent": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "text": {
+              "type": "string"
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "source": {
+              "$ref": "#/$defs/url"
+            }
+          }
+        },
+        "trustee": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/report"
+          }
+        },
+        "audit_thresholds": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "penalties": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/penalty"
+          }
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "preneed": {
+      "type": "object",
+      "required": [
+        "status",
+        "regulator",
+        "statutes",
+        "trust_rules",
+        "deposit_deadline",
+        "reports",
+        "penalties",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "program_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regulator": {
+          "$ref": "#/$defs/regulator"
+        },
+        "statutes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statute"
+          }
+        },
+        "applies_to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "trust_rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pn_rule"
+          }
+        },
+        "deposit_deadline": {
+          "$ref": "#/$defs/deadline_or_list"
+        },
+        "seller_retention": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "holders": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "income": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cancellation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "insurance_funding_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "reports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/report"
+          }
+        },
+        "audit_thresholds": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "penalties": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/penalty"
+          }
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "deadline_or_list": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/deadline"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deadline"
+          }
+        }
+      ]
+    }
+  }
+}

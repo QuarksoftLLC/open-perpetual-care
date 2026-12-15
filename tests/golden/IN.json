@@ -1,0 +1,348 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Indiana State Board of Funeral and Cemetery Service (Professional Licensing Agency).",
+    "Keep the minimum fund: Cemeteries organized after 1997-06-30 deposit $100,000 before the first sale or burial. Those organized 1953-03-07 to 1997-06-30 deposit $25,000.",
+    "Deposit: Greater of 15% of sale price or $0.80 per square foot of each burial plot sold or transferred.",
+    "Deposit: Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.",
+    "Deposit: Community columbarium, at least $20 per niche sold or transferred.",
+    "Deposit timing: Paid in proportion from each payment on the sale price. Timing not confirmed.",
+    "Penalty: Knowing violation is a Class A misdemeanor. Misusing fund money is a Class C felony.",
+    "Pre-need (some rules unverified): regulator is Indiana State Board of Funeral and Cemetery Service.",
+    "Trust: The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
+    "Deposit timing: Within 30 days after the contract is signed. Cash of $500 or more goes to escrow within 5 days (older contracts). Later installments within 30 days of receipt (board rule, unverified).",
+    "Penalty: Violations are uncured deceptive acts. Misusing trust or escrow funds is a Class C felony. Selling without a certificate is a Class A misdemeanor.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "Greater of 15% of sale price or $0.80 per square foot of each burial plot sold or transferred.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "in-earth",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "greater of (15% x $5,000.00 = $750.00, $0.80/sq ft x 200 sq ft = $160.00) = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-earth@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 23-14-48-3",
+        "IC 23-14-48-1 (application and exemptions)",
+        "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
+        "IC 23-14-48-9 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "960.00",
+      "basis": "Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "in-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "greater of (8% x $12,000.00 = $960.00, minimum $100.00 = $100.00) = $960.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-crypt@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 23-14-48-3",
+        "IC 23-14-48-1 (application and exemptions)",
+        "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
+        "IC 23-14-48-9 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "40.00",
+      "basis": "Community columbarium, at least $20 per niche sold or transferred.",
+      "due": null,
+      "fund": "Perpetual care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "in-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "$20.00 flat = $20.00, x 2 units = $40.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-niche@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 23-14-48-3",
+        "IC 23-14-48-1 (application and exemptions)",
+        "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
+        "IC 23-14-48-9 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "IN",
+    "total": "1750.00",
+    "totals": {
+     "Perpetual care fund": "1750.00"
+    },
+    "warnings": [
+     "S4: no IN deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "IN: no per-interment deposit rule in the dataset.",
+     "The deposit deadline for this state is not verified."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "in-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-pn-all@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 30-2-13-12.5",
+        "IC 30-2-13-38 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "in-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-pn-all@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 30-2-13-12.5",
+        "IC 30-2-13-38 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "in-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-pn-all@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 30-2-13-12.5",
+        "IC 30-2-13-38 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
+      "due": null,
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "in-pn-all",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "in-pn-all@base",
+       "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+       "statutes": [
+        "IC 30-2-13-12.5",
+        "IC 30-2-13-38 (penalties)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "IN",
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
+    "warnings": []
+   },
+   "reports": []
+  }
+ }
+]

@@ -1,0 +1,143 @@
+state: CT
+name: Connecticut
+last_reviewed: '2026-12-15'
+summary: No general state rule found that sets a share of ordinary lot sales for perpetual care. Mausoleums and
+  columbaria must fund perpetual care with at least $100 per crypt and 10% of room and niche sales. Pre-need funeral
+  money goes into an escrow account within 15 days.
+perpetual_care:
+  status: partial
+  program_name: Mausoleum and columbarium perpetual care fund
+  regulator: null
+  statutes:
+  - cite: Conn. Gen. Stat. Sec. 19a-312 (mausoleums and columbariums)
+    url: https://cga.ct.gov/current/pub/chap_368j.htm
+    verified: true
+  - cite: Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)
+    url: https://cga.ct.gov/current/pub/chap_368j.htm
+    verified: true
+  applies_to: Mausoleums and columbaria. Cemetery associations may set aside surplus as a perpetual fund (optional).
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: ct-crypt
+    item: crypt
+    description: Not less than $100 from the proceeds of each crypt sale in a mausoleum.
+    flat_amount: 100
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    retrieved: '2026-12-15'
+  - id: ct-room
+    item: other
+    description: 10% of the proceeds of each mausoleum room sale.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    retrieved: '2026-12-15'
+  - id: ct-niche
+    item: niche
+    description: 10% of the sale price of each niche in a mausoleum or columbarium.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: On partial payment plans a proportional share of each payment goes to the fund. No day count is given.
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    id: ct-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Perpetual funds are invested under the statutes on investment of trust funds.
+  income: Income of a cemetery association perpetual fund is spent on management, care and maintenance of the cemetery.
+  unitrust: null
+  trustee: A committee of at least three persons elected by the association or society. The treasurer gives bond
+    with surety.
+  reports:
+  - name: Treasurer report on the perpetual fund, copy filed with the probate court
+    due:
+      kind: fixed_date
+      date: 07-01
+      text: Annually on or before July 1.
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    id: ct-pc-report-treasurer-report-on-the-perpetual-fund-c
+    retrieved: '2026-12-15'
+  audit_thresholds: Any interested party may petition the probate court for an accounting.
+  penalties:
+  - text: A treasurer who fails to file the report with the probate court is fined not more than $50.
+    per_day: null
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_368j.htm
+    id: ct-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: false
+  notes: The ground lot rule is missing, so the section is not verified as complete. No state cemetery regulator
+    was found.
+preneed:
+  status: required
+  program_name: Funeral service contracts
+  regulator:
+    name: Connecticut Department of Public Health (funeral service licensing, chapter 385)
+    url: https://portal.ct.gov/dph
+  statutes:
+  - cite: Conn. Gen. Stat. Secs. 42-200 to 42-207c
+    url: https://cga.ct.gov/current/pub/chap_743c.htm
+    verified: true
+  applies_to: Licensed funeral service establishments.
+  trust_rules:
+  - line: all
+    percent: 100
+    wholesale_multiple: null
+    description: Any money or securities received under a funeral service contract go into an escrow account. Contracts
+      funded by assigning a life insurance death benefit are excluded.
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_743c.htm
+    id: ct-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 15
+    text: Not later than 15 days after receipt. Escrow agent notifies the purchaser within 10 days of the first
+      deposit.
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_743c.htm
+    id: ct-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: On default or non-use, the firm may keep an origination fee and costs, capped together at 5%
+    of the escrow balance.
+  holders: Escrow agent that is a national bank, state bank and trust company, savings bank, savings and loan, licensed
+    insurance company or registered broker-dealer.
+  income: All income stays in the escrow account, less administration expenses, credited to each purchaser.
+  cancellation: Revocable contracts may be cancelled (Sec. 42-204). Irrevocable contracts under Sec. 42-207.
+  insurance_funding_allowed: true
+  reports:
+  - name: Annual statement to each contract party
+    due:
+      kind: other
+      text: Annually. Shows the amount credited and the escrow agent's name and address.
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_743c.htm
+    id: ct-pn-report-annual-statement-to-each-contract-party
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: A violation of Secs. 42-200 to 42-205 is an unfair or deceptive trade practice under chapter 735a (CUTPA).
+    per_day: null
+    verified: true
+    source: https://cga.ct.gov/current/pub/chap_743c.htm
+    id: ct-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Transfer of escrow funds to an insurance contract needs disclosure of fees and the purchaser's written
+    consent.
+sources_checked:
+- https://cga.ct.gov/current/pub/chap_368j.htm
+- https://cga.ct.gov/current/pub/chap_743c.htm
+unverified_items:
+- Whether any statute or regulation outside chapter 368j sets a perpetual care share of ordinary lot sales.
+- Pre-need cemetery merchandise rules for cemeteries.
+- Whether DPH or another body regulates cemetery finances.
+notes: cga.ct.gov failed TLS verification in WebFetch. Pages were read with curl.

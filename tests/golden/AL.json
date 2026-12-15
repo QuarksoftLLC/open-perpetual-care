@@ -1,0 +1,359 @@
+[
+ {
+  "case": {
+   "as_of": "2026-06-30",
+   "filed": {},
+   "fiscal_year_end": "2025-12-31",
+   "interment_fee": "1500",
+   "interments": 25,
+   "name": "standard",
+   "payments": [
+    {
+     "amount": "6000",
+     "line": "services",
+     "received": "2026-05-10",
+     "ref": "P1"
+    },
+    {
+     "amount": "4000",
+     "deposited": "2026-05-12",
+     "line": "merchandise",
+     "received": "2026-05-10",
+     "ref": "P2",
+     "wholesale_cost": "1500"
+    },
+    {
+     "amount": "800",
+     "line": "cash_advance",
+     "received": "2026-06-25",
+     "ref": "P3"
+    },
+    {
+     "amount": "1500",
+     "line": "outer_burial_container",
+     "received": "2026-06-20",
+     "ref": "P4",
+     "wholesale_cost": "700"
+    }
+   ],
+   "sales": [
+    {
+     "deposited": "2026-06-20",
+     "item": "ground",
+     "price": "5000",
+     "received": "2026-05-10",
+     "ref": "S1",
+     "sqft": 200
+    },
+    {
+     "cost": "7000",
+     "item": "crypt",
+     "price": "12000",
+     "received": "2026-05-10",
+     "ref": "S2"
+    },
+    {
+     "item": "niche",
+     "price": "3000",
+     "quantity": 2,
+     "received": "2026-06-15",
+     "ref": "S3"
+    },
+    {
+     "item": "scattering",
+     "price": "500",
+     "received": "2026-06-01",
+     "ref": "S4"
+    }
+   ]
+  },
+  "expect": {
+   "checklist": [
+    "Perpetual care (some rules unverified): regulator is Alabama Board of Funeral Service.",
+    "Keep the minimum fund: New cemeteries after 2002-05-01 deposit $25,000 before selling lots or the first burial.",
+    "Deposit: 15% of the net sales price of each grave or lawn crypt space.",
+    "Deposit: 5% of the net sales price of each mausoleum crypt.",
+    "Deposit: 5% of the net sales price of each niche.",
+    "Deposit: At least $50 to the fund for each free space or niche given.",
+    "Deposit timing: Not more than four months after the close of the month the total or final payment was received.",
+    "File: Annual endowment care trust activity report, Statute: within 90 days of calendar year end. Board deadline April 1. (for FYE 2025-12-31: 2026-04-01)",
+    "Pre-need (some rules unverified): regulator is Alabama Board of Funeral Service.",
+    "Trust: 75% of amount collected for funeral services and funeral merchandise (other than outer burial containers).",
+    "Trust: 75% of amount collected for funeral merchandise.",
+    "Trust: 60% of amount collected on outer burial containers.",
+    "Trust: Memorials: 110% of wholesale cost.",
+    "Trust: 100% of amount collected for cash advance items.",
+    "Deposit timing: Within 30 days after the end of the month the contract is paid in full. Installment contracts since 2015-01-01 deposit within 30 days after each month once collections pass the non-trust share.",
+    "This is a reference, not legal advice. Check the statute and your regulator."
+   ],
+   "perpetual_care": {
+    "lines": [
+     {
+      "amount": "750.00",
+      "basis": "15% of the net sales price of each grave or lawn crypt space.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S1",
+      "rule_id": "al-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "price": "5000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": 200
+       },
+       "math": "15% x $5,000.00 = $750.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-grave@base",
+       "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
+       "statutes": [
+        "Ala. Code 34-13-265 to 34-13-277",
+        "Ala. Code 34-13-269"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "600.00",
+      "basis": "5% of the net sales price of each mausoleum crypt.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "al-crypt",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null
+       },
+       "math": "5% x $12,000.00 = $600.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-crypt@base",
+       "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
+       "statutes": [
+        "Ala. Code 34-13-265 to 34-13-277",
+        "Ala. Code 34-13-269"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "5% of the net sales price of each niche.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "al-niche",
+      "status": "n/a",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null
+       },
+       "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-niche@base",
+       "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
+       "statutes": [
+        "Ala. Code 34-13-265 to 34-13-277",
+        "Ala. Code 34-13-269"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "AL",
+    "total": "1650.00",
+    "totals": {
+     "Endowment care fund": "1650.00"
+    },
+    "warnings": [
+     "S4: no AL deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "AL: no per-interment deposit rule in the dataset."
+    ]
+   },
+   "preneed": {
+    "lines": [
+     {
+      "amount": "4500.00",
+      "basis": "75% of amount collected for funeral services and funeral merchandise (other than outer burial containers).",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "al-pn-services",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "line": "services",
+        "received": "2026-05-10",
+        "wholesale_cost": null
+       },
+       "math": "75% x $6,000.00 = $4,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-pn-services@base",
+       "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
+       "statutes": [
+        "Ala. Code 34-13-231",
+        "Ala. Code 34-13-171"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "3000.00",
+      "basis": "75% of amount collected for funeral merchandise.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "al-pn-merchandise",
+      "status": "on_time",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "line": "merchandise",
+        "received": "2026-05-10",
+        "wholesale_cost": "1500"
+       },
+       "math": "75% x $4,000.00 = $3,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-pn-merchandise@base",
+       "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
+       "statutes": [
+        "Ala. Code 34-13-231",
+        "Ala. Code 34-13-171"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "100% of amount collected for cash advance items.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "al-pn-cash-advance",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "line": "cash_advance",
+        "received": "2026-06-25",
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-pn-cash-advance@base",
+       "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
+       "statutes": [
+        "Ala. Code 34-13-231",
+        "Ala. Code 34-13-171"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "900.00",
+      "basis": "60% of amount collected on outer burial containers.",
+      "due": "2026-07-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "al-pn-outer-burial-container",
+      "status": "pending",
+      "trace": {
+       "change_note": null,
+       "effective_from": null,
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "line": "outer_burial_container",
+        "received": "2026-06-20",
+        "wholesale_cost": "700"
+       },
+       "math": "60% x $1,500.00 = $900.00",
+       "retrieved": "2026-12-15",
+       "rule": "al-pn-outer-burial-container@base",
+       "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
+       "statutes": [
+        "Ala. Code 34-13-231",
+        "Ala. Code 34-13-171"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
+    "state": "AL",
+    "total": "9200.00",
+    "totals": {
+     "Pre-need trust": "9200.00"
+    },
+    "warnings": []
+   },
+   "reports": [
+    {
+     "days_late": 90,
+     "due": "2026-04-01",
+     "due_text": "Statute: within 90 days of calendar year end. Board deadline April 1.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment care trust activity report",
+     "rule": "al-pc-report-annual-endowment-care-trust-activity-rep@base",
+     "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
+     "status": "late",
+     "verified": true
+    }
+   ]
+  }
+ }
+]

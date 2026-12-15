@@ -1,0 +1,170 @@
+state: SD
+name: South Dakota
+last_reviewed: '2026-12-15'
+summary: South Dakota perpetual care cemeteries deposit at least 20% of the gross price of each space into a cemetery
+  principal fund, with per-item minimums, and file an annual report with the Secretary of State. Pre-need funeral
+  money is at least 85% trusted within 10 days. Older cemeteries trust 70% of burial contracts.
+perpetual_care:
+  status: partial
+  program_name: Cemetery perpetual care funds (principal fund)
+  regulator:
+    name: South Dakota Secretary of State
+    url: https://sdsos.gov
+  statutes:
+  - cite: SDCL 55-12-1 to 55-12-24
+    url: https://sdlegislature.gov/api/Statutes/55-12.html
+    verified: true
+  - cite: SDCL 55-12-4
+    url: https://sdlegislature.gov/api/Statutes/55-12-4.html
+    verified: true
+  applies_to: Cemetery operators that choose to operate as perpetual care cemeteries. Others must post that they
+    are nonperpetual care cemeteries.
+  exemptions:
+  - Churches, religious or fraternal societies.
+  - Municipalities and political subdivisions.
+  - Cemeteries in existence more than five years before February 28, 1955.
+  minimum_fund:
+    amount: 25000
+    text: $25,000 or $100 per burial space, whichever is less, before selling space.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-3.html
+  deposits:
+  - id: sd-adult
+    item: ground
+    description: 20% of gross selling price, at least $20 per adult burial space.
+    percent: 20
+    basis: gross_price
+    min_amount: 20
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-4.html
+    retrieved: '2026-12-15'
+  - id: sd-child
+    item: ground
+    description: 20% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).
+    percent: 20
+    basis: gross_price
+    min_amount: 5
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-4.html
+    retrieved: '2026-12-15'
+  - id: sd-crypt
+    item: crypt
+    description: 20% of gross price, at least $100 per public mausoleum crypt.
+    percent: 20
+    basis: gross_price
+    min_amount: 100
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-4.html
+    retrieved: '2026-12-15'
+  - id: sd-niche
+    item: niche
+    description: 20% of gross price, at least $10 per columbarium niche.
+    percent: 20
+    basis: gross_price
+    min_amount: 10
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-4.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: No deposit deadline found in chapter 55-12.
+    verified: false
+    source: null
+    id: sd-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: No principal may be withdrawn or transferred out of the cemetery principal fund.
+  income: Income moves to an earnings fund for permitted uses (55-12-8, 55-12-8.1).
+  unitrust: null
+  trustee: Independent trustee; funds stay in control of a licensed banking institution (55-12-18).
+  reports:
+  - name: Annual financial report to the Secretary of State
+    due:
+      kind: fixed_date
+      date: 07-31
+      text: By July 31 each year for the prior fiscal year, if 100 or more people are buried.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-17.html
+    id: sd-pc-report-annual-financial-report-to-the-secretary
+    retrieved: '2026-12-15'
+  audit_thresholds: Report required at 100 or more burials.
+  penalties:
+  - text: Violations are petty offenses; each day is a separate offense.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-12-15.html
+    id: sd-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: false
+  notes: Status partial because perpetual care is optional; nonperpetual cemeteries must disclose it.
+preneed:
+  status: required
+  program_name: Prearranged funeral trusts
+  regulator:
+    name: South Dakota State Board of Funeral Service
+    url: null
+  statutes:
+  - cite: SDCL 55-11-1
+    url: https://sdlegislature.gov/api/Statutes/55-11-1.html
+    verified: true
+  - cite: SDCL 55-11-2
+    url: https://sdlegislature.gov/api/Statutes/55-11-2.html
+    verified: true
+  - cite: SDCL 55-11-15
+    url: https://sdlegislature.gov/api/Statutes/55-11-15.html
+    verified: true
+  applies_to: Funeral establishments and cemeteries selling prearranged funeral contracts.
+  trust_rules:
+  - line: all
+    percent: 85
+    description: At least 85% of all money paid under a prearranged funeral contract held in trust.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-1.html
+    id: sd-pn-all
+    retrieved: '2026-12-15'
+  - line: cemetery_merchandise
+    percent: 70
+    description: Cemeteries operating before July 1, 1986 keep at least 70% of prearranged burial contract money.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-15.html
+    id: sd-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 10
+    text: Within 10 days after receipt, in a South Dakota insured institution.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-2.html
+    id: sd-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Up to 15%.
+  holders: Insured bank, savings and loan or federal credit union domiciled in South Dakota.
+  income: null
+  cancellation: Revocable or irrevocable at the purchaser's option.
+  insurance_funding_allowed: null
+  reports: []
+  audit_thresholds: null
+  penalties:
+  - text: Intentional violation of the deposit rule is a Class 1 misdemeanor.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-2.html
+    id: sd-pn-penalty-1
+    retrieved: '2026-12-15'
+  - text: Failure to register annually with the State Board of Funeral Service is a Class 2 misdemeanor.
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-7.html
+    id: sd-pn-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Sellers register annually with the State Board of Funeral Service (55-11-7).
+sources_checked:
+- https://sdlegislature.gov/api/Statutes/55-12.html
+- https://sdlegislature.gov/api/Statutes/55-12-4.html
+- https://sdlegislature.gov/api/Statutes/55-12-17.html
+- https://sdlegislature.gov/api/Statutes/55-11-1.html
+- https://sdlegislature.gov/api/Statutes/55-11-2.html
+unverified_items:
+- Perpetual care deposit deadline.
+- Regulator website for the State Board of Funeral Service.
+- Whether insurance-funded pre-need is allowed.

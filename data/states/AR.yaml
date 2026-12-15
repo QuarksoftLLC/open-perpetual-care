@@ -1,0 +1,117 @@
+state: AR
+name: Arkansas
+last_reviewed: '2026-12-15'
+summary: Cemetery companies deposit 20% of each lot or grave sale and 5% of each crypt or niche sale into a permanent
+  maintenance fund within 45 days after final payment. Prepaid funeral contracts are regulated by the Arkansas Insurance
+  Department, with an annual report due March 15. The prepaid trust percentage was not confirmed.
+perpetual_care:
+  status: required
+  program_name: Permanent maintenance fund
+  regulator:
+    name: Arkansas State Board of Embalmers, Funeral Directors, Cemeteries, and Burial Services
+    url: null
+  statutes:
+  - cite: Ark. Code Ann. 20-17-1013
+    url: https://law.justia.com/codes/arkansas/2015/title-20/subtitle-2/chapter-17/subchapter-10/section-20-17-1013/
+    verified: false
+  - cite: Ark. Code Ann. 20-17-1016
+    url: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    verified: true
+  applies_to: Cemetery companies under the Arkansas Cemetery Act.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: ar-ground
+    item: ground
+    description: 20% of gross proceeds of each lot or grave space sale, unless the board sets more by rule.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    retrieved: '2026-12-15'
+  - id: ar-crypt
+    item: crypt
+    description: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    retrieved: '2026-12-15'
+  - id: ar-niche
+    item: niche
+    description: 5% of gross proceeds of each niche sale.
+    percent: 5
+    basis: gross_price
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 45
+    text: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts
+      go to escrow first.
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+    id: ar-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Preserved. Withdrawal for infrastructure no more than once every 10 years with board approval (unverified).
+  income: null
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: FindLaw notes its copy may not be current.
+preneed:
+  status: required
+  program_name: Prepaid funeral benefits
+  regulator:
+    name: Arkansas Insurance Department
+    url: https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/
+  statutes:
+  - cite: Ark. Code Ann. 23-40-101 et seq.
+    url: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
+    verified: false
+  applies_to: Sellers of prepaid funeral benefits contracts.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).
+    verified: false
+    source: null
+    id: ar-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline: null
+  seller_retention: null
+  holders: null
+  income: null
+  cancellation: null
+  insurance_funding_allowed: null
+  reports:
+  - name: Prepaid funeral annual report
+    due:
+      kind: fixed_date
+      date: 03-15
+      text: On or before March 15 each year (23-40-119).
+    form_url: null
+    cpa_audit: null
+    verified: false
+    source: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
+    id: ar-pn-report-prepaid-funeral-annual-report
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Insurance Department page returned 503 and Justia returned 403.
+sources_checked:
+- https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+- https://law.justia.com/codes/arkansas/2018/title-20/subtitle-2/chapter-17/subchapter-10/section-20-17-1016/ (blocked
+  403)
+- https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/ (503)
+unverified_items:
+- Regulator name after board consolidation.
+- Principal withdrawal rule in 20-17-1013.
+- Perpetual care annual report.
+- Prepaid trust percentage and deposit deadline.
+- Prepaid annual report March 15 date.

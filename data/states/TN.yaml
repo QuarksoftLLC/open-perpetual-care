@@ -1,0 +1,212 @@
+state: TN
+name: Tennessee
+last_reviewed: '2026-12-15'
+summary: Cemetery companies keep an improvement care trust fund. Land deposits are the greater of 20% or $1 per
+  square foot, crypts and niches 10%, within 30 days after the month of final payment. Cemetery preneed sellers
+  trust 120% of procurement cost by the 20th of the next month. Trust-funded funeral preneed contracts trust 100%
+  within 15 days.
+perpetual_care:
+  status: required
+  program_name: Improvement care trust fund
+  regulator:
+    name: Commissioner of Commerce and Insurance (Burial Services Section)
+    url: null
+  statutes:
+  - cite: Tenn. Code Ann. 46-1-204 (improvement care trust fund)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
+  - cite: Tenn. Code Ann. 46-1-215 (financial reports)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
+  applies_to: Every cemetery company selling, leasing or renting lots, graves, crypts, niches or burial rights,
+    including funeral homes selling niches.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: tn-land
+    item: ground
+    description: Greater of 20% of the land transaction amount or $1 per square foot. Excludes lawn crypts and free
+      land for a child under 18.
+    percent: 20
+    basis: gross_price
+    per_sqft: 1
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    retrieved: '2026-12-15'
+  - id: tn-lawn-crypt
+    item: other
+    description: Lawn crypt. Greater of 20% of the land amount excluding the lawn crypt, or $50.
+    percent: 20
+    min_amount: 50
+    basis: gross_price
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    retrieved: '2026-12-15'
+  - id: tn-crypt
+    item: crypt
+    description: Mausoleum or crypt. At least 10% of the transaction amount.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    retrieved: '2026-12-15'
+  - id: tn-niche
+    item: niche
+    description: Niche. At least 10% of the transaction amount.
+    percent: 10
+    basis: gross_price
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    retrieved: '2026-12-15'
+  - id: tn-special-care
+    item: other
+    description: Special care of a lot, grave, crypt, niche, mausoleum or memorial, and memorial care of a commodity.
+      Full amount received.
+    percent: 100
+    basis: payment
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_month_paid_in_full
+    days: 30
+    text: No later than 30 days after the close of the month in which the final payment is received.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Held in trust and perpetuity. Deposits are cash only.
+  income: Net earnings go only to improvement care of the cemetery.
+  unitrust:
+    allowed: true
+    max_percent: 5
+    text: Net income excluding capital gains, or up to 5% of fair market value at the prior trust year end.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+  trustee: Trust company approved by the commissioner, state or national bank, or insured savings and loan.
+  reports:
+  - name: Annual report of condition to the commissioner
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: Within 75 days after the end of the calendar or fiscal year.
+    form_url: null
+    cpa_audit: Commissioner may require CPA-prepared statements by rule.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pc-report-annual-report-of-condition-to-the-commis
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Late report penalty up to $100 for each month or part of a month late.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pc-penalty-1
+    retrieved: '2026-12-15'
+  - text: Willful failure to file a required report is a Class A misdemeanor.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pc-penalty-2
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Text read from the Official Code of Tennessee Annotated release 76 (2021), public domain copy by Public.Resource.Org.
+preneed:
+  status: required
+  program_name: Pre-need merchandise and services trust (cemetery) and pre-need funeral trust
+  regulator:
+    name: Commissioner of Commerce and Insurance (Burial Services Section)
+    url: null
+  statutes:
+  - cite: Tenn. Code Ann. 46-1-207 (pre-need trust accounts)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
+  - cite: Tenn. Code Ann. 46-1-214 (trust account reports)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
+  - cite: Tenn. Code Ann. 46-1-307 (violations)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
+  - cite: Tenn. Code Ann. 62-5-407 (pre-need funeral contracts funded by trusts)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
+    verified: true
+  - cite: Tenn. Code Ann. 62-5-405 (annual report)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
+    verified: true
+  applies_to: Cemetery companies selling merchandise or services delivered more than 60 days after payment, and
+    registered pre-need funeral sellers.
+  trust_rules:
+  - line: cemetery_merchandise
+    wholesale_multiple: 1.2
+    description: Procurement cost plus 20%.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+  - line: cemetery_services
+    wholesale_multiple: 1.2
+    description: Procurement cost plus 20%.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pn-cemetery-services
+    retrieved: '2026-12-15'
+  - line: all
+    percent: 100
+    description: Funeral pre-need contracts funded by trust. All funds deposited with the trustee.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
+    id: tn-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Cemetery preneed by the 20th of the month after receipt. Funeral trust within 15 calendar days of receipt.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: Cemetery seller keeps the price above 120% of procurement cost.
+  holders: State or national bank with trust powers (cemetery). Savings and loan, bank, savings bank, credit union
+    or trust company (funeral).
+  income: Cemetery seller may take net income if assets stay at 120% of aggregate procurement costs.
+  cancellation: Revocable funeral trusts refund payments plus earnings on written demand. Irrevocable trusts are
+    not refundable.
+  insurance_funding_allowed: true
+  reports:
+  - name: Cemetery pre-need trust account report
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: Within 75 days after fiscal year end.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pn-report-cemetery-pre-need-trust-account-report
+    retrieved: '2026-12-15'
+  - name: Funeral pre-need seller and trustee annual report
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      text: Within 75 days after the seller's fiscal year end.
+    form_url: null
+    cpa_audit: Commissioner requires an annual examination of sellers (62-5-411).
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
+    id: tn-pn-report-funeral-pre-need-seller-and-trustee-annu
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: Failing to deposit or keep cemetery preneed money on deposit is a Class E felony.
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    id: tn-pn-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: Text read from the 2021 code release. Later amendments not checked.
+sources_checked:
+- https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+- https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.62.html
+unverified_items:
+- Amendments after the 2021 code release (official Lexis site not used).
+- Regulator web page URL.
+- Funeral preneed penalties under Title 62 Chapter 5 Part 4.

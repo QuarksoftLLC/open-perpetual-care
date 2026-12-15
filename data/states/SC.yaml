@@ -1,0 +1,168 @@
+state: SC
+name: South Carolina
+last_reviewed: '2026-12-15'
+summary: Perpetual care cemeteries deposit the greater of 10% or $40 per grave or niche, the greater of 5% or $100
+  per crypt, and 8 cents per square inch of marker base, within 60 days of final payment. Preneed funeral payments
+  are 100% trust funds deposited within 30 days.
+perpetual_care:
+  status: required
+  program_name: Care and Maintenance Trust Fund
+  regulator:
+    name: South Carolina Perpetual Care Cemetery Board (Department of Labor, Licensing and Regulation)
+    url: https://llr.sc.gov/cem/
+  statutes:
+  - cite: S.C. Code 40-8-110
+    url: https://www.scstatehouse.gov/code/t40c008.php
+    verified: true
+  - cite: S.C. Code 40-8-200
+    url: https://www.scstatehouse.gov/code/t40c008.php
+    verified: true
+  applies_to: Licensed perpetual care cemeteries.
+  exemptions:
+  - Governmental cemeteries
+  - Nonprofit cemeteries
+  - Church cemeteries
+  - Nature preserve cemeteries
+  - Family burial grounds
+  minimum_fund: null
+  deposits:
+  - id: sc-grave
+    item: ground
+    fund: null
+    description: Greater of 10% of sale price or $40 per grave space.
+    percent: 10
+    basis: gross_price
+    min_amount: 40
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    retrieved: '2026-12-15'
+  - id: sc-niche
+    item: niche
+    fund: null
+    description: Greater of 10% of sale price or $40 per niche.
+    percent: 10
+    basis: gross_price
+    min_amount: 40
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    retrieved: '2026-12-15'
+  - id: sc-crypt
+    item: crypt
+    fund: null
+    description: Greater of 5% of sales price or $100 per mausoleum crypt.
+    percent: 5
+    basis: gross_price
+    min_amount: 100
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    retrieved: '2026-12-15'
+  - id: sc-marker
+    item: other
+    fund: null
+    description: At least 8 cents per square inch of a memorial or marker base.
+    percent: null
+    basis: null
+    min_amount: null
+    per_sqft: null
+    flat_amount: null
+    cap: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: 60
+    text: Within 60 days after receipt of final payment.
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    id: sc-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Corpus may not be transferred without Board consent.
+  income: Net income used only for care and maintenance and administration. Fees may be paid from corpus.
+  unitrust: null
+  trustee: Trustee named in the trust agreement.
+  reports:
+  - name: Trustee annual financial report to the Board
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Within 90 days after calendar or fiscal year end, on Board forms.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    id: sc-pc-report-trustee-annual-financial-report-to-the-b
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties:
+  - text: 'Operating a cemetery in violation of the chapter is a misdemeanor: fine $250 to $10,000, or 30 days to
+      12 months, or both.'
+    per_day: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    id: sc-pc-penalty-1
+    retrieved: '2026-12-15'
+  verified: true
+  notes: 'Preneed cemetery merchandise: 100% of seller''s actual cost into a merchandise account within 60 days
+    after contract completion (40-8-110(F)).'
+preneed:
+  status: required
+  program_name: Preneed funeral contracts
+  regulator:
+    name: South Carolina Department of Consumer Affairs
+    url: https://consumer.sc.gov/
+  statutes:
+  - cite: S.C. Code 32-7-20
+    url: https://www.scstatehouse.gov/code/t32c007.php
+    verified: true
+  - cite: S.C. Code 32-7-40
+    url: https://www.scstatehouse.gov/code/t32c007.php
+    verified: true
+  applies_to: Providers of preneed funeral contracts. Excludes cemetery lots, crypts, niches, mausoleums, markers
+    and monuments.
+  trust_rules:
+  - line: all
+    percent: 100
+    wholesale_multiple: null
+    description: All payments on preneed funeral contracts are trust funds, deposited in a financial institution.
+      Preneed vaults 100%.
+    verified: true
+    source: https://www.scstatehouse.gov/code/t32c007.php
+    id: sc-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt.
+    verified: true
+    source: https://www.scstatehouse.gov/code/t32c007.php
+    id: sc-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: null
+  holders: Financial institution, in the name of the trustee.
+  income: Interest and accretions stay with principal.
+  cancellation: null
+  insurance_funding_allowed: true
+  reports: []
+  audit_thresholds: Department examines each provider at least once every two years.
+  penalties: []
+  verified: true
+  notes: null
+sources_checked:
+- https://www.scstatehouse.gov/code/t40c008.php
+- https://www.scstatehouse.gov/code/t32c007.php
+unverified_items:
+- Preneed annual report or contract listing deadline (32-7-50).
+- Preneed penalties (32-7-100).
+- Refund and cancellation terms (32-7-30).
+notes: null

@@ -1,0 +1,120 @@
+state: RI
+name: Rhode Island
+last_reviewed: '2026-12-15'
+summary: Cemeteries put at least 20% of the sale price of each lot, crypt or niche sold with perpetual care into
+  a separate perpetual care fund (R.I. Gen. Laws 23-18-8.1). Funeral service contract money goes into escrow within
+  15 days (5-33.1-4).
+perpetual_care:
+  status: required
+  program_name: Perpetual care fund
+  regulator: null
+  statutes:
+  - cite: R.I. Gen. Laws Section 23-18-8.1
+    url: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+    verified: true
+  - cite: R.I. Gen. Laws Section 23-18-8.3
+    url: https://webserver.rilegislature.gov/statutes/TITLE23/23-18/23-18-8.3.htm
+    verified: false
+  applies_to: Cemeteries selling lots, crypts or niches with perpetual care.
+  exemptions: []
+  minimum_fund: null
+  deposits:
+  - id: ri-ground
+    item: ground
+    description: Not less than 20% of the sale price of a lot sold with perpetual care.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+    retrieved: '2026-12-15'
+  - id: ri-crypt
+    item: crypt
+    description: Not less than 20% of the sale price of a crypt sold with perpetual care.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+    retrieved: '2026-12-15'
+  - id: ri-niche
+    item: niche
+    description: Not less than 20% of the sale price of a niche sold with perpetual care.
+    percent: 20
+    basis: gross_price
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: other
+    days: null
+    text: Section 23-18-8.1 sets no deadline. A 2021 bill (H 5373) proposed 30 days; not enacted as far as found.
+    verified: false
+    source: null
+    id: ri-pc-deposit-deadline
+    retrieved: '2026-12-15'
+  principal: Principal kept intact (23-18-8.3, unverified).
+  income: Only income used for upkeep (unverified).
+  unitrust: null
+  trustee: null
+  reports: []
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: null
+preneed:
+  status: required
+  program_name: Funeral service contracts (R.I. Gen. Laws chapter 5-33.1)
+  regulator:
+    name: Rhode Island Department of Health
+    url: null
+  statutes:
+  - cite: R.I. Gen. Laws Section 5-33.1-4
+    url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+    verified: true
+  - cite: R.I. Gen. Laws Section 5-33.1-5
+    url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-5.htm
+    verified: false
+  applies_to: Licensed funeral establishments taking money under a funeral service contract.
+  trust_rules:
+  - line: all
+    percent: 100
+    description: Any money received under a funeral service contract goes into escrow.
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+    id: ri-pn-all
+    retrieved: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 15
+    text: Within 15 days of receipt.
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+    id: ri-pn-deposit-deadline
+    retrieved: '2026-12-15'
+  seller_retention: On purchaser default, origination fee plus costs up to the greater of 5% of escrow or $200.
+  holders: Escrow agent named by the establishment, in FDIC-insured deposits or other listed investments.
+  income: null
+  cancellation: Balance paid to purchaser within 15 days of request after default deductions.
+  insurance_funding_allowed: null
+  reports:
+  - name: Annual statement from the financial institution to the escrow agent
+    due:
+      kind: other
+      text: Annually.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+    id: ri-pn-report-annual-statement-from-the-financial-inst
+    retrieved: '2026-12-15'
+  audit_thresholds: null
+  penalties: []
+  verified: false
+  notes: Regulator name taken from general knowledge, not a fetched source.
+sources_checked:
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+unverified_items:
+- Perpetual care regulator, deadline, reports and penalties.
+- Section 23-18-8.3 principal rule.
+- Preneed regulator (RI Department of Health) and penalties.
+- Whether insurance-funded funeral contracts are allowed.
