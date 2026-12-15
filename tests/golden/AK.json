@@ -96,7 +96,7 @@
       "rule_id": "ak-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -111,16 +111,16 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "ak-pn-all@unknown",
-       "source": null,
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
         "AS 45.50.471(b)(24)"
        ],
-       "verified": false,
-       "verified_as_of": null
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "4000.00",
@@ -132,7 +132,7 @@
       "rule_id": "ak-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -147,16 +147,16 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "ak-pn-all@unknown",
-       "source": null,
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
         "AS 45.50.471(b)(24)"
        ],
-       "verified": false,
-       "verified_as_of": null
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "800.00",
@@ -168,7 +168,7 @@
       "rule_id": "ak-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -183,16 +183,16 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "ak-pn-all@unknown",
-       "source": null,
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
         "AS 45.50.471(b)(24)"
        ],
-       "verified": false,
-       "verified_as_of": null
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "1500.00",
@@ -204,7 +204,7 @@
       "rule_id": "ak-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -219,16 +219,16 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "ak-pn-all@unknown",
-       "source": null,
+       "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
         "AS 45.50.471(b)(24)"
        ],
-       "verified": false,
-       "verified_as_of": null
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "AK",
@@ -237,8 +237,7 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": []

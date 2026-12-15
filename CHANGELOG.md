@@ -4,6 +4,14 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Sources we couldn't fetch ourselves, read by Wendy in Dave's browser at his request (one page at a
+  time, 32+ s apart, stopped at any login wall). All are unofficial reprints or regulator compilations, noted in
+  each change_note. AK pre-need trust (100% within 5 days) checked. AK has no state perpetual care percentage
+  (AS 10.30.070 bylaws only). AR late-deposit penalty ($10/day, 20-17-1016(c)) and pre-need late-fee penalty
+  (up to $100/day) added, and the March 15 pre-need report checked. WY mausoleum crypts at 20% added (unverified
+  until checked on wyoleg.gov). IL deposits rechecked. New open items: GA 10-14 amendments effective 2026-07-01,
+  the MI LFC-100 form's July 15 date vs the statute's July 1, AR per-contract quarterly fees, and five Justia pages
+  behind a login wall (NJ, NM, OK) to get from official sites.
 - 2026-12-15 Start-date migration. No rule is undated now. Every rule that had no effective_from (465 of them)
   carries effective_from: unknown plus verified_as_of, the date we last read it in force (its retrieved date or
   the state's last_reviewed, null if never checked). Logic is unchanged and no golden amount, date or status moved.
@@ -67,11 +75,16 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-15 CORRECTION AR/preneed/reports/ar-pn-report-prepaid-funeral-annual-report@unknown: Wording only: the due text now names the Insurance Commissioner and the fee tiers (23-40-119). The date is still March 15.
 - 2026-12-15 LOCK REBASELINE (601 versions): Start-date migration: every rule that had no effective_from now carries effective_from: unknown plus verified_as_of (the date we last read it in force, or null if never checked). Keys move from @base to @unknown. Rule logic is unchanged.
 - 2026-12-15 CORRECTION IL/perpetual_care/deposit_deadline/il-pc-deposit-deadline@base: Filled a gap: the record said 'Not captured'. Replaced by il-pc-deposit-deadline@unknown (760 ILCS 100/4: 30 days after the close of the month of final payment), start date not yet confirmed.
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 IL: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 AR: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 AK: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
 - 2026-12-15 WY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
 - 2026-12-15 WV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
 - 2026-12-15 WI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.

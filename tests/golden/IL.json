@@ -97,7 +97,7 @@
       "rule_id": "il-interment",
       "status": "on_time",
       "trace": {
-       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -135,7 +135,7 @@
       "rule_id": "il-entombment",
       "status": "pending",
       "trace": {
-       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -173,7 +173,7 @@
       "rule_id": "il-inurnment",
       "status": "pending",
       "trace": {
-       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.",
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
