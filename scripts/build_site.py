@@ -18,6 +18,21 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import coverage  # noqa: E402
 
 
+# The published site names no people (CONTRIBUTING rule). Old commit subjects and diffs still
+# carry who read a page in a browser, so the history shown on the site is scrubbed here.
+_NAME_SCRUBS = (
+    ("Dave''s browser by Wendy", "a browser on request"),
+    ("Dave's browser by Wendy", "a browser on request"),
+    ("Wendy's browser reads", "Browser reads"),
+)
+
+
+def _scrub(text: str) -> str:
+    for old, new in _NAME_SCRUBS:
+        text = text.replace(old, new)
+    return text
+
+
 def git_history(code: str) -> list[dict]:
     """Commits that touched data/states/<code>.yaml, newest first, with the lines that changed."""
     path = f"data/states/{code}.yaml"
@@ -33,7 +48,8 @@ def git_history(code: str) -> list[dict]:
                               capture_output=True, text=True).stdout
         changes = [l for l in diff.splitlines()
                    if (l.startswith("+") or l.startswith("-")) and not l.startswith(("+++", "---"))]
-        out.append({"sha": sha[:10], "date": day, "subject": subject,
+        changes = [_scrub(l) for l in changes]
+        out.append({"sha": sha[:10], "date": day, "subject": _scrub(subject),
                     "added": sum(l.startswith("+") for l in changes),
                     "removed": sum(l.startswith("-") for l in changes),
                     "diff": changes[:80]})
