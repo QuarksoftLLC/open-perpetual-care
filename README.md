@@ -20,10 +20,10 @@ place, and it's free.
 
 ## Sourcing policy
 
-- We cite official sources first: state legislatures, codes, registers and regulator pages. Where the official site won't serve automated agents, we may cite a free public reprint of the statute (such as public.law) whose robots.txt permits agents.
-- We fetch with an honest user-agent, check robots.txt first and honor Crawl-delay.
-- If a site doesn't permit automated agents, we don't use it. We find a permitted official source or mark the fact "not available".
-- On 2026-12-15 we found that part of the first research pass broke this policy. Some fetches used a browser user-agent, and some citations came from sites that don't permit automated agents. Those citations are removed, and the affected rules are marked unverified ("pending re-verification") until they're re-sourced. The amounts didn't change. Statutes are public law, so the problem was how we fetched them, not the facts.
+- We cite official sources first: state legislatures, codes, registers and regulator pages. Where the official text isn't reachable, we cite a free public reprint of the statute (such as FindLaw or public.law) and label it an unofficial reprint.
+- We fetch politely: an honest user-agent (never a browser one), one request per page, slow pacing per site, and Crawl-delay honored. We don't crawl or loop.
+- A site that refuses our requests is marked "not available" until we find another source or someone reads it by hand.
+- On 2026-12-15 we found that part of the first research pass used a browser user-agent and made rapid repeat requests. We pulled those citations, re-fetched each page once with an honest user-agent, and restored the ones that loaded and still matched. The rest are marked "pending re-verification". The amounts didn't change.
 
 ## What's here
 

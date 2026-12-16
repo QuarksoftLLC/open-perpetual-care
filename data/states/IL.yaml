@@ -77,14 +77,14 @@ preneed:
     percent: 85
     description: Funeral contracts, 85% per GAO-12-91SP (2011). Not confirmed in statute.
     verified: false
-    source: null
+    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
     id: il-pn-services
     retrieved: '2026-12-14'
   - line: cemetery_merchandise
     percent: 50
     description: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.
     verified: false
-    source: null
+    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
     id: il-pn-cemetery-merchandise
     retrieved: '2026-12-14'
   deposit_deadline: null
@@ -139,5 +139,3 @@ unverified_items:
 - Pre-need cemetery trust percentage (50% per GAO 2011).
 - Pre-need deposit deadlines.
 - Cancellation and seller retention rules.
-- 'il-pn-services: source not available (official sites do not permit automated agents or have no text; ilga.gov TLS certificate failure), 2026-12-15'
-- 'il-pn-cemetery-merchandise: source not available (official sites do not permit automated agents or have no text; ilga.gov TLS certificate failure), 2026-12-15'

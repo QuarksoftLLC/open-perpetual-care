@@ -25,7 +25,7 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Statute text for AS 10.30 is pending re-verification from a source that permits automated agents (2026-12-15).
+  notes: 'Statute text for AS 10.30 is pending re-verification: akleg.gov refused an automated request (2026-12-15).'
 preneed:
   status: required
   program_name: Prepaid funeral arrangements (AS 45.50.471(b)(24))
@@ -69,7 +69,8 @@ unverified_items:
 - Absence of any cemetery perpetual care law outside AS 10.30.
 - Enforcing agency for AS 45.50.471.
 - Penalties under the Unfair Trade Practices Act.
-- 'AS 10.30 (cemetery associations, no perpetual care deposit found): source not available (official sites do not permit automated agents or have no text), 2026-12-15'
-- 'AS 45.50.471(b)(24): source not available (official sites do not permit automated agents or have no text), 2026-12-15'
-- 'ak-pn-all: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
-- 'ak-pn-deposit-deadline: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'AS 10.30 (cemetery associations, no perpetual care deposit found): source not available (the cited site refused
+  an automated request or has no text), 2026-12-15'
+- 'AS 45.50.471(b)(24): source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- 'ak-pn-all: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- 'ak-pn-deposit-deadline: source not available (the cited site refused an automated request or has no text), 2026-12-15'

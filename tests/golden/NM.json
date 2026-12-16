@@ -109,14 +109,14 @@
        "math": "25% x $5,000.00 = $1,250.00",
        "retrieved": "2026-12-14",
        "rule": "nm-grave@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "1200.00",
@@ -145,14 +145,14 @@
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
        "rule": "nm-crypt@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      },
      {
       "amount": "600.00",
@@ -181,14 +181,14 @@
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
        "rule": "nm-niche@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11"
        ],
-       "verified": false
+       "verified": true
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "NM",
@@ -198,9 +198,7 @@
     },
     "warnings": [
      "S4: no NM deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NM: no per-interment deposit rule in the dataset.",
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
+     "NM: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -232,7 +230,7 @@
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
        "rule": "nm-pn-all@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
@@ -267,7 +265,7 @@
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
        "rule": "nm-pn-all@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
@@ -302,7 +300,7 @@
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
        "rule": "nm-pn-all@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
@@ -337,7 +335,7 @@
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
        "rule": "nm-pn-all@base",
-       "source": null,
+       "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],

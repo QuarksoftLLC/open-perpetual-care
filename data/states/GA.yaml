@@ -95,7 +95,8 @@ perpetual_care:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Code reorganized effective 2026-07-01 per search leads; current text not read yet. No official source that permits automated agents was found (2026-12-15). See unverified items.
+  notes: Code reorganized effective 2026-07-01 per search leads; current text not read yet. Some sources are pending
+    re-verification (2026-12-15). See unverified items.
 preneed:
   status: required
   program_name: Preneed escrow or trust account
@@ -191,5 +192,6 @@ unverified_items:
 - Penalties.
 - Exemptions.
 - Insurance funding.
-- 'Georgia Secretary of State, Cemeteries and Funeral Services Division: source not available (official sites do not permit automated agents or have no text), 2026-12-15'
+- 'Georgia Secretary of State, Cemeteries and Funeral Services Division: source not available (the cited site refused
+  an automated request or has no text), 2026-12-15'
 notes: null

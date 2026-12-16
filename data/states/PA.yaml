@@ -188,13 +188,15 @@ preneed:
     retrieved: '2026-12-14'
   audit_thresholds: null
   penalties: []
-  verified: false
+  verified: true
   notes: Commonwealth Court held in 1985 funeral directors may not use the 70% route (secondary lead, unverified).
 sources_checked:
 - https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
 - https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
-- 'https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1951&ActNum=0522.&SessInd=0'
-- 'https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0'
+- https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1951&ActNum=0522.&SessInd=0
+- https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
+- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-480-2/
+- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-479-13/
 unverified_items:
 - Whether insurance funding is allowed for pre-need.
 - Treatment of trust income for 70% merchandise trusts.

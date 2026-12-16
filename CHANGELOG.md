@@ -4,6 +4,12 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Restored citations: re-fetched each of the 41 citations pulled earlier today once, with an honest
+  user-agent, 10 seconds apart. 19 loaded and are the cited sections. They're restored (AR, IL, NM, WA, plus
+  sources_checked in GA, IN, NJ, PA, DC), and their "not available" notes are dropped. Where re-sourcing had
+  already found an official source (DC, NJ, PA, WY), that source is kept. 22 were refused (Justia, Michigan,
+  Alaska, and the AZ, GA, NY and VT agencies), so they stay "pending re-verification". robots.txt is no longer
+  treated as a hard block (owner's decision). Traces only. No amounts or dates changed.
 - 2026-12-15 Re-sourcing pass under the sourcing policy (tool user-agent, robots.txt checked, Crawl-delay honored):
   re-sourced and verified DC 43-106, 43-113, 3-420 (DC Council law-xml), MI 328.218, NJ 45:27-12, -13, -15 and
   the NJ deposit rules (P.L.2003 c.261, P.L.2006 c.26), PA 63 P.S. 479.13 and 480.2 (palegis.us), WY 35-8-103.
@@ -36,6 +42,10 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 PA: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
+- 2026-12-15 NM: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
+- 2026-12-15 IL: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
+- 2026-12-15 AR: Restored citations re-fetched 2026-12-15 (traces only: source, verified)
 - 2026-12-15 WY: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
 - 2026-12-15 PA: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
 - 2026-12-15 NJ: Traces only: re-sourced from official sites that permit automated agents (source, verified). No amounts or dates changed.
