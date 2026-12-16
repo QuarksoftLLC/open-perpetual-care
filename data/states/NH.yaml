@@ -1,13 +1,15 @@
 state: NH
 name: New Hampshire
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: No state percentage for cemetery perpetual care was found. RSA 289:9 only lets cemetery corporations and town
   trustees hold care funds in trust. Prepaid funeral money is deposited within 30 days in a separate account held as mortuary
   trustee (RSA 325:45).
 perpetual_care:
   status: partial
   program_name: Cemetery trust funds (permissive)
-  regulator: null
+  regulator:
+    name: New Hampshire Attorney General (receives cemetery corporation and town trust fund reports, RSA 289:12, RSA 31:38)
+    url: null
   statutes:
   - cite: RSA 289:9
     url: https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
@@ -15,15 +17,24 @@ perpetual_care:
   - cite: RSA 289:12 (annual report)
     url: https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
     verified: true
-  applies_to: Cemetery corporations and municipal trustees of trust funds.
+  - cite: RSA 289:8 (enforcement)
+    url: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+    verified: true
+  - cite: RSA 31:20 to 31:38 (town cemetery trust funds)
+    url: https://gc.nh.gov/rsa/html/III/31/31-mrg.htm
+    verified: true
+  applies_to: Cemetery corporations and town trustees of trust funds that hold cemetery care funds in trust (RSA 289:9,
+    RSA 31:20-21).
   exemptions: []
   minimum_fund: null
   deposits: []
   deposit_deadline: null
-  principal: null
+  principal: Only income is spent for care (RSA 289:9). A court may release only accumulated excess income of a lot trust,
+    not principal (RSA 31:22-a).
   income: Trust income may be used for care, improvement or embellishment of the cemetery or a lot.
   unitrust: null
-  trustee: Cemetery corporation or town trustees of trust funds.
+  trustee: Cemetery corporation, or the town trustees of trust funds, who keep custody of all town trust funds (RSA 289:9,
+    RSA 31:25).
   reports:
   - name: Copy of annual financial report to the Attorney General (RSA 289:12)
     due:
@@ -38,13 +49,43 @@ perpetual_care:
     source: https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
     id: nh-pc-report-copy-of-annual-financial-report-to-the-a
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
-    effective_from: unknown
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. effective_from
+      from RSA 289:12 Source line "1994, 318:2, eff. Aug. 7, 1994".
+    effective_from: '1994-08-07'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
+  - name: Town trustees of trust funds annual report to the Attorney General, Department of Revenue Administration and
+      governing body (RSA 31:38)
+    due:
+      kind: other
+      days: null
+      date: null
+      text: Annually, with the auditor's report. No due date in the statute.
+    form_url: null
+    cpa_audit: Auditor's report is filed with it (RSA 31:38).
+    verified: true
+    source: https://gc.nh.gov/rsa/html/III/31/31-mrg.htm
+    id: nh-pc-report-town-trustees-rsa-31-38
+    retrieved: '2026-12-15'
+    effective_from: '2014-07-26'
+    verified_as_of: '2026-12-15'
+    change_note: Added from RSA 31:38 on gc.nh.gov; effective date from Source line "2014, 32:2, eff. July 26, 2014".
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: RSA 289:9 sets no deposit amount. Other parts of RSA 289 and charitable trust rules were not checked.
+  penalties:
+  - text: Violating RSA 289 or its regulations is a violation (non-criminal offense) (RSA 289:8).
+    per_day: null
+    verified: true
+    source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+    id: nh-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '1994-08-07'
+    verified_as_of: '2026-12-15'
+    change_note: Added from RSA 289:8 on gc.nh.gov; effective date from its Source line "1994, 318:2, eff. Aug. 7, 1994".
+    prior_version: unknown
+  verified: true
+  notes: RSA 289 sets no deposit amount. Towns must accept care gifts that impose no liability beyond the gift and its
+    income (RSA 31:20).
   confirmed_none:
     deposits:
       text: RSA 289 sets no required share of lot sales for perpetual care. Any amount comes from the lot deed or local
@@ -54,6 +95,23 @@ perpetual_care:
       retrieved: '2026-12-15'
     deposit_deadline:
       text: No required deposit, so no deadline (RSA 289).
+      source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No opening deposit or minimum fund in RSA 289 or RSA 31.
+      source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No cemetery unitrust provision in RSA 289 or RSA 31. Town trustees may invest under the prudent investor rule
+        after notifying the Attorney General (RSA 31:25-d).
+      source: https://gc.nh.gov/rsa/html/III/31/31-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit threshold. Corporations keep open books (RSA 289:11); town trust reports go with the auditor's report
+        (RSA 31:38).
       source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
       verified: true
       retrieved: '2026-12-15'
@@ -79,8 +137,10 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-all
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '1998-08-23'
     verified_as_of: '2026-12-14'
+    change_note: effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov).
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -89,11 +149,14 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-deposit-deadline
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '1998-08-23'
     verified_as_of: '2026-12-14'
+    change_note: effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov).
+    prior_version: unknown
   seller_retention: null
   holders: NH bank, trust company, credit union, savings institution, licensed insurer, or bonded registered broker-dealer.
-  income: null
+  income: Interest accrued stays in the account with the deposit (RSA 325:45). Any excess at death is refunded to the
+    estate (RSA 325:46-a VI).
   cancellation: 10-day rescission with full refund. Revocable contracts cancel 15 days after written notice.
   insurance_funding_allowed: true
   reports: []
@@ -105,16 +168,34 @@ preneed:
     source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
     id: nh-pn-penalty-1
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    effective_from: '2006-07-01'
+    verified_as_of: '2026-12-15'
+    change_note: Rechecked RSA 325:43 II(c); effective_from from Source line "2006, 76:6, eff. July 1, 2006".
+    prior_version: unknown
   verified: true
   notes: Trustee gives the payor proof of deposit within 30 days. Excess at death is refunded to the estate.
+  confirmed_none:
+    seller_retention:
+      text: None. All money paid is deposited in the trust account; no seller share is allowed (RSA 325:45).
+      source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    reports:
+      text: No annual report to a regulator in RSA 325:45 to 325:46-a. The mortuary trustee only gives the payor proof
+        of each deposit within 30 days.
+      source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement or threshold in RSA 325:45 to 325:47.
+      source: https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://gc.nh.gov/rsa/html/XXVI/289/289-9.htm
 - https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm
 - https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
 - https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
+- https://gc.nh.gov/rsa/html/III/31/31-mrg.htm
 unverified_items:
-- Whether any NH statute mandates a perpetual care deposit percentage.
-- Exact regulator name for prepaid funeral oversight.
-- Any annual prepaid funeral report.
+- Exact regulator name for prepaid funeral oversight (RSA 325 says "the board").

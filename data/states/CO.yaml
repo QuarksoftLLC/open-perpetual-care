@@ -107,6 +107,18 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Plan B uses payments received, not sales price. The calculator fields show Plan A.
+  confirmed_none:
+    regulator:
+      text: Article 24 names no state agency. The annual report is only kept on file; violations go to the district attorney
+        (C.R.S. 6-24-107, 6-24-111).
+      source: https://colorado.public.law/statutes/crs_6-24-107
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No CPA or independent audit and no size threshold. The report is attested by whoever prepares it (C.R.S. 6-24-107).
+      source: https://colorado.public.law/statutes/crs_6-24-107
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral contracts (C.R.S. Title 10, Article 15)
@@ -151,8 +163,11 @@ preneed:
     verified_as_of: '2026-12-14'
   seller_retention: Up to 25% of the total contract price.
   holders: A trustee under a trust instrument filed with the commissioner.
-  income: null
-  cancellation: null
+  income: Trust assets above total buyer payments are excess and paid to the seller; nothing is paid out until assets
+    exceed payments. Trustee values assets at least yearly (C.R.S. 10-15-109).
+  cancellation: Buyer may cancel within 7 days for a full refund, paid within 10 days. Later cancellation or default lets
+    the seller keep liquidated damages up to the lesser of funds received or 15% of the price. Contract may be made irrevocable
+    at buyer request (C.R.S. 10-15-105).
   insurance_funding_allowed: true
   reports:
   - name: Preneed annual report to the commissioner
@@ -180,6 +195,13 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Insurance-funded contracts are covered by C.R.S. 10-15-111 (title only seen).
+  confirmed_none:
+    audit_thresholds:
+      text: No audit requirement or threshold. The commissioner may examine sellers; sellers file annual reports (C.R.S.
+        10-15-105).
+      source: https://colorado.public.law/statutes/crs_10-15-105
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://colorado.public.law/statutes/crs_6-24-106
 - https://colorado.public.law/statutes/crs_6-24-102
@@ -189,11 +211,12 @@ sources_checked:
 - https://colorado.public.law/statutes/crs_10-15-104
 - https://colorado.public.law/statutes/crs_10-15-107
 - https://colorado.public.law/statutes/crs_10-15-123
+- https://colorado.public.law/statutes/crs_10-15-105
+- https://colorado.public.law/statutes/crs_10-15-109
+- https://colorado.public.law/statutes/crs_10-15-108
 unverified_items:
-- Whether any state agency oversees endowment care funds.
 - Endowment care exemptions (municipal, religious) not checked.
 - Unitrust rate limits.
-- Preneed income, cancellation and refund rules (C.R.S. 10-15-105, 10-15-109).
 - Insurance-funded preneed rules (C.R.S. 10-15-111 text not read).
 - Division of Insurance preneed page and forms URL.
 notes: Statute sources are an unofficial reprint (public.law); the official site refused our automated requests.

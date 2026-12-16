@@ -69,19 +69,22 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is New Jersey Cemetery Board (Division of Consumer Affairs).",
+    "Perpetual care: regulator is New Jersey Cemetery Board (Division of Consumer Affairs).",
     "Keep the minimum fund: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate of authority. Not required for certain managed cemeteries under P.L.2006, c.26.",
     "Deposit: 15% of the gross sales price on the initial sale of each grave.",
     "Deposit: 10% of the initial sales price of a crypt in a public mausoleum.",
     "Deposit: 10% of the initial sales price of a niche in a public mausoleum or columbarium.",
     "Deposit: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.",
     "Deposit: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.",
-    "Deposit: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.",
+    "Deposit: Transfer of a grave, crypt or niche: 15% of the current gross price of an equivalent space, less amounts already paid in for it. Not a transfer: sales to the cemetery company or next of kin, and certain religious/charitable right-of-burial conveyances. Bulk sales pay on current retail price of comparable spaces. Enter the current price of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.",
     "Deposit timing: Paid monthly, by the last day of the month after the month the money was received. Installment sales may deposit when the deed issues or as payments come in.",
     "File: Annual Report of Maintenance and Preservation Fund and Other Funds, Within 120 days after fiscal year end. A separate Building Maintenance Fund report for a public mausoleum is due in the same window. The Board may extend for good cause. (for FYE 2025-12-31: 2026-04-30) CPA: Not required by 45:27-15.",
+    "Penalty: The Board may sue in Superior Court for a receiver, injunction or other relief (N.J.S.A. 45:27-38), and the Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the Cemetery Board (45:1-3.1). Penalty amounts in 45:1-25 not read (FindLaw returned 403).",
     "Pre-need: regulator is New Jersey State Board of Mortuary Science.",
     "Trust: All money received goes into a funeral trust or an insurance company. No commingling with business or personal accounts.",
     "Deposit timing: Within 30 days of receipt. A temporary separate non-interest account may hold it until then.",
+    "File: Biennial registration certification of preneed records, Provider certifies in each biennial mortuary renewal that the Preneed Ledger and preneed records exist and are open for inspection (N.J.A.C. 13:36-11.16(i)). CPA: Not required.",
+    "Penalty: The Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the State Board of Mortuary Science (45:1-3.1). Penalty amounts in 45:1-25 not read (FindLaw returned 403).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -96,8 +99,8 @@
       "rule_id": "nj-grave",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, \"take effect immediately\"); effective_from from that act.",
+       "effective_from": "2015-05-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -112,13 +115,14 @@
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-15",
-       "rule": "nj-grave@unknown",
-       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
+       "rule": "nj-grave@2015-05-21",
+       "source": "https://pub.njleg.gov/bills/2014/PL15/61_.HTM",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
-        "N.J.A.C. 13:44J-5.3"
+        "N.J.A.C. 13:44J-5.3",
+        "N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -135,8 +139,8 @@
       "rule_id": "nj-crypt",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, \"take effect immediately\"); effective_from from that act.",
+       "effective_from": "2015-05-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,13 +155,14 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-15",
-       "rule": "nj-crypt@unknown",
-       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
+       "rule": "nj-crypt@2015-05-21",
+       "source": "https://pub.njleg.gov/bills/2014/PL15/61_.HTM",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
-        "N.J.A.C. 13:44J-5.3"
+        "N.J.A.C. 13:44J-5.3",
+        "N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -174,8 +179,8 @@
       "rule_id": "nj-niche",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, \"take effect immediately\"); effective_from from that act.",
+       "effective_from": "2015-05-21",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -190,13 +195,14 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-15",
-       "rule": "nj-niche@unknown",
-       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
+       "rule": "nj-niche@2015-05-21",
+       "source": "https://pub.njleg.gov/bills/2014/PL15/61_.HTM",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
-        "N.J.A.C. 13:44J-5.3"
+        "N.J.A.C. 13:44J-5.3",
+        "N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -213,8 +219,8 @@
       "rule_id": "nj-interment",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, \"take effect immediately\"); effective_from from that act.",
+       "effective_from": "2015-05-21",
        "effective_to": null,
        "evaluated_on": "2026-06-30",
        "inputs": {
@@ -223,13 +229,14 @@
        },
        "math": "greater of (3% x $1,500.00 = $45.00, minimum $20.00 = $20.00) = $45.00, x 25 interments = $1,125.00",
        "retrieved": "2026-12-15",
-       "rule": "nj-interment@unknown",
-       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
+       "rule": "nj-interment@2015-05-21",
+       "source": "https://pub.njleg.gov/bills/2014/PL15/61_.HTM",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
-        "N.J.A.C. 13:44J-5.3"
+        "N.J.A.C. 13:44J-5.3",
+        "N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -243,8 +250,7 @@
      "Maintenance and Preservation Fund": "3675.00"
     },
     "warnings": [
-     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "S4: no NJ deposit rule in effect on 2026-06-01 for item 'scattering'."
     ]
    },
    "preneed": {
@@ -259,8 +265,8 @@
       "rule_id": "nj-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.",
+       "effective_from": "2005-04-04",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -275,11 +281,11 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nj-pn-all@unknown",
+       "rule": "nj-pn-all@2005-04-04",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
         "N.J.A.C. 13:36-11.12",
-        "N.J.S.A. 45:7-82 to 45:7-89"
+        "N.J.A.C. 13:36-11.6, 11.7, 11.9, 11.10, 11.13, 11.16"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -296,8 +302,8 @@
       "rule_id": "nj-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.",
+       "effective_from": "2005-04-04",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -312,11 +318,11 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nj-pn-all@unknown",
+       "rule": "nj-pn-all@2005-04-04",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
         "N.J.A.C. 13:36-11.12",
-        "N.J.S.A. 45:7-82 to 45:7-89"
+        "N.J.A.C. 13:36-11.6, 11.7, 11.9, 11.10, 11.13, 11.16"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -333,8 +339,8 @@
       "rule_id": "nj-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.",
+       "effective_from": "2005-04-04",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -349,11 +355,11 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "nj-pn-all@unknown",
+       "rule": "nj-pn-all@2005-04-04",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
         "N.J.A.C. 13:36-11.12",
-        "N.J.S.A. 45:7-82 to 45:7-89"
+        "N.J.A.C. 13:36-11.6, 11.7, 11.9, 11.10, 11.13, 11.16"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -370,8 +376,8 @@
       "rule_id": "nj-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.",
+       "effective_from": "2005-04-04",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -386,11 +392,11 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "nj-pn-all@unknown",
+       "rule": "nj-pn-all@2005-04-04",
        "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12",
        "statutes": [
         "N.J.A.C. 13:36-11.12",
-        "N.J.S.A. 45:7-82 to 45:7-89"
+        "N.J.A.C. 13:36-11.6, 11.7, 11.9, 11.10, 11.13, 11.16"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -403,9 +409,7 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "reports": [
     {
@@ -419,6 +423,19 @@
      "rule": "nj-pc-report-annual-report-of-maintenance-and-preserv@unknown",
      "source": "https://pub.njleg.gov/bills/2002/PL03/261_.HTM",
      "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Provider certifies in each biennial mortuary renewal that the Preneed Ledger and preneed records exist and are open for inspection (N.J.A.C. 13:36-11.16(i)).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Biennial registration certification of preneed records",
+     "rule": "nj-pn-report-biennial@2019-06-03",
+     "source": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-16",
+     "status": "check",
      "verified": true
     }
    ]
@@ -450,8 +467,8 @@
       "rule_id": "nj-grave",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, \"take effect immediately\"); effective_from from that act.",
+       "effective_from": "2015-05-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -466,13 +483,14 @@
        },
        "math": "15% x $3,000.00 = $450.00",
        "retrieved": "2026-12-15",
-       "rule": "nj-grave@unknown",
-       "source": "https://pub.njleg.gov/Bills/2006/PL06/26_.PDF",
+       "rule": "nj-grave@2015-05-21",
+       "source": "https://pub.njleg.gov/bills/2014/PL15/61_.HTM",
        "statutes": [
         "N.J.S.A. 45:27-12 (Maintenance and Preservation Fund)",
         "N.J.S.A. 45:27-13 (deposits)",
         "N.J.S.A. 45:27-15 (annual report)",
-        "N.J.A.C. 13:44J-5.3"
+        "N.J.A.C. 13:44J-5.3",
+        "N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -485,18 +503,14 @@
     "totals": {
      "Maintenance and Preservation Fund": "450.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "preneed": {
     "lines": [],
     "state": "NJ",
     "total": "0.00",
     "totals": {},
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    }
   }
  }

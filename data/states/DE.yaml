@@ -1,6 +1,6 @@
 state: DE
 name: Delaware
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: For-profit sellers of burial lots with perpetual care must put at least one tenth of each lot's gross price into
   a permanent lot care fund held by a bank trustee. There is no state trust regulator or annual report for it. Preneed
   funeral payments are 100% trust funds deposited within 30 days and supervised by the State Bank Commissioner.
@@ -54,6 +54,32 @@ perpetual_care:
     reports:
       text: No annual report. 12 Del. C. 3554(b) requires sales records open to the Attorney General for inspection. 29
         Del. C. ch. 79A has no report either.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
+    regulator:
+      text: No state agency supervises the 3554 fund. Sale records are only open to the Attorney General for inspection
+        (12 Del. C. 3554(b)). 29 Del. C. ch. 79A Cemetery Board handles registration only.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
+    penalties:
+      text: 12 Del. C. 3554 and 29 Del. C. ch. 79A set no penalty for the perpetual care deposit.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in 12 Del. C. 3554.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No opening or minimum fund amount in 12 Del. C. 3554; only the 10% per-lot deposit.
+      source: https://delcode.delaware.gov/title12/c035/sc04/index.html
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust option. Trustee pays net income at least semiannually (12 Del. C. 3554(a)).
       source: https://delcode.delaware.gov/title12/c035/sc04/index.html
       verified: true
       retrieved: '2026-12-15'
@@ -125,12 +151,17 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Sellers need a license from the Commissioner to accept preneed payments (5 Del. C. 3406).
+  confirmed_none:
+    audit_thresholds:
+      text: No audit threshold. The Commissioner may require audits and reports (5 Del. C. 3408, 3409).
+      source: https://delcode.delaware.gov/title5/c034/index.html
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://delcode.delaware.gov/title12/c035/sc04/index.html
 - https://delcode.delaware.gov/title5/c034/index.html
 - https://delcode.delaware.gov/title29/c079a/index.html
 - https://delcode.delaware.gov/title9/c010/index.html
 unverified_items:
-- Whether any Delaware rule sets a perpetual care deposit deadline or report.
 - Preneed report schedule set by Commissioner regulation.
 - Delaware cemetery preneed merchandise trust rules (none found in Title 5 Chapter 34).

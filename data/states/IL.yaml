@@ -1,6 +1,6 @@
 state: IL
 name: Illinois
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: The Comptroller licenses privately operated cemeteries holding care funds under the Cemetery Care Act. Annual
   reports are due 75 days after fiscal year end, with a $5 per day late penalty. Deposit percentages could not be read
   because the ILGA statute site was unreachable. Pre-need funeral and cemetery trusts are also Comptroller licensed; trust
@@ -40,12 +40,14 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
-      our automated request).
-    effective_from: unknown
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
+      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
+      pass 2).'
+    effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: il-entombment
     item: crypt
     fund: Care fund
@@ -59,12 +61,14 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
-      our automated request).
-    effective_from: unknown
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
+      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
+      pass 2).'
+    effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: il-inurnment
     item: niche
     fund: Care fund
@@ -78,12 +82,14 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
-      our automated request).
-    effective_from: unknown
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
+      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
+      pass 2).'
+    effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
@@ -93,9 +99,11 @@ perpetual_care:
     id: il-pc-deposit-deadline
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
-    effective_from: unknown
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. effective_from from
+      Justia s4 "P.A. 91-7, eff. 6-1-99".
+    effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   principal: null
   income: null
   unitrust: null
@@ -105,16 +113,23 @@ perpetual_care:
   - name: Illinois Cemetery Care Act Annual Report PLUS Bank Confirmation
     due:
       kind: days_after_fiscal_year_end
-      days: 75
-      text: 75 days after fiscal year end. 60 day extension on written request. $10 fee.
+      days: 74
+      text: On or before March 15 for calendar-year filers, or within 2 1/2 months after a non-calendar fiscal year end
+        (760 ILCS 100/12). We count 74 days so a calendar year lands on March 15. 60-day extension on written request.
+        $10 fee.
     form_url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     cpa_audit: null
     verified: true
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pc-report-illinois-cemetery-care-act-annual-report
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '2002-01-01'
     verified_as_of: '2026-12-14'
+    change_note: 'effective_from 2002-01-01 from Justia s12 "P.A. 92-419, eff. 1-1-02" (research pass 2). Due date kept
+      at 75 days per the Comptroller 2025 form; statute wording (March 15 / 2.5 months?) not readable here. Corrected
+      75 to 74 days: s12 says March 15 for calendar-year filers (Justia text read in Dave''s browser by Wendy 2026-12-15).
+      75 days gave March 16.'
+    prior_version: unknown
   audit_thresholds: null
   penalties:
   - text: $5 for each day the annual report is late (760 ILCS 100/12).
@@ -123,8 +138,10 @@ perpetual_care:
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     id: il-pc-penalty-1
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '2002-01-01'
     verified_as_of: '2026-12-14'
+    change_note: effective_from 2002-01-01 from Justia s12 "P.A. 92-419, eff. 1-1-02" (research pass 2).
+    prior_version: unknown
   verified: false
   notes: Cemetery Oversight Act (225 ILCS 411, IDFPR) covers operations, not trust money (lead only).
 preneed:
@@ -143,40 +160,63 @@ preneed:
   applies_to: Funeral and burial fund licensees and pre-need cemetery sellers.
   trust_rules:
   - line: services
-    percent: 85
-    description: Funeral contracts, 85% per GAO-12-91SP (2011). Not confirmed in statute.
+    percent: 95
+    description: 'Funeral pre-need: 95% of the price of services and merchandise other than vaults goes to trust (225
+      ILCS 45, per Comptroller guide). Was 85% per GAO 2011.'
     verified: false
-    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20FUNERAL%20AND%20BURIAL%20PURCHASES.pdf
     id: il-pn-services
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
+      TLS failure, Justia/FindLaw 403). Corrected 85 -> 95 (old figure was GAO 2011, a survey).'
+  - line: outer_burial_container
+    percent: 85
+    description: 'Outer burial containers (vaults): 85% to trust, funeral and cemetery pre-need (Comptroller guides).'
+    verified: false
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20FUNERAL%20AND%20BURIAL%20PURCHASES.pdf
+    id: il-pn-outer-burial-container
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
+      TLS failure, Justia/FindLaw 403).'
   - line: cemetery_merchandise
     percent: 50
-    description: Cemetery goods and services, 50% per GAO-12-91SP (2011). Not confirmed in statute.
+    description: 'Cemetery pre-need merchandise and services other than vaults: 50% to trust (815 ILCS 390, per Comptroller
+      guide).'
     verified: false
-    source: https://files.gao.gov/special.pubs/gao-12-91sp/preneedsurvey/results.htm
+    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20CEMETERY%20SALES.pdf
     id: il-pn-cemetery-merchandise
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
+      TLS failure, Justia/FindLaw 403).'
   deposit_deadline:
     kind: other
     days: null
-    text: 'Cemetery pre-need: within 30 days after the end of the month of receipt (815 ILCS 390/15(b)). Funeral pre-need:
-      probably within 30 days of receipt (225 ILCS 45/2(a)), not checked yet.'
+    text: 'Funeral pre-need: within 30 days after receipt of the contract payment (225 ILCS 45, per Comptroller guide).
+      Cemetery pre-need: within 30 days after the end of the month of receipt (815 ILCS 390/15(b), FindLaw).'
     verified: false
     source: https://codes.findlaw.com/il/chapter-815-business-transactions/il-st-sect-815-390-15/
     id: il-pn-deposit-deadline
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      FindLaw, an unofficial reprint. The funeral half is unverified.
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint. The funeral half is unverified. Pass 2: funeral half from Comptroller consumer guide
+      (secondary), still unverified against statute.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  seller_retention: null
+  seller_retention: 'Funeral: at time of need, if not used, seller may keep lesser of 10% or $300; on cancellation before
+    paid in full or default, lesser of 25% or $300 (if contract has liquidated damages). Cemetery: on cancellation before
+    paid in full or default, seller may keep 100% of payments. Per Comptroller guides.'
   holders: Corporate fiduciary or trustee with a written agreement with the licensee.
   income: null
-  cancellation: null
+  cancellation: 'Funeral (225 ILCS 45): revocable unless made irrevocable; paid-in-full trust contract cancelled before
+    need refunds 95% (85% for vaults) plus net earnings; insurance-funded gets cash surrender value. Cemetery (815 ILCS
+    390): paid-in-full refund 50% (85% vaults) plus interest; undeveloped space cancellable within 12 months for full
+    refund if construction not begun. Per Comptroller guides.'
   insurance_funding_allowed: true
   reports:
   - name: Funeral or Burial Funds Act Annual Report PLUS Bank Confirmation
@@ -224,12 +264,19 @@ sources_checked:
 - https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisPreNeedCemeterySalesAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
 - https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1057&ChapterID=61 (unreachable, TLS and connect failure)
 - https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
+- https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20FUNERAL%20AND%20BURIAL%20PURCHASES.pdf
+- https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20CEMETERY%20SALES.pdf
+- https://law.justia.com/codes/illinois/chapter-225/act-225-ilcs-45/ (403 to curl, not retried)
+- https://codes.findlaw.com/il/chapter-225-professions-and-occupations/il-st-sect-225-45-1b/ (403, Cloudflare challenge)
+- https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1302&ChapterID=24 (TLS failure again 2026-12-15)
 unverified_items:
-- Funeral pre-need trust percentage (85% per GAO 2011).
-- Pre-need cemetery trust percentage (50% per GAO 2011).
-- Cancellation and seller retention rules.
-- Funeral pre-need deposit deadline under 225 ILCS 45/2(a) (Funeral or Burial Funds Act).
 - 'Cemetery Care Act extras not modeled: $25 per recorded transfer of rights (outside immediate family), $25 on first
   use of pre-1948 rights, 100% of special care payments (760 ILCS 100/4). Intentional failure to deposit is a Class 4
   felony, and forfeits up to $5,000 per violation (s24).'
 - Official ilga.gov check of 760 ILCS 100 still pending (Justia and FindLaw are unofficial).
+- Pre-need trust shares (95/85/50), funeral 30-day deposit deadline, cancellation and seller retention are from the Comptroller
+  consumer guides only; confirm against 225 ILCS 45/1b, 45/2 and 815 ILCS 390/15-16 text.
+- 'Cemetery Care Act annual report due date: Comptroller 2025 form says 75 days after FYE; lead says statute (760 ILCS
+  100/12) reads March 15 or 2.5 months after a non-calendar FYE. Statute text not readable here; check and fix days/kind.'
+- 'Not researched for lack of a readable statute: care fund principal, income/unitrust, minimum fund, audit thresholds
+  (760 ILCS 100); pre-need income and audit thresholds.'

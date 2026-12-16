@@ -104,8 +104,8 @@
       "rule_id": "ks-lot",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -120,7 +120,7 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $25.00 = $25.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "ks-lot@unknown",
+       "rule": "ks-lot@2014-07-01",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
         "K.S.A. 17-1301c (funding requirement)",
@@ -129,7 +129,7 @@
         "K.S.A. 17-1308 (initial deposit before selling lots)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -143,8 +143,8 @@
       "rule_id": "ks-community-crypt",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -159,7 +159,7 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "ks-community-crypt@unknown",
+       "rule": "ks-community-crypt@2014-07-01",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
         "K.S.A. 17-1301c (funding requirement)",
@@ -168,7 +168,7 @@
         "K.S.A. 17-1308 (initial deposit before selling lots)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -182,8 +182,8 @@
       "rule_id": "ks-niche",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -198,7 +198,7 @@
        },
        "math": "greater of (5% x $3,000.00 = $150.00, minimum $50.00 = $50.00) = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "ks-niche@unknown",
+       "rule": "ks-niche@2014-07-01",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html",
        "statutes": [
         "K.S.A. 17-1301c (funding requirement)",
@@ -207,7 +207,7 @@
         "K.S.A. 17-1308 (initial deposit before selling lots)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -219,8 +219,7 @@
     },
     "warnings": [
      "S4: no KS deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "KS: no per-interment deposit rule in the dataset.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "KS: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -235,8 +234,8 @@
       "rule_id": "ks-pn-services",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.",
+       "effective_from": "2002-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -251,14 +250,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ks-pn-services@unknown",
+       "rule": "ks-pn-services@2002-07-01",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
        "statutes": [
         "K.S.A. 16-301 to 16-305",
         "K.S.A. 16-320 to 16-323 (cemetery merchandise)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -272,8 +271,8 @@
       "rule_id": "ks-pn-merchandise",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.",
+       "effective_from": "2002-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -288,14 +287,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ks-pn-merchandise@unknown",
+       "rule": "ks-pn-merchandise@2002-07-01",
        "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0001.html",
        "statutes": [
         "K.S.A. 16-301 to 16-305",
         "K.S.A. 16-320 to 16-323 (cemetery merchandise)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -307,8 +306,7 @@
     },
     "warnings": [
      "P3: no KS trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no KS trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "P4: no KS trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
     ]
    },
    "reports": [
@@ -320,7 +318,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Quarterly report of burial space sales (cemetery to trustee and Secretary of State)",
-     "rule": "ks-pc-report-quarterly-report-of-burial-space-sales-c@unknown",
+     "rule": "ks-pc-report-quarterly-report-of-burial-space-sales-c@2014-07-01",
      "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html",
      "status": "check",
      "verified": true
@@ -333,7 +331,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Quarterly trustee report of deposits and distributions",
-     "rule": "ks-pc-report-quarterly-trustee-report-of-deposits-and@unknown",
+     "rule": "ks-pc-report-quarterly-trustee-report-of-deposits-and@2014-07-01",
      "source": "https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0012a.html",
      "status": "check",
      "verified": true
@@ -346,7 +344,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Quarterly cemetery merchandise report to trustee and Secretary of State",
-     "rule": "ks-pn-report-quarterly-cemetery-merchandise-report-to@unknown",
+     "rule": "ks-pn-report-quarterly-cemetery-merchandise-report-to@2014-07-01",
      "source": "https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0021.html",
      "status": "check",
      "verified": true

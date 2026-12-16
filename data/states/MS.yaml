@@ -1,6 +1,6 @@
 state: MS
 name: Mississippi
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Perpetual care cemeteries trust 15% of ground sales (or 40 cents per sq ft), 5% of crypts (min $50) and 5% of
   niches (min $10) by the 5th of the next month, and file by March 31. Preneed sellers trust 85% of funeral funds by the
   5th of the next month. Both are regulated by the Secretary of State.
@@ -138,6 +138,12 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Source is the Secretary of State's compiled statute text (dated 2021).
+  confirmed_none:
+    unitrust:
+      text: No total return or unitrust option; only the income of the irrevocable fund may be used for care (41-43-37).
+      source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed contracts (Miss. Code Title 75, Chapter 63, Article 3)
@@ -183,7 +189,8 @@ preneed:
     verified_as_of: '2026-12-14'
   seller_retention: Up to 15%.
   holders: Trust account at a financial institution, in the seller's name with per-beneficiary records.
-  income: null
+  income: Reasonable annual trust fees and income taxes may be withheld from trust earnings (75-63-59(5)). For trust contracts
+    sold on or after 2012-07-01, earnings follow the principal to the provider paid (75-63-59(7)).
   cancellation: null
   insurance_funding_allowed: true
   reports:
@@ -213,7 +220,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: No CPA audit threshold. The Secretary of State examines preneed businesses as often as needed (75-63-73).
   penalties:
   - text: $100 per day for a late establishment report.
     per_day: 100
@@ -241,9 +248,14 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Source is the Secretary of State's compiled act (dated 2021). Check for later amendments.
+  confirmed_none:
+    cancellation:
+      text: The act has no purchaser cancellation or refund section; "cancel" appears only for registrations (75-63-56).
+      source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
 - https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
 unverified_items:
 - Whether either act was amended after the 2021 SOS compilation.
-- Preneed cancellation and income rules.

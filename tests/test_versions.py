@@ -65,9 +65,25 @@ def test_unknown_start_is_open_and_warned():
     from open_perpetual_care.calc import in_effect, perpetual_care, Sale
     from open_perpetual_care.data import all_states
     assert in_effect({"effective_from": "unknown"}, date(1990, 1, 1))
-    il = all_states()["IL"]
-    res = perpetual_care(il, [Sale(item="ground", price=5000, sqft=200, received=date(2026, 12, 1))], as_of=date(2026, 12, 15))
+    wy = all_states()["WY"]
+    res = perpetual_care(wy, [Sale(item="crypt", price=10000, received=date(2026, 12, 1))], as_of=date(2026, 12, 15))
     assert any("before we confirmed" in w for w in res.warnings)
     # After the date we read the rules in force, there's nothing to warn about.
-    later = perpetual_care(il, [Sale(item="ground", price=5000, sqft=200, received=date(2027, 1, 4))], as_of=date(2027, 1, 15))
+    later = perpetual_care(wy, [Sale(item="crypt", price=10000, received=date(2027, 1, 4))], as_of=date(2027, 1, 15))
     assert not any("before we confirmed" in w for w in later.warnings)
+
+
+def test_prior_version_unknown_falls_back_with_warning():
+    from datetime import date
+    from open_perpetual_care.calc import in_effect, perpetual_care, Sale
+    from open_perpetual_care.data import all_states
+    rule = {"effective_from": "2015-05-21"}
+    assert not in_effect(rule, date(2014, 1, 1))
+    assert in_effect({**rule, "prior_version": "unknown"}, date(2014, 1, 1))
+    nj = all_states()["NJ"]
+    old = perpetual_care(nj, [Sale(item="ground", price=4000, received=date(2014, 3, 1))], as_of=date(2014, 6, 1))
+    assert old.total > 0
+    assert any("we don't have the earlier version" in w for w in old.warnings)
+    new = perpetual_care(nj, [Sale(item="ground", price=4000, received=date(2026, 3, 1))], as_of=date(2026, 6, 1))
+    assert new.total == old.total
+    assert not any("we don't have the earlier version" in w for w in new.warnings)

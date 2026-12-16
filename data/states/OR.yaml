@@ -1,6 +1,6 @@
 state: OR
 name: Oregon
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Endowment care cemeteries deposit 15% of each grave sale (minimum $5), 9% if sold with a grave liner, and 5%
   for niches, crypts and private mausoleums, within 30 days of each payment. Pre-need sellers trust 90% of guaranteed
   contracts and 100% of nonguaranteed contracts within five business days.
@@ -20,8 +20,12 @@ perpetual_care:
   - cite: ORS 97.810 (annual statement)
     url: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
     verified: true
-  applies_to: Endowed care cemeteries.
-  exemptions: []
+  applies_to: Endowment care cemeteries. Religious or charitable cemeteries, county and city cemeteries, and 501(c)(3)
+    historic cemeteries are exempt unless they elect in (ORS 97.020(2), 97.865).
+  exemptions:
+  - Religious or eleemosynary cemeteries unless they elect (ORS 97.020(2)(a))
+  - County or city cemeteries unless they elect (ORS 97.020(2)(b))
+  - Nonprofit historic cemeteries unless they elect (ORS 97.020(2)(c))
   minimum_fund: null
   deposits:
   - id: or-grave
@@ -75,10 +79,12 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  principal: null
+  principal: Principal is invested under ORS 130.750 to 130.775 and never voluntarily reduced; net income pays for general
+    care and maintenance, never for improving unsold land (ORS 97.830).
   income: null
   unitrust: null
-  trustee: All endowed care funds are held solely by a trustee or custodian.
+  trustee: Held solely by a trustee (a trust company or insured institution qualified for trust business) or, for custodial
+    duties only, an insured institution as custodian (ORS 97.820).
   reports:
   - name: Annual endowment care fund statement to the DCBS director (ORS 97.810(4))
     due:
@@ -96,10 +102,31 @@ perpetual_care:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  audit_thresholds: null
-  penalties: []
-  verified: false
+  audit_thresholds: No CPA audit. Annual statement verified by an owner or officer; the director may demand a sworn detailed
+    report (ORS 97.810(4)-(6)).
+  penalties:
+  - text: Operating a cemetery, mausoleum or columbarium contrary to ORS 97.810, 97.820, 97.830 or 97.840 to 97.846 is
+      a Class B misdemeanor (ORS 97.990(4)).
+    verified: true
+    source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+    id: or-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from official ORS ch. 97 text, oregonlegislature.gov.
+  verified: true
   notes: null
+  confirmed_none:
+    minimum_fund:
+      text: No minimum initial endowment fund in ORS 97.810 or 97.820; the fund comes from per-sale deposits.
+      source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or total return option; ORS 97.830 keeps principal intact and pays out net income only.
+      source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearrangement and preconstruction trust
@@ -134,16 +161,38 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: 10% on guaranteed contracts. None on nonguaranteed contracts, which trust 100% of amounts received.
-  holders: Master trustee or depository.
-  income: null
-  cancellation: null
+  seller_retention: 10% on guaranteed contracts; nothing on nonguaranteed contracts, which trust 100% (ORS 97.941).
+  holders: A master trustee (not a certified provider) or a depository (Oregon-authorized financial institution or trust
+    company), within five business days (ORS 97.923, 97.941(2)).
+  income: Earnings are allocated to each contract. Fees from trust earnings are capped at 2% a year of trust value and
+    may not pay the provider (ORS 97.941(4), 97.943(9)).
+  cancellation: Purchaser may cancel before the beneficiary dies and get a refund less goods or services already delivered,
+    except irrevocable contracts under ORS 97.939(4). Refunds also for nonperformance or late preconstruction (ORS 97.943(7)-(8),
+    97.944).
   insurance_funding_allowed: null
   reports: []
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: ORS 97.933 requires an annual report; due date not captured.
+  audit_thresholds: Providers using a depository instead of a master trustee need an annual independent CPA audit, filed
+    with the annual report. The director may audit master trustees and provider records (ORS 97.941(13), 97.935, 97.933(4)).
+  penalties:
+  - text: 'Violating ORS 97.931, 97.933, 97.941 or 97.943 is a Class A misdemeanor (ORS 97.994). Salespersons: civil penalty
+      up to $1,000 per violation plus suspension or revocation (ORS 97.931(3)).'
+    verified: true
+    source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+    id: or-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from official ORS ch. 97 text, oregonlegislature.gov.
+  verified: true
+  notes: ORS 97.933(3) requires an annual report on forms set by the director by rule; due date is in OAR, not read.
+  confirmed_none:
+    insurance_funding_allowed:
+      text: ORS 97.923 excludes the sale or assignment of a life insurance policy or annuity from prearrangement sales,
+        so insurance funding falls outside this trust law (Insurance Code governs). Not confirmed whether that counts
+        as allowed.
+      source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://oregon.public.law/statutes/ors_97.810
 - https://oregon.public.law/statutes/ors_97.820
@@ -151,7 +200,8 @@ sources_checked:
 - https://oregon.public.law/statutes/ors_97.933
 - https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
 unverified_items:
-- Regulator for pre-need trusts (DFR name is from memory, not confirmed on a page).
-- Endowed care reports and penalties.
-- Pre-need annual report due date and penalties.
-notes: Statute sources are an unofficial reprint (public.law); the official site refused our automated requests.
+- Pre-need annual report due date (ORS 97.933(3) leaves it to OAR 441-930; not read).
+- 'Perpetual care regulator: ORS 97.810(4) and 97.865 send endowment care statements and elections to the Director of
+  Consumer and Business Services, not the Mortuary and Cemetery Board. Check whether regulator should be DCBS/DFR.'
+- 'Pre-need insurance funding: confirm treatment under the Insurance Code.'
+notes: 'Sources: unofficial reprint (public.law) and, on 2026-12-15, the official ORS ch. 97 page on oregonlegislature.gov.'

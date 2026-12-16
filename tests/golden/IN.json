@@ -69,17 +69,19 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Indiana State Board of Funeral and Cemetery Service (Professional Licensing Agency).",
+    "Perpetual care: regulator is Indiana State Board of Funeral and Cemetery Service (Professional Licensing Agency).",
     "Keep the minimum fund: Cemeteries organized after 1997-06-30 deposit $100,000 before the first sale or burial. Those organized 1953-03-07 to 1997-06-30 deposit $25,000.",
     "Deposit: Greater of 15% of sale price or $0.80 per square foot of each burial plot sold or transferred.",
     "Deposit: Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.",
     "Deposit: Community columbarium, at least $20 per niche sold or transferred.",
-    "Deposit timing: Paid in proportion from each payment on the sale price. Timing not confirmed.",
+    "Deposit timing: Cash deposited with the trustee within 30 days after the end of the month in which payments on the sale are received, or the month of a non-sale transfer (IC 23-14-48-3(b)). Only on the original sale, not resales.",
     "File: Perpetual care fund accounting and report to the State Board (IC 23-14-48-7), The trustee files with the State Board of Funeral and Cemetery Service within 105 days after fiscal year end (and with the cemetery owner within 90 days). (for FYE 2025-12-31: 2026-04-15) CPA: No routine CPA audit. The Board may order one, at the cemetery's cost, if the trustee doesn't comply.",
+    "File: Annual report to the State Board covering the perpetual care fund (IC 30-2-13-31, applied by IC 30-2-13-1(c)), Board form, notarized, within 90 days after the fiscal year end. Shows trust-subject receipts, amount required and actually placed in trust, and the trustee. (for FYE 2025-12-31: 2026-03-31)",
     "Penalty: Knowing violation is a Class A misdemeanor. Misusing fund money is a Class C felony.",
-    "Pre-need (some rules unverified): regulator is Indiana State Board of Funeral and Cemetery Service.",
+    "Pre-need: regulator is Indiana State Board of Funeral and Cemetery Service.",
     "Trust: The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.",
     "Deposit timing: Within 30 days after the contract is signed. Cash of $500 or more goes to escrow within 5 days (older contracts). Later installments within 30 days of receipt (board rule, unverified).",
+    "File: Seller annual report to the State Board of Funeral and Cemetery Service (IC 30-2-13-31), On the Board form, signed and notarized, within 90 days after the seller's fiscal year end, with fees. One report per location. (for FYE 2025-12-31: 2026-03-31) CPA: No CPA audit required. Board may audit seller records at any reasonable time (IC 30-2-13-30(b)).",
     "Penalty: Violations are uncured deceptive acts. Misusing trust or escrow funds is a Class C felony. Selling without a certificate is a Class A misdemeanor.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
@@ -88,12 +90,12 @@
      {
       "amount": "750.00",
       "basis": "Greater of 15% of sale price or $0.80 per square foot of each burial plot sold or transferred.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Perpetual care fund",
       "note": "",
       "ref": "S1",
       "rule_id": "in-earth",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": "unknown",
@@ -117,7 +119,9 @@
         "IC 23-14-48-3",
         "IC 23-14-48-1 (application and exemptions)",
         "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
-        "IC 23-14-48-9 (penalties)"
+        "IC 23-14-48-9 (penalties)",
+        "IC 23-14-48-2 and 2.6 (principal, withdrawals, unitrust)",
+        "IC 23-14-48-7 (accounting, report, audit)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -127,12 +131,12 @@
      {
       "amount": "960.00",
       "basis": "Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.",
-      "due": null,
+      "due": "2026-06-30",
       "fund": "Perpetual care fund",
       "note": "",
       "ref": "S2",
       "rule_id": "in-crypt",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": "unknown",
@@ -156,7 +160,9 @@
         "IC 23-14-48-3",
         "IC 23-14-48-1 (application and exemptions)",
         "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
-        "IC 23-14-48-9 (penalties)"
+        "IC 23-14-48-9 (penalties)",
+        "IC 23-14-48-2 and 2.6 (principal, withdrawals, unitrust)",
+        "IC 23-14-48-7 (accounting, report, audit)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -166,12 +172,12 @@
      {
       "amount": "40.00",
       "basis": "Community columbarium, at least $20 per niche sold or transferred.",
-      "due": null,
+      "due": "2026-07-30",
       "fund": "Perpetual care fund",
       "note": "",
       "ref": "S3",
       "rule_id": "in-niche",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": "unknown",
@@ -195,7 +201,9 @@
         "IC 23-14-48-3",
         "IC 23-14-48-1 (application and exemptions)",
         "IC 23-14-48-4 and 23-14-48-5 (initial deposits)",
-        "IC 23-14-48-9 (penalties)"
+        "IC 23-14-48-9 (penalties)",
+        "IC 23-14-48-2 and 2.6 (principal, withdrawals, unitrust)",
+        "IC 23-14-48-7 (accounting, report, audit)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -211,7 +219,6 @@
     "warnings": [
      "S4: no IN deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "IN: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified.",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
@@ -247,7 +254,8 @@
        "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
        "statutes": [
         "IC 30-2-13-12.5",
-        "IC 30-2-13-38 (penalties)"
+        "IC 30-2-13-38 (penalties)",
+        "IC 30-2-13-11 (trustee), 30-2-13-18 (trustee fees), 30-2-13-30 and 31 (records, annual report)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -284,7 +292,8 @@
        "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
        "statutes": [
         "IC 30-2-13-12.5",
-        "IC 30-2-13-38 (penalties)"
+        "IC 30-2-13-38 (penalties)",
+        "IC 30-2-13-11 (trustee), 30-2-13-18 (trustee fees), 30-2-13-30 and 31 (records, annual report)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -321,7 +330,8 @@
        "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
        "statutes": [
         "IC 30-2-13-12.5",
-        "IC 30-2-13-38 (penalties)"
+        "IC 30-2-13-38 (penalties)",
+        "IC 30-2-13-11 (trustee), 30-2-13-18 (trustee fees), 30-2-13-30 and 31 (records, annual report)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -358,7 +368,8 @@
        "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
        "statutes": [
         "IC 30-2-13-12.5",
-        "IC 30-2-13-38 (penalties)"
+        "IC 30-2-13-38 (penalties)",
+        "IC 30-2-13-11 (trustee), 30-2-13-18 (trustee fees), 30-2-13-30 and 31 (records, annual report)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -385,6 +396,32 @@
      "program": "perpetual_care",
      "report": "Perpetual care fund accounting and report to the State Board (IC 23-14-48-7)",
      "rule": "in-pc-report-perpetual-care-fund-accounting-and-repor@unknown",
+     "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "Board form, notarized, within 90 days after the fiscal year end. Shows trust-subject receipts, amount required and actually placed in trust, and the trustee.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual report to the State Board covering the perpetual care fund (IC 30-2-13-31, applied by IC 30-2-13-1(c))",
+     "rule": "in-pc-report-annual-report-ic-30-2-13-31@unknown",
+     "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "On the Board form, signed and notarized, within 90 days after the seller's fiscal year end, with fees. One report per location.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Seller annual report to the State Board of Funeral and Cemetery Service (IC 30-2-13-31)",
+     "rule": "in-pn-report-annual-report-ic-30-2-13-31@unknown",
      "source": "https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf",
      "status": "late",
      "verified": true

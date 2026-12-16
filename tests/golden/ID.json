@@ -78,12 +78,13 @@
     "File: Annual registration statement to the administrator, By December 31 each year, or within 30 days after a non-calendar fiscal year end. $150 filing fee. (for FYE 2025-12-31: 2026-12-31) CPA: Prepared by an independent CPA (or Canadian chartered accountant).",
     "Penalty: Misdemeanor, each violation separate. Fine $100 to $300, or up to 6 months jail for a person, or both.",
     "Penalty: After 30 days notice of a missed report, the attorney general may seek an injunction or receiver. The administrator may freeze the fund.",
-    "Pre-need: regulator is Idaho Board of Morticians (certificating authority).",
+    "Pre-need: regulator is Idaho State Board of Morticians (funeral establishments) or Idaho State Board of Cemeterians (cemeterians); public cemeteries certified by their governing body (54-1132, 54-1138).",
     "Trust: 50% of payments for a marker, monument or secondary container. Seller may instead keep the first 25% of total price. None if bought and stored in a bonded warehouse.",
     "Trust: 85% of amounts received for all other funeral or cemetery merchandise or services.",
     "Trust: 85% of amounts received for other funeral merchandise.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Certified audit report per seller, At least annually. CPA: Certified audit report required.",
+    "Penalty: Violating 54-1129 to 54-1143 is a misdemeanor unless a felony elsewhere. Enforced by the Board of Morticians or Board of Cemeterians (54-1138).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -248,7 +249,8 @@
        "rule": "id-pn-services@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -284,7 +286,8 @@
        "rule": "id-pn-merchandise@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -320,7 +323,8 @@
        "rule": "id-pn-outer-burial-container@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"

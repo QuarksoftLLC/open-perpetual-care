@@ -98,8 +98,8 @@
       "rule_id": "oh-rights-10pct",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,7 +114,7 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-rights-10pct@unknown",
+       "rule": "oh-rights-10pct@2021-08-17",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
        "statutes": [
         "ORC 1721.21",
@@ -122,7 +122,7 @@
         "ORC 4767.04 (cemetery registration)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -136,8 +136,8 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,7 +152,7 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-rights-10pct@unknown",
+       "rule": "oh-rights-10pct@2021-08-17",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
        "statutes": [
         "ORC 1721.21",
@@ -160,7 +160,7 @@
         "ORC 4767.04 (cemetery registration)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -174,8 +174,8 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -190,7 +190,7 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-rights-10pct@unknown",
+       "rule": "oh-rights-10pct@2021-08-17",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
        "statutes": [
         "ORC 1721.21",
@@ -198,7 +198,7 @@
         "ORC 4767.04 (cemetery registration)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -212,8 +212,8 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -228,7 +228,7 @@
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-rights-10pct@unknown",
+       "rule": "oh-rights-10pct@2021-08-17",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
        "statutes": [
         "ORC 1721.21",
@@ -236,7 +236,7 @@
         "ORC 4767.04 (cemetery registration)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -247,8 +247,7 @@
      "Endowment care trust": "2350.00"
     },
     "warnings": [
-     "OH: no per-interment deposit rule in the dataset.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "OH: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -263,8 +262,8 @@
       "rule_id": "oh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -279,7 +278,7 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all@unknown",
+       "rule": "oh-pn-all@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -288,7 +287,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -302,8 +301,8 @@
       "rule_id": "oh-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -318,7 +317,7 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all@unknown",
+       "rule": "oh-pn-all@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -327,7 +326,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -341,8 +340,8 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -357,7 +356,7 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all@unknown",
+       "rule": "oh-pn-all@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -366,7 +365,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -380,8 +379,8 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -396,7 +395,7 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all@unknown",
+       "rule": "oh-pn-all@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -405,7 +404,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -415,9 +414,7 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "reports": [
     {
@@ -428,7 +425,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment care trust affidavit to the Division of Real Estate",
-     "rule": "oh-pc-report-annual-endowment-care-trust-affidavit-to@unknown",
+     "rule": "oh-pc-report-annual-endowment-care-trust-affidavit-to@2021-08-17",
      "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
      "status": "check",
      "verified": true
@@ -441,7 +438,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual report of trust assets and investments, kept for inspection by interment right owners",
-     "rule": "oh-pc-report-annual-report-of-trust-assets-and-invest@unknown",
+     "rule": "oh-pc-report-annual-report-of-trust-assets-and-invest@2021-08-17",
      "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.21",
      "status": "check",
      "verified": true
@@ -454,7 +451,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual preneed funeral contract report to the Board",
-     "rule": "oh-pn-report-annual-preneed-funeral-contract-report-t@unknown",
+     "rule": "oh-pn-report-annual-preneed-funeral-contract-report-t@2019-01-10",
      "source": "https://codes.ohio.gov/ohio-administrative-code/rule-4717-10-01",
      "status": "late",
      "verified": true
@@ -496,9 +493,7 @@
     "state": "OH",
     "total": "0.00",
     "totals": {},
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "preneed": {
     "lines": [
@@ -512,8 +507,8 @@
       "rule_id": "oh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -528,7 +523,7 @@
        },
        "math": "100% x $1,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all@unknown",
+       "rule": "oh-pn-all@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -537,7 +532,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -551,8 +546,8 @@
       "rule_id": "oh-pn-all-guaranteed",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -567,7 +562,7 @@
        },
        "math": "90% x $1,000.00 = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-all-guaranteed@unknown",
+       "rule": "oh-pn-all-guaranteed@2022-09-13",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-4717.36",
        "statutes": [
         "ORC 4717.36",
@@ -576,7 +571,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -590,8 +585,8 @@
       "rule_id": "oh-pn-cemetery-merchandise",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Own deadline under 1721.211.",
-       "effective_from": "unknown",
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline under 1721.211. Start date: codes.ohio.gov shows ORC 1721.211 effective 2018-10-29.",
+       "effective_from": "2018-10-29",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -606,7 +601,7 @@
        },
        "math": "greater of (30% x $1,000.00 = $300.00, 1.1 x wholesale $500.00 = $550.00) = $550.00",
        "retrieved": "2026-12-14",
-       "rule": "oh-pn-cemetery-merchandise@unknown",
+       "rule": "oh-pn-cemetery-merchandise@2018-10-29",
        "source": "https://codes.ohio.gov/ohio-revised-code/section-1721.211",
        "statutes": [
         "ORC 4717.36",
@@ -615,7 +610,7 @@
         "OAC 4717-10-01 (annual report)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -625,9 +620,7 @@
     "totals": {
      "Pre-need trust": "2450.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    }
   }
  }

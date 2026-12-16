@@ -91,7 +91,21 @@
      "District of Columbia: no state pre-need trust rule in the dataset (status unknown)."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "On Board request, and on sale or transfer of the establishment (17 DCMR 3117). Not confirmed.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Chronological list of pre-need contracts, given to the Board on request; contract list with bank records on sale of the establishment",
+     "rule": "dc-pn-report-contract-list@unknown",
+     "source": "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117",
+     "status": "check",
+     "verified": false
+    }
+   ]
   }
  }
 ]

@@ -1,6 +1,6 @@
 state: NY
 name: New York
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Regulated not-for-profit cemeteries put 10% of each lot sale and $35 per interment into a Permanent Maintenance
   Fund at the time of sale (plus 15% to a current maintenance fund) and file an annual report by March 15 (or 75 days
   after a fiscal year end). Pre-need funeral money is 100% trusted within 10 business days.
@@ -122,15 +122,24 @@ perpetual_care:
   notes: 'Also a $3 fee per interment, cremation or natural organic reduction beyond the first 15 in the prior year (N-PCL
     1508(c)). NY State Comptroller audit 2016-S-79 (2017): 37% of 1,745 cemeteries had overdue audits and PMFs at 37 of
     64 high-risk cemeteries were underfunded. https://www.osc.ny.gov/files/audits/2018-01/sga-2017-16s79.pdf'
+  confirmed_none:
+    minimum_fund:
+      text: N-PCL 1507 sets no opening or minimum PMF balance; deposits are tied to each lot sale and interment.
+      source: https://www.nysenate.gov/legislation/laws/NPC/1507
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Pre-need funeral trust (GBL 453)
   regulator:
-    name: NY Department of Health, Bureau of Funeral Directing
-    url: null
+    name: NY Department of Health (Commissioner), funeral directing under Public Health Law Art. 34
+    url: https://www.nysenate.gov/legislation/laws/PBH/3440
   statutes:
   - cite: General Business Law Section 453
     url: https://www.nysenate.gov/legislation/laws/GBS/453
+    verified: true
+  - cite: Public Health Law 3440 ff. (Art. 34, practice of funeral directing)
+    url: https://www.nysenate.gov/legislation/laws/PBH/3440
     verified: true
   applies_to: Funeral firms taking money for goods or services to be delivered later.
   trust_rules:
@@ -154,11 +163,14 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: None. No administrative or consultation fee may be charged to the payer.
-  holders: Interest-bearing account at a NY-authorized bank, national bank, federal savings bank, S&L, credit union, or
-    a trust company.
-  income: Interest accrues daily, credited monthly, stays with principal. Third-party administrator fees capped at 0.75%.
-  cancellation: Revocable contracts refund all principal plus interest on demand. Irrevocable for Medicaid and SSI applicants.
+  seller_retention: None. No administrative, consultation or other fee may be charged to the payer (GBL 453(2)).
+  holders: Interest-bearing account in a bank, national bank, savings bank, credit union or federal credit union in NY,
+    or a trust company in US-government-backed investments (GBL 453(1)(a)).
+  income: Interest at not less than the prevailing rate, accrued daily and credited monthly, stays with principal. Third-party
+    trust administration fees capped at 0.75% of the fund, and annual administrative fees may not exceed net income (GBL
+    453(3)(b), 453(13)).
+  cancellation: Money repaid on demand any time before goods or services are delivered. Irrevocable trusts for SSI or
+    Medicaid applicants are not repayable (GBL 453(1)(d), 453(2)).
   insurance_funding_allowed: null
   reports:
   - name: Annual CPA audit of pre-need funds
@@ -174,7 +186,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: Every firm, every year.
+  audit_thresholds: 'Every firm, every year: CPA audit as of Dec 31, delivered within 120 days (GBL 453(12)).'
   penalties:
   - text: Court may impose a civil penalty of up to $1,000 per violation. Some knowing and willful violations are a misdemeanor.
     per_day: null
@@ -184,20 +196,23 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
-  notes: Abandoned accounts are transferred by March 10 each year.
+  verified: true
+  notes: Abandoned accounts are transferred by March 10 each year. Program fields re-read in GBL 453 on 2026-12-15 (nysenate.gov).
+  confirmed_none:
+    insurance_funding_allowed:
+      text: GBL 453 does not provide for insurance funding, and says no surety bond or other instrument satisfies the
+        deposit duty unless the section allows it.
+      source: https://www.nysenate.gov/legislation/laws/GBS/453
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.nysenate.gov/legislation/laws/NPC/1507
 - https://www.nysenate.gov/legislation/laws/GBS/453
 - https://www.nysenate.gov/legislation/laws/NPC/1503
 - https://www.nysenate.gov/legislation/laws/NPC/1508
 - https://dos.ny.gov/division-cemeteries
+- https://www.nysenate.gov/legislation/laws/PBH/3440
 unverified_items:
-- Whether insurance-funded pre-need is allowed. GBL 453 bars a surety bond or other instrument unless the section allows
-  it.
 - Report deadline conflict. N-PCL 1508 says March 15 or 75 days after fiscal year end. The Division page says 90 days.
 - Family cemetery status under Article 15.
 - Pre-need cemetery merchandise rules from the Division of Cemeteries.
-- 'NY Department of Health, Bureau of Funeral Directing: source not available (the cited site refused an automated request
-  or has no text), 2026-12-15'
-- The DOH funeral directing page is 404 now. Find the current URL. (checked 2026-12-15)

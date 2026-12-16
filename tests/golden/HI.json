@@ -69,15 +69,21 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Director of Commerce and Consumer Affairs (DCCA).",
+    "Perpetual care: regulator is Director of Commerce and Consumer Affairs (DCCA).",
     "Deposit: Amount stated in contract, but not less than $1 per square foot of interment space.",
     "Deposit: Not less than $50 per mausoleum crypt.",
     "Deposit: Not less than $15 per niche.",
     "Deposit timing: Not later than 30 days after receipt of final payment of the purchase price.",
     "File: Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5), Within 90 days after the close of the books, fiscal or calendar year, to the DCCA director. (for FYE 2025-12-31: 2026-03-31) CPA: An audited financial statement every year.",
-    "Pre-need (some rules unverified): regulator is Director of Commerce and Consumer Affairs (DCCA).",
+    "File: Annual actuarial study of perpetual care fund adequacy (HRS 441-24.6), Within 120 days after the close of the books, to the DCCA director. (for FYE 2025-12-31: 2026-04-30) CPA: Independent actuary, annual.",
+    "Penalty: Fine up to $5,000 per violation of chapter 441 or its rules, on top of other penalties.",
+    "Penalty: Charging added perpetual care fees after the contract is an unfair or deceptive practice, fined $500 to $10,000 per violation.",
+    "Pre-need: regulator is Director of Commerce and Consumer Affairs (DCCA).",
     "Trust: All payments after acquisition costs, which are the lesser of 30% of contract price or price minus cost. At least 70% of price is trusted.",
     "Deposit timing: Not later than 30 days after receipt of payment.",
+    "File: Audited financial statement of pre-need trusts (HRS 441-24.5), Within 90 days after the close of the books, to the DCCA director. (for FYE 2025-12-31: 2026-03-31) CPA: An audited financial statement every year.",
+    "File: Annual actuarial study of pre-need trust adequacy (HRS 441-24.6), Within 120 days after the close of the books, to the DCCA director. (for FYE 2025-12-31: 2026-04-30) CPA: Independent actuary, annual.",
+    "Penalty: Fine up to $5,000 per violation of chapter 441 or its rules, on top of other penalties.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -379,6 +385,45 @@
      "report": "Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5)",
      "rule": "hi-pc-report-audited-financial-statement-of-perpetual@unknown",
      "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 61,
+     "due": "2026-04-30",
+     "due_text": "Within 120 days after the close of the books, to the DCCA director.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual actuarial study of perpetual care fund adequacy (HRS 441-24.6)",
+     "rule": "hi-pc-report-actuarial-study@unknown",
+     "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "Within 90 days after the close of the books, to the DCCA director.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Audited financial statement of pre-need trusts (HRS 441-24.5)",
+     "rule": "hi-pn-report-audited-financial-statement@unknown",
+     "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 61,
+     "due": "2026-04-30",
+     "due_text": "Within 120 days after the close of the books, to the DCCA director.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual actuarial study of pre-need trust adequacy (HRS 441-24.6)",
+     "rule": "hi-pn-report-actuarial-study@unknown",
+     "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm",
      "status": "late",
      "verified": true
     }

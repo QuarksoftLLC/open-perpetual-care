@@ -69,8 +69,8 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
-    "Keep the minimum fund: $25,000 before selling, or $35,000 for cemeteries established on or after 1977-01-01 (H&S 8738.1).",
+    "Perpetual care: regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
+    "Keep the minimum fund: A new endowment care cemetery must deposit an extra $35,000 before its first sale ($25,000 if established before 1977-01-01) (H&S 8738.1).",
     "Deposit: Greater of 10% of net price or $250 per grave, capped at $10,000.",
     "Deposit: Greater of 10% of net price or $150 per niche, capped at $10,000.",
     "Deposit: Greater of 10% of net price or $250 per crypt, capped at $10,000.",
@@ -78,9 +78,14 @@
     "Deposit timing: At the time of or not later than completion of the initial sale.",
     "File: Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau, On or before June 1, or within five months after fiscal year end (BPC 7612.6, 7612.7). Filing fee $500, $750 if late. (for FYE 2025-12-31: 2026-06-01) CPA: Every year: an audit report on the endowment and special care funds, signed by a California CPA or public accountant.",
     "Penalty: The Bureau may fine up to $400 a month, for up to five months, for a late report (BPC 7612.10).",
-    "Pre-need (some rules unverified): regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
+    "Penalty: Violating the endowment or special care fund collection, investment or use rules: county jail up to 6 months and/or fine up to $500, or 16 months to 3 years; licensees also face discipline (H&S 8785).",
+    "Pre-need: regulator is Cemetery and Funeral Bureau, Department of Consumer Affairs.",
     "Trust: All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
-    "Deposit timing: Deposit deadline not captured in this pass.",
+    "Deposit timing: Placed in trust with a trustee within 30 days of receipt by the funeral establishment (BPC 7737(a)).",
+    "File: Annual preneed trust report (form 21 P-4A) to the Cemetery and Funeral Bureau, On or before May 1, or within 120 days after fiscal year end with Bureau permission; also on license transfer and 30 days before closing (16 CCR 1269). (for FYE 2025-12-31: 2026-05-01) CPA: Commingled funds: annual independent certified audit filed within 120 days of fiscal year end (BPC 7737.3).",
+    "File: Declaration of nonreporting status (exempt or combined-report funeral establishments), On or before May 1 each year, and on ownership transfer or closing (BPC 7746). (for FYE 2025-12-31: 2026-05-01)",
+    "Penalty: Willful violation of the preneed article: county jail up to 6 months and/or fine up to $500, or 16 months to 3 years; licensees also face discipline (BPC 7739).",
+    "Penalty: Knowingly failing to give the survivor a copy of a paid preneed agreement: civil fine of three times the agreement cost or $1,000, whichever is greater (BPC 7745).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -114,7 +119,9 @@
        "rule": "ca-grave@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -150,7 +157,9 @@
        "rule": "ca-crypt@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -186,7 +195,9 @@
        "rule": "ca-niche@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -222,7 +233,9 @@
        "rule": "ca-scattering@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -236,8 +249,7 @@
      "Endowment care fund": "2450.00"
     },
     "warnings": [
-     "CA: no per-interment deposit rule in the dataset.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "CA: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -245,14 +257,14 @@
      {
       "amount": "6000.00",
       "basis": "All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
-      "due": null,
+      "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P1",
       "rule_id": "ca-pn-all",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Re-read BPC 7735 in the Bureau 2023 law compilation; text matches.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -271,24 +283,26 @@
        "rule": "ca-pn-all@unknown",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
-        "Business and Professions Code Section 7735"
+        "Business and Professions Code Section 7735",
+        "Business and Professions Code 7735-7746 (preneed funeral trusts)",
+        "16 CCR 1261-1277.5 (preneed funds, reports)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
      {
       "amount": "4000.00",
       "basis": "All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
-      "due": null,
+      "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P2",
       "rule_id": "ca-pn-all",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
-       "change_note": null,
+       "change_note": "Re-read BPC 7735 in the Bureau 2023 law compilation; text matches.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -307,24 +321,26 @@
        "rule": "ca-pn-all@unknown",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
-        "Business and Professions Code Section 7735"
+        "Business and Professions Code Section 7735",
+        "Business and Professions Code 7735-7746 (preneed funeral trusts)",
+        "16 CCR 1261-1277.5 (preneed funds, reports)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
      {
       "amount": "800.00",
       "basis": "All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
-      "due": null,
+      "due": "2026-07-25",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P3",
       "rule_id": "ca-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Re-read BPC 7735 in the Bureau 2023 law compilation; text matches.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -343,24 +359,26 @@
        "rule": "ca-pn-all@unknown",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
-        "Business and Professions Code Section 7735"
+        "Business and Professions Code Section 7735",
+        "Business and Professions Code 7735-7746 (preneed funeral trusts)",
+        "16 CCR 1261-1277.5 (preneed funds, reports)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
      {
       "amount": "1500.00",
       "basis": "All money held in trust until the contract is fulfilled. Up to 10% of corpus may be kept as a revocation fee.",
-      "due": null,
+      "due": "2026-07-20",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P4",
       "rule_id": "ca-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Re-read BPC 7735 in the Bureau 2023 law compilation; text matches.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -379,10 +397,12 @@
        "rule": "ca-pn-all@unknown",
        "source": "https://california.public.law/codes/ca_bus_and_prof_code_section_7735",
        "statutes": [
-        "Business and Professions Code Section 7735"
+        "Business and Professions Code Section 7735",
+        "Business and Professions Code 7735-7746 (preneed funeral trusts)",
+        "16 CCR 1261-1277.5 (preneed funds, reports)"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -393,7 +413,6 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "The deposit deadline for this state is not verified.",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
@@ -408,6 +427,32 @@
      "report": "Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau",
      "rule": "ca-pc-report-endowment-care-fund-and-special-care-fun@unknown",
      "source": "https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 60,
+     "due": "2026-05-01",
+     "due_text": "On or before May 1, or within 120 days after fiscal year end with Bureau permission; also on license transfer and 30 days before closing (16 CCR 1269).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual preneed trust report (form 21 P-4A) to the Cemetery and Funeral Bureau",
+     "rule": "ca-pn-report-annual-preneed-trust@unknown",
+     "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 60,
+     "due": "2026-05-01",
+     "due_text": "On or before May 1 each year, and on ownership transfer or closing (BPC 7746).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Declaration of nonreporting status (exempt or combined-report funeral establishments)",
+     "rule": "ca-pn-report-nonreporting-declaration@unknown",
+     "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
      "status": "late",
      "verified": true
     }
@@ -471,7 +516,9 @@
        "rule": "ca-grave@2023-01-01",
        "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -507,7 +554,47 @@
        "rule": "ca-grave@2024-01-01",
        "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
        "statutes": [
-        "Health and Safety Code Section 8738"
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
+       ],
+       "verified": true,
+       "verified_as_of": null
+      },
+      "verified": true
+     },
+     {
+      "amount": "300.00",
+      "basis": "Greater of 6% of net price or $200 per grave, capped at $6,000.",
+      "due": null,
+      "fund": "Endowment care fund",
+      "note": "",
+      "ref": "sold-2022",
+      "rule_id": "ca-grave",
+      "status": "n/a",
+      "trace": {
+       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.",
+       "effective_from": "2023-01-01",
+       "effective_to": "2024-01-01",
+       "evaluated_on": "2022-08-01",
+       "inputs": {
+        "cost": null,
+        "item": "ground",
+        "paid_in_full": null,
+        "price": "5000",
+        "quantity": 1,
+        "received": "2022-08-01",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "greater of (6% x $5,000.00 = $300.00, minimum $200.00 = $200.00) = $300.00",
+       "retrieved": "2026-12-14",
+       "rule": "ca-grave@2023-01-01",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
+       "statutes": [
+        "Health and Safety Code Section 8738",
+        "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
+        "Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)"
        ],
        "verified": true,
        "verified_as_of": null
@@ -516,13 +603,12 @@
      }
     ],
     "state": "CA",
-    "total": "800.00",
+    "total": "1100.00",
     "totals": {
-     "Endowment care fund": "800.00"
+     "Endowment care fund": "1100.00"
     },
     "warnings": [
-     "sold-2022: no CA deposit rule in effect on 2022-08-01 for item 'ground'.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "This date is before the current text of some rules took effect, and we don't have the earlier version. The amounts use the current rule."
     ]
    },
    "preneed": {
@@ -530,9 +616,7 @@
     "state": "CA",
     "total": "0.00",
     "totals": {},
-    "warnings": [
-     "The deposit deadline for this state is not verified."
-    ]
+    "warnings": []
    }
   }
  }

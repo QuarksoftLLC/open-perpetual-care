@@ -1,6 +1,6 @@
 state: NJ
 name: New Jersey
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemetery companies licensed by the NJ Cemetery Board put 15% of each grave sale and 10% of each crypt or niche
   sale into an irrevocable Maintenance and Preservation Fund, monthly, and file an annual report within 120 days of fiscal
   year end. Pre-need funeral money goes 100% into a funeral trust or insurance within 30 days.
@@ -15,24 +15,31 @@ perpetual_care:
     url: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
     verified: true
   - cite: N.J.S.A. 45:27-13 (deposits)
-    url: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    url: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     verified: true
   - cite: N.J.S.A. 45:27-15 (annual report)
     url: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
     verified: true
   - cite: N.J.A.C. 13:44J-5.3
-    url: null
-    verified: false
-  applies_to: Cemetery companies under the Cemetery Act (N.J.S.A. 45:27).
+    url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-44J-5-3
+    verified: true
+  - cite: N.J.S.A. 45:27-38 (Superior Court action); 45:1-3.1 (Uniform Enforcement Act applies to the Cemetery Board)
+    url: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+    verified: true
+  applies_to: 'Cemetery companies: anyone owning, managing, operating or controlling a cemetery, except a religious organization
+    whose cemetery is limited to members and families unless it holds a certificate of authority (N.J.S.A. 45:27-2 def.,
+    P.L.2003 c.261).'
   exemptions:
-  - Religious corporations are not covered by the Board (Board site, unverified).
-  - Municipal cemeteries file no annual report under 45:27-15; other duties unverified.
+  - Religious organizations with members-only cemeteries are not cemetery companies unless they hold a certificate of
+    authority (45:27-2).
+  - Municipalities file no annual report (45:27-15a). Religious corporations pay no report filing fee.
+  - Gifts of spaces by a living owner to a charity without payment are not a transfer (N.J.A.C. 13:44J-5.3(f)).
   minimum_fund:
     amount: 75000
     text: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate of
       authority. Not required for certain managed cemeteries under P.L.2006, c.26.
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
   deposits:
   - id: nj-grave
     item: ground
@@ -40,30 +47,39 @@ perpetual_care:
     percent: 15
     basis: gross_price
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
-    effective_from: unknown
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
+    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    prior_version: unknown
   - id: nj-crypt
     item: crypt
     description: 10% of the initial sales price of a crypt in a public mausoleum.
     percent: 10
     basis: gross_price
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
-    effective_from: unknown
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
+    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    prior_version: unknown
   - id: nj-niche
     item: niche
     description: 10% of the initial sales price of a niche in a public mausoleum or columbarium.
     percent: 10
     basis: gross_price
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
-    effective_from: unknown
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
+    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    prior_version: unknown
   - id: nj-interment
     item: interment
     description: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.
@@ -71,10 +87,13 @@ perpetual_care:
     basis: interment_fee
     min_amount: 20
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
-    effective_from: unknown
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
+    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    prior_version: unknown
   - id: nj-foundation
     item: other
     description: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.
@@ -82,44 +101,53 @@ perpetual_care:
     basis: gross_price
     min_amount: 20
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
     variant: foundation
     change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the default
-      other rule.
-    effective_from: unknown
+      other rule. Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: nj-transfer
     item: other
-    description: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts
-      already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price of an equivalent
-      space as the price. Amounts already deposited for that space are not subtracted by the calculator.
+    description: 'Transfer of a grave, crypt or niche: 15% of the current gross price of an equivalent space, less amounts
+      already paid in for it. Not a transfer: sales to the cemetery company or next of kin, and certain religious/charitable
+      right-of-burial conveyances. Bulk sales pay on current retail price of comparable spaces. Enter the current price
+      of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.'
     percent: 15
     basis: gross_price
-    verified: false
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    verified: true
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
     variant: transfer
     change_note: Fixed after independent review 2026-12-14. Variant 'transfer' so it no longer stacks with the default
-      other rule.
-    effective_from: unknown
-    verified_as_of: null
+      other rule. Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act.
+    effective_from: '2015-05-21'
+    verified_as_of: '2026-12-15'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_following_month_end
     days: 0
     text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may deposit
       when the deed issues or as payments come in.
     verified: true
-    source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
+    source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     id: nj-pc-deposit-deadline
     retrieved: '2026-12-15'
-    effective_from: unknown
+    effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-  principal: Irrevocable trust. Capital gains stay in principal unless Board rules say otherwise.
-  income: Only income is spent, for maintenance and preservation of the cemetery.
+    change_note: Re-read in P.L.2015, c.61 (45:27-13d), effective May 21, 2015; same text in N.J.A.C. 13:44J-5.3(c) read
+      on Cornell LII.
+    prior_version: unknown
+  principal: Irrevocable trust. Capital gains are not income and stay in principal unless Board rules say otherwise (N.J.S.A.
+    45:27-12b,e).
+  income: Only income is spent, for maintenance and preservation of the cemetery (N.J.S.A. 45:27-12b,d).
   unitrust: null
-  trustee: A state or federally regulated financial institution with its principal place of business in New Jersey. Invested
-    under the Prudent Investor Act.
+  trustee: A State or federally regulated financial institution with its principal place of business in New Jersey; invested
+    under the Prudent Investor Act (N.J.S.A. 45:27-12d).
   reports:
   - name: Annual Report of Maintenance and Preservation Fund and Other Funds
     due:
@@ -135,11 +163,30 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  audit_thresholds: None in statute.
-  penalties: []
-  verified: false
-  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C. 13:44J-5.3
-    remain unverified.
+  audit_thresholds: None in statute. The Board may demand a supplemental report, order an investigation and examine books
+    (N.J.S.A. 45:27-15a).
+  penalties:
+  - text: The Board may sue in Superior Court for a receiver, injunction or other relief (N.J.S.A. 45:27-38), and the
+      Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the Cemetery Board (45:1-3.1). Penalty amounts in 45:1-25
+      not read (FindLaw returned 403).
+    per_day: null
+    verified: true
+    source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+    id: nj-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from P.L.2003, c.261 sections 38-39 on pub.njleg.gov.
+  verified: true
+  notes: Statutes read from enacted session laws on pub.njleg.gov (P.L.2003 c.261; P.L.2015 c.61) and N.J.A.C. 13:44J-5.3
+    on Cornell LII (amended eff. 2020-10-05), 2026-12-15.
+  confirmed_none:
+    unitrust:
+      text: No unitrust or total-return option in N.J.S.A. 45:27-12; only income is spent and capital gains stay in principal
+        unless Board rules provide otherwise.
+      source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral agreements
@@ -150,9 +197,9 @@ preneed:
   - cite: N.J.A.C. 13:36-11.12
     url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
     verified: true
-  - cite: N.J.S.A. 45:7-82 to 45:7-89
-    url: null
-    verified: false
+  - cite: N.J.A.C. 13:36-11.6, 11.7, 11.9, 11.10, 11.13, 11.16
+    url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-16
+    verified: true
   applies_to: Funeral providers taking money for a prepaid funeral agreement. Cemetery companies may not sell vaults or
     memorials or run a funeral home (N.J.S.A. 45:27-16).
   trust_rules:
@@ -165,8 +212,10 @@ preneed:
     source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
     id: nj-pn-all
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '2005-04-04'
     verified_as_of: '2026-12-14'
+    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -175,18 +224,51 @@ preneed:
     source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
     id: nj-pn-deposit-deadline
     retrieved: '2026-12-14'
-    effective_from: unknown
+    effective_from: '2005-04-04'
     verified_as_of: '2026-12-14'
-  seller_retention: None found.
+    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.'
+    prior_version: unknown
+  seller_retention: None. No provider may use principal or interest before death (N.J.A.C. 13:36-11.12(e)); pooled-trust
+    trustee commissions are disclosed (13:36-11.7).
   holders: Funeral trust, pooled trust or insurance company.
-  income: null
-  cancellation: Irrevocable agreements for SSI and Medicaid recipients (13:36-11.6, unverified).
+  income: Interest stays with the trust. On guaranteed-price agreements, interest on cash-advance funds first covers cost
+    increases; surplus goes back to the purchaser (N.J.A.C. 13:36-11.9). No funds, principal or interest, used before
+    death (13:36-11.12(e)).
+  cancellation: 'Revocable: trust refund within 14 days of a request; insurance cancellation forwarded within 3 days;
+    transfer to a new provider within 10 days (N.J.A.C. 13:36-11.13). Irrevocable only for SSI, Medicaid or General Assistance
+    recipients or applicants within 6 months (13:36-11.6).'
   insurance_funding_allowed: true
-  reports: []
+  reports:
+  - name: Biennial registration certification of preneed records
+    due:
+      kind: with_license_renewal
+      text: Provider certifies in each biennial mortuary renewal that the Preneed Ledger and preneed records exist and
+        are open for inspection (N.J.A.C. 13:36-11.16(i)).
+    form_url: null
+    cpa_audit: Not required.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-16
+    id: nj-pn-report-biennial
+    retrieved: '2026-12-15'
+    effective_from: '2019-06-03'
+    verified_as_of: '2026-12-15'
+    change_note: Added from N.J.A.C. 13:36-11.16 on Cornell LII; notes show amended by 51 N.J.R. 880(b), effective 6/3/2019.
+    prior_version: unknown
   audit_thresholds: No periodic state report found in 13:36-11.12.
-  penalties: []
+  penalties:
+  - text: The Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the State Board of Mortuary Science (45:1-3.1).
+      Penalty amounts in 45:1-25 not read (FindLaw returned 403).
+    per_day: null
+    verified: true
+    source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
+    id: nj-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: From 45:1-3.1 as set out in P.L.2003, c.261 sec. 39 on pub.njleg.gov.
   verified: true
-  notes: Purchaser must get evidence a funeral trust was set up, unless a pooled trust notifies them.
+  notes: Purchaser must get evidence a funeral trust was set up, unless a pooled trust notifies them. Trustee sends periodic
+    statements, which the provider forwards (13:36-11.10); pooled trusts send at least yearly (13:36-11.7).
 sources_checked:
 - https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
 - https://pub.njleg.gov/bills/2002/PL03/261_.HTM
@@ -195,14 +277,17 @@ sources_checked:
 - https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-13/
 - https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-15/
 - https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-27-16/
+- https://pub.njleg.gov/bills/2014/PL15/61_.HTM
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-44J-5-3
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-7
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-9
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-10
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-13
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-16
+- https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-6
 unverified_items:
-- Religious and municipal exemptions from the Cemetery Act.
-- Penalties for late fund deposits or reports.
-- Text of N.J.S.A. 45:7-82 to 45:7-89 (only the regulation was read).
-- Pre-need cancellation and irrevocability rules.
-- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments; excludes sales
-  to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified because
-  P.L.2015, c.61 later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
-- 'N.J.A.C. 13:44J-5.3: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- N.J.A.C. 13:44J-5.3 (Justia) is behind a login wall. Use the official NJ source. (checked 2026-12-15)
+- Penalty amounts under the Uniform Enforcement Act, N.J.S.A. 45:1-25 (FindLaw 403, 2026-12-15).
+- Pre-need statute text (N.J.S.A. 3B:11-16 ff. funeral trusts; the 45:7-82 cite could not be confirmed, Justia 403). Only
+  the regulations were read.
+- Later amendments to 45:27-12 and 45:27-15 after P.L.2003 c.261 not checked; effective_from left unknown.
 notes: Sources re-verified from official NJ Legislature session laws on 2026-12-15; see unverified_items for gaps.

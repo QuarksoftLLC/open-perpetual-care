@@ -1,6 +1,6 @@
 state: TN
 name: Tennessee
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemetery companies keep an improvement care trust fund. Land deposits are the greater of 20% or $1 per square
   foot, crypts and niches 10%, within 30 days after the month of final payment. Cemetery preneed sellers trust 120% of
   procurement cost by the 20th of the next month. Trust-funded funeral preneed contracts trust 100% within 15 days.
@@ -17,10 +17,19 @@ perpetual_care:
   - cite: Tenn. Code Ann. 46-1-215 (financial reports)
     url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
     verified: true
+  - cite: Tenn. Code Ann. 46-1-203 (initial deposit), 46-1-303 (audits)
+    url: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
+    verified: true
   applies_to: Every cemetery company selling, leasing or renting lots, graves, crypts, niches or burial rights, including
     funeral homes selling niches.
   exemptions: []
-  minimum_fund: null
+  minimum_fund:
+    amount: 40000
+    text: 'Before operating, cash or a commissioner-approved surety bond in the improvement care trust fund by county
+      population: $40,000 (10,000 or under), $60,000 (to 15,000), $80,000 (to 20,000), $100,000 (to 100,000), $200,000
+      (over 100,000). Also applies to a new cemetery or addition opened on or after Jan 1, 2007 (Tenn. Code Ann. 46-1-203).'
+    verified: true
+    source: https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html
   deposits:
   - id: tn-land
     item: ground
@@ -115,7 +124,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: Commissioner audits each cemetery company and trustee at least every 2 years (46-1-303). Commissioner
+    may require CPA-audited statements by rule (46-1-215) and may order an independent CPA audit as discipline (46-1-306).
   penalties:
   - text: Late report penalty up to $100 for each month or part of a month late.
     verified: true
@@ -228,7 +238,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: Commissioner must audit cemetery pre-need sellers at least every 2 years, at the company's expense
+    (46-1-214). Funeral pre-need sellers are examined annually (62-5-411).
   penalties:
   - text: Failing to deposit or keep cemetery preneed money on deposit is a Class E felony.
     verified: true

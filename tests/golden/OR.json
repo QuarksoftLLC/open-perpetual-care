@@ -69,16 +69,18 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Oregon Mortuary and Cemetery Board.",
+    "Perpetual care: regulator is Oregon Mortuary and Cemetery Board.",
     "Deposit: At least 15% of gross sales price per grave, minimum $5.",
     "Deposit: At least 9% of gross sales price for a grave sold with a grave liner installed at the time of sale.",
     "Deposit: At least 5% of gross sales price per niche.",
     "Deposit: At least 5% of gross sales price per crypt or private mausoleum.",
     "Deposit timing: Within 30 days from receipt of a payment. Installment sales deposit the same percent of each payment.",
     "File: Annual endowment care fund statement to the DCBS director (ORS 97.810(4)), Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year) or $100. City and county cemeteries are exempt. (for FYE 2025-12-31: 2026-03-16) CPA: None required. The director may demand a sworn detailed report at any time.",
-    "Pre-need (some rules unverified): regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
+    "Penalty: Operating a cemetery, mausoleum or columbarium contrary to ORS 97.810, 97.820, 97.830 or 97.840 to 97.846 is a Class B misdemeanor (ORS 97.990(4)).",
+    "Pre-need: regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
     "Trust: Guaranteed contracts. Deposit 90%, provider keeps 10%.",
     "Deposit timing: Within five business days after the provider receives the funds.",
+    "Penalty: Violating ORS 97.931, 97.933, 97.941 or 97.943 is a Class A misdemeanor (ORS 97.994). Salespersons: civil penalty up to $1,000 per violation plus suspension or revocation (ORS 97.931(3)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {

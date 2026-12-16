@@ -1,6 +1,6 @@
 state: NV
 name: Nevada
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Endowment care cemeteries hold a permit from the Commissioner of Insurance and deposit $5 per square foot of
   grave, $40 per niche and $125 per adult crypt within 30 days after the month of final payment. Pre-need funeral and
   cemetery trusts must hold 125% of trust liabilities, with deposits due 15 days after month end.
@@ -113,13 +113,14 @@ perpetual_care:
     text: Up to 5% of start-of-year value, not leaving the fund below 80% of prior year-end value.
     verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-452.html
-  trustee: null
+  trustee: Board of at least 3 trustees (directors may serve) or a Nevada-qualified bank or trust company as sole trustee;
+    trustee pay capped at 5% of annual fund income (NRS 452.100).
   reports:
   - name: Annual financial statement to the Administrator
     due:
       kind: other
       days: null
-      text: Annually on the prescribed form with a $10 fee. Due date not captured.
+      text: Annually on the Administrator's form with a $10 fee (NRS 452.160(3)). The statute sets no due date.
     form_url: null
     cpa_audit: null
     verified: true
@@ -127,7 +128,8 @@ perpetual_care:
     id: nv-pc-report-annual-financial-statement-to-the-admini
     retrieved: '2026-12-14'
     effective_from: unknown
-    verified_as_of: '2026-12-14'
+    verified_as_of: '2026-12-15'
+    change_note: 'Pass 2: reread NRS 452.160(3); statute gives no date (NAC not checked).'
   audit_thresholds: null
   penalties:
   - text: Certificate of authority may be revoked after 10 days notice if the annual statement is not received.
@@ -139,6 +141,14 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Pet cemeteries have separate rules under NRS 452.685 to 452.720.
+  confirmed_none:
+    audit_thresholds:
+      text: NRS 452 sets no audit threshold for the endowment care fund; only an annual financial statement (452.160(3))
+        and Administrator examinations (452.180). An audited statement is required only with the certificate of authority
+        application (452.310).
+      source: https://www.leg.state.nv.us/nrs/nrs-452.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral and cemetery trusts (NRS 689)
@@ -149,20 +159,33 @@ preneed:
   - cite: NRS 689.305 to 689.325 (funeral)
     url: https://www.leg.state.nv.us/nrs/nrs-689.html
     verified: true
-  - cite: NRS 689.560 to 689.565 (cemetery)
+  - cite: NRS 689.450 to 689.595 (cemetery)
     url: https://www.leg.state.nv.us/nrs/nrs-689.html
     verified: true
   applies_to: Sellers of preneed funeral and cemetery contracts funded by trust.
   trust_rules:
   - line: services
     percent: 75
-    description: Price less sales commission (capped at 25%) is deposited. Trust must hold 125% of trust liabilities.
-    verified: false
+    description: 'Funeral: all payments less sales commission (max 25%, NRS 689.305) go to trust within 15 days after
+      month end (689.315), so at least 75%. Trust must hold 125% of trust liabilities (689.325).'
+    verified: true
     source: https://www.leg.state.nv.us/nrs/nrs-689.html
     id: nv-pn-services
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official).'
+  - line: cemetery_merchandise
+    percent: 60
+    description: 'Cemetery burial merchandise and services: payments less sales commission (max 40%, NRS 689.555) go to
+      trust (689.560), so at least 60%.'
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-689.html
+    id: nv-pn-cemetery-merchandise
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added pass 2 from NRS 689.555 and 689.560 (official).
   deposit_deadline:
     kind: days_after_month_end
     days: 15
@@ -173,12 +196,16 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: Sales commission up to 25% of price (funeral). Up to 75% (funeral) or 60% (cemetery) of earnings may
-    go to the seller.
-  holders: null
-  income: Retained earnings build a reserve to 25% (funeral) or 40% (cemetery) of trust liabilities.
-  cancellation: null
-  insurance_funding_allowed: null
+  seller_retention: Sales commission up to 25% of price for funeral (NRS 689.305) and 40% for cemetery (689.555). Up to
+    75% (funeral, 689.325) or 60% (cemetery, 689.565) of trust earnings may go to the seller.
+  holders: 'Authorized trustee: state or national bank or savings bank, trust company, insured S&L, or insured credit
+    union (NRS 689.145), under a trust agreement approved by the Commissioner (689.315, 689.560).'
+  income: Unpaid earnings build a valuation reserve to 25% (funeral) or 40% (cemetery) of trust liabilities; no distribution
+    may drop the corpus below 100% of required value (NRS 689.325, 689.565).
+  cancellation: 'Buyer may return the contract within 10 days for a full refund (NRS 689.275, 689.540). Funeral: net purchase
+    price available on written notice any time before services (689.345); move out of area refunds all trust money with
+    interest (689.355). Cemetery: on buyer default seller may keep up to 40% of price as damages (689.575).'
+  insurance_funding_allowed: true
   reports:
   - name: Quarterly trust financial statement
     due:
@@ -194,13 +221,26 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-14'
   audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Trust percent is derived from the commission cap and is not stated directly.
+  penalties:
+  - text: Certificate of authority or permit may be revoked after 10 days notice if the quarterly trust statement is not
+      received (NRS 689.325(5), 689.565(5)); other violations are a misdemeanor (689.730).
+    verified: true
+    source: https://www.leg.state.nv.us/nrs/nrs-689.html
+    id: nv-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added pass 2 from NRS 689 (official).
+  verified: true
+  notes: Trust percents are derived from the commission caps; the statute does not state them directly.
+  confirmed_none:
+    audit_thresholds:
+      text: NRS 689 sets no audit threshold; sellers keep records subject to Commissioner examination at the seller's
+        cost (689.375, 689.585).
+      source: https://www.leg.state.nv.us/nrs/nrs-689.html
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.leg.state.nv.us/nrs/nrs-452.html
 - https://www.leg.state.nv.us/nrs/nrs-689.html
-unverified_items:
-- Pre-need trust percent (derived as 100% less up to 25% commission).
-- Cemetery pre-need commission cap.
-- Endowment care annual statement due date.
+unverified_items: []

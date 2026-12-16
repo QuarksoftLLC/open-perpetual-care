@@ -69,14 +69,18 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Arizona Department of Real Estate.",
+    "Perpetual care: regulator is Arizona Department of Real Estate.",
+    "Keep the minimum fund: Before selling as endowed care, an irrevocable trust with a cash deposit scaled to population within 15 miles: $10,000 (<10k), $15,000 (10k-15k), $20,000 (15k-25k), $30,000 (25k-50k), $50,000 (50k+) (A.R.S. 32-2194.26).",
     "Deposit: $2.75 per square foot per grave.",
     "Deposit: $36 per niche.",
     "Deposit: $120 per crypt.",
     "Deposit timing: Within 30 days after the purchase contract is paid in full.",
-    "Pre-need (some rules unverified): regulator is Department of Insurance and Financial Institutions.",
-    "Trust: All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).",
+    "Penalty: Civil penalty up to $1,000 per infraction, after a hearing, assessed by the Real Estate Commissioner and collected by the Attorney General.",
+    "Pre-need: regulator is Department of Insurance and Financial Institutions.",
+    "Trust: All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
     "Deposit timing: Within five business days. Fixed-price agreements within 21 calendar days or 15 business days, whichever is shorter.",
+    "File: Annual prearranged funeral sales and trust account report, By May 1 for the prior calendar year, sworn by the owner(s).",
+    "Penalty: Reckless violation is a class 1 misdemeanor. Violator is civilly liable for three times the injured person's damages plus attorney fees.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -111,7 +115,10 @@
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
-        "A.R.S. 32-2194.26 (initial deposit)"
+        "A.R.S. 32-2194.26 (initial deposit)",
+        "A.R.S. 32-2194.27 (use of income; trustee)",
+        "A.R.S. 32-2194.30 (use of funds; prudent investor)",
+        "A.R.S. 32-2194.08 (administrative penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -148,7 +155,10 @@
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
-        "A.R.S. 32-2194.26 (initial deposit)"
+        "A.R.S. 32-2194.26 (initial deposit)",
+        "A.R.S. 32-2194.27 (use of income; trustee)",
+        "A.R.S. 32-2194.30 (use of funds; prudent investor)",
+        "A.R.S. 32-2194.08 (administrative penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -185,7 +195,10 @@
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
-        "A.R.S. 32-2194.26 (initial deposit)"
+        "A.R.S. 32-2194.26 (initial deposit)",
+        "A.R.S. 32-2194.27 (use of income; trustee)",
+        "A.R.S. 32-2194.30 (use of funds; prudent investor)",
+        "A.R.S. 32-2194.08 (administrative penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -208,7 +221,7 @@
     "lines": [
      {
       "amount": "6000.00",
-      "basis": "All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).",
+      "basis": "All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
       "due": "2026-05-15",
       "fund": "Pre-need trust",
       "note": "",
@@ -216,7 +229,7 @@
       "rule_id": "az-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -236,7 +249,12 @@
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
-        "A.R.S. 32-1391.06 (service fees)"
+        "A.R.S. 32-1391.06 (service fees)",
+        "A.R.S. 32-1391.02 (funding by insurance or trust)",
+        "A.R.S. 32-1391.03 (DIFI examinations)",
+        "A.R.S. 32-1391.07 (cancellation)",
+        "A.R.S. 32-1391.16 (annual report)",
+        "A.R.S. 32-1391.18 (violations; penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -245,7 +263,7 @@
      },
      {
       "amount": "4000.00",
-      "basis": "All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).",
+      "basis": "All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
       "due": "2026-05-15",
       "fund": "Pre-need trust",
       "note": "",
@@ -253,7 +271,7 @@
       "rule_id": "az-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -273,7 +291,12 @@
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
-        "A.R.S. 32-1391.06 (service fees)"
+        "A.R.S. 32-1391.06 (service fees)",
+        "A.R.S. 32-1391.02 (funding by insurance or trust)",
+        "A.R.S. 32-1391.03 (DIFI examinations)",
+        "A.R.S. 32-1391.07 (cancellation)",
+        "A.R.S. 32-1391.16 (annual report)",
+        "A.R.S. 32-1391.18 (violations; penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -282,7 +305,7 @@
      },
      {
       "amount": "800.00",
-      "basis": "All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).",
+      "basis": "All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
       "due": "2026-07-02",
       "fund": "Pre-need trust",
       "note": "",
@@ -290,7 +313,7 @@
       "rule_id": "az-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -310,7 +333,12 @@
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
-        "A.R.S. 32-1391.06 (service fees)"
+        "A.R.S. 32-1391.06 (service fees)",
+        "A.R.S. 32-1391.02 (funding by insurance or trust)",
+        "A.R.S. 32-1391.03 (DIFI examinations)",
+        "A.R.S. 32-1391.07 (cancellation)",
+        "A.R.S. 32-1391.16 (annual report)",
+        "A.R.S. 32-1391.18 (violations; penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -319,7 +347,7 @@
      },
      {
       "amount": "1500.00",
-      "basis": "All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).",
+      "basis": "All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
       "due": "2026-06-26",
       "fund": "Pre-need trust",
       "note": "",
@@ -327,7 +355,7 @@
       "rule_id": "az-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -347,7 +375,12 @@
        "source": "https://www.azleg.gov/ars/32/01391-05.htm",
        "statutes": [
         "A.R.S. 32-1391.05",
-        "A.R.S. 32-1391.06 (service fees)"
+        "A.R.S. 32-1391.06 (service fees)",
+        "A.R.S. 32-1391.02 (funding by insurance or trust)",
+        "A.R.S. 32-1391.03 (DIFI examinations)",
+        "A.R.S. 32-1391.07 (cancellation)",
+        "A.R.S. 32-1391.16 (annual report)",
+        "A.R.S. 32-1391.18 (violations; penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -364,7 +397,21 @@
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "By May 1 for the prior calendar year, sworn by the owner(s).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual prearranged funeral sales and trust account report",
+     "rule": "az-pn-report-annual@unknown",
+     "source": "https://www.azleg.gov/ars/32/01391-16.htm",
+     "status": "check",
+     "verified": true
+    }
+   ]
   }
  },
  {
@@ -414,7 +461,10 @@
        "source": "https://www.azleg.gov/ars/32/02194-28.htm",
        "statutes": [
         "A.R.S. 32-2194.28",
-        "A.R.S. 32-2194.26 (initial deposit)"
+        "A.R.S. 32-2194.26 (initial deposit)",
+        "A.R.S. 32-2194.27 (use of income; trustee)",
+        "A.R.S. 32-2194.30 (use of funds; prudent investor)",
+        "A.R.S. 32-2194.08 (administrative penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"

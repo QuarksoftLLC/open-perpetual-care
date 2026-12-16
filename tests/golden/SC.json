@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care: regulator is South Carolina Perpetual Care Cemetery Board (Department of Labor, Licensing and Regulation).",
+    "Keep the minimum fund: Applicant for a license sets up the care and maintenance trust with an initial deposit of at least $15,000 (S.C. Code 40-8-90(A)(1)(b)).",
     "Deposit: Greater of 10% of sale price or $40 per grave space.",
     "Deposit: Greater of 10% of sale price or $40 per niche.",
     "Deposit: Greater of 5% of sales price or $100 per mausoleum crypt.",
@@ -77,9 +78,12 @@
     "Deposit timing: Within 60 days after receipt of final payment.",
     "File: Trustee annual financial report to the Board, Within 90 days after calendar or fiscal year end, on Board forms. (for FYE 2025-12-31: 2026-03-31)",
     "Penalty: Operating a cemetery in violation of the chapter is a misdemeanor: fine $250 to $10,000, or 30 days to 12 months, or both.",
+    "Penalty: Late trustee or merchandise reports: $25 to $100 per day (40-8-110(L)).",
     "Pre-need: regulator is South Carolina Department of Consumer Affairs.",
     "Trust: All payments on preneed funeral contracts are trust funds, deposited in a financial institution. Preneed vaults 100%.",
     "Deposit timing: Within 30 days after receipt.",
+    "File: Monthly contract listing and service charges to the Department, Within 60 days after the last day of the month of sale; $10 civil penalty per contract not reported (32-7-50(C)).",
+    "Penalty: Violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or 6 months; over $10,000 is a felony, fine at least $25,000 and/or up to 10 years, plus sales suspension of 2 to 10 years (32-7-100(A)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -219,8 +223,8 @@
       "rule_id": "sc-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,14 +239,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@unknown",
+       "rule": "sc-pn-all@2009-07-01",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -256,8 +260,8 @@
       "rule_id": "sc-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -272,14 +276,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@unknown",
+       "rule": "sc-pn-all@2009-07-01",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -293,8 +297,8 @@
       "rule_id": "sc-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -309,14 +313,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@unknown",
+       "rule": "sc-pn-all@2009-07-01",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -330,8 +334,8 @@
       "rule_id": "sc-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -346,14 +350,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "sc-pn-all@unknown",
+       "rule": "sc-pn-all@2009-07-01",
        "source": "https://www.scstatehouse.gov/code/t32c007.php",
        "statutes": [
         "S.C. Code 32-7-20",
         "S.C. Code 32-7-40"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -363,9 +367,7 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "reports": [
     {
@@ -379,6 +381,19 @@
      "rule": "sc-pc-report-trustee-annual-financial-report-to-the-b@unknown",
      "source": "https://www.scstatehouse.gov/code/t40c008.php",
      "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Within 60 days after the last day of the month of sale; $10 civil penalty per contract not reported (32-7-50(C)).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Monthly contract listing and service charges to the Department",
+     "rule": "sc-pn-report-contract-listing@2012-06-18",
+     "source": "https://www.scstatehouse.gov/code/t32c007.php",
+     "status": "check",
      "verified": true
     }
    ]

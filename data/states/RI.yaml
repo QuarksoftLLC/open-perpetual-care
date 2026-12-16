@@ -1,6 +1,6 @@
 state: RI
 name: Rhode Island
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemeteries put at least 20% of the sale price of each lot, crypt or niche sold with perpetual care into a separate
   perpetual care fund (R.I. Gen. Laws 23-18-8.1). Funeral service contract money goes into escrow within 15 days (5-33.1-4).
 perpetual_care:
@@ -8,13 +8,20 @@ perpetual_care:
   program_name: Perpetual care fund
   regulator: null
   statutes:
-  - cite: R.I. Gen. Laws Section 23-18-8.1
+  - cite: R.I. Gen. Laws 23-18-8.1 (perpetual care funds)
     url: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
     verified: true
-  - cite: R.I. Gen. Laws Section 23-18-8.3
-    url: https://webserver.rilegislature.gov/statutes/TITLE23/23-18/23-18-8.3.htm
-    verified: false
-  applies_to: Cemeteries selling lots, crypts or niches with perpetual care.
+  - cite: R.I. Gen. Laws 23-18-8.2 (additional deposits)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.2.htm
+    verified: true
+  - cite: R.I. Gen. Laws 23-18-8.3 (principal kept intact)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.3.htm
+    verified: true
+  - cite: R.I. Gen. Laws 23-18-9 (penalty)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-9.htm
+    verified: true
+  applies_to: 'Cemetery "agencies": town, religious society and association cemeteries and any business running a cemetery,
+    community mausoleum or columbarium, when selling lots, crypts or niches with perpetual care (23-18-1, 23-18-8.1).'
   exemptions: []
   minimum_fund: null
   deposits:
@@ -51,28 +58,65 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: Section 23-18-8.1 sets no deadline. A 2021 bill (H 5373) proposed 30 days; not enacted as far as found.
-    verified: false
-    source: null
+    text: R.I. Gen. Laws 23-18-8.1 sets no deposit deadline.
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
     id: ri-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  principal: Principal kept intact (23-18-8.3, unverified).
-  income: Only income used for upkeep (unverified).
+    verified_as_of: '2026-12-15'
+    change_note: Read 23-18-8.1 on the official RI legislature site; no deadline. Dropped unverified mention of a 2021
+      bill.
+  principal: Corpus kept intact and never spent on care or other expenses (23-18-8.3).
+  income: Income and other earnings may be spent on perpetual care (23-18-8.3). Later gifts for a lot's care also go into
+    the fund (23-18-8.2).
   unitrust: null
   trustee: null
   reports: []
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - text: 'Each conviction under ch. 23-18: fine $100 to $500, or 60 days to 6 months in prison, or both.'
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-9.htm
+    id: ri-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from 23-18-9 on the official RI legislature site.
+  verified: true
   notes: null
   confirmed_none:
     reports:
-      text: No report section in R.I. Gen. Laws ch. 23-18. A proposed annual report to the Attorney General (23-18-8.4,
-        2021 and 2022 bills) does not appear in the current code. Sections 8.2 and 8.3 were not read in full.
+      text: Chapter 23-18 has no report section (index read; 23-18-8.1 to 8.3 read in full). Proposed 23-18-8.4 annual
+        report is not in the current code.
       source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
-      verified: false
+      verified: true
+      retrieved: '2026-12-15'
+    regulator:
+      text: Chapter 23-18 names no state agency over perpetual care funds; only cities and towns regulate burial grounds
+        (23-18-10). Enforcement is by criminal penalty (23-18-9).
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
+      verified: true
+      retrieved: '2026-12-15'
+    trustee:
+      text: No trustee required. The agency keeps a separate, non-commingled fund (23-18-8.1(a)).
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No minimum or opening fund amount in 23-18-8.1 to 8.3.
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust option. Principal kept intact, only income spent (23-18-8.3).
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.3.htm
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in ch. 23-18.
+      source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
+      verified: true
       retrieved: '2026-12-15'
 preneed:
   status: required
@@ -81,13 +125,22 @@ preneed:
     name: Rhode Island Department of Health
     url: null
   statutes:
-  - cite: R.I. Gen. Laws Section 5-33.1-4
+  - cite: R.I. Gen. Laws 5-33.1-4 (escrow accounts)
     url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
     verified: true
-  - cite: R.I. Gen. Laws Section 5-33.1-5
+  - cite: R.I. Gen. Laws 5-33.1-5 (disposition of escrow funds)
     url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-5.htm
-    verified: false
-  applies_to: Licensed funeral establishments taking money under a funeral service contract.
+    verified: true
+  - cite: R.I. Gen. Laws 5-33.1-6 (cancellation)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-6.htm
+    verified: true
+  - cite: R.I. Gen. Laws 5-33.1-10 (fines and penalties)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-10.htm
+    verified: true
+  - cite: R.I. Gen. Laws 5-33.2-1 (Department means the RI Department of Health)
+    url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.2/5-33.2-1.htm
+    verified: true
+  applies_to: Licensed funeral service establishments taking money under a funeral service contract (5-33.1-2, 5-33.1-4).
   trust_rules:
   - line: all
     percent: 100
@@ -108,10 +161,14 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: On purchaser default, origination fee plus costs up to the greater of 5% of escrow or $200.
-  holders: Escrow agent named by the establishment, in FDIC-insured deposits or other listed investments.
-  income: null
-  cancellation: Balance paid to purchaser within 15 days of request after default deductions.
+  seller_retention: None while in escrow. On cancellation, costs up to the greater of 2.5% or $200 (5-33.1-6). On buyer
+    default, origination fee plus costs up to the greater of 5% or $200 (5-33.1-4(e)).
+  holders: Escrow agent named by the establishment (may be its funeral director), invested in FDIC or NCUA insured accounts,
+    U.S. or municipal obligations, or listed funds (5-33.1-4).
+  income: All income stays in escrow, credited to the buyer, and is paid to the establishment with principal on performance;
+    excess returned within 15 days (5-33.1-4(d), 5-33.1-5).
+  cancellation: Buyer may cancel any time before performance; all escrow money plus income refunded within 15 days, less
+    actual costs up to the greater of 2.5% or $200 (5-33.1-6). Irrevocable contracts allowed (5-33.1-9).
   insurance_funding_allowed: null
   reports:
   - name: Annual statement from the financial institution to the escrow agent
@@ -127,15 +184,46 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-14'
   audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Regulator name taken from general knowledge, not a fetched source.
+  penalties:
+  - text: 'Misdemeanor: up to 6 months in prison, a fine up to $500, or both (5-33.1-10). Any violation is also an unfair
+      or deceptive trade practice (5-33.1-8).'
+    verified: true
+    source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-10.htm
+    id: ri-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from 5-33.1-10 and 5-33.1-8 on the official RI legislature site.
+  verified: true
+  notes: Regulator confirmed from 5-33.2-1 definitions; complaints follow ch. 5-33.2 procedure (5-33.1-10(b)).
+  confirmed_none:
+    audit_thresholds:
+      text: No audit requirement in ch. 5-33.1; only an annual statement from the financial institution to the escrow
+        agent (5-33.1-4(d)).
+      source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/INDEX.htm
+      verified: true
+      retrieved: '2026-12-15'
+    insurance_funding_allowed:
+      text: Chapter 5-33.1 does not address insurance-funded contracts; it only says a funeral service contract is not
+        a burial insurance policy (5-33.1-7).
+      source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-7.htm
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-1.htm
 - https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
-- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.2.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.3.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-9.htm
 - https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/INDEX.htm
-unverified_items:
-- Perpetual care regulator, deadline, reports and penalties.
-- Section 23-18-8.3 principal rule.
-- Preneed regulator (RI Department of Health) and penalties.
-- Whether insurance-funded funeral contracts are allowed.
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-10.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-2.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-5.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-6.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-7.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-8.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-9.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/INDEX.htm
+- https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.2/5-33.2-1.htm
+unverified_items: []

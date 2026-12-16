@@ -130,7 +130,8 @@ preneed:
   trust_rules:
   - line: all
     percent: 100
-    description: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).
+    description: GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract
+      proceeds go to a trustee; full text not read.
     verified: false
     source: null
     id: ar-pn-all
@@ -206,3 +207,6 @@ unverified_items:
   Not modeled yet.'
 - '20-17-1013 read only as the 2015 Justia version (Justia says newer exists): principal preserved, up to 50% of realized
   gains as income. Check current text.'
+- '2026-12-15 pass: 23-40-114 trust share still unread. FindLaw now 403, counselstack 429, LexisNexis public Arkansas
+  Code is a JS app behind a terms page (not used). A search snippet of the 2017 Justia text says all contract proceeds
+  go to the trustee within 20 business days (suggests 100%); confirm. 20-17-1013 current text still unread.'

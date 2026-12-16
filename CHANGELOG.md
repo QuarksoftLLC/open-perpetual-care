@@ -4,6 +4,17 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Research pass 2. 20 research agents, 2 or 3 states each, read statute and rule text (official
+  legislature and regulator sites first, labeled reprints as fallback, stopping at any 403 or login wall). Fields
+  filled and checked go from 55% to 93% (1,118 of 1,202), and states with the core numbers from 34 to 47. 35 states are
+  at 100%. Rules with a known start date go from 8 to 166 of 593, taken only from dates printed in the source's
+  history lines. New `prior_version: unknown` marks a dated rule whose earlier version isn't in the dataset. Both
+  engines then use it for earlier dates, with a warning, instead of finding no rule. Money changes in the goldens:
+  IL funeral pre-need trust from 85% to 95% plus vaults at 85% (Comptroller guide, unverified). VT pre-need at 100%
+  (it was missing). WY columbarium niches at 20% (35-8-404, the $50,000 sales threshold isn't modeled). A 2022 CA sale
+  now uses the 2023 rule with a warning. IL cemetery report corrected from 75 to 74 days (March 15). Nine in-place
+  corrections are logged below, and the rest of the lock is re-pinned with --rebaseline. Still short: AL, AR, IL, DC
+  and WI, where the statute text wouldn't load for us.
 - 2026-12-15 Sources we couldn't fetch ourselves, read by Wendy in Dave's browser at his request (one page at a
   time, 32+ s apart, stopped at any login wall). All are unofficial reprints or regulator compilations, noted in
   each change_note. AK pre-need trust (100% within 5 days) checked. AK has no state perpetual care percentage
@@ -75,12 +86,73 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-15 LOCK REBASELINE (695 versions): Research pass 2 (20 agents, 2026-12-15): 134 rule versions moved from @unknown to the effective date printed in the source's history line, 93 new rules from statute text, ND and SD perpetual care deadlines replaced by confirmed_none (the law sets no day count). Nine in-place corrections are logged separately above.
+- 2026-12-15 CORRECTION NV/perpetual_care/reports/nv-pc-report-annual-financial-statement-to-the-admini@unknown: Due text corrected: NRS 452.160(3) sets no due date.
+- 2026-12-15 CORRECTION IN/perpetual_care/deposit_deadline/in-pc-deposit-deadline@unknown: Deadline set to 30 days after the end of the month payment was received (IC 23-14-48-3(b), 2020 State Board compilation).
+- 2026-12-15 CORRECTION IL/preneed/trust_rules/il-pn-services@unknown: Funeral pre-need trust share 85% to 95% per the IL Comptroller's consumer guide. The old 85% came from a 2011 GAO survey. Still unverified until 225 ILCS 45 is read.
+- 2026-12-15 CORRECTION GA/preneed/trust_rules/ga-pn-cemetery-services@unknown: Transcription gap: wholesale_multiple null to 1.2. O.C.G.A. 10-14-7(a)(5) sets at least 120% of wholesale (FindLaw).
+- 2026-12-15 CORRECTION GA/preneed/reports/ga-pn-report-trustee-annual-financial-report-to-the-s@unknown: Research pass 2: report rule re-read against O.C.G.A. 10-14 (FindLaw) and GA rules (Cornell LII).
+- 2026-12-15 CORRECTION CA/perpetual_care/deposits/ca-scattering@2023-01-01: Marked prior_version: unknown. The 2023 version is the earliest we have, so earlier sales now use it with a warning instead of finding no rule.
+- 2026-12-15 CORRECTION CA/perpetual_care/deposits/ca-niche@2023-01-01: Marked prior_version: unknown. The 2023 version is the earliest we have, so earlier sales now use it with a warning instead of finding no rule.
+- 2026-12-15 CORRECTION CA/perpetual_care/deposits/ca-grave@2023-01-01: Marked prior_version: unknown. The 2023 version is the earliest we have, so earlier sales now use it with a warning instead of finding no rule.
+- 2026-12-15 CORRECTION CA/perpetual_care/deposits/ca-crypt@2023-01-01: Marked prior_version: unknown. The 2023 version is the earliest we have, so earlier sales now use it with a warning instead of finding no rule.
 - 2026-12-15 CORRECTION AR/preneed/reports/ar-pn-report-prepaid-funeral-annual-report@unknown: Wording only: the due text now names the Insurance Commissioner and the fee tiers (23-40-119). The date is still March 15.
 - 2026-12-15 LOCK REBASELINE (601 versions): Start-date migration: every rule that had no effective_from now carries effective_from: unknown plus verified_as_of (the date we last read it in force, or null if never checked). Keys move from @base to @unknown. Rule logic is unchanged.
 - 2026-12-15 CORRECTION IL/perpetual_care/deposit_deadline/il-pc-deposit-deadline@base: Filled a gap: the record said 'Not captured'. Replaced by il-pc-deposit-deadline@unknown (760 ILCS 100/4: 30 days after the close of the month of final payment), start date not yet confirmed.
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 WY: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 WV: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 WI: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 WA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 VT: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 VA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 UT: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 TX: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 TN: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 SD: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 SC: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 RI: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 PA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 OR: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 OK: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 OH: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NY: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NV: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NM: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NJ: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NH: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NE: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 ND: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 NC: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MT: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MS: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MO: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MN: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MI: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 ME: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MD: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 MA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 LA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 KY: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 KS: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 IN: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 IL: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 ID: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 IA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 HI: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 GA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 FL: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 DE: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 DC: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 CT: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 CO: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 CA: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 AZ: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 AR: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 AL: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
+- 2026-12-15 AK: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
 - 2026-12-15 WY: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
 - 2026-12-15 IL: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
 - 2026-12-15 AR: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.

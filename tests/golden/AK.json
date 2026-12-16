@@ -70,9 +70,11 @@
   "expect": {
    "checklist": [
     "Perpetual care: no state trust rule in the dataset (none). Confirm with the regulator.",
-    "Pre-need (some rules unverified): regulator is Alaska Department of Law, Consumer Protection Unit.",
+    "Pre-need: regulator is Alaska Attorney General (Department of Law, Consumer Protection Unit) enforces AS 45.50.471 under AS 45.50.501.",
     "Trust: All money received goes into a separate trust in the person's name at an insured institution.",
     "Deposit timing: Within 5 days of receipt.",
+    "Penalty: Civil penalty of $1,000 to $25,000 per violation of AS 45.50.471, recovered by the Attorney General (AS 45.50.551(b)).",
+    "Penalty: Up to $50,000 per violation of an injunction issued under AS 45.50.501 (AS 45.50.551(a)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -115,7 +117,8 @@
        "rule": "ak-pn-all@unknown",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
-        "AS 45.50.471(b)(24)"
+        "AS 45.50.471(b)(24)",
+        "AS 45.50.501 and 45.50.551 (AG enforcement and civil penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -151,7 +154,8 @@
        "rule": "ak-pn-all@unknown",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
-        "AS 45.50.471(b)(24)"
+        "AS 45.50.471(b)(24)",
+        "AS 45.50.501 and 45.50.551 (AG enforcement and civil penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -187,7 +191,8 @@
        "rule": "ak-pn-all@unknown",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
-        "AS 45.50.471(b)(24)"
+        "AS 45.50.471(b)(24)",
+        "AS 45.50.501 and 45.50.551 (AG enforcement and civil penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"
@@ -223,7 +228,8 @@
        "rule": "ak-pn-all@unknown",
        "source": "https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf",
        "statutes": [
-        "AS 45.50.471(b)(24)"
+        "AS 45.50.471(b)(24)",
+        "AS 45.50.501 and 45.50.551 (AG enforcement and civil penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-15"

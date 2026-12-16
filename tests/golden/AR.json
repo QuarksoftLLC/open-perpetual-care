@@ -78,7 +78,7 @@
     "Penalty: A trustee who files late may have to pay an added contribution to the fund of up to $50 a day until the report is filed (20-17-1015(c)(3)).",
     "Penalty: A late or missing deposit costs $10 a day as an added contribution to the fund, capped at the greater of $5,000 or the actual cost of the contract property or lots (20-17-1016(c)).",
     "Pre-need (some rules unverified): regulator is Arkansas Insurance Department.",
-    "Trust: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+    "Trust: GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
     "Deposit timing: Deposit with the trustee within 20 business days after receipt.",
     "File: Prepaid funeral annual report, On or before March 15 each year, to the Insurance Commissioner, with a fee from $200 to $6,000 based on outstanding contracts (23-40-119). (for FYE 2025-12-31: 2026-03-15)",
     "Penalty: Up to $100 a day for each day the reports or fees are late, unless the Commissioner grants an extension (23-40-119(e)). An officer who still has not filed 30 days after notice commits a violation (23-40-119(b)).",
@@ -216,7 +216,7 @@
     "lines": [
      {
       "amount": "6000.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
       "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
@@ -253,7 +253,7 @@
      },
      {
       "amount": "4000.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
       "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
@@ -290,7 +290,7 @@
      },
      {
       "amount": "800.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
       "due": "2026-07-23",
       "fund": "Pre-need trust",
       "note": "",
@@ -327,7 +327,7 @@
      },
      {
       "amount": "1500.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
       "due": "2026-07-17",
       "fund": "Pre-need trust",
       "note": "",

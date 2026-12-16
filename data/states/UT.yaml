@@ -85,7 +85,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: No state audit or size threshold. Every endowment care cemetery's trustee gives it an annual independent
+    attestation of the funds (Utah Code 8-4-2(9)).
   penalties:
   - text: Class A misdemeanor to willfully fail to deposit within 30 days or to prepare the annual report.
     per_day: null
@@ -97,6 +98,19 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Insufficient funds are handled under 8-4-4.
+  confirmed_none:
+    regulator:
+      text: Title 8, Chapter 4 names no state agency for endowment care cemeteries. The annual report is kept at the cemetery's
+        principal office and shown on request (Utah Code 8-4-2(3)(d)).
+      source: https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or percentage payout in Title 8, Chapter 4. Income is used for care and administration; principal
+        stays except the 8-4-3 withdrawal of the initial $25,000 (Utah Code 8-4-2(11), 8-4-3).
+      source: https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral arrangements (Funeral Services Licensing Act, Part 7)
@@ -149,13 +163,23 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-14'
   audit_thresholds: Division may audit at any time.
-  penalties: []
+  penalties:
+  - id: ut-pn-penalty-1
+    text: Failing to deposit preneed payments in trust as 58-9-702 requires is unlawful conduct and may be prosecuted
+      as theft (Title 76, Ch. 6, Part 4). Selling preneed contracts without a license is a class A misdemeanor (Utah Code
+      58-9-501, 58-9-503).
+    verified: true
+    source: https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Read Utah Code 58-9-501 and 58-9-503 on le.utah.gov (Amended by Ch. 144, 2007 General Session; effective
+      day not shown).
   verified: true
   notes: null
 sources_checked:
 - https://le.utah.gov/xcode/Title8/C8_1800010118000101.pdf
 - https://le.utah.gov/xcode/Title58/Chapter9/C58-9_1800010118000101.pdf
 unverified_items:
-- Preneed penalty provisions.
 - Expense limits set by DOPL rule (58-9-504).
 - Regulator web page URL.

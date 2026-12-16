@@ -1,6 +1,6 @@
 state: HI
 name: Hawaii
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Hawaii cemetery authorities selling perpetual care transfer at least $1 per square foot of interment space, $50
   per crypt and $15 per niche to a trustee within 30 days of final payment. Pre-need sellers trust all payments after
   acquisition costs (at most 30% of price) within 30 days. Licensed by the DCCA director.
@@ -20,7 +20,8 @@ perpetual_care:
   - cite: HRS 441-24.5 (audited statement)
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
     verified: true
-  applies_to: Cemetery authorities selling perpetual care.
+  applies_to: Every cemetery authority operating a perpetual care cemetery; every cemetery established after 1967 must
+    be one (HRS 441-36).
   exemptions: []
   minimum_fund: null
   deposits:
@@ -61,10 +62,12 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  principal: Principal invested and never reduced.
-  income: Paid to the cemetery on vouchers for reasonable care costs; reserves allowed; surplus becomes principal.
+  principal: Principal invested and never reduced (HRS 441-39(a)).
+  income: Paid to the cemetery on vouchers for reasonable care and admin costs; reserves allowed; surplus becomes principal
+    (HRS 441-39(a)).
   unitrust: null
-  trustee: Bank or trust company authorized in Hawaii, or an unaffiliated board of trustees with a $100,000 bond.
+  trustee: Bank or trust company authorized in Hawaii, or an unaffiliated board of trustees with a $100,000 surety bond
+    (HRS 441-37). Trustee fee capped at 5% of yearly income (HRS 441-42).
   reports:
   - name: Audited financial statement of perpetual care funds and pre-need trusts (HRS 441-24.5)
     due:
@@ -81,10 +84,58 @@ perpetual_care:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
     effective_from: unknown
     verified_as_of: '2026-12-15'
+  - name: Annual actuarial study of perpetual care fund adequacy (HRS 441-24.6)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 120
+      date: null
+      text: Within 120 days after the close of the books, to the DCCA director.
+    form_url: null
+    cpa_audit: Independent actuary, annual.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm
+    id: hi-pc-report-actuarial-study
+    retrieved: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-24.6 (official).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - id: hi-pc-penalty-1
+    text: Fine up to $5,000 per violation of chapter 441 or its rules, on top of other penalties.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0045.htm
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-45 read on data.capitol.hawaii.gov (official).
+  - id: hi-pc-penalty-2
+    text: Charging added perpetual care fees after the contract is an unfair or deceptive practice, fined $500 to $10,000
+      per violation.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0022_0007.htm
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-22.7 read on data.capitol.hawaii.gov (official).
+  verified: true
   notes: A $50,000 license bond is required (HRS 441-22).
+  confirmed_none:
+    minimum_fund:
+      text: Chapter 441 sets no minimum opening fund for a perpetual care cemetery (HRS 441-36 to 441-46 read).
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0036.htm
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or total-return option; principal never reduced and only income paid out (HRS 441-39).
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: 'No size threshold: every perpetual care cemetery files an audited statement every year (HRS 441-24.5).'
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Pre-need trust
@@ -120,24 +171,90 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: Lesser of 30% of contract price or contract price minus cost of services.
-  holders: Bank or trust company in Hawaii, or a qualified board of trustees.
+  seller_retention: 'Acquisition costs: lesser of 30% of contract price or contract price minus cost of services (HRS
+    441-38(b)).'
+  holders: Bank or trust company authorized in Hawaii, or an unaffiliated board of trustees with a $100,000 bond (HRS
+    441-37).
   income: null
-  cancellation: Principal withdrawn only for services provided or contractual refund.
+  cancellation: Purchaser may cancel any time before services; refund of amounts paid less retained acquisition costs
+    (441-38(b)) within 30 days. Default termination needs 4 months of notices (HRS 441-22.8).
   insurance_funding_allowed: null
-  reports: []
+  reports:
+  - name: Audited financial statement of pre-need trusts (HRS 441-24.5)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Within 90 days after the close of the books, to the DCCA director.
+    form_url: null
+    cpa_audit: An audited financial statement every year.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
+    id: hi-pn-report-audited-financial-statement
+    retrieved: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-24.5 (official).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - name: Annual actuarial study of pre-need trust adequacy (HRS 441-24.6)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 120
+      date: null
+      text: Within 120 days after the close of the books, to the DCCA director.
+    form_url: null
+    cpa_audit: Independent actuary, annual.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm
+    id: hi-pn-report-actuarial-study
+    retrieved: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-24.6 (official).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - id: hi-pn-penalty-1
+    text: Fine up to $5,000 per violation of chapter 441 or its rules, on top of other penalties.
+    verified: true
+    source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0045.htm
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added 2026-12-15 from HRS 441-45 (official).
+  verified: true
   notes: capitol.hawaii.gov blocked the fetch (Cloudflare); data.capitol.hawaii.gov mirror used.
+  confirmed_none:
+    income:
+      text: Chapter 441 sets no rule on paying out pre-need trust income; it only allows a loss reserve from surplus income
+        (HRS 441-39(b)).
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: 'No size threshold: every pre-need authority files an audited statement every year (HRS 441-24.5).'
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
+      verified: true
+      retrieved: '2026-12-15'
+    insurance_funding_allowed:
+      text: Chapter 441 does not mention insurance-funded pre-need; Hawaii insurance code (HRS 431) not checked.
+      source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0001.htm
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0022.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0037.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0039.htm
 - https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0001.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0022_0007.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0022_0008.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0036.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0040.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0041.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0042.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0044.htm
+- https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0045.htm
 unverified_items:
-- Annual report requirements and due dates (perpetual care and pre-need).
-- Penalties under HRS 441.
 - Exemptions from HRS 441.
-- Whether insurance-funded pre-need is allowed.
+- Whether insurance-funded pre-need is allowed (check HRS 431).

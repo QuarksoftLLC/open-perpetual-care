@@ -1,6 +1,6 @@
 state: VA
 name: Virginia
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Licensed cemetery companies put at least 10% of grave, crypt and niche receipts into a perpetual care trust fund
   within 30 days after month end, after a $50,000 opening deposit. Cemetery preneed sales trust 40% of receipts. Funeral
   preneed contracts trust 100% (90% if the price is guaranteed) within 30 days.
@@ -101,8 +101,18 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
+  audit_thresholds: No size threshold. Every cemetery company files an independent CPA agreed-upon procedures report on
+    receipts each year (54.1-2324(B)).
+  penalties:
+  - text: Sanctions under Title 54.1 ch. 1 and 2 and license action (54.1-2314). Willful violation is a Class 1 misdemeanor.
+      Violating 54.1-2317, 2319, 2321 or 2322 with intent to defraud is a Class 6 felony.
+    verified: true
+    source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2342/
+    id: va-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from 54.1-2342 on the official Virginia LIS site.
   verified: true
   notes: No additional deposit on resale of the same grave, crypt or niche (54.1-2320).
 preneed:
@@ -187,8 +197,18 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
+  audit_thresholds: No size threshold. Every cemetery company files an independent CPA agreed-upon procedures report on
+    preneed receipts each year (54.1-2333(B)).
+  penalties:
+  - text: 'Cemetery preneed: willful violation is a Class 1 misdemeanor; violating 54.1-2325 or 2326 with intent to defraud
+      is a Class 6 felony, plus license sanctions.'
+    verified: true
+    source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2342/
+    id: va-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from 54.1-2342 on the official Virginia LIS site. Funeral preneed penalties not read.
   verified: true
   notes: Funeral preneed trust funds are exempt from levy and garnishment (54.1-2823).
 sources_checked:
@@ -201,7 +221,8 @@ sources_checked:
 - https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2330/
 - https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2333/
 - https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/
+- https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2342/
 unverified_items:
-- Penalty and fine amounts for perpetual care and preneed violations.
 - Funeral preneed annual reporting duties.
 - Regulator page URL for the Cemetery Board.
+- Funeral preneed (ch. 28) penalty and audit duties.

@@ -69,16 +69,18 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Keep the minimum fund: Cemeteries organized after 1973-07-01 deposit $10,000 before selling. It may be withdrawn after another $10,000 is added.",
     "Deposit: Greater of $10 or 10% of gross sales proceeds of any burial right or lot.",
     "Deposit: At least 5% of gross sales proceeds of any entombment right.",
     "Deposit: At least 5% of gross sales proceeds of any columbarium right.",
     "Deposit timing: Not later than 30 days after the month in which the entire gross sales proceeds are received.",
+    "File: Trustee annual report of fund assets and investments, kept at the cemetery office for lot owners to inspect, Annually; no due date set.",
     "Penalty: Misdemeanor, fine up to $1,000, up to 1 year in county jail, or both.",
-    "Pre-need (some rules unverified): regulator is Consumer Protection Division of the Office of the Attorney General.",
+    "Pre-need: regulator is Consumer Protection Division of the Office of the Attorney General.",
     "Trust: All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs and overhead.",
     "Deposit timing: Within 30 days after receipt, deposited in West Virginia.",
+    "File: Biennial report to the Consumer Protection Division (certificate holders and anyone selling or holding preneed contracts), sworn, Covers the two calendar years ending December 31 of every other year; due by March 31 following.",
     "Penalty: Willfully concealing or embezzling preneed funds is a felony, at least 3 years and up to $10,000.",
     "Penalty: Other violations are misdemeanors, $500 to $5,000 per occurrence, up to 1 year, or both.",
     "This is a reference, not legal advice. Check the statute and your regulator."
@@ -378,7 +380,34 @@
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Annually; no due date set.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Trustee annual report of fund assets and investments, kept at the cemetery office for lot owners to inspect",
+     "rule": "wv-pc-report-trustee-annual@unknown",
+     "source": "https://code.wvlegislature.gov/35-5A-5/",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Covers the two calendar years ending December 31 of every other year; due by March 31 following.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Biennial report to the Consumer Protection Division (certificate holders and anyone selling or holding preneed contracts), sworn",
+     "rule": "wv-pn-report-biennial@unknown",
+     "source": "https://code.wvlegislature.gov/47-14-3/",
+     "status": "check",
+     "verified": true
+    }
+   ]
   }
  }
 ]

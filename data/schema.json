@@ -203,6 +203,17 @@
             "null"
           ],
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "prior_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "unknown",
+            null
+          ],
+          "description": "'unknown' when effective_from is the date the current text took effect but the earlier version isn't in the dataset. The engine then uses this version for earlier dates, with a warning."
         }
       }
     },
@@ -306,6 +317,17 @@
             "null"
           ],
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "prior_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "unknown",
+            null
+          ],
+          "description": "'unknown' when effective_from is the date the current text took effect but the earlier version isn't in the dataset. The engine then uses this version for earlier dates, with a warning."
         }
       }
     },
@@ -377,6 +399,17 @@
             "null"
           ],
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "prior_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "unknown",
+            null
+          ],
+          "description": "'unknown' when effective_from is the date the current text took effect but the earlier version isn't in the dataset. The engine then uses this version for earlier dates, with a warning."
         }
       }
     },
@@ -510,6 +543,17 @@
             "null"
           ],
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "prior_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "unknown",
+            null
+          ],
+          "description": "'unknown' when effective_from is the date the current text took effect but the earlier version isn't in the dataset. The engine then uses this version for earlier dates, with a warning."
         }
       }
     },
@@ -628,6 +672,17 @@
             "null"
           ],
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "prior_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "unknown",
+            null
+          ],
+          "description": "'unknown' when effective_from is the date the current text took effect but the earlier version isn't in the dataset. The engine then uses this version for earlier dates, with a warning."
         }
       }
     },

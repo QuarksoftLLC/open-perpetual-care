@@ -1,6 +1,6 @@
 state: ME
 name: Maine
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemeteries that sell lots put at least 30% of lot and plot sale proceeds into a perpetual care fund (13 MRSA
   1306). Prepaid funeral money is deposited in full within 10 days in a separate account held as mortuary trustee (32
   MRSA 1401).
@@ -12,7 +12,7 @@ perpetual_care:
   - cite: 13 MRSA Section 1306
     url: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
     verified: true
-  applies_to: Cemeteries selling lots and plots.
+  applies_to: A person, corporation or other private entity that controls a cemetery (13 MRSA 1306).
   exemptions:
   - Family burying grounds under 13 MRSA 1142.
   - Sales under a perpetual care or general maintenance contract that sets aside at least 30%.
@@ -31,27 +31,69 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: Section 1306 sets no deposit deadline.
-    verified: false
+    text: Section 1306 sets no deposit deadline (13 MRSA 1306, read in full).
+    verified: true
     source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
     id: me-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: Confirmed against official 13 MRSA 1306 text on legislature.maine.gov.
   principal: null
-  income: Fund income must be used for maintenance of the cemetery.
+  income: Fund income must be devoted to maintenance of the cemetery (13 MRSA 1306).
   unitrust: null
   trustee: null
   reports: []
   audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Section 1306 names no regulator, report or penalty. Other sections were not checked.
+  penalties:
+  - text: Violating chapter 83 on the establishment, maintenance or operation of a cemetery is a Class E crime, fine $100
+      to $500 (13 MRSA 1035), enforced by indictment in Superior Court (13 MRSA 1036).
+    per_day: null
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/13/title13sec1035.html
+    id: me-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from official 13 MRSA 1035-1036 text.
+  verified: true
+  notes: Chapter 83 (13 MRSA 1031-1386) names no state regulator for the fund. 13 MRSA 1348-1349 add a separate 30% fund
+    for community mausoleum crypts, held by the cemetery treasurer as custodian.
   confirmed_none:
     reports:
-      text: No report in 13 MRSA 1306. Sections 1264 and 1348-1349 were not read yet.
+      text: No report required. Read 13 MRSA 1306, 1305, 1348-1349 and 1264; none requires a filing.
       source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
-      verified: false
+      verified: true
+      retrieved: '2026-12-15'
+    regulator:
+      text: No state agency oversees the fund; 13 MRSA ch. 83 names none. Enforcement is criminal (13 MRSA 1035-1036).
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1035.html
+      verified: true
+      retrieved: '2026-12-15'
+    principal:
+      text: 1306 only directs income to maintenance; no further principal rule.
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in 13 MRSA 1306 or ch. 83.
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: true
+      retrieved: '2026-12-15'
+    trustee:
+      text: 1306 names no trustee or depository. (Only the mausoleum fund has a custodian, 13 MRSA 1349.)
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No minimum or initial fund amount in 13 MRSA 1306.
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or total-return option in 13 MRSA 1306.
+      source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
+      verified: true
       retrieved: '2026-12-15'
 preneed:
   status: required
@@ -90,7 +132,7 @@ preneed:
     verified_as_of: '2026-12-14'
   seller_retention: Reasonable revocation fees as defined by board rule.
   holders: Payee as mortuary trustee in a separate account.
-  income: null
+  income: Interest stays in the account with the deposit; all investments remain trust assets (32 MRSA 1401(1)(A),(B)).
   cancellation: Revocable or irrevocable. Funds return to payor on written instruction if the contract permits.
   insurance_funding_allowed: true
   reports: []
@@ -104,12 +146,38 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+  - text: Violating the prearranged funeral plan rules is a Class E crime, plus board discipline (32 MRSA 1401(6)).
+    per_day: null
+    verified: true
+    source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+    id: me-pn-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from official 32 MRSA 1401(6) text.
   verified: true
   notes: No periodic report found in the statute. Records open to board inspectors.
+  confirmed_none:
+    reports:
+      text: No periodic report to the board. The bank sends the payor a deposit confirmation within 30 days and the payee
+        keeps records open to board inspectors (32 MRSA 1401(1)(C),(D)).
+      source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in 32 MRSA 1401.
+      source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.legislature.maine.gov/statutes/13/title13sec1306.html
 - https://www.legislature.maine.gov/statutes/32/title32sec1401.html
 - https://www.legislature.maine.gov/statutes/32/title32sec1402.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1035.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1036.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1348.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1349.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1305.html
+- https://www.legislature.maine.gov/statutes/13/title13sec1264.html
 unverified_items:
-- Perpetual care regulator, deadline, reports and penalties.
-- Board of Funeral Service rules on prearranged agreements and revocation fees.
+- Board of Funeral Service rules on prearranged agreements and revocation fees (32 MRSA 1401(2)).

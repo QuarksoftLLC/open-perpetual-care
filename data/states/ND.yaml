@@ -1,6 +1,6 @@
 state: ND
 name: North Dakota
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: North Dakota perpetual care cemeteries are licensed by the county recorder, start with a $25,000 fund and deposit
   at least 10% of each space's gross price with per-item minimums. Pre-need funeral money is 100% deposited and cemetery
   merchandise 50%, within 10 days, with an annual report to the Insurance Commissioner.
@@ -14,7 +14,8 @@ perpetual_care:
   - cite: N.D.C.C. chapter 23-21.1
     url: https://ndlegis.gov/cencode/t23c21-1.pdf
     verified: true
-  applies_to: Cemetery operators that choose to operate as perpetual care cemeteries.
+  applies_to: Cemetery operators that choose to operate as perpetual care cemeteries, licensed by the county recorder
+    (N.D.C.C. 23-21.1-02, -02.1).
   exemptions:
   - Churches, religious or fraternal societies, charitable associations.
   - Incorporated cities and other political subdivisions.
@@ -85,20 +86,13 @@ perpetual_care:
       crypt rule.
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  deposit_deadline:
-    kind: other
-    days: null
-    text: No deposit deadline found in chapter 23-21.1.
-    verified: false
-    source: null
-    id: nd-pc-deposit-deadline
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: null
-  principal: Only income may be used for care and maintenance.
+  deposit_deadline: null
+  principal: Only income may be used for cemetery care and maintenance; the fund is permanently set aside in trust (N.D.C.C.
+    23-21.1-03(1)).
   income: Income used for care and maintenance of the cemetery.
   unitrust: null
-  trustee: Trust administered under district court jurisdiction; persons depositing funds are bonded.
+  trustee: Trustees approved by the district court of the county, which also sets their bond and oversees investment under
+    chapters 59-09 to 59-19. Each person depositing funds is bonded (23-21.1-03, 23-21.1-03.1).
   reports:
   - name: License renewal report to county recorder
     due:
@@ -129,8 +123,25 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
+  verified: true
   notes: Free spaces for paupers and infants need no deposit. Nonperpetual cemeteries must post a sign.
+  confirmed_none:
+    deposit_deadline:
+      text: Chapter 23-21.1 sets deposit amounts but no day count or deadline for making them.
+      source: https://ndlegis.gov/cencode/t23c21-1.pdf
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in chapter 23-21.1; only annual reports to the district court and the license renewal
+        report.
+      source: https://ndlegis.gov/cencode/t23c21-1.pdf
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust option. Only fund income may be spent (23-21.1-03(1)).
+      source: https://ndlegis.gov/cencode/t23c21-1.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Pre-need funeral services
@@ -184,7 +195,7 @@ preneed:
   holders: Trust company in North Dakota or federally insured bank, credit union or S&L in North Dakota.
   income: null
   cancellation: Irrevocable contracts may be cancelled within 45 days of signing.
-  insurance_funding_allowed: null
+  insurance_funding_allowed: true
   reports:
   - name: Annual pre-need report to the Insurance Commissioner
     due:
@@ -206,11 +217,25 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+  - text: Willful violation of chapter 43-10.1 or a commissioner rule or order is a class B felony; each act is a separate
+      offense.
+    verified: true
+    source: https://ndlegis.gov/cencode/t43c10-1.pdf
+    id: nd-pn-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added 2026-12-15 from N.D.C.C. 43-10.1-08 (ndlegis.gov).
   verified: true
-  notes: Sellers who file an annual report must keep a surety bond (43-10.1-04).
+  notes: 'Sellers who file an annual report must keep a surety bond (43-10.1-04). Insurance contracts are outside the
+    chapter: a pre-need funeral service contract is "any contract, other than an insurance contract" (43-10.1-01(6)).'
+  confirmed_none:
+    income:
+      text: Chapter 43-10.1 does not say who gets earnings on deposited pre-need money.
+      source: https://ndlegis.gov/cencode/t43c10-1.pdf
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://ndlegis.gov/cencode/t23c21-1.pdf
 - https://ndlegis.gov/cencode/t43c10-1.pdf
-unverified_items:
-- Perpetual care deposit deadline.
-- Whether insurance-funded pre-need is allowed.
+unverified_items: []

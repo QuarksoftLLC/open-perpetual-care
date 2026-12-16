@@ -79,10 +79,12 @@
     "Deposit: Lawn crypt. At least 10% of gross sales price or $75, whichever is greater.",
     "Deposit timing: Deposits made monthly on all burial space fully paid for to the date of deposit.",
     "File: Annual endowed care trust fund report, Placed in the cemetery office within 90 days of trust fiscal year end. A copy is filed with the division as a condition of license renewal. (for FYE 2025-12-31: 2026-03-31)",
+    "Penalty: Willful violation of 214.320-.340, .360, .385 or .387 is a class E felony. Other willful violations are a misdemeanor (up to $500 / 6 months). Administrative penalty up to $5,000 per violation per day.",
     "Pre-need: regulator is Missouri State Board of Embalmers and Funeral Directors.",
     "Trust: All payments deposited into the preneed trust. Seller may then draw up to 5% as an origination fee plus up to 10% of face value, so at least 85% stays in trust.",
     "Deposit timing: Within 60 days of receipt by the seller, agent or designee.",
-    "File: Seller annual report to the board, Annual. Exact due date not captured.",
+    "File: Seller annual report to the board, By October 31 each year (or a date set by board rule). Missing it suspends the seller license.",
+    "Penalty: Knowing and willful violation is a class D felony, each violation separate. Also a violation of 407.020 (merchandising practices); license revocation or suspension.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -97,8 +99,8 @@
       "rule_id": "mo-grave",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010).",
+       "effective_from": "2010-08-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -113,13 +115,14 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-grave@unknown",
+       "rule": "mo-grave@2010-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
         "RSMo 214.320",
         "RSMo 214.330",
-        "RSMo 214.340"
+        "RSMo 214.340",
+        "RSMo 214.410 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -136,8 +139,8 @@
       "rule_id": "mo-crypt-community",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010).",
+       "effective_from": "2010-08-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,13 +155,14 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-crypt-community@unknown",
+       "rule": "mo-crypt-community@2010-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
         "RSMo 214.320",
         "RSMo 214.330",
-        "RSMo 214.340"
+        "RSMo 214.340",
+        "RSMo 214.410 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -175,8 +179,8 @@
       "rule_id": "mo-niche-community",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010).",
+       "effective_from": "2010-08-28",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -191,13 +195,14 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $50.00 = $50.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-niche-community@unknown",
+       "rule": "mo-niche-community@2010-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
         "RSMo 214.320",
         "RSMo 214.330",
-        "RSMo 214.340"
+        "RSMo 214.340",
+        "RSMo 214.410 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -212,8 +217,7 @@
     },
     "warnings": [
      "S4: no MO deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MO: no per-interment deposit rule in the dataset.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "MO: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -228,8 +232,8 @@
       "rule_id": "mo-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009).",
+       "effective_from": "2009-08-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -244,11 +248,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@unknown",
+       "rule": "mo-pn-all@2009-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
-        "RSMo 436.460"
+        "RSMo 436.460",
+        "RSMo 436.456 (cancellation)",
+        "RSMo 436.485 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -265,8 +271,8 @@
       "rule_id": "mo-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009).",
+       "effective_from": "2009-08-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -281,11 +287,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@unknown",
+       "rule": "mo-pn-all@2009-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
-        "RSMo 436.460"
+        "RSMo 436.460",
+        "RSMo 436.456 (cancellation)",
+        "RSMo 436.485 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -302,8 +310,8 @@
       "rule_id": "mo-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009).",
+       "effective_from": "2009-08-28",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -318,11 +326,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@unknown",
+       "rule": "mo-pn-all@2009-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
-        "RSMo 436.460"
+        "RSMo 436.460",
+        "RSMo 436.456 (cancellation)",
+        "RSMo 436.485 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -339,8 +349,8 @@
       "rule_id": "mo-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009).",
+       "effective_from": "2009-08-28",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -355,11 +365,13 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@unknown",
+       "rule": "mo-pn-all@2009-08-28",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
-        "RSMo 436.460"
+        "RSMo 436.460",
+        "RSMo 436.456 (cancellation)",
+        "RSMo 436.485 (penalties)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -372,9 +384,7 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": [
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
-    ]
+    "warnings": []
    },
    "reports": [
     {
@@ -385,7 +395,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowed care trust fund report",
-     "rule": "mo-pc-report-annual-endowed-care-trust-fund-report@unknown",
+     "rule": "mo-pc-report-annual-endowed-care-trust-fund-report@2010-08-28",
      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.340",
      "status": "late",
      "verified": true
@@ -393,12 +403,12 @@
     {
      "days_late": 0,
      "due": null,
-     "due_text": "Annual. Exact due date not captured.",
+     "due_text": "By October 31 each year (or a date set by board rule). Missing it suspends the seller license.",
      "form_url": null,
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Seller annual report to the board",
-     "rule": "mo-pn-report-seller-annual-report-to-the-board@unknown",
+     "rule": "mo-pn-report-seller-annual-report-to-the-board@2009-08-28",
      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.460",
      "status": "check",
      "verified": true

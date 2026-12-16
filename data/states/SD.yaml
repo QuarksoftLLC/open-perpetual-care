@@ -1,6 +1,6 @@
 state: SD
 name: South Dakota
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: South Dakota perpetual care cemeteries deposit at least 20% of the gross price of each space into a cemetery
   principal fund, with per-item minimums, and file an annual report with the Secretary of State. Pre-need funeral money
   is at least 85% trusted within 10 days. Older cemeteries trust 70% of burial contracts.
@@ -17,8 +17,8 @@ perpetual_care:
   - cite: SDCL 55-12-4
     url: https://sdlegislature.gov/api/Statutes/55-12-4.html
     verified: true
-  applies_to: Cemetery operators that choose to operate as perpetual care cemeteries. Others must post that they are nonperpetual
-    care cemeteries.
+  applies_to: Cemetery operators (not churches, fraternal societies, governments or cemeteries existing before 1950) that
+    choose to operate as perpetual care cemeteries (SDCL 55-12-1, 55-12-4).
   exemptions:
   - Churches, religious or fraternal societies.
   - Municipalities and political subdivisions.
@@ -38,8 +38,10 @@ perpetual_care:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    effective_from: '2014-03-28'
+    verified_as_of: '2026-12-15'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    prior_version: unknown
   - id: sd-child
     item: ground
     description: 20% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).
@@ -50,10 +52,11 @@ perpetual_care:
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
     retrieved: '2026-12-14'
     variant: child
-    change_note: Fixed after independent review 2026-12-14. Variant 'child' so it no longer stacks with the default ground
-      rule.
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''child'' so it no longer stacks with the default
+      ground rule. 2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    effective_from: '2014-03-28'
+    verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: sd-crypt
     item: crypt
     description: 20% of gross price, at least $100 per public mausoleum crypt.
@@ -63,8 +66,10 @@ perpetual_care:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    effective_from: '2014-03-28'
+    verified_as_of: '2026-12-15'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    prior_version: unknown
   - id: sd-niche
     item: niche
     description: 20% of gross price, at least $10 per columbarium niche.
@@ -74,22 +79,16 @@ perpetual_care:
     verified: true
     source: https://sdlegislature.gov/api/Statutes/55-12-4.html
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  deposit_deadline:
-    kind: other
-    days: null
-    text: No deposit deadline found in chapter 55-12.
-    verified: false
-    source: null
-    id: sd-pc-deposit-deadline
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: null
-  principal: No principal may be withdrawn or transferred out of the cemetery principal fund.
+    effective_from: '2014-03-28'
+    verified_as_of: '2026-12-15'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    prior_version: unknown
+  deposit_deadline: null
+  principal: No principal may be withdrawn or transferred out of the cemetery principal fund (SDCL 55-12-4); none for
+    admin costs (55-12-18).
   income: Income moves to an earnings fund for permitted uses (55-12-8, 55-12-8.1).
   unitrust: null
-  trustee: Independent trustee; funds stay in control of a licensed banking institution (55-12-18).
+  trustee: Independent trustee; funds stay in control of a licensed banking institution (SDCL 55-12-18).
   reports:
   - name: Annual financial report to the Secretary of State
     due:
@@ -102,8 +101,10 @@ perpetual_care:
     source: https://sdlegislature.gov/api/Statutes/55-12-17.html
     id: sd-pc-report-annual-financial-report-to-the-secretary
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    effective_from: '2014-03-28'
+    verified_as_of: '2026-12-15'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-17 source note "SL 2014, ch 228, s 5, eff. Mar. 28, 2014".'
+    prior_version: unknown
   audit_thresholds: Report required at 100 or more burials.
   penalties:
   - text: Violations are petty offenses; each day is a separate offense.
@@ -113,8 +114,20 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
+  verified: true
   notes: Status partial because perpetual care is optional; nonperpetual cemeteries must disclose it.
+  confirmed_none:
+    deposit_deadline:
+      text: Chapter 55-12 sets amounts to deposit but no deadline for depositing them (SDCL 55-12-4 read).
+      source: https://sdlegislature.gov/api/Statutes/55-12-4.html
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust option; principal may never be withdrawn and only income moves to the earnings fund (SDCL 55-12-4,
+        55-12-8).
+      source: https://sdlegislature.gov/api/Statutes/55-12-8.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearranged funeral trusts
@@ -161,12 +174,27 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: Up to 15%.
+  seller_retention: Up to 15% (85% must be trusted, SDCL 55-11-1).
   holders: Insured bank, savings and loan or federal credit union domiciled in South Dakota.
-  income: null
-  cancellation: Revocable or irrevocable at the purchaser's option.
+  income: Interest accrues in the trust. On revoking a guaranteed-price contract the purchaser gets 100% of payments plus
+    accrued interest (SDCL 55-11-5.1); on performance the seller gets deposits plus interest (55-11-12).
+  cancellation: Revocable or irrevocable trust at the purchaser's option (55-11-1). A revocable contract can be canceled
+    by either party on 30 days' written notice (55-11-5); guaranteed-price revocation returns 100% plus interest (55-11-5.1).
   insurance_funding_allowed: null
-  reports: []
+  reports:
+  - name: Annual seller registration with the State Board of Funeral Service (SDCL 55-11-7, 55-11-8)
+    due:
+      kind: other
+      text: Annually; no date stated in statute.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://sdlegislature.gov/api/Statutes/55-11-7.html
+    id: sd-pn-report-annual-registration
+    retrieved: '2026-12-15'
+    change_note: Added 2026-12-15 from SDCL 55-11-7 and 55-11-8 (official). No trust financial report found in ch 55-11.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Intentional violation of the deposit rule is a Class 1 misdemeanor.
@@ -185,13 +213,38 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Sellers register annually with the State Board of Funeral Service (55-11-7).
+  confirmed_none:
+    audit_thresholds:
+      text: Chapter 55-11 requires no audit of prearranged funeral trusts.
+      source: https://sdlegislature.gov/api/Statutes/55-11.html
+      verified: true
+      retrieved: '2026-12-15'
+    insurance_funding_allowed:
+      text: Chapter 55-11 says a compliant contract is not burial insurance (55-11-13) but does not address insurance-funded
+        pre-need; title 58 not checked.
+      source: https://sdlegislature.gov/api/Statutes/55-11-13.html
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://sdlegislature.gov/api/Statutes/55-12.html
 - https://sdlegislature.gov/api/Statutes/55-12-4.html
 - https://sdlegislature.gov/api/Statutes/55-12-17.html
 - https://sdlegislature.gov/api/Statutes/55-11-1.html
 - https://sdlegislature.gov/api/Statutes/55-11-2.html
+- https://sdlegislature.gov/api/Statutes/55-12-1.html
+- https://sdlegislature.gov/api/Statutes/55-12-3.html
+- https://sdlegislature.gov/api/Statutes/55-12-8.html
+- https://sdlegislature.gov/api/Statutes/55-12-8.1.html
+- https://sdlegislature.gov/api/Statutes/55-12-18.html
+- https://sdlegislature.gov/api/Statutes/55-11.html
+- https://sdlegislature.gov/api/Statutes/55-11-5.html
+- https://sdlegislature.gov/api/Statutes/55-11-5.1.html
+- https://sdlegislature.gov/api/Statutes/55-11-7.html
+- https://sdlegislature.gov/api/Statutes/55-11-8.html
+- https://sdlegislature.gov/api/Statutes/55-11-11.html
+- https://sdlegislature.gov/api/Statutes/55-11-12.html
+- https://sdlegislature.gov/api/Statutes/55-11-13.html
+- https://sdlegislature.gov/api/Statutes/55-11-15.html
 unverified_items:
-- Perpetual care deposit deadline.
 - Regulator website for the State Board of Funeral Service.
-- Whether insurance-funded pre-need is allowed.
+- Whether insurance-funded pre-need is allowed (check SDCL title 58).

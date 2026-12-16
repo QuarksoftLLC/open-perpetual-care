@@ -1,6 +1,6 @@
 state: AL
 name: Alabama
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Endowment care cemeteries deposit 15% of net price per grave or lawn crypt and 5% per mausoleum crypt or niche
   within four months after the month of final payment. Preneed sellers trust 75% of funeral goods and services, 60% of
   outer burial containers, 100% of cash advances. Regulator is the Alabama Board of Funeral Service.
@@ -18,7 +18,9 @@ perpetual_care:
     url: null
     verified: false
   applies_to: Cemeteries that qualify as endowment care cemeteries (Ala. Code 34-13-266).
-  exemptions: []
+  exemptions:
+  - Cemeteries operated by governmental agencies or religious institutions (Ala. Code 34-13-266, per Board page).
+  - Cemeteries that charge no fees and sell no plots or services (per Board page).
   minimum_fund:
     amount: 25000
     text: New cemeteries after 2002-05-01 deposit $25,000 before selling lots or the first burial.
@@ -119,6 +121,29 @@ perpetual_care:
   verified: false
   notes: Deposit facts from the regulator page quoting the statute; statute text itself not read (ALISON code site needs
     JavaScript).
+  confirmed_none:
+    principal:
+      text: 'Board page quoting 34-13-267/269 gives no principal rule beyond: no interest may be removed until the $25,000
+        minimum is reached (34-13-269(c)(1)). Statute text not readable.'
+      source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+      verified: false
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or percentage distribution found on the Board page quoting 34-13-265 to 277. Statute text not
+        readable.
+      source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+      verified: false
+      retrieved: '2026-12-15'
+    penalties:
+      text: Board endowment care and fees/fines pages list no cemetery penalty. Statute text not readable.
+      source: https://fsb.alabama.gov/preneed/fees-fines/
+      verified: false
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No CPA audit or threshold named; only the annual report under 34-13-274. Statute text not readable.
+      source: https://fsb.alabama.gov/cemeteries/endowment-care-information/
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Alabama Preneed Funeral and Cemetery Act of 2023
@@ -198,21 +223,61 @@ preneed:
   seller_retention: Untrusted share of the price (25% of funeral goods and services, 40% of outer burial containers).
   holders: Trust; surety bond or evergreen letter of credit also allowed with Board approval.
   income: Principal and income remain intact, less trust operating costs.
-  cancellation: null
+  cancellation: Trust deposit excused if the contract is validly cancelled (34-13-231(2)); on cancellation of an insurance-funded
+    contract the seller gives up beneficiary status and delivers the policy to the owner (34-13-171(d)). Refund amount
+    not stated on the Board page.
   insurance_funding_allowed: true
-  reports: []
+  reports:
+  - name: Annual preneed contract activity report with trustee certification (Ala. Code 34-13-192(a))
+    due:
+      kind: fixed_date
+      days: null
+      date: 04-01
+      text: Within 90 days of the calendar year end; Board states April 1.
+    form_url: null
+    cpa_audit: null
+    verified: false
+    source: https://fsb.alabama.gov/preneed/reporting/
+    id: al-pn-report-annual-activity
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from Board reporting page (secondary summary of 34-13-192(a)).
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: Fine of $50 per day for failure to file the annual statement, and $50 per day for failure to file the trust
+      statement (Board fees and fines page, citing Regulation 482-3-002).
+    per_day: 50
+    verified: false
+    source: https://fsb.alabama.gov/preneed/fees-fines/
+    id: al-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from Board fees and fines page; page says the regulation took effect 2021-06-20 but regulation
+      text not read.
   verified: false
   notes: Insurance or annuity funding allowed under 34-13-171; premium remitted within 10 business days.
+  confirmed_none:
+    audit_thresholds:
+      text: Board reporting page names no CPA audit or threshold for preneed; only the annual report and trustee certification
+        (34-13-192(a)).
+      source: https://fsb.alabama.gov/preneed/reporting/
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://fsb.alabama.gov/cemeteries/endowment-care-information/
 - https://fsb.alabama.gov/preneed-funding-vehicle-types/
 - https://alison.legislature.state.al.us/code-of-alabama (JavaScript app, statute text not readable)
+- https://fsb.alabama.gov/preneed/reporting/
+- https://fsb.alabama.gov/preneed/fees-fines/
+- https://law.justia.com (403)
+- https://codes.findlaw.com (404)
 unverified_items:
 - Statute text of Ala. Code 34-13-231, 34-13-269 (read via regulator pages only).
 - Cemetery preneed merchandise and services trust percentages.
-- Preneed annual report due date.
-- Penalties.
-- Endowment care exemptions.
+- 'Ala. Code text not readable: ALISON is a JavaScript app, Justia returned 403, FindLaw 404 (2026-12-15). All AL rules
+  rest on Board pages; read 34-13-192, 231, 266-277 to verify.'
+- Preneed refund amount on cancellation not stated on Board pages.
+- Regulation 482-3-002 ($50/day late report fine) text not read.
 notes: null

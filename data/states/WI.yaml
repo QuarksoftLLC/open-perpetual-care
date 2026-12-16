@@ -1,6 +1,6 @@
 state: WI
 name: Wisconsin
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemetery authorities selling lots put 15% of each principal payment (at least $25 total) into a care fund within
   30 business days after month end. Mausoleums fund 15% or 25% until a cap. Cemetery preneed merchandise trusts 40% or
   the wholesale cost ratio. Funeral burial agreements trust all payments.
@@ -25,7 +25,8 @@ perpetual_care:
     verified: true
   applies_to: Cemetery authorities selling lots on or after 1991-11-01, and public mausoleum operators.
   exemptions:
-  - Exceptions in 157.11(11) not captured.
+  - Cemetery authorities not required to be licensed under 440.91(1) and not organized for profit are exempt from 157.11(9g)
+    (157.11(11)).
   minimum_fund: null
   deposits:
   - id: wi-lot
@@ -94,6 +95,22 @@ perpetual_care:
   penalties: []
   verified: true
   notes: Resold abandoned lots may retain up to 50% of proceeds for expenses before the care fund deposit.
+  confirmed_none:
+    minimum_fund:
+      text: 157.11(9g) sets no minimum care fund before sales; only 15% of principal per lot, $25 floor per lot.
+      source: https://docs.legis.wisconsin.gov/document/statutes/157.11
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or percentage distribution; care fund income may be used only to maintain lots and grounds (157.11(9g)(a)2.).
+      source: https://docs.legis.wisconsin.gov/document/statutes/157.11
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No CPA audit or size threshold; Cemetery Board may audit at random without notice (157.62(6)).
+      source: https://docs.legis.wisconsin.gov/document/statutes/157.62
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Cemetery preneed trust fund and funeral burial agreements
@@ -150,7 +167,8 @@ preneed:
   seller_retention: Cemetery merchandise keeps up to 60% subject to the wholesale ratio.
   holders: Wisconsin financial institution as trustee (157.19). Funeral funds in insured Wisconsin bank, S&L or credit
     union.
-  income: null
+  income: Funeral burial agreement interest and dividends stay in the trust fund (445.125(1)(a)). Cemetery preneed income
+    rule in 440.92 not read.
   cancellation: Cemetery contracts voidable within 10 days of first payment with refund in 30 days. Funeral agreements
     irrevocable up to $3,000.
   insurance_funding_allowed: true
@@ -171,14 +189,24 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Funeral deposit deadline not found in 445.125 text read.
+  notes: 'Funeral burial agreements: 445.125 sets no deposit deadline. 440.92 official page returned 429 and Justia 403
+    on 2026-12-15.'
+  confirmed_none:
+    audit_thresholds:
+      text: 157.62 requires annual accountings of preneed trust funds, no CPA audit or threshold; Board random audits
+        (157.62(6)). 440.92 not readable this pass.
+      source: https://docs.legis.wisconsin.gov/document/statutes/157.62
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://docs.legis.wisconsin.gov/document/statutes/157.11
 - https://docs.legis.wisconsin.gov/document/statutes/157.12
 - https://docs.legis.wisconsin.gov/document/statutes/440.92
 - https://docs.legis.wisconsin.gov/document/statutes/445.125
+- https://docs.legis.wisconsin.gov/document/statutes/157.62
 unverified_items:
-- Funeral burial agreement deposit deadline.
+- Penalties for care fund and preneed violations (157.62 and 157.11 state none beyond a $100 regulation forfeiture; check
+  440.92 and 445.125 penalty sections).
+- 'Cemetery preneed 440.92 terms (cancellation, retention, trustee, income, audit): source not available on 2026-12-15
+  (official 429, Justia 403).'
 - Cemetery services preneed trust rule.
-- Penalties for care fund and preneed violations.
-- 157.11(11) exemptions.
