@@ -87,8 +87,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read IC 23-14-48-3(b) in the State Board 9.10.20 law compilation (in.gov); was unverified "timing not
-      confirmed", now 30 days after month end.
+    change_note: 'Read IC 23-14-48-3(b) in the State Board 9.10.20 law compilation (in.gov); was unverified "timing not
+      confirmed", now 30 days after month end. Swept 2026-12-15: PASS.'
   principal: Irrevocable fund; principal stays intact. Without unitrust conversion, up to 50% of yearly appreciation may
     be withdrawn within 45 days after fiscal year end (IC 23-14-48-2).
   income: Income may be withdrawn quarterly; withdrawals go only to perpetual care, including immediate maintenance needs
@@ -133,7 +133,8 @@ perpetual_care:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-report-annual-report-ic-30-2-13-31
     retrieved: '2026-12-15'
-    change_note: Added from IC 30-2-13-31 and 30-2-13-1(c) in the State Board 9.10.20 compilation.
+    change_note: 'Added from IC 30-2-13-31 and 30-2-13-1(c) in the State Board 9.10.20 compilation. Swept 2026-12-15:
+      PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null
@@ -219,7 +220,7 @@ preneed:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-report-annual-report-ic-30-2-13-31
     retrieved: '2026-12-15'
-    change_note: Added from IC 30-2-13-31 in the State Board 9.10.20 compilation (in.gov).
+    change_note: 'Added from IC 30-2-13-31 in the State Board 9.10.20 compilation (in.gov). Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null

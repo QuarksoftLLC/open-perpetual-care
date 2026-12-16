@@ -77,7 +77,7 @@
     "Deposit timing: Within 30 days after the close of the month a payment is received. Installments deposit the pro rata share.",
     "File: Annual registration statement to the Financial Institutions Division (58-17-10), On or before June 30 each year, under oath, with a $50 fee. (for FYE 2025-12-31: 2026-06-30)",
     "Penalty: Late filing fee of $10 a day, up to $300 (58-17-10).",
-    "Pre-need: regulator is New Mexico Office of Superintendent of Insurance.",
+    "Pre-need (some rules unverified): regulator is New Mexico Office of Superintendent of Insurance.",
     "Trust: All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
     "File: Seller accountings to the Superintendent of Insurance, As the superintendent directs by regulation or order.",
     "Penalty: Misdemeanor, fine $100 to $1,000; each sale and each day of noncompliance with an order is a separate offense (59A-49-8).",
@@ -229,7 +229,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6.",
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -252,10 +252,10 @@
         "NMSA 1978 Section 59A-49-8",
         "NMSA 1978 Section 59A-49-5"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "4000.00",
@@ -267,7 +267,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6.",
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -290,10 +290,10 @@
         "NMSA 1978 Section 59A-49-8",
         "NMSA 1978 Section 59A-49-5"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "800.00",
@@ -305,7 +305,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6.",
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -328,10 +328,10 @@
         "NMSA 1978 Section 59A-49-8",
         "NMSA 1978 Section 59A-49-5"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "1500.00",
@@ -343,7 +343,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6.",
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -366,10 +366,10 @@
         "NMSA 1978 Section 59A-49-8",
         "NMSA 1978 Section 59A-49-5"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "NM",
@@ -378,6 +378,7 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
+     "Some amounts use rules not yet checked against the statute (verified: false).",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
@@ -406,7 +407,7 @@
      "rule": "nm-pn-report-seller-accountings@unknown",
      "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
      "status": "check",
-     "verified": true
+     "verified": false
     }
    ]
   }

@@ -57,7 +57,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: null
-    change_note: Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read.
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
   deposit_deadline:
     id: dc-pn-deposit-deadline
     kind: days_after_receipt
@@ -69,7 +70,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: null
-    change_note: Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read.
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
   seller_retention: null
   holders: A federally insured bank escrow account in the funeral services establishment name (17 DCMR 3117.9, 3199).
     Not confirmed.
@@ -89,20 +91,22 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: null
-    change_note: Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read.
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
   audit_thresholds: null
   penalties:
   - id: dc-pn-penalty-criminal
-    text: 'Violating the Funeral Services Regulatory Act or its rules (which include 17 DCMR 3117): fine $300 to $1,000
-      and/or up to 90 days; civil fines as an alternative (DC Code 3-417). License discipline under DC Code 3-408.'
+    text: 'Violating the Funeral Services Regulatory Act or its rules: fine $300 to $1,000 and/or up to 90 days; each
+      act a separate offense; civil fines as an alternative sanction (DC Code 3-417).'
     per_day: null
     verified: true
     source: https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/3/sections/3-417.xml
     retrieved: '2026-12-15'
     effective_from: '1985-10-05'
     verified_as_of: '2026-12-15'
-    change_note: Read DC Code 3-417 on the DC Council law-xml publication; last amended by D.C. Law 6-42, dated Oct. 5,
-      1985 in the history line.
+    change_note: 'Read DC Code 3-417 on the DC Council law-xml publication; last amended by D.C. Law 6-42, dated Oct.
+      5, 1985 in the history line. Swept 2026-12-15: fixed: removed the 17 DCMR 3117 and DC Code 3-408 license-discipline
+      claims (not in 3-417); added separate-offense line from 3-417.'
     prior_version: unknown
   verified: false
   notes: 17 DCMR 3117 (effective 2012-05-11, 59 DCR 4766) text sits behind DCRegs form postbacks; casetext reprint is
@@ -128,4 +132,10 @@ unverified_items:
 - 'dc-pn-report-contract-list: source not available (same).'
 - Pre-need seller retention, audit requirements, and confirmation of holders, income, refund and insurance-funding lines
   once 17 DCMR 3117 text is readable.
+- 'dc-pn-escrow: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule text opens
+  only through a form postback)'
+- 'dc-pn-deposit-deadline: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule text
+  opens only through a form postback)'
+- 'dc-pn-report-contract-list: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule
+  text opens only through a form postback)'
 notes: Statute sources are the DC Council's official open-data publication of the DC Code (law-xml on GitHub).

@@ -1,22 +1,20 @@
 {
  "totals": {
-  "filled": 1118,
-  "pending": 56,
+  "filled": 1072,
+  "pending": 102,
   "not available": 6,
   "not researched": 22
  },
  "fields": 1202,
- "percent_filled": 93,
+ "percent_filled": 89,
  "states_ready": [
   "AK",
   "AL",
   "AZ",
   "CA",
   "CO",
-  "CT",
   "DE",
   "FL",
-  "GA",
   "HI",
   "IA",
   "ID",
@@ -42,7 +40,6 @@
   "OH",
   "OK",
   "OR",
-  "PA",
   "RI",
   "SC",
   "SD",
@@ -162,7 +159,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 10,
+   "open_points": 11,
    "rules": 11,
    "start_known": 0
   },
@@ -289,40 +286,40 @@
   "CT": {
    "name": "Connecticut",
    "fields": {
-    "perpetual_care.deposits": "filled",
-    "perpetual_care.deposit_deadline": "filled",
+    "perpetual_care.deposits": "pending",
+    "perpetual_care.deposit_deadline": "pending",
     "perpetual_care.reports": "filled",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
-    "perpetual_care.applies_to": "filled",
-    "perpetual_care.principal": "filled",
-    "perpetual_care.penalties": "filled",
-    "perpetual_care.audit_thresholds": "filled",
-    "perpetual_care.trustee": "filled",
+    "perpetual_care.applies_to": "pending",
+    "perpetual_care.principal": "pending",
+    "perpetual_care.penalties": "pending",
+    "perpetual_care.audit_thresholds": "pending",
+    "perpetual_care.trustee": "pending",
     "perpetual_care.minimum_fund": "filled",
     "perpetual_care.unitrust": "filled",
-    "preneed.trust_rules": "filled",
-    "preneed.deposit_deadline": "filled",
-    "preneed.reports": "filled",
+    "preneed.trust_rules": "pending",
+    "preneed.deposit_deadline": "pending",
+    "preneed.reports": "pending",
     "preneed.statutes": "filled",
     "preneed.regulator": "filled",
-    "preneed.cancellation": "filled",
-    "preneed.seller_retention": "filled",
+    "preneed.cancellation": "pending",
+    "preneed.seller_retention": "pending",
     "preneed.penalties": "filled",
-    "preneed.holders": "filled",
-    "preneed.income": "filled",
+    "preneed.holders": "pending",
+    "preneed.income": "pending",
     "preneed.audit_thresholds": "filled",
-    "preneed.insurance_funding_allowed": "filled"
+    "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 24,
-    "pending": 0,
+    "filled": 9,
+    "pending": 15,
     "not available": 0,
     "not researched": 0
    },
    "pc_status": "partial",
    "pn_status": "required",
-   "open_points": 2,
+   "open_points": 10,
    "rules": 11,
    "start_known": 7
   },
@@ -351,7 +348,7 @@
    },
    "pc_status": "none",
    "pn_status": "unknown",
-   "open_points": 5,
+   "open_points": 8,
    "rules": 4,
    "start_known": 1
   },
@@ -438,40 +435,40 @@
   "GA": {
    "name": "Georgia",
    "fields": {
-    "perpetual_care.deposits": "filled",
-    "perpetual_care.deposit_deadline": "filled",
+    "perpetual_care.deposits": "pending",
+    "perpetual_care.deposit_deadline": "pending",
     "perpetual_care.reports": "filled",
     "perpetual_care.statutes": "filled",
     "perpetual_care.regulator": "filled",
-    "perpetual_care.applies_to": "filled",
-    "perpetual_care.principal": "filled",
-    "perpetual_care.penalties": "filled",
+    "perpetual_care.applies_to": "pending",
+    "perpetual_care.principal": "pending",
+    "perpetual_care.penalties": "pending",
     "perpetual_care.audit_thresholds": "filled",
-    "perpetual_care.trustee": "filled",
+    "perpetual_care.trustee": "pending",
     "perpetual_care.minimum_fund": "filled",
     "perpetual_care.unitrust": "filled",
-    "preneed.trust_rules": "filled",
-    "preneed.deposit_deadline": "filled",
-    "preneed.reports": "filled",
+    "preneed.trust_rules": "pending",
+    "preneed.deposit_deadline": "pending",
+    "preneed.reports": "pending",
     "preneed.statutes": "filled",
     "preneed.regulator": "filled",
-    "preneed.cancellation": "filled",
-    "preneed.seller_retention": "filled",
-    "preneed.penalties": "filled",
-    "preneed.holders": "filled",
-    "preneed.income": "filled",
+    "preneed.cancellation": "pending",
+    "preneed.seller_retention": "pending",
+    "preneed.penalties": "pending",
+    "preneed.holders": "pending",
+    "preneed.income": "pending",
     "preneed.audit_thresholds": "filled",
-    "preneed.insurance_funding_allowed": "filled"
+    "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 24,
-    "pending": 0,
+    "filled": 9,
+    "pending": 15,
     "not available": 0,
     "not researched": 0
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 18,
    "rules": 14,
    "start_known": 1
   },
@@ -598,8 +595,8 @@
   "IL": {
    "name": "Illinois",
    "fields": {
-    "perpetual_care.deposits": "filled",
-    "perpetual_care.deposit_deadline": "filled",
+    "perpetual_care.deposits": "pending",
+    "perpetual_care.deposit_deadline": "pending",
     "perpetual_care.reports": "filled",
     "perpetual_care.statutes": "pending",
     "perpetual_care.regulator": "filled",
@@ -624,14 +621,14 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 9,
-    "pending": 9,
+    "filled": 7,
+    "pending": 11,
     "not available": 0,
     "not researched": 6
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 10,
    "rules": 13,
    "start_known": 6
   },
@@ -1330,28 +1327,28 @@
     "perpetual_care.trustee": "filled",
     "perpetual_care.minimum_fund": "filled",
     "perpetual_care.unitrust": "pending",
-    "preneed.trust_rules": "filled",
+    "preneed.trust_rules": "pending",
     "preneed.deposit_deadline": "pending",
-    "preneed.reports": "filled",
+    "preneed.reports": "pending",
     "preneed.statutes": "filled",
     "preneed.regulator": "filled",
-    "preneed.cancellation": "filled",
+    "preneed.cancellation": "pending",
     "preneed.seller_retention": "filled",
-    "preneed.penalties": "filled",
-    "preneed.holders": "filled",
-    "preneed.income": "filled",
+    "preneed.penalties": "pending",
+    "preneed.holders": "pending",
+    "preneed.income": "pending",
     "preneed.audit_thresholds": "pending",
-    "preneed.insurance_funding_allowed": "filled"
+    "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 20,
-    "pending": 4,
+    "filled": 13,
+    "pending": 11,
     "not available": 0,
     "not researched": 0
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 2,
+   "open_points": 5,
    "rules": 9,
    "start_known": 0
   },
@@ -1570,28 +1567,28 @@
     "perpetual_care.trustee": "filled",
     "perpetual_care.minimum_fund": "filled",
     "perpetual_care.unitrust": "pending",
-    "preneed.trust_rules": "filled",
+    "preneed.trust_rules": "pending",
     "preneed.deposit_deadline": "filled",
-    "preneed.reports": "filled",
+    "preneed.reports": "pending",
     "preneed.statutes": "filled",
     "preneed.regulator": "filled",
-    "preneed.cancellation": "filled",
-    "preneed.seller_retention": "filled",
-    "preneed.penalties": "filled",
-    "preneed.holders": "filled",
-    "preneed.income": "filled",
+    "preneed.cancellation": "pending",
+    "preneed.seller_retention": "pending",
+    "preneed.penalties": "pending",
+    "preneed.holders": "pending",
+    "preneed.income": "pending",
     "preneed.audit_thresholds": "filled",
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 22,
-    "pending": 2,
+    "filled": 15,
+    "pending": 9,
     "not available": 0,
     "not researched": 0
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 9,
    "rules": 16,
    "start_known": 10
   },
@@ -2174,11 +2171,43 @@
    "score": 5.0
   },
   {
+   "state": "CT",
+   "field": "perpetual_care.deposits",
+   "label": "Deposit rates",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "CT",
+   "field": "preneed.trust_rules",
+   "label": "Pre-need trust %",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
    "state": "DC",
    "field": "preneed.seller_retention",
    "label": "What the seller keeps",
    "status": "not researched",
    "weight": 5,
+   "score": 5.0
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.deposits",
+   "label": "Deposit rates",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "GA",
+   "field": "preneed.trust_rules",
+   "label": "Pre-need trust %",
+   "status": "pending",
+   "weight": 10,
    "score": 5.0
   },
   {
@@ -2191,6 +2220,30 @@
   },
   {
    "state": "IL",
+   "field": "perpetual_care.deposits",
+   "label": "Deposit rates",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "IL",
+   "field": "preneed.trust_rules",
+   "label": "Pre-need trust %",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "NM",
+   "field": "preneed.trust_rules",
+   "label": "Pre-need trust %",
+   "status": "pending",
+   "weight": 10,
+   "score": 5.0
+  },
+  {
+   "state": "PA",
    "field": "preneed.trust_rules",
    "label": "Pre-need trust %",
    "status": "pending",
@@ -2212,6 +2265,46 @@
    "status": "not researched",
    "weight": 5,
    "score": 5.0
+  },
+  {
+   "state": "CT",
+   "field": "perpetual_care.deposit_deadline",
+   "label": "Deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "CT",
+   "field": "preneed.deposit_deadline",
+   "label": "Pre-need deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.deposit_deadline",
+   "label": "Deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "GA",
+   "field": "preneed.deposit_deadline",
+   "label": "Pre-need deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
+  },
+  {
+   "state": "IL",
+   "field": "perpetual_care.deposit_deadline",
+   "label": "Deposit deadline",
+   "status": "pending",
+   "weight": 9,
+   "score": 4.5
   },
   {
    "state": "IL",
@@ -2334,9 +2427,41 @@
    "score": 3.5
   },
   {
+   "state": "CT",
+   "field": "preneed.reports",
+   "label": "Pre-need reports",
+   "status": "pending",
+   "weight": 7,
+   "score": 3.5
+  },
+  {
+   "state": "GA",
+   "field": "preneed.reports",
+   "label": "Pre-need reports",
+   "status": "pending",
+   "weight": 7,
+   "score": 3.5
+  },
+  {
    "state": "IL",
    "field": "perpetual_care.statutes",
    "label": "Statute citations",
+   "status": "pending",
+   "weight": 7,
+   "score": 3.5
+  },
+  {
+   "state": "NM",
+   "field": "preneed.reports",
+   "label": "Pre-need reports",
+   "status": "pending",
+   "weight": 7,
+   "score": 3.5
+  },
+  {
+   "state": "PA",
+   "field": "preneed.reports",
+   "label": "Pre-need reports",
    "status": "pending",
    "weight": 7,
    "score": 3.5
@@ -2422,7 +2547,55 @@
    "score": 3.0
   },
   {
+   "state": "CT",
+   "field": "perpetual_care.applies_to",
+   "label": "Who it applies to",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "CT",
+   "field": "perpetual_care.principal",
+   "label": "Spending principal",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "CT",
+   "field": "preneed.cancellation",
+   "label": "Cancellation and refunds",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
    "state": "DC",
+   "field": "preneed.cancellation",
+   "label": "Cancellation and refunds",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.applies_to",
+   "label": "Who it applies to",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.principal",
+   "label": "Spending principal",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "GA",
    "field": "preneed.cancellation",
    "label": "Cancellation and refunds",
    "status": "pending",
@@ -2447,6 +2620,22 @@
   },
   {
    "state": "IL",
+   "field": "preneed.cancellation",
+   "label": "Cancellation and refunds",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "NM",
+   "field": "preneed.cancellation",
+   "label": "Cancellation and refunds",
+   "status": "pending",
+   "weight": 6,
+   "score": 3.0
+  },
+  {
+   "state": "PA",
    "field": "preneed.cancellation",
    "label": "Cancellation and refunds",
    "status": "pending",
@@ -2502,6 +2691,54 @@
    "score": 2.5
   },
   {
+   "state": "CT",
+   "field": "perpetual_care.audit_thresholds",
+   "label": "Audit thresholds",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "CT",
+   "field": "perpetual_care.penalties",
+   "label": "Penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "CT",
+   "field": "preneed.seller_retention",
+   "label": "What the seller keeps",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.penalties",
+   "label": "Penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "GA",
+   "field": "preneed.penalties",
+   "label": "Pre-need penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "GA",
+   "field": "preneed.seller_retention",
+   "label": "What the seller keeps",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
    "state": "IL",
    "field": "preneed.seller_retention",
    "label": "What the seller keeps",
@@ -2521,6 +2758,30 @@
    "state": "NM",
    "field": "perpetual_care.audit_thresholds",
    "label": "Audit thresholds",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "NM",
+   "field": "preneed.penalties",
+   "label": "Pre-need penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "PA",
+   "field": "preneed.penalties",
+   "label": "Pre-need penalties",
+   "status": "pending",
+   "weight": 5,
+   "score": 2.5
+  },
+  {
+   "state": "PA",
+   "field": "preneed.seller_retention",
+   "label": "What the seller keeps",
    "status": "pending",
    "weight": 5,
    "score": 2.5
@@ -2606,6 +2867,30 @@
    "score": 2.0
   },
   {
+   "state": "CT",
+   "field": "perpetual_care.trustee",
+   "label": "Who holds the fund",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "CT",
+   "field": "preneed.holders",
+   "label": "Who holds pre-need money",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "CT",
+   "field": "preneed.income",
+   "label": "Pre-need income",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
    "state": "DC",
    "field": "preneed.holders",
    "label": "Who holds pre-need money",
@@ -2635,6 +2920,30 @@
    "label": "Rule start dates (11 of 11 unknown)",
    "status": "not researched",
    "weight": 2,
+   "score": 2.0
+  },
+  {
+   "state": "GA",
+   "field": "perpetual_care.trustee",
+   "label": "Who holds the fund",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "GA",
+   "field": "preneed.holders",
+   "label": "Who holds pre-need money",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "GA",
+   "field": "preneed.income",
+   "label": "Pre-need income",
+   "status": "pending",
+   "weight": 4,
    "score": 2.0
   },
   {
@@ -2767,6 +3076,22 @@
   },
   {
    "state": "NM",
+   "field": "preneed.holders",
+   "label": "Who holds pre-need money",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "NM",
+   "field": "preneed.income",
+   "label": "Pre-need income",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "NM",
    "field": "start_dates",
    "label": "Rule start dates (9 of 9 unknown)",
    "status": "not researched",
@@ -2795,6 +3120,22 @@
    "label": "Rule start dates (10 of 10 unknown)",
    "status": "not researched",
    "weight": 2,
+   "score": 2.0
+  },
+  {
+   "state": "PA",
+   "field": "preneed.holders",
+   "label": "Who holds pre-need money",
+   "status": "pending",
+   "weight": 4,
+   "score": 2.0
+  },
+  {
+   "state": "PA",
+   "field": "preneed.income",
+   "label": "Pre-need income",
+   "status": "pending",
+   "weight": 4,
    "score": 2.0
   },
   {
@@ -2918,6 +3259,14 @@
    "score": 1.5
   },
   {
+   "state": "CT",
+   "field": "preneed.insurance_funding_allowed",
+   "label": "Insurance funding",
+   "status": "pending",
+   "weight": 3,
+   "score": 1.5
+  },
+  {
    "state": "DC",
    "field": "preneed.insurance_funding_allowed",
    "label": "Insurance funding",
@@ -2937,6 +3286,14 @@
    "state": "FL",
    "field": "perpetual_care.unitrust",
    "label": "Unitrust option",
+   "status": "pending",
+   "weight": 3,
+   "score": 1.5
+  },
+  {
+   "state": "GA",
+   "field": "preneed.insurance_funding_allowed",
+   "label": "Insurance funding",
    "status": "pending",
    "weight": 3,
    "score": 1.5
@@ -2969,6 +3326,14 @@
    "state": "NM",
    "field": "perpetual_care.unitrust",
    "label": "Unitrust option",
+   "status": "pending",
+   "weight": 3,
+   "score": 1.5
+  },
+  {
+   "state": "NM",
+   "field": "preneed.insurance_funding_allowed",
+   "label": "Insurance funding",
    "status": "pending",
    "weight": 3,
    "score": 1.5

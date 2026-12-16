@@ -39,7 +39,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2016-11-01'
     verified_as_of: '2026-12-15'
-    change_note: Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.
+    change_note: 'Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
@@ -51,7 +52,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2016-11-01'
     verified_as_of: '2026-12-15'
-    change_note: Read 36 O.S. 7103(C) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.
+    change_note: 'Read 36 O.S. 7103(C) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   principal: Permanent trust; only income is used for care. Capital gains taxes are paid from principal. A fund at or
     under the FDIC limit may be a CD pledged to the Insurance Department, no withdrawal without the Commissioner's approval
@@ -73,7 +75,7 @@ perpetual_care:
     due:
       kind: fixed_date
       date: 03-15
-      text: March 15, filed electronically, covering January to December. $200 fee.
+      text: March 15, filed electronically, covering the preceding calendar year, with any applicable fees.
     form_url: null
     cpa_audit: None. Trustee certifies the deposit figures and lists assets, cash and income in the report (36 O.S. 7106(B)(5)).
     verified: true
@@ -82,7 +84,9 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2023-11-01'
     verified_as_of: '2026-12-15'
-    change_note: Read 36 O.S. 7106(B) on oscn.net; last amended Laws 2023, SB 544, c. 213, eff. November 1, 2023.
+    change_note: 'Read 36 O.S. 7106(B) on oscn.net; last amended Laws 2023, SB 544, c. 213, eff. November 1, 2023. Swept
+      2026-12-15: fixed: removed "$200 fee" (that is the subsection A permit application fee; 7106(B) says only "any applicable
+      fees").'
     prior_version: unknown
   audit_thresholds: No CPA audit requirement or size threshold. Commissioner may examine any cemetery's books at any time,
     at the owner's cost (36 O.S. 7106(D)).
@@ -101,8 +105,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '1993-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Added from 36 O.S. 7110 on oscn.net; text last amended Laws 1993, c. 218, eff. September 1, 1993 (renumbered
-      from 8 O.S. 169 in 2010).
+    change_note: 'Added from 36 O.S. 7110 on oscn.net; text last amended Laws 1993, c. 218, eff. September 1, 1993 (renumbered
+      from 8 O.S. 169 in 2010). Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: Formerly 8 O.S. 161 et seq., renumbered to Title 36 in 2010.
@@ -149,7 +153,7 @@ preneed:
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
     change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected:
-      description now notes the 10% first-funds retention on guaranteed contracts.'
+      description now notes the 10% first-funds retention on guaranteed contracts. Swept 2026-12-15: PASS.'
     effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -160,7 +164,8 @@ preneed:
     verified: true
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
-    change_note: Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018.
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
     effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -172,7 +177,8 @@ preneed:
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     id: ok-pn-deposit-deadline
     retrieved: '2026-12-15'
-    change_note: Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018.
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
     effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -193,10 +199,10 @@ preneed:
     due:
       kind: fixed_date
       date: 03-15
-      text: 'On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 fee
-        (6128), and annual financial statement of each fund (6129).'
+      text: 'On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 filing
+        fee (6128), and annual statement of financial condition of each fund (6129).'
     form_url: null
-    cpa_audit: Annual examination of each trust by a licensed public accountant or CPA by March 15 (36 O.S. 6129.1).
+    cpa_audit: null
     verified: true
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87391
     id: ok-pn-report-prepaid-funeral-annual-report
@@ -204,7 +210,9 @@ preneed:
     effective_from: '2025-11-01'
     verified_as_of: '2026-12-15'
     change_note: 'Corrected: was "filed at permit renewal (6129)". 36 O.S. 6128 and 6129 on oscn.net set March 15; both
-      last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025.'
+      last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15: fixed: removed CPA-examination
+      claim (36 O.S. 6129.1 is not in the cited 6128 source). also: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87392
+      for the 6129 annual statement due March 15.'
     prior_version: unknown
   audit_thresholds: 'Every organization operating a prepaid funeral trust: annual financial examination of each trust
     by a licensed public accountant or CPA, by March 15, and whenever the Commissioner requires (36 O.S. 6129.1).'
@@ -218,7 +226,8 @@ preneed:
     effective_from: '2025-11-01'
     effective_to: '2026-01-01'
     verified_as_of: '2026-12-15'
-    change_note: 36 O.S. 6130 Version 1 on oscn.net (Laws 2025, HB 1498, c. 55, eff. November 1, 2025), superseded 2026-01-01.
+    change_note: '36 O.S. 6130 Version 1 on oscn.net (Laws 2025, HB 1498, c. 55, eff. November 1, 2025), superseded 2026-01-01.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: ok-pn-penalty-2
     text: Violation is a Class D1 felony, fine up to $10,000 and restitution, each violation separate. Commissioner may
@@ -228,7 +237,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2026-01-01'
     verified_as_of: '2026-12-15'
-    change_note: 36 O.S. 6130 Version 2 on oscn.net (Laws 2025, HB 2104, c. 486, eff. January 1, 2026).
+    change_note: '36 O.S. 6130 Version 2 on oscn.net (Laws 2025, HB 2104, c. 486, eff. January 1, 2026). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - id: ok-pn-penalty-3
     text: 'Selling without a valid permit: misdemeanor, fine up to $1,000 or 60 days to 1 year in jail, or both, per act
@@ -238,7 +248,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
-    change_note: Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018.
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
     prior_version: unknown
   - id: ok-pn-penalty-4
     text: 'Late annual statement: censure, suspension or revocation, or administrative penalty up to $1,000 per occurrence
@@ -248,7 +259,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2025-11-01'
     verified_as_of: '2026-12-15'
-    change_note: 36 O.S. 6129 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025.
+    change_note: '36 O.S. 6129 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - id: ok-pn-penalty-5
     text: 'Breaking the insurance or annuity funding rules: misdemeanor, fine $100 to $500 or 1 to 6 months, or both (36
@@ -258,7 +270,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2025-11-01'
     verified_as_of: '2026-12-15'
-    change_note: 36 O.S. 6125.2 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025.
+    change_note: '36 O.S. 6125.2 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   verified: true
   notes: Insurance or annuity assignment funding allowed under 36 O.S. 6125.2. 36 O.S. 6125.1, 6136.18 and OAC 365:25-9

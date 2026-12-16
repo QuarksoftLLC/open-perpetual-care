@@ -83,7 +83,7 @@
     "Trust: All payments on preneed funeral contracts are trust funds, deposited in a financial institution. Preneed vaults 100%.",
     "Deposit timing: Within 30 days after receipt.",
     "File: Monthly contract listing and service charges to the Department, Within 60 days after the last day of the month of sale; $10 civil penalty per contract not reported (32-7-50(C)).",
-    "Penalty: Violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or 6 months; over $10,000 is a felony, fine at least $25,000 and/or up to 10 years, plus sales suspension of 2 to 10 years (32-7-100(A)).",
+    "Penalty: Willful violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or up to 6 months; over $10,000 is a felony, fine at least $25,000 and/or up to 10 years, plus for felony convictions a sales suspension of 2 to 10 years by amount (32-7-100(A)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -223,7 +223,7 @@
       "rule_id": "sc-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15: PASS.",
        "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -260,7 +260,7 @@
       "rule_id": "sc-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15: PASS.",
        "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -297,7 +297,7 @@
       "rule_id": "sc-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15: PASS.",
        "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -334,7 +334,7 @@
       "rule_id": "sc-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.",
+       "change_note": "Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15: PASS.",
        "effective_from": "2009-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

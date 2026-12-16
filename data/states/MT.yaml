@@ -44,15 +44,17 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: No deadline in 37-19-822 (deposit "as the board determines"). Cemetery associations under 35-20-310 transfer
-      quarterly on Jan 1, Apr 1, Jul 1 and Oct 1.
+    text: No deposit deadline in 37-19-822. It requires depositing not less than 15% of the gross proceeds of each sale,
+      as determined by the board.
     verified: true
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
     id: mt-pc-deposit-deadline
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 37-19-822 and 35-20-310 on mca.legmt.gov (official). Board rule deadline (ARM) not read.
+    change_note: 'Read 37-19-822 and 35-20-310 on mca.legmt.gov (official). Board rule deadline (ARM) not read. Swept
+      2026-12-15: fixed: removed 35-20-310 quarterly-transfer claim (not in cited 37-19-822); "as determined by the board"
+      refers to the 15% deposit, not timing.'
   principal: Must remain intact; administered with prudent-person care (MCA 37-19-822(3)).
   income: Net income used only for care and maintenance of the cemetery.
   unitrust: null
@@ -82,7 +84,7 @@ perpetual_care:
     source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0140/0370-0190-0080-0140.html
     id: mt-pc-report-permit-renewal-accounting
     retrieved: '2026-12-15'
-    change_note: Added from MCA 37-19-814 on mca.legmt.gov (official).
+    change_note: 'Added from MCA 37-19-814 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: No dollar threshold. Board may require an accounting or audit; after one audit, no new audit for 5
@@ -96,7 +98,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from MCA 37-1-312 on mca.legmt.gov (official).
+    change_note: 'Added from MCA 37-1-312 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
   - id: mt-pc-penalty-2
     text: Board may order added contributions to the perpetual care fund, up to $1,000, when a cemetery is not properly
       cared for (MCA 37-19-807).
@@ -105,7 +107,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from MCA 37-19-807 on mca.legmt.gov (official).
+    change_note: 'Added from MCA 37-19-807 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: Cemetery associations under Title 35 ch. 20 also put at least 15% of lot sales into a permanent care fund (35-20-310).
     Board rules (ARM Title 24 ch. 147) not read.
@@ -188,7 +190,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from MCA 37-1-312 on mca.legmt.gov (official).
+    change_note: 'Added from MCA 37-1-312 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: null
 sources_checked:

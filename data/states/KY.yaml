@@ -44,7 +44,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-15'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - id: ky-underground-crypt
     item: crypt
@@ -57,7 +58,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     variant: underground
     change_note: 'Fixed after independent review 2026-12-14. Variant ''underground'' so it no longer stacks with the default
-      crypt rule. 2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov.'
+      crypt rule. 2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     effective_from: '2014-07-15'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -72,7 +74,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-15'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - id: ky-niche
     item: niche
@@ -85,7 +88,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-15'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_quarter_end
@@ -97,7 +101,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-15'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.952 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   principal: Irrevocable trust. Defaulted contract deposits may be released to the depositor by sworn affidavit.
   income: Used solely for general care, maintenance and embellishment of the cemetery.
@@ -117,7 +122,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '1992-07-14'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.946 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.946 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   audit_thresholds: Attorney General may hire a special auditor (KRS 367.950).
   penalties:
@@ -128,7 +134,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '1984-07-13'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.991 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.991 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   verified: true
   notes: null
@@ -175,7 +182,7 @@ preneed:
     effective_from: '2026-07-15'
     verified_as_of: '2026-12-15'
     change_note: '2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) "Effective"
-      line on apps.legislature.ky.gov.'
+      line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - line: cemetery_merchandise
     percent: 40
@@ -194,7 +201,7 @@ preneed:
       verified: true
       source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565
     change_note: 'Fixed after independent review 2026-12-14. Own deadline, six months from contract. 2026-12-15: effective_from
-      from the KRS 367.954 "Effective" line on apps.legislature.ky.gov.'
+      from the KRS 367.954 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.'
     effective_from: '2024-04-05'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -208,7 +215,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1984-07-13'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.938 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.938 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   seller_retention: Since 2026-07-15, a guaranteed-price agent may collect an administrative fee up to 15% of total payments,
     once, after installments are complete.
@@ -230,7 +238,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1992-07-14'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.940 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.940 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
@@ -241,7 +250,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1984-07-13'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from the KRS 367.991 "Effective" line on apps.legislature.ky.gov.'
+    change_note: '2026-12-15: effective_from from the KRS 367.991 "Effective" line on apps.legislature.ky.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   verified: true
   notes: $5 per-contract service charge is paid to the Attorney General. A bond may replace the cemetery merchandise trust.

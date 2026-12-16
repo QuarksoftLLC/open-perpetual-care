@@ -98,7 +98,7 @@
       "rule_id": "ak-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -135,7 +135,7 @@
       "rule_id": "ak-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -172,7 +172,7 @@
       "rule_id": "ak-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -209,7 +209,7 @@
       "rule_id": "ak-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).",
+       "change_note": "Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial; the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused our automated request).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

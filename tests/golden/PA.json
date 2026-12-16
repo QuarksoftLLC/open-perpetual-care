@@ -80,7 +80,7 @@
     "File: Interim report to the State Real Estate Commission (cemetery company as trustee), On or before January 31 of each even-numbered year. Lists contributions, withdrawals and lots deeded. (for FYE 2025-12-31: 2026-01-31)",
     "Penalty: Officer or member operating in violation is guilty of a misdemeanor, fine up to $1,000, up to one year in prison, or both (9 Pa.C.S. 310).",
     "Penalty: State Real Estate Commission may fine up to $1,000 or suspend or revoke registration (9 Pa.C.S. 312).",
-    "Pre-need: regulator is State Board of Funeral Directors (funeral); State Real Estate Commission (cemetery sellers).",
+    "Pre-need (some rules unverified): regulator is State Board of Funeral Directors (funeral); State Real Estate Commission (cemetery sellers).",
     "Trust: Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
     "Trust: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale price into a merchandise trust fund.",
     "Trust: Same 70% rule applies to personal services sold for future need.",
@@ -102,7 +102,7 @@
       "rule_id": "pa-lot",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF).",
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
        "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -138,7 +138,7 @@
       "rule_id": "pa-crypt",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF).",
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
        "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -174,7 +174,7 @@
       "rule_id": "pa-niche",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF).",
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
        "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -224,7 +224,7 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).",
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
        "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -262,7 +262,7 @@
       "rule_id": "pa-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).",
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
        "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -300,7 +300,7 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).",
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
        "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -338,7 +338,7 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).",
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
        "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -440,7 +440,7 @@
      "rule": "pa-pn-report-merchandise-trust-orphans-court@1964-01-01",
      "source": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0",
      "status": "check",
-     "verified": true
+     "verified": false
     }
    ]
   }

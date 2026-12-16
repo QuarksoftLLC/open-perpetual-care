@@ -46,7 +46,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2021-08-17'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
@@ -58,7 +59,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2021-08-17'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   principal: All principal and capital gains, less taxes on gains, stay in the trust. The trust may not secure loans.
   income: Cemetery elects net ordinary income or a unitrust payout. Distributions pay trust costs and care of grounds
@@ -85,7 +87,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2021-08-17'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - name: Annual report of trust assets and investments, kept for inspection by interment right owners
     due:
@@ -97,7 +100,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2021-08-17'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
@@ -108,7 +112,7 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '1984-07-04'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.99 effective 1984-07-04.'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.99 effective 1984-07-04. Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: Ohio reported 3,528 regulated cemeteries to GAO in 2011 (GAO-12-91SP, secondary).
@@ -145,13 +149,15 @@ preneed:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: All payments go to the trustee. Non-guaranteed contracts trust 100%.
+    description: 'Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and,
+      on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.'
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
     id: oh-pn-all
     retrieved: '2026-12-14'
     change_note: 'Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price
-      contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).'
+      contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15:
+      fixed: "All payments go to the trustee" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.'
     effective_from: '2022-09-13'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -159,12 +165,15 @@ preneed:
     line: all
     variant: guaranteed
     percent: 90
-    description: Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to 10%.
+    description: Guaranteed-price contracts. Payments go to the trustee except an initial service fee of up to 10% of
+      the total payments under the contract (collected only after all installments are paid on installment contracts),
+      the 4717.07(A)(14) fee and any sales tax. 90% is derived.
     verified: true
     source: https://codes.ohio.gov/ohio-revised-code/section-4717.36
     retrieved: '2026-12-14'
     change_note: 'Fixed after independent review 2026-12-14. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13
-      (S.B. 224, 134th GA).'
+      (S.B. 224, 134th GA). Swept 2026-12-15: fixed: added the two other 4717.36(C)(1) exclusions and the installment
+      timing; noted 90% is derived (check40 #31).'
     effective_from: '2022-09-13'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -184,7 +193,7 @@ preneed:
       verified: true
       source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     change_note: 'Fixed after independent review 2026-12-14. Own deadline under 1721.211. Start date: codes.ohio.gov shows
-      ORC 1721.211 effective 2018-10-29.'
+      ORC 1721.211 effective 2018-10-29. Swept 2026-12-15: PASS.'
     effective_from: '2018-10-29'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -204,7 +213,7 @@ preneed:
       verified: true
       source: https://codes.ohio.gov/ohio-revised-code/section-1721.211
     change_note: 'Fixed after independent review 2026-12-14. Own deadline under 1721.211. Start date: codes.ohio.gov shows
-      ORC 1721.211 effective 2018-10-29.'
+      ORC 1721.211 effective 2018-10-29. Swept 2026-12-15: PASS.'
     effective_from: '2018-10-29'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -219,7 +228,9 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2022-09-13'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).'
+    change_note: 'Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15:
+      PASS for the funeral 30-day rule (4717.36(C)(3)); cemetery sentence kept, also: https://codes.ohio.gov/ohio-revised-code/section-1721.211
+      for the cemetery last-business-day rule (1721.211(D), read 2026-12-15).'
     prior_version: unknown
   seller_retention: Initial service fee up to 10% of payments on guaranteed-price funeral contracts, collected only after
     installments are paid.
@@ -243,7 +254,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2019-01-10'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows OAC 4717-10-01 effective 2019-01-10.'
+    change_note: 'Start date: codes.ohio.gov shows OAC 4717-10-01 effective 2019-01-10. Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
@@ -254,7 +265,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1984-07-04'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date: codes.ohio.gov shows ORC 1721.99 effective 1984-07-04.'
+    change_note: 'Start date: codes.ohio.gov shows ORC 1721.99 effective 1984-07-04. Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: Insurance and annuity funded contracts are outside ORC 4717.36.

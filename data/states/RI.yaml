@@ -65,8 +65,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 23-18-8.1 on the official RI legislature site; no deadline. Dropped unverified mention of a 2021
-      bill.
+    change_note: 'Read 23-18-8.1 on the official RI legislature site; no deadline. Dropped unverified mention of a 2021
+      bill. Swept 2026-12-15: PASS.'
   principal: Corpus kept intact and never spent on care or other expenses (23-18-8.3).
   income: Income and other earnings may be spent on perpetual care (23-18-8.3). Later gifts for a lot's care also go into
     the fund (23-18-8.2).
@@ -82,7 +82,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 23-18-9 on the official RI legislature site.
+    change_note: 'Added from 23-18-9 on the official RI legislature site. Swept 2026-12-15: PASS.'
   verified: true
   notes: null
   confirmed_none:
@@ -185,15 +185,15 @@ preneed:
     verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
-  - text: 'Misdemeanor: up to 6 months in prison, a fine up to $500, or both (5-33.1-10). Any violation is also an unfair
-      or deceptive trade practice (5-33.1-8).'
+  - text: 'Misdemeanor: up to 6 months in prison, a fine up to $500, or both (5-33.1-10).'
     verified: true
     source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-10.htm
     id: ri-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 5-33.1-10 and 5-33.1-8 on the official RI legislature site.
+    change_note: 'Added from 5-33.1-10 and 5-33.1-8 on the official RI legislature site. Swept 2026-12-15: fixed (check40
+      FAIL): removed the 5-33.1-8 unfair-trade-practice sentence, not in the cited 5-33.1-10 page.'
   verified: true
   notes: Regulator confirmed from 5-33.2-1 definitions; complaints follow ch. 5-33.2 procedure (5-33.1-10(b)).
   confirmed_none:

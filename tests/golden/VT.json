@@ -74,7 +74,7 @@
     "Deposit: Not less than $100 from each community mausoleum crypt sale.",
     "Deposit: 10% of the sale price of each niche.",
     "Deposit: 10% of proceeds of each mausoleum room sale.",
-    "Deposit timing: No day count. The 20% comes out of the initial proceeds of each lot sale; partial payments pay a proportional share (18 V.S.A. 5436, 5578).",
+    "Deposit timing: No day count. The 20% comes out of the initial proceeds of each lot sale (18 V.S.A. 5436). For community mausoleum crypts, rooms and niches, each partial payment pays its proportional share (5578).",
     "File: Annual perpetual care fund report at the annual meeting, At each annual meeting, countersigned by the president. Copies to the town clerk and the Probate Division.",
     "Penalty: Operating as a cemetery association without authority or evading the lot-sale rules: fine $1,000 to $10,000 (18 V.S.A. 5434).",
     "Penalty: Violating the community mausoleum sections (5571 to 5578): fine $100 to $500, 10 days to 3 months jail, or both, per offense (18 V.S.A. 5579).",
@@ -82,7 +82,7 @@
     "Trust: Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
     "Deposit timing: Escrow account opened within 10 business days of the first payment; each later payment deposited within 10 business days (Rule 6.2(B)).",
     "File: Annual account information to the buyer, Annually, in a format set by the Director.",
-    "Penalty: Breaking prepaid rules is unprofessional conduct subject to OPR discipline (26 V.S.A. 1257; 3 V.S.A. 129a).",
+    "Penalty: Failing to comply with rules adopted by the Director (Office of Professional Regulation) relating to funeral goods and services is unprofessional conduct (26 V.S.A. 1257(b)(3); 1257(b) also includes conduct in 3 V.S.A. 129a).",
     "Penalty: The establishment owner is liable to the state for all Funeral Services Trust Account money paid out on its defaulted contracts (Rule 7.4).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
@@ -98,7 +98,7 @@
       "rule_id": "vt-lot",
       "status": "n/a",
       "trace": {
-       "change_note": "Start date from 18 V.S.A. 5436 history: amended 2021, No. 169 (Adj. Sess.), 17, eff. Jan. 1, 2023 (official site).",
+       "change_note": "Start date from 18 V.S.A. 5436 history: amended 2021, No. 169 (Adj. Sess.), 17, eff. Jan. 1, 2023 (official site). Swept 2026-12-15: PASS.",
        "effective_from": "2023-01-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -226,7 +226,7 @@
       "rule_id": "vt-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null.",
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
        "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -263,7 +263,7 @@
       "rule_id": "vt-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null.",
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
        "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -300,7 +300,7 @@
       "rule_id": "vt-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null.",
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
        "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -337,7 +337,7 @@
       "rule_id": "vt-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null.",
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
        "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

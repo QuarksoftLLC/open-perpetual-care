@@ -78,7 +78,7 @@
     "File: Privately Owned Cemetery Annual Report, On or before March 1 each year. 30-day extension on written request. $60 renewal fee. (for FYE 2025-12-31: 2026-03-01)",
     "Penalty: Selling lots without complying, or using proceeds for private gain: misdemeanor, fine up to $100, up to 3 months jail, or both (W.S. 35-8-105).",
     "Penalty: Mausoleum and columbarium act violations: fine up to $750, up to 6 months, or both (W.S. 35-8-407).",
-    "Penalty: Insurance code violations: misdemeanor up to $1,000 and/or 6 months; civil penalty up to $5,000 per offense, $50,000 a year (W.S. 26-1-107, cited by the department).",
+    "Penalty: Insurance code violations: misdemeanor up to $1,000 and/or 6 months; civil penalty up to $5,000 per offense, $50,000 a year (W.S. 26-1-107).",
     "Pre-need: regulator is Wyoming Department of Insurance.",
     "Trust: At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
     "Deposit timing: Within 30 days after receipt.",
@@ -138,7 +138,7 @@
       "rule_id": "wy-crypt-20pct",
       "status": "pending",
       "trace": {
-       "change_note": "Checked against the official wyoleg.gov Title 35 PDF 2026-12-15: 35-8-103 says the mausoleum perpetual care fund is 20% of the purchase price. Matches.",
+       "change_note": "Checked against the official wyoleg.gov Title 35 PDF 2026-12-15: 35-8-103 says the mausoleum perpetual care fund is 20% of the purchase price. Matches. Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -178,7 +178,7 @@
       "rule_id": "wy-niche-20pct",
       "status": "pending",
       "trace": {
-       "change_note": "Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator.",
+       "change_note": "Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator. Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -232,7 +232,7 @@
       "rule_id": "wy-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3).",
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -272,7 +272,7 @@
       "rule_id": "wy-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3).",
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -312,7 +312,7 @@
       "rule_id": "wy-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3).",
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -352,7 +352,7 @@
       "rule_id": "wy-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3).",
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

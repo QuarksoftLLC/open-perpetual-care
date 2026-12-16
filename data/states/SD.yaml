@@ -40,7 +40,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-03-28'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: sd-child
     item: ground
@@ -53,7 +54,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     variant: child
     change_note: 'Fixed after independent review 2026-12-14. Variant ''child'' so it no longer stacks with the default
-      ground rule. 2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+      ground rule. 2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".
+      Swept 2026-12-15: PASS.'
     effective_from: '2014-03-28'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -68,7 +70,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-03-28'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: sd-niche
     item: niche
@@ -81,7 +84,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-03-28'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-4 source note "SL 2014, ch 228, s 3, eff. Mar. 28, 2014".
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline: null
   principal: No principal may be withdrawn or transferred out of the cemetery principal fund (SDCL 55-12-4); none for
@@ -103,7 +107,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-03-28'
     verified_as_of: '2026-12-15'
-    change_note: '2026-12-15: effective_from from SDCL 55-12-17 source note "SL 2014, ch 228, s 5, eff. Mar. 28, 2014".'
+    change_note: '2026-12-15: effective_from from SDCL 55-12-17 source note "SL 2014, ch 228, s 5, eff. Mar. 28, 2014".
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: Report required at 100 or more burials.
   penalties:
@@ -182,7 +187,7 @@ preneed:
     by either party on 30 days' written notice (55-11-5); guaranteed-price revocation returns 100% plus interest (55-11-5.1).
   insurance_funding_allowed: null
   reports:
-  - name: Annual seller registration with the State Board of Funeral Service (SDCL 55-11-7, 55-11-8)
+  - name: Annual seller registration with the State Board of Funeral Service (SDCL 55-11-7)
     due:
       kind: other
       text: Annually; no date stated in statute.
@@ -192,7 +197,8 @@ preneed:
     source: https://sdlegislature.gov/api/Statutes/55-11-7.html
     id: sd-pn-report-annual-registration
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from SDCL 55-11-7 and 55-11-8 (official). No trust financial report found in ch 55-11.
+    change_note: 'Added 2026-12-15 from SDCL 55-11-7 and 55-11-8 (official). No trust financial report found in ch 55-11.
+      Swept 2026-12-15: fixed: removed 55-11-8 cite from name (not in the cited 55-11-7 source).'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null

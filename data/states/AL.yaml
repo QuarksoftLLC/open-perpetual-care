@@ -233,7 +233,8 @@ preneed:
       kind: fixed_date
       days: null
       date: 04-01
-      text: Within 90 days of the calendar year end; Board states April 1.
+      text: Annual report of the prior calendar year. The Board page states "within 90 days of the end of the reporting
+        period... (due April 1st)" only in its passage on inactive certificate holders.
     form_url: null
     cpa_audit: null
     verified: false
@@ -242,7 +243,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from Board reporting page (secondary summary of 34-13-192(a)).
+    change_note: 'Added from Board reporting page (secondary summary of 34-13-192(a)). Swept 2026-12-15: fixed: due text
+      scoped: the 90 days/April 1 wording is printed only for inactive certificate holders.'
   audit_thresholds: null
   penalties:
   - text: Fine of $50 per day for failure to file the annual statement, and $50 per day for failure to file the trust
@@ -254,8 +256,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from Board fees and fines page; page says the regulation took effect 2021-06-20 but regulation
-      text not read.
+    change_note: 'Added from Board fees and fines page; page says the regulation took effect 2021-06-20 but regulation
+      text not read. Swept 2026-12-15: PASS.'
   verified: false
   notes: Insurance or annuity funding allowed under 34-13-171; premium remitted within 10 business days.
   confirmed_none:

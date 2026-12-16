@@ -129,7 +129,7 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: 'Pass 2: reread NRS 452.160(3); statute gives no date (NAC not checked).'
+    change_note: 'Pass 2: reread NRS 452.160(3); statute gives no date (NAC not checked). Swept 2026-12-15: PASS.'
   audit_thresholds: null
   penalties:
   - text: Certificate of authority may be revoked after 10 days notice if the annual statement is not received.
@@ -174,7 +174,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: 'Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official).'
+    change_note: 'Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official). Swept 2026-12-15: PASS.'
   - line: cemetery_merchandise
     percent: 60
     description: 'Cemetery burial merchandise and services: payments less sales commission (max 40%, NRS 689.555) go to
@@ -185,7 +185,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added pass 2 from NRS 689.555 and 689.560 (official).
+    change_note: 'Added pass 2 from NRS 689.555 and 689.560 (official). Swept 2026-12-15: PASS.'
   deposit_deadline:
     kind: days_after_month_end
     days: 15
@@ -230,7 +230,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added pass 2 from NRS 689 (official).
+    change_note: 'Added pass 2 from NRS 689 (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: Trust percents are derived from the commission caps; the statute does not state them directly.
   confirmed_none:

@@ -77,8 +77,8 @@
     "File: Annual report of trust assets and investments, kept for inspection by interment right owners, Prepared annually and kept available. Not filed with the state under 1721.21.",
     "Penalty: Violating ORC 1721.21 or 1721.211 is punishable by a fine of up to $5,000, up to 1 year in prison, or both.",
     "Pre-need: regulator is Ohio Board of Embalmers and Funeral Directors (funeral); Division of Real Estate and Professional Licensing (cemetery).",
-    "Trust: All payments go to the trustee. Non-guaranteed contracts trust 100%.",
-    "Trust: Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to 10%.",
+    "Trust: Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
+    "Trust: Guaranteed-price contracts. Payments go to the trustee except an initial service fee of up to 10% of the total payments under the contract (collected only after all installments are paid on installment contracts), the 4717.07(A)(14) fee and any sales tax. 90% is derived.",
     "Trust: Greater of 110% of seller's actual cost or 30% of retail price of merchandise.",
     "Trust: 70% of the seller's retail price of services.",
     "Deposit timing: Funeral payments remitted to trustee within 30 days of receipt. Cemetery amounts due within 30 days after the last business day of the month of final payment.",
@@ -98,7 +98,7 @@
       "rule_id": "oh-rights-10pct",
       "status": "on_time",
       "trace": {
-       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15: PASS.",
        "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -136,7 +136,7 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15: PASS.",
        "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -174,7 +174,7 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15: PASS.",
        "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -212,7 +212,7 @@
       "rule_id": "oh-rights-10pct",
       "status": "pending",
       "trace": {
-       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA).",
+       "change_note": "Start date: codes.ohio.gov shows ORC 1721.21 effective 2021-08-17 (H.B. 7, 134th GA). Swept 2026-12-15: PASS.",
        "effective_from": "2021-08-17",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
@@ -254,7 +254,7 @@
     "lines": [
      {
       "amount": "6000.00",
-      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "basis": "Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -262,7 +262,7 @@
       "rule_id": "oh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: \"All payments go to the trustee\" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -293,7 +293,7 @@
      },
      {
       "amount": "4000.00",
-      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "basis": "Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -301,7 +301,7 @@
       "rule_id": "oh-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: \"All payments go to the trustee\" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -332,7 +332,7 @@
      },
      {
       "amount": "800.00",
-      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "basis": "Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
       "due": "2026-07-25",
       "fund": "Pre-need trust",
       "note": "",
@@ -340,7 +340,7 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: \"All payments go to the trustee\" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -371,7 +371,7 @@
      },
      {
       "amount": "1500.00",
-      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "basis": "Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
       "due": "2026-07-20",
       "fund": "Pre-need trust",
       "note": "",
@@ -379,7 +379,7 @@
       "rule_id": "oh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: \"All payments go to the trustee\" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -499,7 +499,7 @@
     "lines": [
      {
       "amount": "1000.00",
-      "basis": "All payments go to the trustee. Non-guaranteed contracts trust 100%.",
+      "basis": "Payments are made payable only to the trustee, except the 4717.07(A)(14) fee and any sales tax (and, on guaranteed-price contracts, the initial service fee). Non-guaranteed contracts: 100% derived.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -507,7 +507,7 @@
       "rule_id": "oh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Default is 100%; the 10% service fee applies only to guaranteed-price contracts. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: \"All payments go to the trustee\" now lists the 4717.36(C)(1) exclusions; 100% marked as derived.",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -538,7 +538,7 @@
      },
      {
       "amount": "900.00",
-      "basis": "Guaranteed-price contracts. All payments to the trustee except an initial service fee of up to 10%.",
+      "basis": "Guaranteed-price contracts. Payments go to the trustee except an initial service fee of up to 10% of the total payments under the contract (collected only after all installments are paid on installment contracts), the 4717.07(A)(14) fee and any sales tax. 90% is derived.",
       "due": "2026-06-09",
       "fund": "Pre-need trust",
       "note": "",
@@ -546,7 +546,7 @@
       "rule_id": "oh-pn-all-guaranteed",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA).",
+       "change_note": "Fixed after independent review 2026-12-14. Start date: codes.ohio.gov shows ORC 4717.36 effective 2022-09-13 (S.B. 224, 134th GA). Swept 2026-12-15: fixed: added the two other 4717.36(C)(1) exclusions and the installment timing; noted 90% is derived (check40 #31).",
        "effective_from": "2022-09-13",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -585,7 +585,7 @@
       "rule_id": "oh-pn-cemetery-merchandise",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Own deadline under 1721.211. Start date: codes.ohio.gov shows ORC 1721.211 effective 2018-10-29.",
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline under 1721.211. Start date: codes.ohio.gov shows ORC 1721.211 effective 2018-10-29. Swept 2026-12-15: PASS.",
        "effective_from": "2018-10-29",
        "effective_to": null,
        "evaluated_on": "2026-05-10",

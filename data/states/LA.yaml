@@ -67,7 +67,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read full Chapter 7 text on lcb.la.gov 2026-12-15; statute has no deadline.
+    change_note: 'Read full Chapter 7 text on lcb.la.gov 2026-12-15; statute has no deadline. Swept 2026-12-15: PASS.'
   principal: Principal stays permanently intact; only income (net income or board-approved total return) is spent, and
     never to develop unsold ground. Principal and income are exempt from seizure (R.S. 8:454.1(A),(D)).
   income: Net income, or a board-approved total return method.
@@ -117,7 +117,7 @@ perpetual_care:
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-report-cemetery-authority-annual-report-to-boa
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from R.S. 8:466 in the board Chapter 7 compilation.
+    change_note: 'Added 2026-12-15 from R.S. 8:466 in the board Chapter 7 compilation. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: Board examines the care funds once every three years, and on cause, missed reports, or a petition
@@ -129,7 +129,7 @@ perpetual_care:
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-penalty-1
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from R.S. 8:460.
+    change_note: 'Added 2026-12-15 from R.S. 8:460. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - text: $100 late charge if report filing fees are unpaid 6 months after business year end (R.S. 8:466(C)).
@@ -138,7 +138,7 @@ perpetual_care:
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-penalty-2
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from R.S. 8:466.
+    change_note: 'Added 2026-12-15 from R.S. 8:466. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   verified: true
@@ -210,7 +210,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2009-01-01'
     verified_as_of: '2026-12-15'
-    change_note: Start date from history line "Acts 2008, No. 799, §1, eff. Jan. 1, 2009" on legis.la.gov.
+    change_note: 'Start date from history line "Acts 2008, No. 799, §1, eff. Jan. 1, 2009" on legis.la.gov. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   audit_thresholds: No CPA audit threshold. Funeral establishments file an annual sworn affidavit of trust accounts and
     the board inspects records at least once a year (37:865(D)).

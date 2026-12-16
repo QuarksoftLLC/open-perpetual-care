@@ -231,7 +231,7 @@
       "rule_id": "nv-pn-services",
       "status": "overdue",
       "trace": {
-       "change_note": "Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official).",
+       "change_note": "Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official). Swept 2026-12-15: PASS.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",

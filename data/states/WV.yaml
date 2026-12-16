@@ -96,7 +96,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from W. Va. Code 35-5A-5 read on code.wvlegislature.gov.
+    change_note: 'Added from W. Va. Code 35-5A-5 read on code.wvlegislature.gov. Swept 2026-12-15: PASS.'
   audit_thresholds: null
   penalties:
   - text: Misdemeanor, fine up to $1,000, up to 1 year in county jail, or both.
@@ -172,12 +172,12 @@ preneed:
     30 days. Seller may cancel only for 180+ days default, on 10 days notice, with trust funds refunded (47-14-6).
   insurance_funding_allowed: true
   reports:
-  - name: Biennial report to the Consumer Protection Division (certificate holders and anyone selling or holding preneed
-      contracts), sworn
+  - name: Biennial report to the division (certificate holders and anyone selling or holding preneed contracts), sworn
     due:
       kind: other
       days: null
-      text: Covers the two calendar years ending December 31 of every other year; due by March 31 following.
+      text: Reporting period is a calendar year ending December 31, every other year; due no later than March 31 of the
+        following year.
     form_url: null
     cpa_audit: null
     verified: true
@@ -186,7 +186,9 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from W. Va. Code 47-14-3(e),(g) read on code.wvlegislature.gov.
+    change_note: 'Added from W. Va. Code 47-14-3(e),(g) read on code.wvlegislature.gov. Swept 2026-12-15: fixed: name:
+      "Consumer Protection Division" -> "the division" (source never names it); due text reworded to the source''s period
+      wording.'
   audit_thresholds: No CPA audit. Division may examine books about once per calendar year, extra exams at holder cost
     up to $500 (47-14-3(i)); accounts subject to Division of Banking examination (47-14-5(e)).
   penalties:

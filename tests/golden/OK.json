@@ -72,14 +72,14 @@
     "Perpetual care: regulator is Oklahoma Insurance Department.",
     "Deposit: Not less than 10% of the purchase price of each burial space.",
     "Deposit timing: Within 30 days after the end of the month the final payment on the burial space is received.",
-    "File: Perpetual care annual report, March 15, filed electronically, covering January to December. $200 fee. (for FYE 2025-12-31: 2026-03-15) CPA: None. Trustee certifies the deposit figures and lists assets, cash and income in the report (36 O.S. 7106(B)(5)).",
+    "File: Perpetual care annual report, March 15, filed electronically, covering the preceding calendar year, with any applicable fees. (for FYE 2025-12-31: 2026-03-15) CPA: None. Trustee certifies the deposit figures and lists assets, cash and income in the report (36 O.S. 7106(B)(5)).",
     "Penalty: Fines up to $1,000 per occurrence after a hearing (36 O.S. 7112(B)).",
     "Penalty: Misdemeanor on conviction, fine $100 to $2,500 (36 O.S. 7110).",
     "Pre-need: regulator is Oklahoma Insurance Department.",
     "Trust: 100% of funds collected, except outer enclosures. On guaranteed-price contracts the seller may first keep the first 10% of the purchase price, then trusts 100% of the rest (36 O.S. 6125(A)(1)).",
     "Trust: 65% of the retail price of outer enclosures. The seller may keep the first 35%.",
     "Deposit timing: Within 10 days after collection.",
-    "File: Prepaid funeral annual report and annual statement of financial condition, On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 fee (6128), and annual financial statement of each fund (6129). (for FYE 2025-12-31: 2026-03-15) CPA: Annual examination of each trust by a licensed public accountant or CPA by March 15 (36 O.S. 6129.1).",
+    "File: Prepaid funeral annual report and annual statement of financial condition, On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 filing fee (6128), and annual statement of financial condition of each fund (6129). (for FYE 2025-12-31: 2026-03-15)",
     "Penalty: Violation is a Class D1 felony, fine up to $10,000 and restitution, each violation separate. Commissioner may order show cause and censure, suspend or revoke, or fine $100 to $1,000 (36 O.S. 6130).",
     "Penalty: Selling without a valid permit: misdemeanor, fine up to $1,000 or 60 days to 1 year in jail, or both, per act (36 O.S. 6125(L)).",
     "Penalty: Late annual statement: censure, suspension or revocation, or administrative penalty up to $1,000 per occurrence (36 O.S. 6129).",
@@ -98,7 +98,7 @@
       "rule_id": "ok-burial-space",
       "status": "on_time",
       "trace": {
-       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.",
+       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15: PASS.",
        "effective_from": "2016-11-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -136,7 +136,7 @@
       "rule_id": "ok-burial-space",
       "status": "pending",
       "trace": {
-       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.",
+       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15: PASS.",
        "effective_from": "2016-11-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -174,7 +174,7 @@
       "rule_id": "ok-burial-space",
       "status": "pending",
       "trace": {
-       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.",
+       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15: PASS.",
        "effective_from": "2016-11-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -212,7 +212,7 @@
       "rule_id": "ok-burial-space",
       "status": "pending",
       "trace": {
-       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016.",
+       "change_note": "Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15: PASS.",
        "effective_from": "2016-11-01",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
@@ -262,7 +262,7 @@
       "rule_id": "ok-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts.",
+       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts. Swept 2026-12-15: PASS.",
        "effective_from": "2018-11-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -303,7 +303,7 @@
       "rule_id": "ok-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts.",
+       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts. Swept 2026-12-15: PASS.",
        "effective_from": "2018-11-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -344,7 +344,7 @@
       "rule_id": "ok-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts.",
+       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected: description now notes the 10% first-funds retention on guaranteed contracts. Swept 2026-12-15: PASS.",
        "effective_from": "2018-11-01",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -385,7 +385,7 @@
       "rule_id": "ok-pn-outer-burial-container",
       "status": "pending",
       "trace": {
-       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018.",
+       "change_note": "Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept 2026-12-15: PASS.",
        "effective_from": "2018-11-01",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -428,7 +428,7 @@
     {
      "days_late": 107,
      "due": "2026-03-15",
-     "due_text": "March 15, filed electronically, covering January to December. $200 fee.",
+     "due_text": "March 15, filed electronically, covering the preceding calendar year, with any applicable fees.",
      "form_url": null,
      "penalty_estimate": null,
      "program": "perpetual_care",
@@ -441,7 +441,7 @@
     {
      "days_late": 107,
      "due": "2026-03-15",
-     "due_text": "On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 fee (6128), and annual financial statement of each fund (6129).",
+     "due_text": "On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 filing fee (6128), and annual statement of financial condition of each fund (6129).",
      "form_url": null,
      "penalty_estimate": null,
      "program": "preneed",

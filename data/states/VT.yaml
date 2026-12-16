@@ -34,7 +34,7 @@ perpetual_care:
     effective_from: '2023-01-01'
     verified_as_of: '2026-12-15'
     change_note: 'Start date from 18 V.S.A. 5436 history: amended 2021, No. 169 (Adj. Sess.), 17, eff. Jan. 1, 2023 (official
-      site).'
+      site). Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: vt-crypt
     item: crypt
@@ -68,15 +68,16 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: No day count. The 20% comes out of the initial proceeds of each lot sale; partial payments pay a proportional
-      share (18 V.S.A. 5436, 5578).
+    text: No day count. The 20% comes out of the initial proceeds of each lot sale (18 V.S.A. 5436). For community mausoleum
+      crypts, rooms and niches, each partial payment pays its proportional share (5578).
     verified: true
     source: https://legislature.vermont.gov/statutes/fullchapter/18/121
     id: vt-pc-deposit-deadline
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 18 V.S.A. ch. 121 on legislature.vermont.gov; no deadline in days.
+    change_note: 'Read 18 V.S.A. ch. 121 on legislature.vermont.gov; no deadline in days. Swept 2026-12-15: fixed: partial-payment
+      rule was attached to lot sales; 5578 covers only mausoleum crypts, rooms and niches.'
   principal: Principal is kept and invested in listed safe instruments (up to 35% stocks); only income is spent on care
     (18 V.S.A. 5306, 5309, 5437).
   income: Income goes to care of graves, grounds and monuments as the trust directs (18 V.S.A. 5306, 5435).
@@ -96,7 +97,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 18 V.S.A. 5438(b), official site.
+    change_note: 'Added from 18 V.S.A. 5438(b), official site. Swept 2026-12-15: PASS.'
   audit_thresholds: null
   penalties:
   - text: 'Operating as a cemetery association without authority or evading the lot-sale rules: fine $1,000 to $10,000
@@ -108,7 +109,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2023-01-01'
     verified_as_of: '2026-12-15'
-    change_note: 18 V.S.A. 5434, amended 2021 No. 169 (Adj. Sess.) 15, eff. Jan. 1, 2023, official site.
+    change_note: '18 V.S.A. 5434, amended 2021 No. 169 (Adj. Sess.) 15, eff. Jan. 1, 2023, official site. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - text: 'Violating the community mausoleum sections (5571 to 5578): fine $100 to $500, 10 days to 3 months jail, or
       both, per offense (18 V.S.A. 5579).'
@@ -119,7 +121,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 18 V.S.A. 5579, official site.
+    change_note: 'Read 18 V.S.A. 5579, official site. Swept 2026-12-15: PASS.'
   verified: true
   notes: Statutes read on legislature.vermont.gov, 18 V.S.A. chapter 121.
   confirmed_none:
@@ -169,8 +171,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2003-08-15'
     verified_as_of: '2026-12-15'
-    change_note: Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule
-      Log 03-24). Was percent null.
+    change_note: 'Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule
+      Log 03-24). Was percent null. Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: business_days_after_receipt
@@ -183,7 +185,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2003-08-15'
     verified_as_of: '2026-12-15'
-    change_note: Rule 6.2(B), Cornell LII reprint; rules amended eff. Aug. 15, 2003.
+    change_note: 'Rule 6.2(B), Cornell LII reprint; rules amended eff. Aug. 15, 2003. Swept 2026-12-15: PASS.'
     prior_version: unknown
   seller_retention: Transaction fee up to 5% of the total on revocation (Rule 6.1(B)). Up to 5% on transfer or buyer default
     (26 V.S.A. 1274).
@@ -208,12 +210,13 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2025-07-01'
     verified_as_of: '2026-12-14'
-    change_note: 26 V.S.A. 1272 last amended 2025, No. 58, 10, eff. July 1, 2025 (official site).
+    change_note: '26 V.S.A. 1272 last amended 2025, No. 58, 10, eff. July 1, 2025 (official site). Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: No routine audit or threshold. The Director may order an audit when an investigation finds financial
     discrepancies; records open to inspection (26 V.S.A. 1272(9); Rules 3.8, 6.7).
   penalties:
-  - text: Breaking prepaid rules is unprofessional conduct subject to OPR discipline (26 V.S.A. 1257; 3 V.S.A. 129a).
+  - text: Failing to comply with rules adopted by the Director (Office of Professional Regulation) relating to funeral
+      goods and services is unprofessional conduct (26 V.S.A. 1257(b)(3); 1257(b) also includes conduct in 3 V.S.A. 129a).
     per_day: null
     verified: true
     source: https://legislature.vermont.gov/statutes/fullchapter/26/021
@@ -221,7 +224,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 26 V.S.A. 1257, official site.
+    change_note: 'Read 26 V.S.A. 1257, official site. Swept 2026-12-15: fixed: removed "subject to OPR discipline" claim,
+      not in source; cite narrowed to 1257(b)(3).'
   - text: The establishment owner is liable to the state for all Funeral Services Trust Account money paid out on its
       defaulted contracts (Rule 7.4).
     per_day: null
@@ -231,7 +235,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2003-08-15'
     verified_as_of: '2026-12-15'
-    change_note: Rule 7.4, Cornell LII reprint.
+    change_note: 'Rule 7.4, Cornell LII reprint. Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: $6 per funeral fee funds the Funeral Services Trust Account, waived when it holds $200,000 or more.

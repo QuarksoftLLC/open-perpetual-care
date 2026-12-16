@@ -32,7 +32,10 @@ perpetual_care:
   deposits:
   - id: ca-grave
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: ground
     description: Greater of 10% of net price or $250 per grave, capped at $10,000.
     percent: 10
@@ -40,11 +43,14 @@ perpetual_care:
     min_amount: 250
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-niche
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: niche
     description: Greater of 10% of net price or $150 per niche, capped at $10,000.
     percent: 10
@@ -52,11 +58,14 @@ perpetual_care:
     min_amount: 150
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-crypt
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: crypt
     description: Greater of 10% of net price or $250 per crypt, capped at $10,000.
     percent: 10
@@ -64,24 +73,28 @@ perpetual_care:
     min_amount: 250
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-scattering
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: scattering
     description: Greater of 10% of net price or $150 for scattering in a garden or open area. No cap stated.
     percent: 10
     basis: net_price
     min_amount: 150
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-grave
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: ground
     description: Greater of 6% of net price or $200 per grave, capped at $6,000.
     percent: 6
@@ -95,8 +108,9 @@ perpetual_care:
   - id: ca-niche
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: niche
     description: Greater of 6% of net price or $100 per niche, capped at $6,000.
     percent: 6
@@ -110,8 +124,9 @@ perpetual_care:
   - id: ca-crypt
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: crypt
     description: Greater of 6% of net price or $200 per crypt, capped at $6,000.
     percent: 6
@@ -125,8 +140,9 @@ perpetual_care:
   - id: ca-scattering
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: scattering
     description: Greater of 6% of net price or $100 for scattering in a garden or open area. No cap.
     percent: 6
@@ -146,8 +162,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2024-01-01'
     verified_as_of: '2026-12-15'
-    change_note: H&S 8738(b) as re-added by Stats 2021 ch 442 sec. 7 (AB 651), operative 2024-01-01 per the Bureau 2023
-      law compilation.
+    change_note: 'H&S 8738(b) as re-added by Stats 2021 ch 442 sec. 7 (AB 651), operative 2024-01-01 per the Bureau 2023
+      law compilation. Swept 2026-12-15: PASS.'
     prior_version: unknown
   principal: Principal must be invested; only income may be spent, on care, maintenance and embellishment (H&S 8726(a)).
     Net capital gains not reserved become principal (H&S 8726.1(a)(6)).
@@ -191,7 +207,7 @@ perpetual_care:
     id: ca-pc-penalty-late-report
     retrieved: '2026-12-15'
     change_note: 'Re-read in BPC 7612.10 (Bureau 2023 law compilation): added Stats 2015 ch 395 (AB 180), effective 2016-01-01,
-      not amended since.'
+      not amended since. Swept 2026-12-15: PASS.'
     effective_from: '2016-01-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -204,7 +220,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from H&S 8785 in the Bureau 2023 law compilation.
+    change_note: 'Added from H&S 8785 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
   verified: true
   notes: Official leginfo.legislature.ca.gov returned 403 (bot challenge). Statute and regulation text read in the Bureau
     official 2023 Cemetery and Funeral Laws and Regulations compilation.
@@ -248,8 +264,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2023-01-01'
     verified_as_of: '2026-12-15'
-    change_note: Filled from BPC 7737(a), operative 2023-01-01 (Stats 2021 ch 514, AB 293) per the Bureau 2023 law compilation.
-      Older 7737 text not in the compilation.
+    change_note: 'Filled from BPC 7737(a), operative 2023-01-01 (Stats 2021 ch 514, AB 293) per the Bureau 2023 law compilation.
+      Older 7737 text not in the compilation. Swept 2026-12-15: PASS.'
     prior_version: unknown
   seller_retention: Revocation fee of up to 10% of corpus, reserved from trust income, kept on cancellation (BPC 7735,
     7737(b)(2)). No corpus for commissions, admin expenses or taxes. No fee if the establishment closes (BPC 7737(d)).
@@ -276,7 +292,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 16 CCR 1269 and BPC 7737.3 in the Bureau 2023 law compilation.
+    change_note: 'Added from 16 CCR 1269 and BPC 7737.3 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
   - id: ca-pn-report-nonreporting-declaration
     name: Declaration of nonreporting status (exempt or combined-report funeral establishments)
     due:
@@ -291,7 +307,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from BPC 7746 in the Bureau 2023 law compilation.
+    change_note: 'Added from BPC 7746 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
   audit_thresholds: No dollar threshold. Commingled preneed trust funds need an annual independent certified audit filed
     within 120 days of fiscal year end (BPC 7737.3; 16 CCR 1269(d)).
   penalties:
@@ -304,8 +320,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2011-10-01'
     verified_as_of: '2026-12-15'
-    change_note: From BPC 7739; last amended Stats 2011 ch 15 (AB 109), operative 2011-10-01, per the compilation history
-      line.
+    change_note: 'From BPC 7739; last amended Stats 2011 ch 15 (AB 109), operative 2011-10-01, per the compilation history
+      line. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: ca-pn-penalty-agreement-copy
     text: 'Knowingly failing to give the survivor a copy of a paid preneed agreement: civil fine of three times the agreement
@@ -316,7 +332,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from BPC 7745 in the Bureau 2023 law compilation.
+    change_note: 'Added from BPC 7745 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
   verified: true
   notes: Covers funeral preneed trusts (BPC 7735 ff). Cemetery preneed merchandise and services trusts (H&S 8775 ff special
     care) were not researched in this pass. Insurance-funded preneed falls under the Insurance Code, not read.

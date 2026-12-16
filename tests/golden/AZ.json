@@ -75,12 +75,12 @@
     "Deposit: $36 per niche.",
     "Deposit: $120 per crypt.",
     "Deposit timing: Within 30 days after the purchase contract is paid in full.",
-    "Penalty: Civil penalty up to $1,000 per infraction, after a hearing, assessed by the Real Estate Commissioner and collected by the Attorney General.",
+    "Penalty: Civil penalty up to $1,000 per infraction, assessed by the commissioner after a hearing. Actions to recover penalties are brought by the attorney general in superior court.",
     "Pre-need: regulator is Department of Insurance and Financial Institutions.",
     "Trust: All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15% (A.R.S. 32-1391.06).",
     "Deposit timing: Within five business days. Fixed-price agreements within 21 calendar days or 15 business days, whichever is shorter.",
     "File: Annual prearranged funeral sales and trust account report, By May 1 for the prior calendar year, sworn by the owner(s).",
-    "Penalty: Reckless violation is a class 1 misdemeanor. Violator is civilly liable for three times the injured person's damages plus attorney fees.",
+    "Penalty: Reckless violation is a class 1 misdemeanor. Violator is civilly liable for three times the injured person's damages; the prevailing plaintiff gets legal costs including reasonable attorney fees.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -229,7 +229,7 @@
       "rule_id": "az-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\". Swept 2026-12-15: PASS (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -271,7 +271,7 @@
       "rule_id": "az-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\". Swept 2026-12-15: PASS (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -313,7 +313,7 @@
       "rule_id": "az-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\". Swept 2026-12-15: PASS (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -355,7 +355,7 @@
       "rule_id": "az-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\".",
+       "change_note": "Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped \"(unverified)\". Swept 2026-12-15: PASS (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

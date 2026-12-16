@@ -87,15 +87,16 @@ perpetual_care:
   reports: []
   audit_thresholds: null
   penalties:
-  - text: Civil penalty up to $1,000 per infraction, after a hearing, assessed by the Real Estate Commissioner and collected
-      by the Attorney General.
+  - text: Civil penalty up to $1,000 per infraction, assessed by the commissioner after a hearing. Actions to recover
+      penalties are brought by the attorney general in superior court.
     verified: true
     source: https://www.azleg.gov/ars/32/02194-08.htm
     id: az-pc-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from A.R.S. 32-2194.08 on azleg.gov.
+    change_note: 'Added from A.R.S. 32-2194.08 on azleg.gov. Swept 2026-12-15: fixed: "Real Estate Commissioner" -> "the
+      commissioner" (source does not name the Real Estate Commissioner); collection wording matched to 32-2194.08(B).'
   verified: true
   notes: A cemetery may voluntarily deposit up to 15% of gross price.
   confirmed_none:
@@ -150,7 +151,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-    change_note: Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped "(unverified)".
+    change_note: 'Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped "(unverified)". Swept 2026-12-15: PASS
+      (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -185,19 +187,20 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from A.R.S. 32-1391.16 on azleg.gov.
+    change_note: 'Added from A.R.S. 32-1391.16 on azleg.gov. Swept 2026-12-15: PASS.'
   audit_thresholds: DIFI examines each establishment within its first 12 months of selling, then at least every 3 years,
     at up to $520 per examiner-day (A.R.S. 32-1391.03).
   penalties:
   - text: Reckless violation is a class 1 misdemeanor. Violator is civilly liable for three times the injured person's
-      damages plus attorney fees.
+      damages; the prevailing plaintiff gets legal costs including reasonable attorney fees.
     verified: true
     source: https://www.azleg.gov/ars/32/01391-18.htm
     id: az-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from A.R.S. 32-1391.18 on azleg.gov.
+    change_note: 'Added from A.R.S. 32-1391.18 on azleg.gov. Swept 2026-12-15: fixed: attorney fees wording matched to
+      32-1391.18(B) (awarded to prevailing plaintiff).'
   verified: true
   notes: null
 sources_checked:

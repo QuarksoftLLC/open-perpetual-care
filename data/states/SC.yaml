@@ -140,7 +140,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from scstatehouse.gov 40-8-110(L).
+    change_note: 'Added from scstatehouse.gov 40-8-110(L). Swept 2026-12-15: PASS.'
   verified: true
   notes: 'Preneed cemetery merchandise: 100% of seller''s actual cost into a merchandise account within 60 days after
     contract completion (40-8-110(F)).'
@@ -177,7 +177,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2009-07-01'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.'
+    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
@@ -189,7 +190,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2009-07-01'
     verified_as_of: '2026-12-15'
-    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009.'
+    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   seller_retention: 10% of annual trust earnings for administration (32-7-20(I)); 10% of amount paid on purchaser default
     (32-7-20(K)); 10% of final-year earnings on refund (32-7-30).
@@ -211,12 +213,14 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2012-06-18'
     verified_as_of: '2026-12-15'
-    change_note: 'Added from scstatehouse.gov 32-7-50; HISTORY: 2012 Act No. 261, eff June 18, 2012.'
+    change_note: 'Added from scstatehouse.gov 32-7-50; HISTORY: 2012 Act No. 261, eff June 18, 2012. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   audit_thresholds: Department examines each provider at least once every two years.
   penalties:
-  - text: 'Violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or 6 months; over $10,000 is
-      a felony, fine at least $25,000 and/or up to 10 years, plus sales suspension of 2 to 10 years (32-7-100(A)).'
+  - text: 'Willful violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or up to 6 months; over
+      $10,000 is a felony, fine at least $25,000 and/or up to 10 years, plus for felony convictions a sales suspension
+      of 2 to 10 years by amount (32-7-100(A)).'
     per_day: null
     verified: true
     source: https://www.scstatehouse.gov/code/t32c007.php
@@ -224,7 +228,9 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2024-07-01'
     verified_as_of: '2026-12-15'
-    change_note: 'Added from scstatehouse.gov 32-7-100; HISTORY: 2024 Act No. 223, eff July 1, 2024.'
+    change_note: 'Added from scstatehouse.gov 32-7-100; HISTORY: 2024 Act No. 223, eff July 1, 2024. Swept 2026-12-15:
+      fixed: ''Violations'' -> ''Willful violations'' (source says wilfully); suspension tied to felony convictions as
+      the source says.'
     prior_version: unknown
   verified: true
   notes: null

@@ -47,7 +47,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: ks-community-crypt
     item: crypt
@@ -60,7 +61,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: ks-garden-crypt
     item: crypt
@@ -72,7 +74,8 @@ perpetual_care:
     source: https://www.ksrevisor.org/statutes/chapters/ch17/017_013_0001c.html
     retrieved: '2026-12-14'
     variant: garden
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -87,7 +90,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_month_end
@@ -99,7 +103,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 5; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 5; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   principal: No part of principal may be used except for investment.
   income: Trustee pays net income to the cemetery at least annually and reports the calculation within 30 days.
@@ -119,7 +124,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - name: Quarterly trustee report of deposits and distributions
     due:
@@ -131,7 +137,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: Secretary of State may audit any cemetery at the cemetery's expense.
   penalties:
@@ -142,8 +149,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2012-01-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 17; January 1, 2012), read
-      2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 17; January 1, 2012), read
+      2026-12-15. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - text: Failure to register with the Secretary of State, civil penalty up to $1,000.
     verified: true
@@ -152,7 +159,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 7; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - text: Failure to keep the fund 60 days after demand forfeits the cemetery corporation.
     verified: true
@@ -161,8 +169,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: '2012-01-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 20; January 1, 2012), read
-      2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 20; January 1, 2012), read
+      2026-12-15. Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: Secretary of State may charge a fee up to $30 per interment sold (K.S.A. 17-1312a(g)).
@@ -197,7 +205,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2002-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - line: merchandise
     percent: 100
@@ -208,18 +217,21 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2002-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - line: cemetery_merchandise
     percent: 50
-    description: 50% of retail price of preneed cemetery merchandise (markers, vaults, urns, undeveloped crypts).
+    description: 50% of the retail price f.o.b. to the cemetery corporation of preneed cemetery merchandise (markers,
+      vaults, urns, undeveloped lawn crypts).
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0020.html
     id: ks-pn-cemetery-merchandise
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 1; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 1; July 1), read 2026-12-15.
+      Swept 2026-12-15: fixed: unit now "retail price f.o.b. to the cemetery corporation" as printed in 16-320(e).'
     prior_version: unknown
   - line: cemetery_services
     percent: 100
@@ -230,20 +242,23 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 1; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 1; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: business_days_after_receipt
     days: 7
-    text: Funeral payments within 7 business days (30 days if the seller carries $100,000 employee dishonesty insurance).
-      Cemetery merchandise deposits within 30 days after month end.
+    text: Funeral payments within 7 business days after receipt (within 30 days after receipt if the seller carries $100,000
+      employee dishonesty insurance). Cemetery merchandise deposits within 30 days after month end (K.S.A. 16-321(e)).
     verified: true
     source: https://www.ksrevisor.org/statutes/chapters/ch16/016_003_0002.html
     id: ks-pn-deposit-deadline
     retrieved: '2026-12-14'
     effective_from: '1992-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 1992, ch. 127, sec. 1; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 1992, ch. 127, sec. 1; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS on 16-302; also: https://www.ksrevisor.gov/statutes/chapters/ch16/016_003_0021.html for the
+      cemetery merchandise 30-days-after-month-end claim.'
     prior_version: unknown
   seller_retention: Cemetery installment contracts may keep payments until 25% of the merchandise price is received.
   holders: Bank, credit union or savings and loan in a separate account; cemetery merchandise with a trustee.
@@ -261,7 +276,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2014-07-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 2; July 1), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 2; July 1), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: No dollar threshold. The Secretary of State audits cemetery merchandise trusts while auditing each
     cemetery under 17-1312a, may examine officers under oath and get trustee records (K.S.A. 16-325). No audit rule found
@@ -274,7 +290,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2006-05-25'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2006, ch. 194, sec. 14; May 25), read 2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2006, ch. 194, sec. 14; May 25), read 2026-12-15.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - text: Misuse of the cemetery merchandise trust fund is a severity level 7, nonperson felony.
     verified: true
@@ -283,8 +300,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2012-01-01'
     verified_as_of: '2026-12-15'
-    change_note: effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 8; January 1, 2012), read
-      2026-12-15.
+    change_note: 'effective_from from the History line on ksrevisor.gov (L. 2011, ch. 78, sec. 8; January 1, 2012), read
+      2026-12-15. Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: null

@@ -147,13 +147,14 @@ preneed:
     percent: 100
     description: All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no
       forfeiture (59A-49-6(A)).
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
     id: nm-pn-all
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Verified 2026-12-15 against FindLaw reprint of 59A-49-6.
+    change_note: 'Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP
+      403 Cloudflare challenge).'
   deposit_deadline: null
   seller_retention: null
   holders: 'A trustee under a written agreement between depositor and trustee; statute names no depository type (59A-49-6(B)).
@@ -171,25 +172,27 @@ preneed:
       text: As the superintendent directs by regulation or order.
     form_url: null
     cpa_audit: null
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
     id: nm-pn-report-seller-accountings
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from 59A-49-6(C), FindLaw reprint.
+    change_note: 'Added 2026-12-15 from 59A-49-6(C), FindLaw reprint. Swept 2026-12-15: source not readable (HTTP 403
+      Cloudflare challenge).'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Misdemeanor, fine $100 to $1,000; each sale and each day of noncompliance with an order is a separate offense
       (59A-49-8).
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-8/
     id: nm-pn-penalty-1
     retrieved: '2026-12-15'
-    change_note: Verified 2026-12-15 against FindLaw reprint of 59A-49-8.
+    change_note: 'Verified 2026-12-15 against FindLaw reprint of 59A-49-8. Swept 2026-12-15: source not readable (HTTP
+      403 Cloudflare challenge).'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  verified: true
+  verified: false
   notes: 59A-49-5(A) allows life insurance designed to fund funeral plans. GAO 2011 reported no NM trust rule; the statute
     does require trust.
   confirmed_none:
@@ -221,3 +224,6 @@ sources_checked:
 unverified_items:
 - NMAC rules for prearranged funeral plans (deposit deadline, audits) not read; 59A-49-6 sets no deadline.
 - 58-17-9 investment subsections (C+) not seen on FindLaw; check for unitrust/total return.
+- 'nm-pn-all: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'
+- 'nm-pn-report-seller-accountings: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'
+- 'nm-pn-penalty-1: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'

@@ -51,8 +51,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+    change_note: 'Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: nj-crypt
     item: crypt
@@ -64,8 +64,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+    change_note: 'Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: nj-niche
     item: niche
@@ -77,8 +77,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+    change_note: 'Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: nj-interment
     item: interment
@@ -91,8 +91,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-    change_note: Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+    change_note: 'Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
+      effective_from from that act. Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: nj-foundation
     item: other
@@ -104,9 +104,9 @@ perpetual_care:
     source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
     variant: foundation
-    change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the default
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''foundation'' so it no longer stacks with the default
       other rule. Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+      effective_from from that act. Swept 2026-12-15: PASS.'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -122,9 +122,9 @@ perpetual_care:
     source: https://pub.njleg.gov/bills/2014/PL15/61_.HTM
     retrieved: '2026-12-15'
     variant: transfer
-    change_note: Fixed after independent review 2026-12-14. Variant 'transfer' so it no longer stacks with the default
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''transfer'' so it no longer stacks with the default
       other rule. Re-read in P.L.2015, c.61 (current 45:27-13, approved and effective May 21, 2015, "take effect immediately");
-      effective_from from that act.
+      effective_from from that act. Swept 2026-12-15: PASS.'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -139,8 +139,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2015-05-21'
     verified_as_of: '2026-12-15'
-    change_note: Re-read in P.L.2015, c.61 (45:27-13d), effective May 21, 2015; same text in N.J.A.C. 13:44J-5.3(c) read
-      on Cornell LII.
+    change_note: 'Re-read in P.L.2015, c.61 (45:27-13d), effective May 21, 2015; same text in N.J.A.C. 13:44J-5.3(c) read
+      on Cornell LII. Swept 2026-12-15: PASS.'
     prior_version: unknown
   principal: Irrevocable trust. Capital gains are not income and stay in principal unless Board rules say otherwise (N.J.S.A.
     45:27-12b,e).
@@ -166,9 +166,9 @@ perpetual_care:
   audit_thresholds: None in statute. The Board may demand a supplemental report, order an investigation and examine books
     (N.J.S.A. 45:27-15a).
   penalties:
-  - text: The Board may sue in Superior Court for a receiver, injunction or other relief (N.J.S.A. 45:27-38), and the
-      Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the Cemetery Board (45:1-3.1). Penalty amounts in 45:1-25
-      not read (FindLaw returned 403).
+  - text: The Board may sue in Superior Court for a receiver, injunction or other relief (N.J.S.A. 45:27-38). The act
+      and its regulations are enforced under P.L.1978, c.73 (N.J.S.A. 45:1-14 et seq.). Penalty amounts are not stated
+      in this source.
     per_day: null
     verified: true
     source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
@@ -176,7 +176,10 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from P.L.2003, c.261 sections 38-39 on pub.njleg.gov.
+    change_note: 'Added from P.L.2003, c.261 sections 38-39 on pub.njleg.gov. Swept 2026-12-15: fixed: removed the name
+      ''Uniform Enforcement Act'' and the 45:1-25/FindLaw cite, neither is in the source; cited P.L.1978, c.73 as the
+      source does. Independent check 2026-12-15: removed the 45:1-3.1 attribution (that section is P.L.1974 c.46). Now
+      uses the source''s own enforcement sentence.'
   verified: true
   notes: Statutes read from enacted session laws on pub.njleg.gov (P.L.2003 c.261; P.L.2015 c.61) and N.J.A.C. 13:44J-5.3
     on Cornell LII (amended eff. 2020-10-05), 2026-12-15.
@@ -214,7 +217,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2005-04-04'
     verified_as_of: '2026-12-14'
-    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.'
+    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005. Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
@@ -226,7 +229,7 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2005-04-04'
     verified_as_of: '2026-12-14'
-    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005.'
+    change_note: 'Cornell LII notes: 13:36-11.12 amended by R.2005 d.100, effective 4/4/2005. Swept 2026-12-15: PASS.'
     prior_version: unknown
   seller_retention: None. No provider may use principal or interest before death (N.J.A.C. 13:36-11.12(e)); pooled-trust
     trustee commissions are disclosed (13:36-11.7).
@@ -252,12 +255,13 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2019-06-03'
     verified_as_of: '2026-12-15'
-    change_note: Added from N.J.A.C. 13:36-11.16 on Cornell LII; notes show amended by 51 N.J.R. 880(b), effective 6/3/2019.
+    change_note: 'Added from N.J.A.C. 13:36-11.16 on Cornell LII; notes show amended by 51 N.J.R. 880(b), effective 6/3/2019.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: No periodic state report found in 13:36-11.12.
   penalties:
-  - text: The Uniform Enforcement Act (N.J.S.A. 45:1-14 ff.) applies to the State Board of Mortuary Science (45:1-3.1).
-      Penalty amounts in 45:1-25 not read (FindLaw returned 403).
+  - text: P.L.1978, c.73 (N.J.S.A. 45:1-14 et seq.) applies to the State Board of Mortuary Science of New Jersey (45:1-3.1).
+      Penalty amounts are not stated in this source.
     per_day: null
     verified: true
     source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
@@ -265,7 +269,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: From 45:1-3.1 as set out in P.L.2003, c.261 sec. 39 on pub.njleg.gov.
+    change_note: 'From 45:1-3.1 as set out in P.L.2003, c.261 sec. 39 on pub.njleg.gov. Swept 2026-12-15: fixed: removed
+      the name ''Uniform Enforcement Act'' and the 45:1-25/FindLaw cite, neither is in the source.'
   verified: true
   notes: Purchaser must get evidence a funeral trust was set up, unless a pooled trust notifies them. Trustee sends periodic
     statements, which the provider forwards (13:36-11.10); pooled trusts send at least yearly (13:36-11.7).

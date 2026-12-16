@@ -4,6 +4,13 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Source-match check of research pass 2. An independent checker graded 40 random new or changed rules:
+  31 of 37 readable passed (84%). In most failures the numbers were right but the text cited sections the linked
+  source doesn't contain. 8 sweep agents then re-read all 267 new or changed rules against their own source: about 70
+  were reworded to say only what the source says, no amount or date changed, and 43 whose reprint refused us were set
+  back to unverified (9 of those re-verified on official TX and AK sites). A second independent checker graded a fresh
+  random 40: 38 of 39 readable passed (97.4%), and the one miss (an NJ cite) is fixed. Reports in docs/checks/.
+  Coverage is now 89% filled and checked (1,072 of 1,202), with 44 states core-ready.
 - 2026-12-15 Research pass 2. 20 research agents, 2 or 3 states each, read statute and rule text (official
   legislature and regulator sites first, labeled reprints as fallback, stopping at any 403 or login wall). Fields
   filled and checked go from 55% to 93% (1,118 of 1,202), and states with the core numbers from 34 to 47. 35 states are
@@ -15,7 +22,7 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   now uses the 2023 rule with a warning. IL cemetery report corrected from 75 to 74 days (March 15). Nine in-place
   corrections are logged below, and the rest of the lock is re-pinned with --rebaseline. Still short: AL, AR, IL, DC
   and WI, where the statute text wouldn't load for us.
-- 2026-12-15 Sources we couldn't fetch ourselves, read by Wendy in Dave's browser at his request (one page at a
+- 2026-12-15 Sources we couldn't fetch ourselves, read by a person in a normal browser (one page at a
   time, 32+ s apart, stopped at any login wall). All are unofficial reprints or regulator compilations, noted in
   each change_note. AK pre-need trust (100% within 5 days) checked. AK has no state perpetual care percentage
   (AS 10.30.070 bylaws only). AR late-deposit penalty ($10/day, 20-17-1016(c)) and pre-need late-fee penalty
@@ -86,6 +93,19 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
   `unverified_items` for what's still open.
 
 ## Corrections
+- 2026-12-15 CORRECTION WV/preneed/reports/wv-pn-report-biennial@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION SD/preneed/reports/sd-pn-report-annual-registration@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION OK/preneed/reports/ok-pn-report-prepaid-funeral-annual-report@2025-11-01: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION OK/perpetual_care/reports/ok-pc-report-perpetual-care-annual-report@2023-11-01: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION NH/perpetual_care/reports/nh-pc-report-copy-of-annual-financial-report-to-the-a@1994-08-07: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION MI/preneed/reports/mi-pn-report-annual-cpa-report-on-escrowed-funds@2005-01-01: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION MI/perpetual_care/reports/mi-pc-report-annual-endowment-and-perpetual-care-trus@2010-12-21: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION IL/perpetual_care/reports/il-pc-report-illinois-cemetery-care-act-annual-report@2002-01-01: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION HI/preneed/reports/hi-pn-report-audited-financial-statement@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION HI/preneed/reports/hi-pn-report-actuarial-study@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION HI/perpetual_care/reports/hi-pc-report-actuarial-study@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION GA/perpetual_care/reports/ga-pc-report-trustee-annual-financial-report-to-the-s@2005-06-08: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
+- 2026-12-15 CORRECTION AL/preneed/reports/al-pn-report-annual-activity@unknown: Source-match sweep 2026-12-15: report name or due text reworded to say only what the cited source says. Due date unchanged.
 - 2026-12-15 LOCK REBASELINE (695 versions): Research pass 2 (20 agents, 2026-12-15): 134 rule versions moved from @unknown to the effective date printed in the source's history line, 93 new rules from statute text, ND and SD perpetual care deadlines replaced by confirmed_none (the law sets no day count). Nine in-place corrections are logged separately above.
 - 2026-12-15 CORRECTION NV/perpetual_care/reports/nv-pc-report-annual-financial-statement-to-the-admini@unknown: Due text corrected: NRS 452.160(3) sets no due date.
 - 2026-12-15 CORRECTION IN/perpetual_care/deposit_deadline/in-pc-deposit-deadline@unknown: Deadline set to 30 days after the end of the month payment was received (IC 23-14-48-3(b), 2020 State Board compilation).
@@ -102,6 +122,61 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 - 2026-12-14 LOCK REBASELINE (576 versions): Pre-publication. Fingerprint now also covers variant, months, retention, per-rule deposit deadlines, penalty report_id and section status. Same commit applies the independent review fixes listed under Unreleased.
 
 ## Golden rebases
+- 2026-12-15 AR: Wording only: source notes reworded.
+- 2026-12-15 AK: Wording only: source notes reworded.
+- 2026-12-15 NJ: Source-match sweep 2026-12-15: wording only.
+- 2026-12-15 IL: Source-match sweep 2026-12-15: wording only.
+- 2026-12-15 WY: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 WV: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 WI: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 WA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 VT: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 VA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 UT: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 TX: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 TN: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 SD: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 SC: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 RI: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 PA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 OR: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 OK: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 OH: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NY: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NV: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NM: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NJ: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NH: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NE: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 ND: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 NC: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MT: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MS: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MO: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MN: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MI: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 ME: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MD: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 MA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 LA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 KY: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 KS: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 IN: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 IL: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 ID: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 IA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 HI: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 GA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 FL: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 DE: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 DC: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 CT: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 CO: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 CA: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 AZ: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 AR: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 AL: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
+- 2026-12-15 AK: Source-match sweep 2026-12-15: wording and verified flags. No amounts changed.
 - 2026-12-15 WY: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
 - 2026-12-15 WV: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
 - 2026-12-15 WI: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
@@ -153,10 +228,10 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 - 2026-12-15 AR: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
 - 2026-12-15 AL: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
 - 2026-12-15 AK: Research pass 2 (2026-12-15): rules filled, corrected or dated from statute text. See CHANGELOG.
-- 2026-12-15 WY: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
-- 2026-12-15 IL: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
-- 2026-12-15 AR: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
-- 2026-12-15 AK: Wendy's browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 WY: Browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 IL: Browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 AR: Browser reads (2026-12-15): rules checked or added. See CHANGELOG.
+- 2026-12-15 AK: Browser reads (2026-12-15): rules checked or added. See CHANGELOG.
 - 2026-12-15 WY: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
 - 2026-12-15 WV: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.
 - 2026-12-15 WI: Start-date migration (2026-12-15): rule keys @base to @unknown, verified_as_of in traces, warning for dates before a rule's check date. No amounts changed.

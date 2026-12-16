@@ -84,9 +84,9 @@
     "Pre-need: regulator is Kansas Secretary of State; Kansas State Board of Mortuary Arts.",
     "Trust: All money paid under a prearranged funeral agreement is deposited.",
     "Trust: All money paid for funeral merchandise such as caskets and vaults is deposited.",
-    "Trust: 50% of retail price of preneed cemetery merchandise (markers, vaults, urns, undeveloped crypts).",
+    "Trust: 50% of the retail price f.o.b. to the cemetery corporation of preneed cemetery merchandise (markers, vaults, urns, undeveloped lawn crypts).",
     "Trust: 100% of retail price of preneed burial products or services.",
-    "Deposit timing: Funeral payments within 7 business days (30 days if the seller carries $100,000 employee dishonesty insurance). Cemetery merchandise deposits within 30 days after month end.",
+    "Deposit timing: Funeral payments within 7 business days after receipt (within 30 days after receipt if the seller carries $100,000 employee dishonesty insurance). Cemetery merchandise deposits within 30 days after month end (K.S.A. 16-321(e)).",
     "File: Quarterly cemetery merchandise report to trustee and Secretary of State, Within 30 days after each quarter end.",
     "Penalty: Violations are misdemeanors fined $100 to $500; misappropriation of $25,000 or more is a level 7 felony.",
     "Penalty: Misuse of the cemetery merchandise trust fund is a severity level 7, nonperson felony.",
@@ -104,7 +104,7 @@
       "rule_id": "ks-lot",
       "status": "on_time",
       "trace": {
-       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -143,7 +143,7 @@
       "rule_id": "ks-community-crypt",
       "status": "pending",
       "trace": {
-       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -182,7 +182,7 @@
       "rule_id": "ks-niche",
       "status": "pending",
       "trace": {
-       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15.",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2014, ch. 118, sec. 4; July 1), read 2026-12-15. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -234,7 +234,7 @@
       "rule_id": "ks-pn-services",
       "status": "overdue",
       "trace": {
-       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15. Swept 2026-12-15: PASS.",
        "effective_from": "2002-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -271,7 +271,7 @@
       "rule_id": "ks-pn-merchandise",
       "status": "on_time",
       "trace": {
-       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15.",
+       "change_note": "effective_from from the History line on ksrevisor.gov (L. 2002, ch. 106, sec. 1; July 1), read 2026-12-15. Swept 2026-12-15: PASS.",
        "effective_from": "2002-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",

@@ -53,8 +53,8 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial;
-      the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated
-      request).
+      the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused
+      our automated request).
   deposit_deadline:
     kind: days_after_receipt
     days: 5
@@ -66,8 +66,8 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial;
-      the official text is the Alaska Statutes). Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated
-      request).
+      the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused
+      our automated request).
   seller_retention: None. A separate consultation or arrangement fee is allowed if disclosed (AS 45.50.471(b)(24)).
   holders: Federally insured financial institution named as trustee, separate trust in the buyer's name (AS 45.50.471(b)(24)).
   income: Accrued interest stays in the trust and goes with the principal to the buyer or estate (AS 45.50.471(b)(24)).
@@ -80,21 +80,25 @@ preneed:
   - text: Civil penalty of $1,000 to $25,000 per violation of AS 45.50.471, recovered by the Attorney General (AS 45.50.551(b)).
     per_day: null
     verified: true
-    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.501&secEnd=45.50.551
+    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
     id: ak-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read AS 45.50.551 on akleg.gov (official) 2026-12-15.
+    change_note: 'Read AS 45.50.551 on akleg.gov (official) 2026-12-15. Swept 2026-12-15: not readable (akleg.gov connection
+      failed/timed out, no HTTP response; earlier check got 403). Re-sourced 2026-12-15 to akleg.gov (AS 45.50.551(b)):
+      PASS.'
   - text: Up to $50,000 per violation of an injunction issued under AS 45.50.501 (AS 45.50.551(a)).
     per_day: null
     verified: true
-    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.501&secEnd=45.50.551
+    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
     id: ak-pn-penalty-2
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read AS 45.50.551 on akleg.gov (official) 2026-12-15.
+    change_note: 'Read AS 45.50.551 on akleg.gov (official) 2026-12-15. Swept 2026-12-15: not readable (akleg.gov connection
+      failed/timed out, no HTTP response; earlier check got 403). Re-sourced 2026-12-15 to akleg.gov (AS 45.50.551(a)):
+      PASS.'
   verified: true
   notes: Arrangements that are insurance contracts fall under AS 21. Source is the Division of CBPL mortuary statutes
     PDF.
@@ -113,4 +117,5 @@ sources_checked:
 - https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
 - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.501&secEnd=45.50.551
 - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=10.30.070&secEnd=10.30.150
+- https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
 unverified_items: []

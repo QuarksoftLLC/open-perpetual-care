@@ -38,7 +38,7 @@ perpetual_care:
     effective_from: '1994-02-01'
     verified_as_of: '2026-12-14'
     change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
-      Department of State PDF).'
+      Department of State PDF). Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: pa-crypt
     item: crypt
@@ -54,7 +54,7 @@ perpetual_care:
     effective_from: '1994-02-01'
     verified_as_of: '2026-12-14'
     change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
-      Department of State PDF).'
+      Department of State PDF). Swept 2026-12-15: PASS.'
     prior_version: unknown
   - id: pa-niche
     item: niche
@@ -70,7 +70,7 @@ perpetual_care:
     effective_from: '1994-02-01'
     verified_as_of: '2026-12-14'
     change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
-      Department of State PDF).'
+      Department of State PDF). Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: other
@@ -83,7 +83,7 @@ perpetual_care:
     effective_from: '1994-02-01'
     verified_as_of: '2026-12-14'
     change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
-      Department of State PDF).'
+      Department of State PDF). Swept 2026-12-15: PASS.'
     prior_version: unknown
   principal: Held by a qualified trustee for perpetual care, maintenance and repair of the cemetery.
   income: An institutional trustee pays net income to the cemetery company semiannually.
@@ -182,32 +182,35 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2008-07-12'
     verified_as_of: '2026-12-14'
-    change_note: 'effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).'
+    change_note: 'effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   - line: cemetery_merchandise
     percent: 70
     wholesale_multiple: null
     description: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale price
       into a merchandise trust fund.
-    verified: true
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-merchandise
     retrieved: '2026-12-15'
     effective_from: '1964-01-01'
     verified_as_of: '2026-12-15'
-    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment.'
+    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment. Swept
+      2026-12-15: source not readable (palegis.us HTTP 403); values unchanged, verified set false.'
     prior_version: unknown
   - line: cemetery_services
     percent: 70
     wholesale_multiple: null
     description: Same 70% rule applies to personal services sold for future need.
-    verified: true
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-services
     retrieved: '2026-12-15'
     effective_from: '1964-01-01'
     verified_as_of: '2026-12-15'
-    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment.'
+    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment. Swept
+      2026-12-15: source not readable (palegis.us HTTP 403); values unchanged, verified set false.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
@@ -239,34 +242,36 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2008-07-12'
     verified_as_of: '2026-12-14'
-    change_note: 'effective_from: 49 Pa. Code 13.224 last amended eff. 2008-07-12 (Cornell LII).'
+    change_note: 'effective_from: 49 Pa. Code 13.224 last amended eff. 2008-07-12 (Cornell LII). Swept 2026-12-15: PASS.'
     prior_version: unknown
   - name: Merchandise trust fund financial report to the orphans court (trustee, 70% sellers)
     due:
       kind: other
       text: Every two years, before December 1 (Act 459 sec. 6, 63 P.S. 480.6).
-    verified: true
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-report-merchandise-trust-orphans-court
     retrieved: '2026-12-15'
     effective_from: '1964-01-01'
     verified_as_of: '2026-12-15'
-    change_note: Added from official Act 459 of 1963 PDF (palegis.us).
+    change_note: 'Added from official Act 459 of 1963 PDF (palegis.us). Swept 2026-12-15: source not readable (palegis.us
+      HTTP 403); values unchanged, verified set false.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
   - text: 'Knowing violation or failure to deposit: misdemeanor, fine $500 to $1,000, up to one year in prison, or both;
       responsible corporate officer serves any prison term (Act 459 sec. 10, 63 P.S. 480.10).'
     per_day: null
-    verified: true
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: '1964-01-01'
     verified_as_of: '2026-12-15'
-    change_note: Added from official Act 459 of 1963 PDF.
+    change_note: 'Added from official Act 459 of 1963 PDF. Swept 2026-12-15: source not readable (palegis.us HTTP 403);
+      values unchanged, verified set false.'
     prior_version: unknown
-  verified: true
+  verified: false
   notes: Commonwealth Court held in 1985 funeral directors may not use the 70% route (secondary lead, unverified).
   confirmed_none:
     audit_thresholds:
@@ -295,4 +300,9 @@ unverified_items:
   calculation.'
 - Whether insurance-funded prepaid funeral contracts are allowed (63 P.S. 479.13(c)); not in Act 459 or 13.224.
 - 'Unitrust: check 20 Pa.C.S. Chapter 81 for a cemetery-trust unitrust option.'
+- 'pa-pn-cemetery-merchandise: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
+- 'pa-pn-cemetery-services: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
+- 'pa-pn-report-merchandise-trust-orphans-court: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP
+  403)'
+- 'pa-pn-penalty-1: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
 notes: null

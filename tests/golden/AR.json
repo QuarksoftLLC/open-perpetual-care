@@ -224,7 +224,7 @@
       "rule_id": "ar-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -261,7 +261,7 @@
       "rule_id": "ar-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -298,7 +298,7 @@
       "rule_id": "ar-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -335,7 +335,7 @@
       "rule_id": "ar-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

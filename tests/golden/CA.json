@@ -100,7 +100,7 @@
       "rule_id": "ca-grave",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau's 2023 compilation, which prints the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).",
        "effective_from": "2024-01-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -117,7 +117,7 @@
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
        "retrieved": "2026-12-14",
        "rule": "ca-grave@2024-01-01",
-       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
         "Health and Safety Code Section 8738",
         "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
@@ -138,7 +138,7 @@
       "rule_id": "ca-crypt",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau's 2023 compilation, which prints the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).",
        "effective_from": "2024-01-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -155,7 +155,7 @@
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $250.00 = $250.00) = $1,200.00",
        "retrieved": "2026-12-14",
        "rule": "ca-crypt@2024-01-01",
-       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
         "Health and Safety Code Section 8738",
         "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
@@ -176,7 +176,7 @@
       "rule_id": "ca-niche",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau's 2023 compilation, which prints the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).",
        "effective_from": "2024-01-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -193,7 +193,7 @@
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $150.00 = $150.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
        "rule": "ca-niche@2024-01-01",
-       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
         "Health and Safety Code Section 8738",
         "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
@@ -214,7 +214,7 @@
       "rule_id": "ca-scattering",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau's 2023 compilation, which prints the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).",
        "effective_from": "2024-01-01",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
@@ -231,7 +231,7 @@
        "math": "greater of (10% x $500.00 = $50.00, minimum $150.00 = $150.00) = $150.00",
        "retrieved": "2026-12-14",
        "rule": "ca-scattering@2024-01-01",
-       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
         "Health and Safety Code Section 8738",
         "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
@@ -497,7 +497,7 @@
       "rule_id": "ca-grave",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.",
+       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed in the source.",
        "effective_from": "2023-01-01",
        "effective_to": "2024-01-01",
        "evaluated_on": "2023-08-01",
@@ -535,7 +535,7 @@
       "rule_id": "ca-grave",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.",
+       "change_note": "H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau's 2023 compilation, which prints the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).",
        "effective_from": "2024-01-01",
        "effective_to": null,
        "evaluated_on": "2024-03-01",
@@ -552,7 +552,7 @@
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $250.00 = $250.00) = $500.00",
        "retrieved": "2026-12-14",
        "rule": "ca-grave@2024-01-01",
-       "source": "https://california.public.law/codes/ca_health_and_safety_code_section_8738",
+       "source": "https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf",
        "statutes": [
         "Health and Safety Code Section 8738",
         "Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)",
@@ -573,7 +573,7 @@
       "rule_id": "ca-grave",
       "status": "n/a",
       "trace": {
-       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation.",
+       "change_note": "H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01. Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed in the source.",
        "effective_from": "2023-01-01",
        "effective_to": "2024-01-01",
        "evaluated_on": "2022-08-01",

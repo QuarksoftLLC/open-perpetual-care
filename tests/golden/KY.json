@@ -98,7 +98,7 @@
       "rule_id": "ky-grave",
       "status": "on_time",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -136,7 +136,7 @@
       "rule_id": "ky-mausoleum-crypt",
       "status": "pending",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -174,7 +174,7 @@
       "rule_id": "ky-niche",
       "status": "pending",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -225,7 +225,7 @@
       "rule_id": "ky-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -265,7 +265,7 @@
       "rule_id": "ky-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -305,7 +305,7 @@
       "rule_id": "ky-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -345,7 +345,7 @@
       "rule_id": "ky-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -456,7 +456,7 @@
       "rule_id": "ky-mausoleum-crypt",
       "status": "overdue",
       "trace": {
-       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-02-10",
@@ -494,7 +494,7 @@
       "rule_id": "ky-underground-crypt",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default crypt rule. 2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default crypt rule. 2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-02-10",
@@ -542,7 +542,7 @@
       "rule_id": "ky-pn-cemetery-merchandise",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Own deadline, six months from contract. 2026-12-15: effective_from from the KRS 367.954 \"Effective\" line on apps.legislature.ky.gov.",
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline, six months from contract. 2026-12-15: effective_from from the KRS 367.954 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
        "effective_from": "2024-04-05",
        "effective_to": null,
        "evaluated_on": "2026-02-10",

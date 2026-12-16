@@ -119,7 +119,7 @@ perpetual_care:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.153
     id: fl-pc-penalty-1
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from Fla. Stat. 497.153 on flsenate.gov.
+    change_note: 'Added 2026-12-15 from Fla. Stat. 497.153 on flsenate.gov. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   verified: true
@@ -223,7 +223,7 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.153
     id: fl-pn-penalty-1
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from Fla. Stat. 497.153 on flsenate.gov.
+    change_note: 'Added 2026-12-15 from Fla. Stat. 497.153 on flsenate.gov. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   verified: true

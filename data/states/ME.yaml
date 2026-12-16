@@ -38,7 +38,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Confirmed against official 13 MRSA 1306 text on legislature.maine.gov.
+    change_note: 'Confirmed against official 13 MRSA 1306 text on legislature.maine.gov. Swept 2026-12-15: PASS.'
   principal: null
   income: Fund income must be devoted to maintenance of the cemetery (13 MRSA 1306).
   unitrust: null
@@ -46,8 +46,8 @@ perpetual_care:
   reports: []
   audit_thresholds: null
   penalties:
-  - text: Violating chapter 83 on the establishment, maintenance or operation of a cemetery is a Class E crime, fine $100
-      to $500 (13 MRSA 1035), enforced by indictment in Superior Court (13 MRSA 1036).
+  - text: Failing to comply with chapter 83 on the establishment, maintenance or operation of a cemetery, community mausoleum,
+      crematory or columbarium is a Class E crime, fine $100 to $500 (13 MRSA 1035).
     per_day: null
     verified: true
     source: https://www.legislature.maine.gov/statutes/13/title13sec1035.html
@@ -55,7 +55,9 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from official 13 MRSA 1035-1036 text.
+    change_note: 'Added from official 13 MRSA 1035-1036 text. Swept 2026-12-15: fixed: removed the 13 MRSA 1036 indictment/Superior
+      Court claim (not in the cited 1035 page; 1036 actually says fines "may be recovered or enforced by indictment",
+      see https://www.legislature.maine.gov/statutes/13/title13sec1036.html); facility list matched to 1035.'
   verified: true
   notes: Chapter 83 (13 MRSA 1031-1386) names no state regulator for the fund. 13 MRSA 1348-1349 add a separate 30% fund
     for community mausoleum crypts, held by the cemetery treasurer as custodian.
@@ -146,7 +148,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  - text: Violating the prearranged funeral plan rules is a Class E crime, plus board discipline (32 MRSA 1401(6)).
+  - text: Violating 32 MRSA 1401 (prearranged funeral or burial plans) is a Class E crime. Other prosecution and disciplinary
+      action under the chapter are not precluded (32 MRSA 1401(6)).
     per_day: null
     verified: true
     source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
@@ -154,7 +157,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from official 32 MRSA 1401(6) text.
+    change_note: 'Added from official 32 MRSA 1401(6) text. Swept 2026-12-15: fixed: "plus board discipline" reworded
+      to what 1401(6) says (does not preclude disciplinary actions).'
   verified: true
   notes: No periodic report found in the statute. Records open to board inspectors.
   confirmed_none:

@@ -97,14 +97,15 @@ perpetual_care:
   audit_thresholds: null
   penalties:
   - id: wa-pc-penalty-1
-    text: 'Lending fund money to officers, directors, trustees, relatives or the cemetery: class C felony for the approving
-      officer and the borrower (RCW 68.44.060).'
+    text: 'Making or receiving a loan in violation of RCW 68.44.030: class C felony for each director or officer who authorizes
+      or consents and for the borrower (RCW 68.44.060).'
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.060
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from RCW 68.44 on app.leg.wa.gov (official).
+    change_note: 'Added from RCW 68.44 on app.leg.wa.gov (official). Swept 2026-12-15: fixed: removed the list of prohibited
+      borrowers (officers, directors, trustees, relatives, the cemetery), which is in RCW 68.44.030, not the cited 68.44.060.'
   verified: true
   notes: null
   confirmed_none:
@@ -183,7 +184,7 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.090
     id: wa-pn-report-prearrangement-trust-fund-financial-report
     retrieved: '2026-12-15'
-    change_note: Added from RCW 68.46.090 on app.leg.wa.gov (official).
+    change_note: 'Added from RCW 68.46.090 on app.leg.wa.gov (official). Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: No dollar threshold. CPA audit only if the board requires it for good cause. Board may exempt sellers
@@ -197,7 +198,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from RCW 68.46.030 on app.leg.wa.gov (official).
+    change_note: 'Added from RCW 68.46.030 on app.leg.wa.gov (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: Funeral home pre-need (RCW 18.39) was not researched in this pass.
   confirmed_none:

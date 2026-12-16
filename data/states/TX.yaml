@@ -40,12 +40,13 @@ perpetual_care:
     basis: gross_price
     per_sqft: 1.75
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
     effective_from: '2003-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
-      ch 562, eff. Sept. 1, 2003).
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(1)): PASS.'
     prior_version: unknown
   - id: tx-crypt
     item: crypt
@@ -55,12 +56,13 @@ perpetual_care:
     basis: gross_price
     min_amount: 105
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
     effective_from: '2003-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
-      ch 562, eff. Sept. 1, 2003).
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.'
     prior_version: unknown
   - id: tx-crypt-inner
     variant: inner
@@ -70,10 +72,11 @@ perpetual_care:
     basis: gross_price
     min_amount: 60
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
-    change_note: Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
-      ch 562, eff. Sept. 1, 2003).
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.'
     effective_from: '2003-09-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -84,25 +87,27 @@ perpetual_care:
     basis: gross_price
     min_amount: 35
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
     effective_from: '2003-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
-      ch 562, eff. Sept. 1, 2003).
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(3)): PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
     text: Not later than the 20th day after the end of the month the purchase agreement is paid in full.
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
     id: tx-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: '1993-09-01'
-    verified_as_of: '2026-12-14'
-    change_note: Rechecked on the official TCSS text of HSC 712.029(c); effective_from from its last amendment (Acts 1993
-      ch 634, eff. Sept. 1, 1993).
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.029(c); effective_from from its last amendment (Acts
+      1993 ch 634, eff. Sept. 1, 1993). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged,
+      verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.029(c)): PASS.'
     prior_version: unknown
   principal: Principal may not be reduced voluntarily and must remain inviolable, kept separate from operating funds (712.021(b)).
   income: Distributions may be used only for perpetual care under the fund instrument (712.025). Net income method by
@@ -130,8 +135,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '1993-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Due date confirmed from HSC 712.041(c) on the official TCSS site; effective_from from its history (Acts
-      1993 ch 634, eff. Sept. 1, 1993).
+    change_note: 'Due date confirmed from HSC 712.041(c) on the official TCSS site; effective_from from its history (Acts
+      1993 ch 634, eff. Sept. 1, 1993). Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
@@ -143,7 +148,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2017-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Read HSC 712.0441 on the official TCSS site; last amended Acts 2017 ch 110, eff. Sept. 1, 2017.
+    change_note: 'Read HSC 712.0441 on the official TCSS site; last amended Acts 2017 ch 110, eff. Sept. 1, 2017. Swept
+      2026-12-15: PASS.'
     prior_version: unknown
   - text: Class A misdemeanor to represent a plot as under perpetual care before a fund exists; misappropriating a fund
       is punished as Penal Code 32.45 (712.048).
@@ -154,7 +160,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2011-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Read HSC 712.048 on the official TCSS site; last amended Acts 2011, eff. Sept. 1, 2011.
+    change_note: 'Read HSC 712.048 on the official TCSS site; last amended Acts 2011, eff. Sept. 1, 2011. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   verified: true
   notes: Department lists Monthly Trust Requirement Recapitulations among perpetual care forms.
@@ -189,30 +196,32 @@ preneed:
     description: Seller may keep half of each payment until it has kept 10% of the contract price. The rest is trusted.
       Without a contract price the calculator uses 90%.
     verified: true
-    source: https://texas.public.law/statutes/tex._fin._code_section_154.252
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
     id: tx-pn-all
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     retention:
       share_percent: 50
       cap_percent: 10
-    change_note: Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped
+    change_note: 'Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped
       at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699,
-      eff. Sept. 1, 2001).
+      eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set
+      false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.'
     effective_from: '2001-09-01'
-    verified_as_of: '2026-12-14'
+    verified_as_of: '2026-12-15'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
     text: Not later than the 30th day after collection.
     verified: true
-    source: https://texas.public.law/statutes/tex._fin._code_section_154.253
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
     id: tx-pn-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: '2013-09-01'
-    verified_as_of: '2026-12-14'
-    change_note: Rechecked on official TCSS 154.253; effective_from from last amendment (Acts 2013 ch 39, eff. Sept. 1,
-      2013).
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on official TCSS 154.253; effective_from from last amendment (Acts 2013 ch 39, eff. Sept.
+      1, 2013). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced
+      2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.253(a)): PASS.'
     prior_version: unknown
   seller_retention: Half of each payment until the seller has kept 10% of the contract price (154.252).
   holders: Texas financial institution in a federally insured interest-bearing restricted account, or in trust with a
@@ -238,8 +247,9 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2020-05-07'
     verified_as_of: '2026-12-15'
-    change_note: Verified March 1 in 7 TAC 25.13(b) (Cornell LII reprint); effective_from from its latest amendment, eff.
-      5/7/2020.
+    change_note: 'Verified March 1 in 7 TAC 25.13(b) (Cornell LII reprint); effective_from from its latest amendment,
+      eff. 5/7/2020. Swept 2026-12-15: fixed: Fin. Code 154.052 cite not in source; kept, also: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+      for 154.052.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
@@ -251,7 +261,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '2003-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Read Fin. Code 154.406 on the official TCSS site; last amended eff. Sept. 1, 2003.
+    change_note: 'Read Fin. Code 154.406 on the official TCSS site; last amended eff. Sept. 1, 2003. Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   - text: Criminal fine $100 to $500 and/or 1 to 6 months jail per violation (154.401); failing to deposit or improper
       withdrawal punished as Penal Code 32.45 (154.402).
@@ -262,7 +273,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: '1997-09-01'
     verified_as_of: '2026-12-15'
-    change_note: Read Fin. Code 154.401-.402 on the official TCSS site; Acts 1997 ch 1008, eff. Sept. 1, 1997, not amended.
+    change_note: 'Read Fin. Code 154.401-.402 on the official TCSS site; Acts 1997 ch 1008, eff. Sept. 1, 1997, not amended.
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   verified: true
   notes: Insurance-funded contracts have a separate annual report form.

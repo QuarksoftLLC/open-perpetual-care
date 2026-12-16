@@ -104,7 +104,7 @@ perpetual_care:
   audit_thresholds: No size threshold. Every cemetery company files an independent CPA agreed-upon procedures report on
     receipts each year (54.1-2324(B)).
   penalties:
-  - text: Sanctions under Title 54.1 ch. 1 and 2 and license action (54.1-2314). Willful violation is a Class 1 misdemeanor.
+  - text: Sanctions under Title 54.1 ch. 1 and 2 and in 54.1-2314, 2317 and 2326. Willful violation is a Class 1 misdemeanor.
       Violating 54.1-2317, 2319, 2321 or 2322 with intent to defraud is a Class 6 felony.
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2342/
@@ -112,7 +112,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 54.1-2342 on the official Virginia LIS site.
+    change_note: 'Added from 54.1-2342 on the official Virginia LIS site. Swept 2026-12-15: fixed: removed "license action"
+      label for 54.1-2314 (not in 54.1-2342); listed 2314, 2317, 2326 as printed.'
   verified: true
   notes: No additional deposit on resale of the same grave, crypt or niche (54.1-2320).
 preneed:
@@ -201,14 +202,15 @@ preneed:
     preneed receipts each year (54.1-2333(B)).
   penalties:
   - text: 'Cemetery preneed: willful violation is a Class 1 misdemeanor; violating 54.1-2325 or 2326 with intent to defraud
-      is a Class 6 felony, plus license sanctions.'
+      is a Class 6 felony, plus sanctions under Title 54.1 ch. 1 and 2.'
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2342/
     id: va-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from 54.1-2342 on the official Virginia LIS site. Funeral preneed penalties not read.
+    change_note: 'Added from 54.1-2342 on the official Virginia LIS site. Funeral preneed penalties not read. Swept 2026-12-15:
+      fixed: "license sanctions" -> "sanctions under Title 54.1 ch. 1 and 2" as printed in 54.1-2342.'
   verified: true
   notes: Funeral preneed trust funds are exempt from levy and garnishment (54.1-2823).
 sources_checked:

@@ -37,14 +37,14 @@ perpetual_care:
     per_sqft: 1
     flat_amount: null
     cap: null
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
-      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
-      pass 2).'
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read by a person in a normal browser on 2026-12-15 (the site
+      refused our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99"
+      (research pass 2). Swept 2026-12-15: unreadable (FindLaw returned HTTP 403); values unchanged.'
     effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -58,14 +58,14 @@ perpetual_care:
     per_sqft: null
     flat_amount: null
     cap: null
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
-      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
-      pass 2).'
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read by a person in a normal browser on 2026-12-15 (the site
+      refused our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99"
+      (research pass 2). Swept 2026-12-15: unreadable (FindLaw returned HTTP 403); values unchanged.'
     effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -79,14 +79,14 @@ perpetual_care:
     per_sqft: null
     flat_amount: null
     cap: null
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
-      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave''s browser by Wendy on 2026-12-15 (the site refused
-      our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99" (research
-      pass 2).'
+      Justia''s 2025 text of 760 ILCS 100/4 (unofficial). Read by a person in a normal browser on 2026-12-15 (the site
+      refused our automated request). effective_from 1999-06-01 from Justia s4 history line "Source: P.A. 91-7, eff. 6-1-99"
+      (research pass 2). Swept 2026-12-15: unreadable (FindLaw returned HTTP 403); values unchanged.'
     effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -94,13 +94,13 @@ perpetual_care:
     kind: days_after_month_paid_in_full
     days: 30
     text: Within 30 days after the close of the month the final payment was received (or the right was given away).
-    verified: true
+    verified: false
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     id: il-pc-deposit-deadline
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. effective_from from
-      Justia s4 "P.A. 91-7, eff. 6-1-99".
+      Justia s4 "P.A. 91-7, eff. 6-1-99". Swept 2026-12-15: unreadable (FindLaw returned HTTP 403); values unchanged.'
     effective_from: '1999-06-01'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -115,32 +115,40 @@ perpetual_care:
       kind: days_after_fiscal_year_end
       days: 74
       text: On or before March 15 for calendar-year filers, or within 2 1/2 months after a non-calendar fiscal year end
-        (760 ILCS 100/12). We count 74 days so a calendar year lands on March 15. 60-day extension on written request.
-        $10 fee.
+        (760 ILCS 100/12). We count 74 days so a calendar year lands on March 15. 60-day extension for good cause. $10
+        fee.
     form_url: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
     cpa_audit: null
     verified: true
-    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    source: https://law.justia.com/codes/illinois/chapter-760/act-760-ilcs-100/
     id: il-pc-report-illinois-cemetery-care-act-annual-report
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: '2002-01-01'
-    verified_as_of: '2026-12-14'
+    verified_as_of: '2026-12-15'
     change_note: 'effective_from 2002-01-01 from Justia s12 "P.A. 92-419, eff. 1-1-02" (research pass 2). Due date kept
       at 75 days per the Comptroller 2025 form; statute wording (March 15 / 2.5 months?) not readable here. Corrected
-      75 to 74 days: s12 says March 15 for calendar-year filers (Justia text read in Dave''s browser by Wendy 2026-12-15).
-      75 days gave March 16.'
+      75 to 74 days: s12 says March 15 for calendar-year filers (Justia text read by a person in a normal browser 2026-12-15).
+      75 days gave March 16. Swept 2026-12-15: fixed: days 74 -> 75 (the cited Comptroller form, Rev. 11/2025, says "due
+      75 days after the end of a licensee''s fiscal year"; the March 15 / 2 1/2 months wording and the 760 ILCS 100/12
+      cite for the due date are not in this source and the statute was not readable); effective_from 2002-01-01 -> unknown
+      (no date printed in the form), prior_version removed. Merge 2026-12-15: statute controls over the Comptroller form''s
+      75 days. Source is the verbatim s12 text read on Justia by a person in a normal browser (''Source: P.A. 92-419,
+      eff. 1-1-02'').'
     prior_version: unknown
   audit_thresholds: null
   penalties:
   - text: $5 for each day the annual report is late (760 ILCS 100/12).
     per_day: 5
     verified: true
-    source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/IllinoisCemeteryCareAct_AnnualReport_PLUS_BankConfirmation_2025_FINAL.pdf
+    source: https://law.justia.com/codes/illinois/chapter-760/act-760-ilcs-100/
     id: il-pc-penalty-1
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: '2002-01-01'
-    verified_as_of: '2026-12-14'
-    change_note: effective_from 2002-01-01 from Justia s12 "P.A. 92-419, eff. 1-1-02" (research pass 2).
+    verified_as_of: '2026-12-15'
+    change_note: 'effective_from 2002-01-01 from Justia s12 "P.A. 92-419, eff. 1-1-02" (research pass 2). Swept 2026-12-15:
+      fixed: $5 per day and 760 ILCS 100/12 confirmed in the form; effective_from 2002-01-01 -> unknown (not printed in
+      the cited form), prior_version removed. Merge: $5/day is in s12, read verbatim on Justia by a person in a normal
+      browser (''Source: P.A. 92-419, eff. 1-1-02'').'
     prior_version: unknown
   verified: false
   notes: Cemetery Oversight Act (225 ILCS 411, IDFPR) covers operations, not trust money (lead only).
@@ -161,8 +169,8 @@ preneed:
   trust_rules:
   - line: services
     percent: 95
-    description: 'Funeral pre-need: 95% of the price of services and merchandise other than vaults goes to trust (225
-      ILCS 45, per Comptroller guide). Was 85% per GAO 2011.'
+    description: 'Funeral pre-need: 95% of the purchase price of merchandise and services other than outer burial containers
+      goes to the trustee within 30 days after receipt of the contract (225 ILCS 45, per Comptroller guide).'
     verified: false
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20FUNERAL%20AND%20BURIAL%20PURCHASES.pdf
     id: il-pn-services
@@ -170,10 +178,12 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
-      TLS failure, Justia/FindLaw 403). Corrected 85 -> 95 (old figure was GAO 2011, a survey).'
+      TLS failure, Justia/FindLaw 403). Corrected 85 -> 95 (old figure was GAO 2011, a survey). Swept 2026-12-15: fixed:
+      removed "Was 85% per GAO 2011" (not in the cited guide); 95% confirmed.'
   - line: outer_burial_container
     percent: 85
-    description: 'Outer burial containers (vaults): 85% to trust, funeral and cemetery pre-need (Comptroller guides).'
+    description: 'Outer burial containers (vaults): 85% of the purchase price to the trustee within 30 days, for funeral
+      pre-need (225 ILCS 45) and cemetery pre-need (815 ILCS 390), per Comptroller guides.'
     verified: false
     source: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20FUNERAL%20AND%20BURIAL%20PURCHASES.pdf
     id: il-pn-outer-burial-container
@@ -181,7 +191,9 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
-      TLS failure, Justia/FindLaw 403).'
+      TLS failure, Justia/FindLaw 403). Swept 2026-12-15: fixed (check40 FAIL): funeral guide covers funeral pre-need
+      only; cemetery half kept, also: https://illinoiscomptroller.gov/__media/sites/comptroller/assets/File/PLACE/ILLINOIS%20CONSUMER%20GUIDE%20TO%20PRE-NEED%20CEMETERY%20SALES.pdf
+      for cemetery outer burial containers 85% within 30 days.'
   - line: cemetery_merchandise
     percent: 50
     description: 'Cemetery pre-need merchandise and services other than vaults: 50% to trust (815 ILCS 390, per Comptroller
@@ -193,7 +205,7 @@ preneed:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: 'Research pass 2: from the Comptroller consumer guide (regulator summary, not statute text; ilga.gov
-      TLS failure, Justia/FindLaw 403).'
+      TLS failure, Justia/FindLaw 403). Swept 2026-12-15: PASS.'
   deposit_deadline:
     kind: other
     days: null
@@ -205,7 +217,8 @@ preneed:
     retrieved: '2026-12-15'
     change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
       FindLaw, an unofficial reprint. The funeral half is unverified. Pass 2: funeral half from Comptroller consumer guide
-      (secondary), still unverified against statute.'
+      (secondary), still unverified against statute. Swept 2026-12-15: unreadable (FindLaw returned HTTP 403); values
+      unchanged.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   seller_retention: 'Funeral: at time of need, if not used, seller may keep lesser of 10% or $300; on cancellation before
@@ -280,3 +293,8 @@ unverified_items:
   100/12) reads March 15 or 2.5 months after a non-calendar FYE. Statute text not readable here; check and fix days/kind.'
 - 'Not researched for lack of a readable statute: care fund principal, income/unitrust, minimum fund, audit thresholds
   (760 ILCS 100); pre-need income and audit thresholds.'
+- 'il-interment: source not readable in the 2026-12-15 sweep (FindLaw returned HTTP 403)'
+- 'il-entombment: source not readable in the 2026-12-15 sweep (FindLaw returned HTTP 403)'
+- 'il-inurnment: source not readable in the 2026-12-15 sweep (FindLaw returned HTTP 403)'
+- 'il-pc-deposit-deadline: source not readable in the 2026-12-15 sweep (FindLaw returned HTTP 403)'
+- 'il-pn-deposit-deadline: source not readable in the 2026-12-15 sweep (FindLaw returned HTTP 403)'

@@ -71,9 +71,9 @@
    "checklist": [
     "Perpetual care: regulator is Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing Bureau (the act's \"cemetery commissioner\", MCL 456.522(k)).",
     "Keep the minimum fund: At least $50,000 deposited before any sale of burial, entombment or columbarium rights (since 2009-01-12).",
-    "Deposit: At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+    "Deposit: Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.",
     "Deposit timing: Each month, covering proceeds received during the previous month. No day count stated.",
-    "File: Annual endowment and perpetual care trust fund report to LARA, Before July 1 each year. Extension up to 90 days on approval. (for FYE 2025-12-31: 2026-07-01) CPA: Beginning and ending balances, receipts, deposits and income use must be certified by a CPA.",
+    "File: Annual endowment and perpetual care trust fund report to the commissioner, Before July 1 each year. Extension up to 90 days on approval. (for FYE 2025-12-31: 2026-07-01) CPA: Beginning and ending balances, receipts, deposits and income use must be certified by a CPA.",
     "Penalty: Administrative fine up to $5,000 per violation.",
     "Penalty: Misdemeanor, fine up to $10,000. Individuals also face up to 1 year imprisonment.",
     "Penalty: Late registration filing fee of $10 per day after June 1.",
@@ -81,7 +81,7 @@
     "Trust: All funds received are held in escrow. A commission up to 10% of contract price may be charged on top and is not escrowed.",
     "Trust: Registered cemeteries may instead escrow 80% of cemetery merchandise funds received after 2008-12-31.",
     "Deposit timing: When the escrow agent is not the payee, funds go to the escrow agent within 30 days of receipt.",
-    "File: Annual CPA report on escrowed funds, CPA report prepared and dated on or before July 1 for the prior calendar year, on department forms (MCL 328.218(2)). LARA's LFC-100 form asks for it to be received by July 15; that date is not in the statute. (for FYE 2025-12-31: 2026-07-01) CPA: Michigan-licensed CPA report required.",
+    "File: Annual CPA report on escrowed funds, CPA report prepared and dated on or before July 1 of the year after the calendar year it covers, on department forms (MCL 328.218(2)). (for FYE 2025-12-31: 2026-07-01) CPA: Michigan-licensed CPA report required.",
     "Penalty: Converting funds or failing to escrow is a felony, $5,000 fine or up to 5 years, or both, per violation.",
     "Penalty: Other violations are misdemeanors, fine up to $1,000 or up to 1 year.",
     "This is a reference, not legal advice. Check the statute and your regulator."
@@ -90,7 +90,7 @@
     "lines": [
      {
       "amount": "750.00",
-      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "basis": "Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.",
       "due": null,
       "fund": "Endowment and perpetual care trust fund",
       "note": "",
@@ -98,7 +98,7 @@
       "rule_id": "mi-rights-15pct",
       "status": "n/a",
       "trace": {
-       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: \"$20\" was described as an exemption below $20; MCL 456.536(6) makes $20 the minimum deposit per single burial right sale (value 20 unchanged).",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -128,7 +128,7 @@
      },
      {
       "amount": "1800.00",
-      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "basis": "Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.",
       "due": null,
       "fund": "Endowment and perpetual care trust fund",
       "note": "",
@@ -136,7 +136,7 @@
       "rule_id": "mi-rights-15pct",
       "status": "n/a",
       "trace": {
-       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: \"$20\" was described as an exemption below $20; MCL 456.536(6) makes $20 the minimum deposit per single burial right sale (value 20 unchanged).",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -166,7 +166,7 @@
      },
      {
       "amount": "900.00",
-      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "basis": "Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.",
       "due": null,
       "fund": "Endowment and perpetual care trust fund",
       "note": "",
@@ -174,7 +174,7 @@
       "rule_id": "mi-rights-15pct",
       "status": "n/a",
       "trace": {
-       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: \"$20\" was described as an exemption below $20; MCL 456.536(6) makes $20 the minimum deposit per single burial right sale (value 20 unchanged).",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -204,7 +204,7 @@
      },
      {
       "amount": "75.00",
-      "basis": "At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit for a single burial right sale below $20.",
+      "basis": "Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.",
       "due": null,
       "fund": "Endowment and perpetual care trust fund",
       "note": "",
@@ -212,7 +212,7 @@
       "rule_id": "mi-rights-15pct",
       "status": "n/a",
       "trace": {
-       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: \"$20\" was described as an exemption below $20; MCL 456.536(6) makes $20 the minimum deposit per single burial right sale (value 20 unchanged).",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
@@ -262,7 +262,7 @@
       "rule_id": "mi-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -300,7 +300,7 @@
       "rule_id": "mi-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -338,7 +338,7 @@
       "rule_id": "mi-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -376,7 +376,7 @@
       "rule_id": "mi-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010).",
+       "change_note": "Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327, Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.",
        "effective_from": "2010-12-21",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -420,7 +420,7 @@
      "form_url": null,
      "penalty_estimate": null,
      "program": "perpetual_care",
-     "report": "Annual endowment and perpetual care trust fund report to LARA",
+     "report": "Annual endowment and perpetual care trust fund report to the commissioner",
      "rule": "mi-pc-report-annual-endowment-and-perpetual-care-trus@2010-12-21",
      "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
      "status": "due_soon",
@@ -429,7 +429,7 @@
     {
      "days_late": 0,
      "due": "2026-07-01",
-     "due_text": "CPA report prepared and dated on or before July 1 for the prior calendar year, on department forms (MCL 328.218(2)). LARA's LFC-100 form asks for it to be received by July 15; that date is not in the statute.",
+     "due_text": "CPA report prepared and dated on or before July 1 of the year after the calendar year it covers, on department forms (MCL 328.218(2)).",
      "form_url": null,
      "penalty_estimate": null,
      "program": "preneed",

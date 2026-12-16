@@ -99,7 +99,7 @@
       "rule_id": "tx-ground",
       "status": "on_time",
       "trace": {
-       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003).",
+       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(1)): PASS.",
        "effective_from": "2003-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -114,9 +114,9 @@
         "variant": null
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.75/sq ft x 200 sq ft = $350.00) = $750.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-ground@2003-09-01",
-       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "source": "https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
@@ -137,7 +137,7 @@
       "rule_id": "tx-crypt",
       "status": "overdue",
       "trace": {
-       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003).",
+       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.",
        "effective_from": "2003-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -152,9 +152,9 @@
         "variant": null
        },
        "math": "greater of (7% x $12,000.00 = $840.00, minimum $105.00 = $105.00) = $840.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-crypt@2003-09-01",
-       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "source": "https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
@@ -175,7 +175,7 @@
       "rule_id": "tx-niche",
       "status": "pending",
       "trace": {
-       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003).",
+       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(3)): PASS.",
        "effective_from": "2003-09-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -190,9 +190,9 @@
         "variant": null
        },
        "math": "greater of (15% x $3,000.00 = $450.00, minimum $35.00 = $35.00) = $450.00, x 2 units = $900.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-niche@2003-09-01",
-       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "source": "https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
@@ -226,7 +226,7 @@
       "rule_id": "tx-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -241,16 +241,16 @@
         "wholesale_cost": null
        },
        "math": "90% x $6,000.00 = $5,400.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -264,7 +264,7 @@
       "rule_id": "tx-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -279,16 +279,16 @@
         "wholesale_cost": "1500"
        },
        "math": "90% x $4,000.00 = $3,600.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -302,7 +302,7 @@
       "rule_id": "tx-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -317,16 +317,16 @@
         "wholesale_cost": null
        },
        "math": "90% x $800.00 = $720.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -340,7 +340,7 @@
       "rule_id": "tx-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -355,16 +355,16 @@
         "wholesale_cost": "700"
        },
        "math": "90% x $1,500.00 = $1,350.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -439,7 +439,7 @@
       "rule_id": "tx-ground",
       "status": "late",
       "trace": {
-       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003).",
+       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(1)): PASS.",
        "effective_from": "2003-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -454,9 +454,9 @@
         "variant": null
        },
        "math": "greater of (15% x $1,000.00 = $150.00, $1.75/sq ft x 400 sq ft = $700.00) = $700.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-ground@2003-09-01",
-       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "source": "https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
@@ -541,7 +541,7 @@
       "rule_id": "tx-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
@@ -556,16 +556,16 @@
         "wholesale_cost": null
        },
        "math": "$1,000.00 paid - $500.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $500.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -579,7 +579,7 @@
       "rule_id": "tx-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
@@ -594,16 +594,16 @@
         "wholesale_cost": null
        },
        "math": "$1,000.00 paid - $300.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $700.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -617,7 +617,7 @@
       "rule_id": "tx-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
@@ -632,16 +632,16 @@
         "wholesale_cost": null
        },
        "math": "$1,000.00 paid - $0.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $1,000.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -655,7 +655,7 @@
       "rule_id": "tx-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001).",
+       "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699, eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.",
        "effective_from": "2001-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
@@ -670,16 +670,16 @@
         "wholesale_cost": null
        },
        "math": "90% x $1,000.00 = $900.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-pn-all@2001-09-01",
-       "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
+       "source": "https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -722,7 +722,7 @@
       "rule_id": "tx-crypt-inner",
       "status": "overdue",
       "trace": {
-       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003).",
+       "change_note": "Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003 ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.",
        "effective_from": "2003-09-01",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
@@ -737,9 +737,9 @@
         "variant": "inner"
        },
        "math": "greater of (7% x $500.00 = $35.00, minimum $60.00 = $60.00) = $60.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "tx-crypt-inner@2003-09-01",
-       "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
+       "source": "https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",

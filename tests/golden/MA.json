@@ -77,9 +77,9 @@
     "Penalty: Violating c. 114 on running a cemetery or mausoleum: fine $100 to $500, or up to 6 months in prison, or both.",
     "Pre-need: regulator is Board of Registration in Embalming and Funeral Directing.",
     "Trust: All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
-    "Deposit timing: Within 5 business days after the 10-day cooling-off period ends (239 CMR 4.08(2), 4.09).",
+    "Deposit timing: Within 5 business days after the cooling-off period in 239 CMR 4.07(1) ends (239 CMR 4.09(2); same rule in 4.08(2)).",
     "File: Massachusetts State Board Pre-Need Funeral Contract Report, On or before January 31 each year, covering contracts of the prior year, funding methods, holders and record locations (239 CMR 4.12). (for FYE 2025-12-31: 2026-01-31)",
-    "Penalty: A violation of 239 CMR 4.00 is a violation of c. 112 Sec. 84A and may be gross misconduct under c. 112 Sec. 61: Board discipline, up to suspension or revocation.",
+    "Penalty: A violation of 239 CMR 4.00 is a violation of M.G.L. c. 112 Sec. 84A(j), may also be gross misconduct under c. 112 Sec. 61, and is grounds for Board disciplinary action.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -153,7 +153,7 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017.",
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
        "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -192,7 +192,7 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017.",
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
        "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -231,7 +231,7 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017.",
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
        "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -270,7 +270,7 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017.",
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
        "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-06-20",

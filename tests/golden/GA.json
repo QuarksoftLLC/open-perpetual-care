@@ -69,15 +69,15 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care: regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
+    "Perpetual care (some rules unverified): regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
     "Keep the minimum fund: Initial deposit of $10,000 before selling any burial right, for trust funds set up on or after 2000-07-01. Not counted toward periodic deposits (O.C.G.A. 10-14-6(b)(2), (d)).",
     "Deposit: 15% of the sales price of each burial right. Minimum $50 per burial right, CPI-adjusted by the Secretary of State every three years from 2003-07-01 (reported $75 from 2026-07-01, not verified).",
     "Deposit: 7.5% of the total sales price of mausoleums and crypts.",
     "Deposit: 7.5% of the total sales price of niches, columbaria and urns.",
     "Deposit timing: Within 30 days after the end of the month in which payment is made. Installment sales deposit at least a pro rata share of each principal payment, all within six years of the contract (10-14-6(c)).",
-    "File: Cemetery annual report on the perpetual care trust to the Secretary of State (trustee also files a yearly financial report), Received or certified-mail postmarked by March 31 each year, with calendar year-end bank statement (rule 590-3-3-.02; 10-14-6(i), 10-14-12(g)). (for FYE 2025-12-31: 2026-03-31)",
+    "File: Cemetery owner annual report to the Secretary of State, Annual report in the Secretary of State's form, received during business hours or sent certified mail return-receipt postmarked by March 31 each year, with supporting documents including a calendar year-end bank statement (rule 590-3-3-.02). (for FYE 2025-12-31: 2026-03-31)",
     "Penalty: Willful violation of 10-14-11, 17 or 18 or a rule or order: civil penalty up to $10,000 per violation, $100,000 max per proceeding (10-14-19(f)). Owners and officers jointly and severally liable for trust deficiencies (10-14-6(j)).",
-    "Pre-need: regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
+    "Pre-need (some rules unverified): regulator is Georgia Secretary of State, Cemeteries and Funeral Services Division.",
     "Trust: 100% of the sales price of preneed funeral services.",
     "Trust: Full amount of cash advance items.",
     "Trust: Caskets: at least 100% of sales price and not less than 110% of wholesale.",
@@ -100,7 +100,7 @@
       "rule_id": "ga-burial-right",
       "status": "on_time",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -125,10 +125,10 @@
         "Ga. Comp. R. & Regs. r. 590-3-3-.05",
         "Ga. Comp. R. & Regs. r. 590-3-3-.02 (annual report)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "900.00",
@@ -140,7 +140,7 @@
       "rule_id": "ga-crypt",
       "status": "pending",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -165,10 +165,10 @@
         "Ga. Comp. R. & Regs. r. 590-3-3-.05",
         "Ga. Comp. R. & Regs. r. 590-3-3-.02 (annual report)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "450.00",
@@ -180,7 +180,7 @@
       "rule_id": "ga-niche",
       "status": "pending",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01) amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -205,10 +205,10 @@
         "Ga. Comp. R. & Regs. r. 590-3-3-.05",
         "Ga. Comp. R. & Regs. r. 590-3-3-.02 (annual report)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "GA",
@@ -219,6 +219,8 @@
     "warnings": [
      "S4: no GA deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "GA: no per-interment deposit rule in the dataset.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified.",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
@@ -234,7 +236,7 @@
       "rule_id": "ga-pn-services",
       "status": "pending",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -257,10 +259,10 @@
         "O.C.G.A. 10-14-7.1 (funeral services trust)",
         "O.C.G.A. 10-14-19 (civil penalties)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "4000.00",
@@ -272,7 +274,7 @@
       "rule_id": "ga-pn-merchandise",
       "status": "on_time",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -295,10 +297,10 @@
         "O.C.G.A. 10-14-7.1 (funeral services trust)",
         "O.C.G.A. 10-14-19 (civil penalties)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "800.00",
@@ -310,7 +312,7 @@
       "rule_id": "ga-pn-cash-advance",
       "status": "pending",
       "trace": {
-       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute.",
+       "change_note": "Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only 10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -333,10 +335,10 @@
         "O.C.G.A. 10-14-7.1 (funeral services trust)",
         "O.C.G.A. 10-14-19 (civil penalties)"
        ],
-       "verified": true,
+       "verified": false,
        "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "GA",
@@ -346,6 +348,8 @@
     },
     "warnings": [
      "P4: no GA trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified.",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
@@ -353,11 +357,11 @@
     {
      "days_late": 91,
      "due": "2026-03-31",
-     "due_text": "Received or certified-mail postmarked by March 31 each year, with calendar year-end bank statement (rule 590-3-3-.02; 10-14-6(i), 10-14-12(g)).",
+     "due_text": "Annual report in the Secretary of State's form, received during business hours or sent certified mail return-receipt postmarked by March 31 each year, with supporting documents including a calendar year-end bank statement (rule 590-3-3-.02).",
      "form_url": null,
      "penalty_estimate": null,
      "program": "perpetual_care",
-     "report": "Cemetery annual report on the perpetual care trust to the Secretary of State (trustee also files a yearly financial report)",
+     "report": "Cemetery owner annual report to the Secretary of State",
      "rule": "ga-pc-report-trustee-annual-financial-report-to-the-s@2005-06-08",
      "source": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.02",
      "status": "late",
@@ -374,7 +378,7 @@
      "rule": "ga-pn-report-trustee-annual-financial-report-to-the-s@unknown",
      "source": "https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/",
      "status": "check",
-     "verified": true
+     "verified": false
     }
    ]
   }

@@ -89,14 +89,15 @@ perpetual_care:
       kind: days_after_fiscal_year_end
       days: 120
       date: null
-      text: Within 120 days after the close of the books, to the DCCA director.
+      text: Within 120 days after the close of the books, to the director.
     form_url: null
     cpa_audit: Independent actuary, annual.
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm
     id: hi-pc-report-actuarial-study
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-24.6 (official).
+    change_note: 'Added 2026-12-15 from HRS 441-24.6 (official). Swept 2026-12-15: fixed: "DCCA director" -> "director"
+      (source says only "the director"); 90/120 days, annual, and effective_from unknown all confirmed.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null
@@ -108,7 +109,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-45 read on data.capitol.hawaii.gov (official).
+    change_note: 'Added 2026-12-15 from HRS 441-45 read on data.capitol.hawaii.gov (official). Swept 2026-12-15: PASS.'
   - id: hi-pc-penalty-2
     text: Charging added perpetual care fees after the contract is an unfair or deceptive practice, fined $500 to $10,000
       per violation.
@@ -117,7 +118,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-22.7 read on data.capitol.hawaii.gov (official).
+    change_note: 'Added 2026-12-15 from HRS 441-22.7 read on data.capitol.hawaii.gov (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: A $50,000 license bond is required (HRS 441-22).
   confirmed_none:
@@ -185,14 +186,15 @@ preneed:
       kind: days_after_fiscal_year_end
       days: 90
       date: null
-      text: Within 90 days after the close of the books, to the DCCA director.
+      text: Within 90 days after the close of the books, to the director.
     form_url: null
     cpa_audit: An audited financial statement every year.
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0005.htm
     id: hi-pn-report-audited-financial-statement
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-24.5 (official).
+    change_note: 'Added 2026-12-15 from HRS 441-24.5 (official). Swept 2026-12-15: fixed: "DCCA director" -> "director"
+      (source says only "the director"); 90/120 days, annual, and effective_from unknown all confirmed.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - name: Annual actuarial study of pre-need trust adequacy (HRS 441-24.6)
@@ -200,14 +202,15 @@ preneed:
       kind: days_after_fiscal_year_end
       days: 120
       date: null
-      text: Within 120 days after the close of the books, to the DCCA director.
+      text: Within 120 days after the close of the books, to the director.
     form_url: null
     cpa_audit: Independent actuary, annual.
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0024_0006.htm
     id: hi-pn-report-actuarial-study
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-24.6 (official).
+    change_note: 'Added 2026-12-15 from HRS 441-24.6 (official). Swept 2026-12-15: fixed: "DCCA director" -> "director"
+      (source says only "the director"); 90/120 days, annual, and effective_from unknown all confirmed.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null
@@ -219,7 +222,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added 2026-12-15 from HRS 441-45 (official).
+    change_note: 'Added 2026-12-15 from HRS 441-45 (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: capitol.hawaii.gov blocked the fetch (Cloudflare); data.capitol.hawaii.gov mirror used.
   confirmed_none:

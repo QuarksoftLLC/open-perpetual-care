@@ -251,7 +251,7 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
     id: nc-pn-penalty-embezzlement
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from G.S. 90-210.70(a), official ncleg.gov Article 13D text.
+    change_note: 'Added 2026-12-15 from G.S. 90-210.70(a), official ncleg.gov Article 13D text. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - text: Other willful violations of Article 13D are a Class 1 misdemeanor, each a separate offense.
@@ -260,7 +260,7 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
     id: nc-pn-penalty-misdemeanor
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from G.S. 90-210.70(b), ncleg.gov.
+    change_note: 'Added 2026-12-15 from G.S. 90-210.70(b), ncleg.gov. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - text: Board may revoke or refuse a license, impose probation, and accept a compromise or probation penalty of up to
@@ -270,7 +270,7 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
     id: nc-pn-penalty-board
     retrieved: '2026-12-15'
-    change_note: Added 2026-12-15 from G.S. 90-210.69(c), ncleg.gov.
+    change_note: 'Added 2026-12-15 from G.S. 90-210.69(c), ncleg.gov. Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   verified: true

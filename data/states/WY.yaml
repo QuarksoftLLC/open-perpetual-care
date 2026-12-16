@@ -61,7 +61,7 @@ perpetual_care:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: 'Checked against the official wyoleg.gov Title 35 PDF 2026-12-15: 35-8-103 says the mausoleum perpetual
-      care fund is 20% of the purchase price. Matches.'
+      care fund is 20% of the purchase price. Matches. Swept 2026-12-15: PASS.'
   - id: wy-niche-20pct
     item: niche
     fund: null
@@ -74,7 +74,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator.
+    change_note: 'Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator.
+      Swept 2026-12-15: PASS.'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -118,7 +119,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Replaced department citation with statute text read on wyoleg.gov.
+    change_note: 'Replaced department citation with statute text read on wyoleg.gov. Swept 2026-12-15: PASS.'
   - text: 'Mausoleum and columbarium act violations: fine up to $750, up to 6 months, or both (W.S. 35-8-407).'
     per_day: null
     verified: true
@@ -127,9 +128,9 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read on wyoleg.gov Title 35 PDF.
+    change_note: 'Read on wyoleg.gov Title 35 PDF. Swept 2026-12-15: PASS.'
   - text: 'Insurance code violations: misdemeanor up to $1,000 and/or 6 months; civil penalty up to $5,000 per offense,
-      $50,000 a year (W.S. 26-1-107, cited by the department).'
+      $50,000 a year (W.S. 26-1-107).'
     per_day: null
     verified: true
     source: https://wyoleg.gov/statutes/compress/title26.pdf
@@ -137,7 +138,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read 26-1-107 on wyoleg.gov Title 26 PDF.
+    change_note: 'Read 26-1-107 on wyoleg.gov Title 26 PDF. Swept 2026-12-15: fixed: removed "cited by the department"
+      (not in source).'
   verified: true
   notes: Surety bond of at least 5% of amounts received, minimum $10,000 (Chapter 28 Section 4).
   confirmed_none:
@@ -180,7 +182,7 @@ preneed:
     retrieved: '2026-12-15'
     change_note: 'Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2;
       rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30
-      days of receipt (Ch. 2 Sec. 3).'
+      days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   deposit_deadline:
@@ -193,7 +195,7 @@ preneed:
     retrieved: '2026-12-15'
     change_note: 'Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2;
       rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30
-      days of receipt (Ch. 2 Sec. 3).'
+      days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   seller_retention: On buyer cancellation the seller keeps accrued interest and, by implication, 20% of principal (Ins.
@@ -229,7 +231,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Read on wyoleg.gov Title 26 PDF.
+    change_note: 'Read on wyoleg.gov Title 26 PDF. Swept 2026-12-15: PASS.'
   verified: true
   notes: 'Insurance-funded funeral contracts: life insurers may contract with funeral directors, regulated by rule (W.S.
     26-32-201). Ch. 2 rule text from an undated reprint; HB0181 (2025) required new notice rules.'

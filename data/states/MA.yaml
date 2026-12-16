@@ -63,7 +63,8 @@ perpetual_care:
     effective_from: unknown
     verified_as_of: '2026-12-15'
     change_note: 'Corrected 2026-12-15 from M.G.L. c. 114 Sec. 43C (malegislature.gov): the old text said lot money left
-      after land debt goes into the fund; that residue rule is for personal property and surplus land sales.'
+      after land debt goes into the fund; that residue rule is for personal property and surplus land sales. Swept 2026-12-15:
+      PASS.'
   deposit_deadline:
     kind: other
     days: null
@@ -73,8 +74,9 @@ perpetual_care:
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
     id: ma-pc-deposit-deadline
     retrieved: '2026-12-15'
-    change_note: Text corrected 2026-12-15 after re-reading c. 114 Sec. 43C on malegislature.gov (no residue rule for
-      lot sales).
+    change_note: 'Text corrected 2026-12-15 after re-reading c. 114 Sec. 43C on malegislature.gov (no residue rule for
+      lot sales). Swept 2026-12-15: PASS on 43J; also: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
+      for the lot-proceeds claim.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   principal: 'Only fund income is spent: on cemetery or lot care (c. 114 Sec. 5) and on the mausoleum (Sec. 43J). Officers
@@ -111,7 +113,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added 2026-12-15 from M.G.L. c. 114 Sec. 43N on malegislature.gov.
+    change_note: 'Added 2026-12-15 from M.G.L. c. 114 Sec. 43N on malegislature.gov. Swept 2026-12-15: PASS.'
   verified: true
   notes: Chapter 114 section list checked for trust, custodian and penalty sections (2026-12-15).
   confirmed_none:
@@ -170,12 +172,12 @@ preneed:
     effective_from: '2017-01-27'
     verified_as_of: '2026-12-15'
     change_note: 'effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff.
-      1/27/2017.'
+      1/27/2017. Swept 2026-12-15: PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: other
     days: null
-    text: Within 5 business days after the 10-day cooling-off period ends (239 CMR 4.08(2), 4.09).
+    text: Within 5 business days after the cooling-off period in 239 CMR 4.07(1) ends (239 CMR 4.09(2); same rule in 4.08(2)).
     verified: true
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
     id: ma-pn-deposit-deadline
@@ -183,7 +185,9 @@ preneed:
     effective_from: '2017-01-27'
     verified_as_of: '2026-12-15'
     change_note: 'Re-read 239 CMR 4.09 on Cornell LII 2026-12-15. Dropped "written confirmation within 14 days" (not in
-      4.07 to 4.13). effective_from from history line: Mass Register Issue S1331, eff. 1/27/2017.'
+      4.07 to 4.13). effective_from from history line: Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: fixed:
+      removed "10-day" (the length is in 4.07(1), not in 4.09); also: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
+      for the 4.08(2) cite.'
     prior_version: unknown
   seller_retention: Nothing on a trust. On a cost-protected contract the firm keeps any surplus; otherwise surplus is
     refunded to the beneficiary estate (239 CMR 4.08(6)).
@@ -211,21 +215,22 @@ preneed:
     effective_from: '2017-01-27'
     verified_as_of: '2026-12-15'
     change_note: 'Due date read in 239 CMR 4.12 on Cornell LII 2026-12-15. effective_from from history line: Mass Register
-      Issue S1331, eff. 1/27/2017.'
+      Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: No scheduled audit. Records open to Board inspection on request; on Board inquiry the firm reports
     assets held by each institution (239 CMR 4.12).
   penalties:
-  - text: 'A violation of 239 CMR 4.00 is a violation of c. 112 Sec. 84A and may be gross misconduct under c. 112 Sec.
-      61: Board discipline, up to suspension or revocation.'
+  - text: A violation of 239 CMR 4.00 is a violation of M.G.L. c. 112 Sec. 84A(j), may also be gross misconduct under
+      c. 112 Sec. 61, and is grounds for Board disciplinary action.
     verified: true
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-13
     id: ma-pn-penalty-1
     retrieved: '2026-12-15'
     effective_from: '2017-01-27'
     verified_as_of: '2026-12-15'
-    change_note: Added 2026-12-15 from 239 CMR 4.13 (Cornell LII reprint) and c. 112 Sec. 84A (malegislature.gov). effective_from
-      from history line eff. 1/27/2017.
+    change_note: 'Added 2026-12-15 from 239 CMR 4.13 (Cornell LII reprint) and c. 112 Sec. 84A (malegislature.gov). effective_from
+      from history line eff. 1/27/2017. Swept 2026-12-15: fixed: removed "up to suspension or revocation" (not in 4.13);
+      cite now 84A(j) as printed.'
     prior_version: unknown
   verified: true
   notes: 239 CMR 4.07 to 4.13 read on Cornell LII; the mass.gov regulation page returned 403.

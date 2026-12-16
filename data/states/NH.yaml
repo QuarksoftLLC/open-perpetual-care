@@ -41,16 +41,17 @@ perpetual_care:
       kind: other
       days: null
       date: null
-      text: Yearly. No due date in the statute. Not needed if the same report is already filed with a town, city, county
-        or state agency.
+      text: Yearly. No due date in the statute. Not needed if the law otherwise requires filing the report with a town,
+        city, county or state agency.
     form_url: null
     cpa_audit: null
     verified: true
     source: https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm
     id: nh-pc-report-copy-of-annual-financial-report-to-the-a
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. effective_from
-      from RSA 289:12 Source line "1994, 318:2, eff. Aug. 7, 1994".
+    change_note: 'Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. effective_from
+      from RSA 289:12 Source line "1994, 318:2, eff. Aug. 7, 1994". Swept 2026-12-15: fixed: wording "already filed" ->
+      "law otherwise requires filing" to match RSA 289:12.'
     effective_from: '1994-08-07'
     verified_as_of: '2026-12-15'
     prior_version: unknown
@@ -69,11 +70,12 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '2014-07-26'
     verified_as_of: '2026-12-15'
-    change_note: Added from RSA 31:38 on gc.nh.gov; effective date from Source line "2014, 32:2, eff. July 26, 2014".
+    change_note: 'Added from RSA 31:38 on gc.nh.gov; effective date from Source line "2014, 32:2, eff. July 26, 2014".
+      Swept 2026-12-15: PASS.'
     prior_version: unknown
   audit_thresholds: null
   penalties:
-  - text: Violating RSA 289 or its regulations is a violation (non-criminal offense) (RSA 289:8).
+  - text: Violating RSA 289 or its regulations is a violation (RSA 289:8).
     per_day: null
     verified: true
     source: https://gc.nh.gov/rsa/html/XXVI/289/289-mrg.htm
@@ -81,7 +83,8 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: '1994-08-07'
     verified_as_of: '2026-12-15'
-    change_note: Added from RSA 289:8 on gc.nh.gov; effective date from its Source line "1994, 318:2, eff. Aug. 7, 1994".
+    change_note: 'Added from RSA 289:8 on gc.nh.gov; effective date from its Source line "1994, 318:2, eff. Aug. 7, 1994".
+      Swept 2026-12-15: fixed: removed "(non-criminal offense)", not in RSA 289:8.'
     prior_version: unknown
   verified: true
   notes: RSA 289 sets no deposit amount. Towns must accept care gifts that impose no liability beyond the gift and its
@@ -139,7 +142,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1998-08-23'
     verified_as_of: '2026-12-14'
-    change_note: effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov).
+    change_note: 'effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
@@ -151,7 +155,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '1998-08-23'
     verified_as_of: '2026-12-14'
-    change_note: effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov).
+    change_note: 'effective_from from RSA 325:45 Source line "1998, 231:1, eff. Aug. 23, 1998" (gc.nh.gov). Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   seller_retention: null
   holders: NH bank, trust company, credit union, savings institution, licensed insurer, or bonded registered broker-dealer.
@@ -170,7 +175,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: '2006-07-01'
     verified_as_of: '2026-12-15'
-    change_note: Rechecked RSA 325:43 II(c); effective_from from Source line "2006, 76:6, eff. July 1, 2006".
+    change_note: 'Rechecked RSA 325:43 II(c); effective_from from Source line "2006, 76:6, eff. July 1, 2006". Swept 2026-12-15:
+      PASS.'
     prior_version: unknown
   verified: true
   notes: Trustee gives the payor proof of deposit within 30 days. Excess at death is refunded to the estate.

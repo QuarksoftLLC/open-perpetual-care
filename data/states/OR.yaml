@@ -105,15 +105,16 @@ perpetual_care:
   audit_thresholds: No CPA audit. Annual statement verified by an owner or officer; the director may demand a sworn detailed
     report (ORS 97.810(4)-(6)).
   penalties:
-  - text: Operating a cemetery, mausoleum or columbarium contrary to ORS 97.810, 97.820, 97.830 or 97.840 to 97.846 is
-      a Class B misdemeanor (ORS 97.990(4)).
+  - text: Operating a cemetery, mausoleum or columbarium contrary to listed ORS ch. 97 sections, including 97.810, 97.820,
+      97.830 and 97.840 to 97.846, is a Class B misdemeanor (ORS 97.990(4)).
     verified: true
     source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
     id: or-pc-penalty-1
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from official ORS ch. 97 text, oregonlegislature.gov.
+    change_note: 'Added from official ORS ch. 97 text, oregonlegislature.gov. Swept 2026-12-15: PASS; text now says the
+      listed sections are among others in 97.990(4) (check40 note).'
   verified: true
   notes: null
   confirmed_none:
@@ -182,7 +183,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from official ORS ch. 97 text, oregonlegislature.gov.
+    change_note: 'Added from official ORS ch. 97 text, oregonlegislature.gov. Swept 2026-12-15: PASS.'
   verified: true
   notes: ORS 97.933(3) requires an annual report on forms set by the director by rule; due date is in OAR, not read.
   confirmed_none:
