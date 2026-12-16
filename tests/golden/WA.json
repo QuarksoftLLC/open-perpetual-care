@@ -69,17 +69,20 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Washington State Funeral and Cemetery Board, Department of Licensing.",
+    "Perpetual care: regulator is Washington State Funeral and Cemetery Board, Department of Licensing.",
     "Keep the minimum fund: A new cemetery deposits $25,000 before selling any interment right.",
     "Deposit: 10% of gross sales price per grave.",
     "Deposit: 10% of gross sales price per niche.",
     "Deposit: 10% of gross sales price per crypt.",
     "Deposit timing: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the normal rate.",
     "File: Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150), Within 90 days after the end of the calendar or fiscal year, signed by an officer or trustee. Kept 7 years and open to plot owners (RCW 68.40.040). (for FYE 2025-12-31: 2026-03-31)",
-    "Pre-need (some rules unverified): regulator is Washington State Funeral and Cemetery Board, Department of Licensing.",
+    "Penalty: Making or receiving a loan in violation of RCW 68.44.030: class C felony for each director or officer who authorizes or consents and for the borrower (RCW 68.44.060).",
+    "Pre-need: regulator is Washington State Funeral and Cemetery Board, Department of Licensing.",
     "Trust: 50% of contract price or the wholesale cost, whichever is higher.",
     "Trust: 50% of contract price or the direct cost of services, whichever is higher.",
     "Deposit timing: By the 20th day of the month following receipt of each payment.",
+    "File: Prearrangement trust fund financial report, Filed with the board and kept at the office; revised at least annually. Signed by two officers and the preparer. CPA: Only if the board requires it for good cause.",
+    "Penalty: Underfunding the trust is grounds for discipline against the seller and its prearrangement sales license (RCW 68.46.030).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -114,7 +117,8 @@
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
-        "RCW 68.44.150 (annual report)"
+        "RCW 68.44.150 (annual report)",
+        "RCW 68.44 (endowment care fund: trustees, investments, use)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -151,7 +155,8 @@
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
-        "RCW 68.44.150 (annual report)"
+        "RCW 68.44.150 (annual report)",
+        "RCW 68.44 (endowment care fund: trustees, investments, use)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -188,7 +193,8 @@
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
         "RCW 68.40.010",
-        "RCW 68.44.150 (annual report)"
+        "RCW 68.44.150 (annual report)",
+        "RCW 68.44 (endowment care fund: trustees, investments, use)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -232,6 +238,19 @@
      "rule": "wa-pc-report-annual-endowment-care-trust-fund-report@unknown",
      "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150",
      "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Filed with the board and kept at the office; revised at least annually. Signed by two officers and the preparer.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Prearrangement trust fund financial report",
+     "rule": "wa-pn-report-prearrangement-trust-fund-financial-report@unknown",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.090",
+     "status": "check",
      "verified": true
     }
    ]

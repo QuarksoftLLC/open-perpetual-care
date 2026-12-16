@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care: regulator is Commissioner of Commerce and Insurance (Burial Services Section).",
+    "Keep the minimum fund: Before operating, cash or a commissioner-approved surety bond in the improvement care trust fund by county population: $40,000 (10,000 or under), $60,000 (to 15,000), $80,000 (to 20,000), $100,000 (to 100,000), $200,000 (over 100,000). Also applies to a new cemetery or addition opened on or after Jan 1, 2007 (Tenn. Code Ann. 46-1-203).",
     "Deposit: Greater of 20% of the land transaction amount or $1 per square foot. Excludes lawn crypts and free land for a child under 18.",
     "Deposit: Lawn crypt. Greater of 20% of the land amount excluding the lawn crypt, or $50.",
     "Deposit: Mausoleum or crypt. At least 10% of the transaction amount.",
@@ -121,7 +122,8 @@
        "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
        "statutes": [
         "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
-        "Tenn. Code Ann. 46-1-215 (financial reports)"
+        "Tenn. Code Ann. 46-1-215 (financial reports)",
+        "Tenn. Code Ann. 46-1-203 (initial deposit), 46-1-303 (audits)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -158,7 +160,8 @@
        "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
        "statutes": [
         "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
-        "Tenn. Code Ann. 46-1-215 (financial reports)"
+        "Tenn. Code Ann. 46-1-215 (financial reports)",
+        "Tenn. Code Ann. 46-1-203 (initial deposit), 46-1-303 (audits)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -195,7 +198,8 @@
        "source": "https://raw.githubusercontent.com/unicourt/cic-code-tn/master/transforms/tn/octn/r76/gov.tn.tca.title.46.html",
        "statutes": [
         "Tenn. Code Ann. 46-1-204 (improvement care trust fund)",
-        "Tenn. Code Ann. 46-1-215 (financial reports)"
+        "Tenn. Code Ann. 46-1-215 (financial reports)",
+        "Tenn. Code Ann. 46-1-203 (initial deposit), 46-1-303 (audits)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"

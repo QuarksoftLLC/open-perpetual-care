@@ -109,7 +109,7 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from Justia's 2018 text of 20-17-1016 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
+    change_note: Added from Justia's 2018 text of 20-17-1016 (unofficial). Read by a person in a normal browser on 2026-12-15
       (the site refused our automated request).
   verified: false
   notes: FindLaw notes its copy may not be current.
@@ -130,13 +130,15 @@ preneed:
   trust_rules:
   - line: all
     percent: 100
-    description: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).
+    description: GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract
+      proceeds go to a trustee; full text not read.
     verified: false
     source: null
     id: ar-pn-all
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: null
+    change_note: 'Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 20
@@ -169,8 +171,8 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Checked against Justia's 2020 text of 23-40-119 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
-      (the site refused our automated request).
+    change_note: Checked against Justia's 2020 text of 23-40-119 (unofficial). Read by a person in a normal browser on
+      2026-12-15 (the site refused our automated request).
   audit_thresholds: null
   penalties:
   - id: ar-pn-penalty-late-fees
@@ -183,7 +185,7 @@ preneed:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
-    change_note: Added from Justia's 2020 text of 23-40-119 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
+    change_note: Added from Justia's 2020 text of 23-40-119 (unofficial). Read by a person in a normal browser on 2026-12-15
       (the site refused our automated request).
   verified: false
   notes: Insurance Department page returned 503 and Justia returned 403.
@@ -206,3 +208,7 @@ unverified_items:
   Not modeled yet.'
 - '20-17-1013 read only as the 2015 Justia version (Justia says newer exists): principal preserved, up to 50% of realized
   gains as income. Check current text.'
+- '2026-12-15 pass: 23-40-114 trust share still unread. FindLaw now 403, counselstack 429, LexisNexis public Arkansas
+  Code is a JS app behind a terms page (not used). A search snippet of the 2017 Justia text says all contract proceeds
+  go to the trustee within 20 business days (suggests 100%); confirm. 20-17-1013 current text still unread.'
+- 'ar-pn-all: source not readable in the 2026-12-15 sweep (rule has no source URL to fetch)'

@@ -69,19 +69,19 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is South Dakota Secretary of State.",
+    "Perpetual care: regulator is South Dakota Secretary of State.",
     "Keep the minimum fund: $25,000 or $100 per burial space, whichever is less, before selling space.",
     "Deposit: 20% of gross selling price, at least $20 per adult burial space.",
     "Deposit: 20% of gross price per child space, at least $5 (up to 42 in.) or $10 (up to 60 in.).",
     "Deposit: 20% of gross price, at least $100 per public mausoleum crypt.",
     "Deposit: 20% of gross price, at least $10 per columbarium niche.",
-    "Deposit timing: No deposit deadline found in chapter 55-12.",
     "File: Annual financial report to the Secretary of State, By July 31 each year for the prior fiscal year, if 100 or more people are buried. (for FYE 2025-12-31: 2026-07-31)",
     "Penalty: Violations are petty offenses; each day is a separate offense.",
     "Pre-need: regulator is South Dakota State Board of Funeral Service.",
     "Trust: At least 85% of all money paid under a prearranged funeral contract held in trust.",
     "Trust: Cemeteries operating before July 1, 1986 keep at least 70% of prearranged burial contract money.",
     "Deposit timing: Within 10 days after receipt, in a South Dakota insured institution.",
+    "File: Annual seller registration with the State Board of Funeral Service (SDCL 55-11-7), Annually; no date stated in statute.",
     "Penalty: Intentional violation of the deposit rule is a Class 1 misdemeanor.",
     "Penalty: Failure to register annually with the State Board of Funeral Service is a Class 2 misdemeanor.",
     "This is a reference, not legal advice. Check the statute and your regulator."
@@ -98,8 +98,8 @@
       "rule_id": "sd-adult",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "2026-12-15: effective_from from SDCL 55-12-4 source note \"SL 2014, ch 228, s 3, eff. Mar. 28, 2014\". Swept 2026-12-15: PASS.",
+       "effective_from": "2014-03-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,14 +114,14 @@
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $20.00 = $20.00) = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-adult@unknown",
+       "rule": "sd-adult@2014-03-28",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -135,8 +135,8 @@
       "rule_id": "sd-crypt",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "2026-12-15: effective_from from SDCL 55-12-4 source note \"SL 2014, ch 228, s 3, eff. Mar. 28, 2014\". Swept 2026-12-15: PASS.",
+       "effective_from": "2014-03-28",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,14 +151,14 @@
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $100.00 = $100.00) = $2,400.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-crypt@unknown",
+       "rule": "sd-crypt@2014-03-28",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -172,8 +172,8 @@
       "rule_id": "sd-niche",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": "unknown",
+       "change_note": "2026-12-15: effective_from from SDCL 55-12-4 source note \"SL 2014, ch 228, s 3, eff. Mar. 28, 2014\". Swept 2026-12-15: PASS.",
+       "effective_from": "2014-03-28",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,14 +188,14 @@
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $10.00 = $10.00) = $600.00, x 2 units = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-niche@unknown",
+       "rule": "sd-niche@2014-03-28",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
        "verified": true,
-       "verified_as_of": "2026-12-14"
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -207,9 +207,7 @@
     },
     "warnings": [
      "S4: no SD deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "SD: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified.",
-     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+     "SD: no per-interment deposit rule in the dataset."
     ]
    },
    "preneed": {
@@ -385,9 +383,22 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual financial report to the Secretary of State",
-     "rule": "sd-pc-report-annual-financial-report-to-the-secretary@unknown",
+     "rule": "sd-pc-report-annual-financial-report-to-the-secretary@2014-03-28",
      "source": "https://sdlegislature.gov/api/Statutes/55-12-17.html",
      "status": "upcoming",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Annually; no date stated in statute.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Annual seller registration with the State Board of Funeral Service (SDCL 55-11-7)",
+     "rule": "sd-pn-report-annual-registration@unknown",
+     "source": "https://sdlegislature.gov/api/Statutes/55-11-7.html",
+     "status": "check",
      "verified": true
     }
    ]

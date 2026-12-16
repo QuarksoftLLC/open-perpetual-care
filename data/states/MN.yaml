@@ -27,7 +27,12 @@ perpetual_care:
     or columbarium operators with a fund.
   exemptions:
   - Cemeteries, mausoleums and columbaria owned by a municipality, church or religious association are exempt from 306.761.
-  minimum_fund: null
+  minimum_fund:
+    amount: 0
+    text: No opening deposit. Once built, the fund may not be drawn below $1,000 per acre of cemetery land (Minn. Stat.
+      306.79).
+    verified: true
+    source: https://www.revisor.mn.gov/statutes/cite/306.79
   deposits:
   - id: mn-lot
     item: ground
@@ -113,6 +118,17 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Municipal cemetery funds under 306.41 let the board set any part of the lot price for the fund.
+  confirmed_none:
+    unitrust:
+      text: No unitrust or total-return option. Net income is turned over for care and maintenance (Minn. Stat. 306.79).
+      source: https://www.revisor.mn.gov/statutes/cite/306.79
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit or CPA requirement. Annual notarized report to the county auditor only (Minn. Stat. 306.761, 306.79).
+      source: https://www.revisor.mn.gov/statutes/cite/306.761
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed arrangement trust (149A.97)
@@ -165,7 +181,8 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: No threshold. The commissioner may require an independent third-party audit of preneed trust accounts
+    every other year, paid by the provider (Minn. Stat. 149A.97 subd. 7).
   penalties:
   - text: Any violation is grounds for disciplinary action under 149A.04 to 149A.10.
     per_day: null
@@ -180,6 +197,7 @@ preneed:
 sources_checked:
 - https://www.revisor.mn.gov/statutes/cite/306/full
 - https://www.revisor.mn.gov/statutes/cite/149A.97
+- https://www.revisor.mn.gov/statutes/cite/306.79
 unverified_items:
 - Regulator URL for preneed (Department of Health mortuary science page).
 - Whether cemetery preneed merchandise sold by non-funeral providers has separate trust rules.

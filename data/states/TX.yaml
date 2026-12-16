@@ -1,6 +1,6 @@
 state: TX
 name: Texas
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Perpetual care cemeteries deposit the greater of $1.75 per sq ft or 15% for ground, $105 or 7% per crypt, and
   $35 or 15% per niche, within 20 days after the month the sale is paid in full. Prepaid funeral sellers may retain up
   to 10% of the contract price and trust the rest within 30 days of collection.
@@ -12,7 +12,7 @@ perpetual_care:
     url: https://www.dob.texas.gov/cemetery-prepaid-funeral-services
   statutes:
   - cite: Health and Safety Code Chapter 712
-    url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.712.htm
+    url: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
     verified: true
   - cite: Health and Safety Code Section 712.028
     url: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
@@ -20,8 +20,12 @@ perpetual_care:
   - cite: Health and Safety Code Section 712.029
     url: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
     verified: true
-  applies_to: Perpetual care cemeteries operated in Texas.
-  exemptions: []
+  applies_to: Corporations operating perpetual care cemeteries in Texas (HSC 712.021, 712.0032).
+  exemptions:
+  - Family, fraternal or community cemeteries of 10 acres or less (712.002).
+  - Unincorporated nonprofit associations of plot owners (712.002).
+  - Churches and religious societies or denominations (712.002).
+  - Public cemeteries owned by the state, a county or a city (712.002).
   minimum_fund:
     amount: 50000
     text: Not less than $50,000 per perpetual care cemetery for corporations chartered on or after 1993-09-01. Older corporations
@@ -36,10 +40,14 @@ perpetual_care:
     basis: gross_price
     per_sqft: 1.75
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
+    effective_from: '2003-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(1)): PASS.'
+    prior_version: unknown
   - id: tx-crypt
     item: crypt
     description: Greater of $105 per crypt interment right or 7% of its price. Crypts reached only through another crypt
@@ -48,10 +56,14 @@ perpetual_care:
     basis: gross_price
     min_amount: 105
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
+    effective_from: '2003-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.'
+    prior_version: unknown
   - id: tx-crypt-inner
     variant: inner
     item: crypt
@@ -60,11 +72,14 @@ perpetual_care:
     basis: gross_price
     min_amount: 60
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
-    change_note: Fixed after independent review 2026-12-14. Inner-crypt minimum was folded into tx-crypt.
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(2)): PASS.'
+    effective_from: '2003-09-01'
+    verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: tx-niche
     item: niche
     description: Greater of $35 per niche interment right or 15% of its price.
@@ -72,41 +87,91 @@ perpetual_care:
     basis: gross_price
     min_amount: 35
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    retrieved: '2026-12-15'
+    effective_from: '2003-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.028; effective_from from its last amendment (Acts 2003
+      ch 562, eff. Sept. 1, 2003). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified
+      set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.028(a)(3)): PASS.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
     text: Not later than the 20th day after the end of the month the purchase agreement is paid in full.
     verified: true
-    source: https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
     id: tx-pc-deposit-deadline
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  principal: Principal is held in trust. Only income is used for care (unverified detail).
-  income: null
-  unitrust: null
-  trustee: null
+    retrieved: '2026-12-15'
+    effective_from: '1993-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on the official TCSS text of HSC 712.029(c); effective_from from its last amendment (Acts
+      1993 ch 634, eff. Sept. 1, 1993). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged,
+      verified set false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (HSC 712.029(c)): PASS.'
+    prior_version: unknown
+  principal: Principal may not be reduced voluntarily and must remain inviolable, kept separate from operating funds (712.021(b)).
+  income: Distributions may be used only for perpetual care under the fund instrument (712.025). Net income method by
+    default (712.0352).
+  unitrust:
+    allowed: true
+    max_percent: 5
+    text: Corporation with trustee consent may convert to a total return fund; trustee sets a total return percentage
+      of no more than 5% of 3-year average fair market value (712.0352, 712.0354).
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+  trustee: Trust company or bank with trust powers located in Texas, with no more than one director in common with the
+    corporation (712.021(a)). Small funds may get temporary relief to a Texas bank account (712.021(h)).
   reports:
   - name: Annual Statement of Perpetual Care Fund Activity
     due:
-      kind: other
-      text: Annual, for the year ending December 31. Due date not confirmed.
+      kind: fixed_date
+      date: 03-01
+      text: Revised, posted and filed on or before March 1 each year (712.041(c)).
     form_url: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf
     cpa_audit: null
-    verified: false
-    source: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
     id: tx-pc-report-annual-statement-of-perpetual-care-fund-
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: null
+    retrieved: '2026-12-15'
+    effective_from: '1993-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Due date confirmed from HSC 712.041(c) on the official TCSS site; effective_from from its history (Acts
+      1993 ch 634, eff. Sept. 1, 1993). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - text: Administrative penalty up to $1,000 per violation per day if not corrected within 30 days of notice (712.0441).
+    per_day: 1000
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    id: tx-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2017-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read HSC 712.0441 on the official TCSS site; last amended Acts 2017 ch 110, eff. Sept. 1, 2017. Swept
+      2026-12-15: PASS.'
+    prior_version: unknown
+  - text: Class A misdemeanor to represent a plot as under perpetual care before a fund exists; misappropriating a fund
+      is punished as Penal Code 32.45 (712.048).
+    per_day: null
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+    id: tx-pc-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: '2011-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read HSC 712.048 on the official TCSS site; last amended Acts 2011, eff. Sept. 1, 2011. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  verified: true
   notes: Department lists Monthly Trust Requirement Recapitulations among perpetual care forms.
+  confirmed_none:
+    audit_thresholds:
+      text: HSC 712 requires no CPA audit. The commissioner examines records periodically (712.044) and may require a
+        sworn trustee report (712.043).
+      source: https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral contracts (Finance Code Chapter 154)
@@ -115,7 +180,7 @@ preneed:
     url: https://www.dob.texas.gov/cemetery-prepaid-funeral-services
   statutes:
   - cite: Finance Code Chapter 154
-    url: https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm
+    url: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
     verified: true
   - cite: Finance Code Section 154.252
     url: https://texas.public.law/statutes/tex._fin._code_section_154.252
@@ -123,56 +188,102 @@ preneed:
   - cite: Finance Code Section 154.253
     url: https://texas.public.law/statutes/tex._fin._code_section_154.253
     verified: true
-  applies_to: Sellers of trust-funded prepaid funeral benefits contracts.
+  applies_to: Sellers of prepaid funeral benefits, trust-funded or insurance-funded, who must hold a Department of Banking
+    permit (Fin. Code 154.101).
   trust_rules:
   - line: all
     percent: 90
     description: Seller may keep half of each payment until it has kept 10% of the contract price. The rest is trusted.
       Without a contract price the calculator uses 90%.
     verified: true
-    source: https://texas.public.law/statutes/tex._fin._code_section_154.252
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
     id: tx-pn-all
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     retention:
       share_percent: 50
       cap_percent: 10
-    change_note: Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped
-      at 10% of the contract).
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    change_note: 'Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped
+      at 10% of the contract). Rechecked on official TCSS 154.252; effective_from from last amendment (Acts 2001 ch 699,
+      eff. Sept. 1, 2001). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set
+      false. Re-sourced 2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.252): PASS.'
+    effective_from: '2001-09-01'
+    verified_as_of: '2026-12-15'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
     text: Not later than the 30th day after collection.
     verified: true
-    source: https://texas.public.law/statutes/tex._fin._code_section_154.253
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
     id: tx-pn-deposit-deadline
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  seller_retention: Up to 10% of the contract price, taken at no more than half of each payment.
-  holders: Federally insured interest-earning restricted account at a Texas institution, or a trust with a Texas fiduciary.
-  income: null
-  cancellation: Purchaser generally gets 90% of payments plus half of interest (Department brochure, unverified).
+    retrieved: '2026-12-15'
+    effective_from: '2013-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rechecked on official TCSS 154.253; effective_from from last amendment (Acts 2013 ch 39, eff. Sept.
+      1, 2013). Swept 2026-12-15: source not readable (texas.public.law 403); values unchanged, verified set false. Re-sourced
+      2026-12-15 to tcss.legis.texas.gov (Fin. Code 154.253(a)): PASS.'
+    prior_version: unknown
+  seller_retention: Half of each payment until the seller has kept 10% of the contract price (154.252).
+  holders: Texas financial institution in a federally insured interest-bearing restricted account, or in trust with a
+    Texas fiduciary institution (154.253).
+  income: Earnings stay in the account. Seller may draw earnings for trustee fees, one exam fee a year and required financial
+    statements (154.261), and takes the contract's earnings at maturity or cancellation (154.263).
+  cancellation: Buyer may cancel before maturity and gets amounts paid plus half the earnings, less the seller's retention,
+    within 30 days (154.155). In the first year with payments current, at least the greater of 90% paid or the trust amount
+    (154.254). All money and earnings if the seller solicited the cancellation.
   insurance_funding_allowed: true
   reports:
   - name: Prepaid funeral annual report
     due:
       kind: fixed_date
       date: 03-01
-      text: March 1 for the prior calendar year.
+      text: By March 1 each year for the prior calendar year, sworn, with depository or insurer affidavit (7 TAC 25.13;
+        Fin. Code 154.052).
     form_url: https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/PFCTAR.pdf
     cpa_audit: null
-    verified: false
-    source: https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm
+    verified: true
+    source: https://www.law.cornell.edu/regulations/texas/7-Tex-Admin-Code-SS-25-13
     id: tx-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: null
+    retrieved: '2026-12-15'
+    effective_from: '2020-05-07'
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified March 1 in 7 TAC 25.13(b) (Cornell LII reprint); effective_from from its latest amendment,
+      eff. 5/7/2020. Swept 2026-12-15: fixed: Fin. Code 154.052 cite not in source; kept, also: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+      for 154.052.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - text: Administrative penalty up to $1,000 per violation per day if not corrected within 30 days of notice (154.406).
+    per_day: 1000
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+    id: tx-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2003-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read Fin. Code 154.406 on the official TCSS site; last amended eff. Sept. 1, 2003. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  - text: Criminal fine $100 to $500 and/or 1 to 6 months jail per violation (154.401); failing to deposit or improper
+      withdrawal punished as Penal Code 32.45 (154.402).
+    per_day: null
+    verified: true
+    source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+    id: tx-pn-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: '1997-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read Fin. Code 154.401-.402 on the official TCSS site; Acts 1997 ch 1008, eff. Sept. 1, 1997, not amended.
+      Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  verified: true
   notes: Insurance-funded contracts have a separate annual report form.
+  confirmed_none:
+    audit_thresholds:
+      text: Fin. Code 154 requires no CPA audit; the Department examines each permit holder at least every 18 months (154.053).
+      source: https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028
 - https://texas.public.law/statutes/tex._health_and_safety_code_section_712.029
@@ -180,10 +291,9 @@ sources_checked:
 - https://texas.public.law/statutes/tex._fin._code_section_154.252
 - https://texas.public.law/statutes/tex._fin._code_section_154.253
 - https://www.dob.texas.gov/cemetery-prepaid-funeral-services
-unverified_items:
-- Perpetual care annual statement due date.
-- Prepaid funeral annual report March 1 date (Finance Code 154.052 not read).
-- Chapter 712 exemption list.
-- Cancellation refund of 90% plus half of interest.
-- Income-only use of perpetual care principal.
-notes: Statute sources are an unofficial reprint (public.law); the official site refused our automated requests.
+- https://tcss.legis.texas.gov/resources/HS/htm/HS.712.htm
+- https://tcss.legis.texas.gov/resources/FI/htm/FI.154.htm
+- https://www.law.cornell.edu/regulations/texas/7-Tex-Admin-Code-SS-25-13
+unverified_items: []
+notes: Statute text read on the official TCSS site (tcss.legis.texas.gov) 2026-12-15; earlier entries used the public.law
+  reprint.

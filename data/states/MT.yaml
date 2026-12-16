@@ -1,6 +1,6 @@
 state: MT
 name: Montana
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Cemetery companies deposit at least 15% of gross proceeds of each lot, grave, crypt, niche or burial right sale
   into a perpetual care and maintenance trust fund. All money paid on a prearranged funeral contract is held in trust
   and deposited within 10 business days. Both fall under the Board of Funeral Service.
@@ -18,9 +18,12 @@ perpetual_care:
     url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0030/0370-0190-0080-0030.html
     verified: true
   - cite: MCA 35-20-310 (cemetery associations, 15% to permanent care fund)
-    url: null
-    verified: false
-  applies_to: All Montana cemeteries and burial grounds except those listed.
+    url: https://mca.legmt.gov/bills/2024/mca/title_0350/chapter_0200/part_0030/section_0100/0350-0200-0030-0100.html
+    verified: true
+  - cite: MCA 37-19-807, 37-19-808, 37-19-814 (board powers, audits, permit renewal accounting)
+    url: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0080/0370-0190-0080-0080.html
+    verified: true
+  applies_to: All Montana cemeteries and burial grounds except those listed (MCA 37-19-803).
   exemptions:
   - Owned and operated by a church or religious organization.
   - Owned by a municipality or county.
@@ -41,17 +44,22 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: No deadline in 37-19-822. May be set by board rule.
-    verified: false
-    source: null
+    text: No deposit deadline in 37-19-822. It requires depositing not less than 15% of the gross proceeds of each sale,
+      as determined by the board.
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
     id: mt-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  principal: Must remain intact and inviolate.
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 37-19-822 and 35-20-310 on mca.legmt.gov (official). Board rule deadline (ARM) not read. Swept
+      2026-12-15: fixed: removed 35-20-310 quarterly-transfer claim (not in cited 37-19-822); "as determined by the board"
+      refers to the 15% deposit, not timing.'
+  principal: Must remain intact; administered with prudent-person care (MCA 37-19-822(3)).
   income: Net income used only for care and maintenance of the cemetery.
   unitrust: null
-  trustee: null
+  trustee: The cemetery company administers the fund itself as a trust under a trust agreement. No outside trustee or
+    bond required (MCA 37-19-822).
   reports:
   - name: Accounting or audit on board request
     due:
@@ -65,10 +73,55 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Board permits and inspections are in 37-19-808 and 37-19-814 (titles only seen).
+  - name: Permit renewal accounting of the perpetual care fund (every 5 years)
+    due:
+      kind: with_license_renewal
+      text: 'With each 5-year permit renewal: amounts paid in and income received over the prior 5 years, total due to
+        the fund, and count and dollar amount of paid-in-full sales.'
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0140/0370-0190-0080-0140.html
+    id: mt-pc-report-permit-renewal-accounting
+    retrieved: '2026-12-15'
+    change_note: 'Added from MCA 37-19-814 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  audit_thresholds: No dollar threshold. Board may require an accounting or audit; after one audit, no new audit for 5
+    years unless a complaint brings a disciplinary notice. A CPA audit may replace the board exam (MCA 37-19-822(5), 37-19-807,
+    37-19-808).
+  penalties:
+  - id: mt-pc-penalty-1
+    text: Board sanctions include license suspension or revocation and a fine up to $1,000 per violation (MCA 37-1-312).
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0010/part_0030/section_0120/0370-0010-0030-0120.html
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from MCA 37-1-312 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
+  - id: mt-pc-penalty-2
+    text: Board may order added contributions to the perpetual care fund, up to $1,000, when a cemetery is not properly
+      cared for (MCA 37-19-807).
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0070/0370-0190-0080-0070.html
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from MCA 37-19-807 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
+  verified: true
+  notes: Cemetery associations under Title 35 ch. 20 also put at least 15% of lot sales into a permanent care fund (35-20-310).
+    Board rules (ARM Title 24 ch. 147) not read.
+  confirmed_none:
+    minimum_fund:
+      text: No initial or minimum fund amount in MCA 37-19-814 (permit) or 37-19-822 (fund).
+      source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0140/0370-0190-0080-0140.html
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or percentage payout. Only net income may be used for care; principal stays intact (MCA 37-19-822).
+      source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearranged funeral trust
@@ -128,8 +181,16 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
+  audit_thresholds: No dollar threshold. Board may require an accounting or audit of trust funds (MCA 37-19-827(4)).
+  penalties:
+  - id: mt-pn-penalty-1
+    text: Board sanctions include license suspension or revocation and a fine up to $1,000 per violation (MCA 37-1-312).
+    verified: true
+    source: https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0010/part_0030/section_0120/0370-0010-0030-0120.html
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from MCA 37-1-312 on mca.legmt.gov (official). Swept 2026-12-15: PASS.'
   verified: true
   notes: null
 sources_checked:
@@ -139,9 +200,11 @@ sources_checked:
 - https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html
 - https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0280/0370-0190-0080-0280.html
 - https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0070/0370-0190-0080-0070.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0080/0370-0190-0080-0080.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0140/0370-0190-0080-0140.html
+- https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0010/part_0030/section_0120/0370-0010-0030-0120.html
+- https://mca.legmt.gov/bills/2024/mca/title_0350/chapter_0200/part_0030/section_0100/0350-0200-0030-0100.html
 unverified_items:
-- Perpetual care deposit deadline.
-- Perpetual care trustee requirements and annual report.
-- Penalties for both programs.
-- MCA 35-20-310 text for cemetery associations.
+- Board rules (ARM Title 24, ch. 147) may set a perpetual care deposit deadline; not read.
 - Regulator web page URL.

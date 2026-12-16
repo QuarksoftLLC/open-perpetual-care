@@ -1,6 +1,6 @@
 state: NE
 name: Nebraska
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Nebraska cemetery associations place at least $100 per lot sold into a perpetual care trust fund run by trustees
   who are not officers. Pre-need sellers are licensed by the Director of Insurance and trust 85% of most pre-need sales
   within 60 days of receipt.
@@ -21,7 +21,7 @@ perpetual_care:
   - cite: Neb. Rev. Stat. 12-512.04 (audit)
     url: https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04
     verified: true
-  applies_to: Cemetery associations.
+  applies_to: Every cemetery association (12-512.01).
   exemptions: []
   minimum_fund: null
   deposits:
@@ -44,10 +44,11 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  principal: Perpetual care fund principal is held inviolate as a perpetual trust (12-509).
+  principal: Principal is held inviolate as a perpetual trust, kept separate; only income is spent, on general care, maintenance
+    and embellishment (12-509).
   income: Income is used for perpetual care of the cemetery.
   unitrust: null
-  trustee: Trustees who are not officers or members of the association.
+  trustee: Trustees chosen under 12-512.03 who are not officers or members of the association (12-512.01).
   reports:
   - name: Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04)
     due:
@@ -64,7 +65,8 @@ perpetual_care:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  audit_thresholds: null
+  audit_thresholds: 'June 30 balance: $100,000 or more needs a CPA audit; over $10,000 and under $100,000 a CPA compilation;
+    $10,000 or less a statement of accounts, no fee. Filed with the county clerk within 30 days (12-531).'
   penalties:
   - text: Each day of violation of 12-512.01 to 12-512.08 is a separate offense.
     verified: true
@@ -73,8 +75,26 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
-  notes: No state cemetery regulator identified for perpetual care funds.
+  verified: true
+  notes: No state agency named; reports go to the county clerk (12-512.04, 12-531).
+  confirmed_none:
+    regulator:
+      text: No state regulator for perpetual care funds. Audits, compilations or statements of accounts are filed with
+        the county clerk (12-531).
+      source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-531
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No minimum or initial fund amount in 12-509 or 12-512.01; the fund is built from the $100 per lot deposits
+        of 12-512.02.
+      source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.01
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or total return option. 12-509 allows only income to be used; principal is held inviolate.
+      source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-509
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Burial Pre-Need Sale Act
@@ -112,7 +132,8 @@ preneed:
   seller_retention: First 15% of retail price. Completed lots, crypts and niches are excluded. Unbuilt crypts keep 35%
     or all with an approved letter of credit or bond.
   holders: Trustee under a master trust or a separate trust account for the purchaser.
-  income: null
+  income: With a bank trust department or trust company as trustee, all interest, dividends and capital gains count as
+    income; the Uniform Principal and Income Act does not apply (12-1107(2)).
   cancellation: Purchaser may make the first $4,000 (CPI indexed) irrevocable.
   insurance_funding_allowed: null
   reports:
@@ -138,6 +159,19 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: null
+  confirmed_none:
+    audit_thresholds:
+      text: No CPA audit of pre-need trusts found in 12-1103 to 12-1107, 12-1111 or 12-1112. The Director may inspect
+        sale records (12-1105). 12-1108 to 12-1110 and 12-1113 onward not read for this point.
+      source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-1105
+      verified: false
+      retrieved: '2026-12-15'
+    insurance_funding_allowed:
+      text: 12-1103 to 12-1107, 12-1111 and 12-1112 do not mention insurance or annuity funding. Rest of the Act not read
+        for this point.
+      source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-1103
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-509
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.02
@@ -145,8 +179,14 @@ sources_checked:
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-1110
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.01
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-531
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-1105
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-1106
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-1107
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-1111
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-1112
 unverified_items:
-- Whether any state agency oversees cemetery perpetual care funds.
 - Perpetual care exemptions (religious, municipal).
-- Whether insurance-funded pre-need is allowed.
-- 'Whether 12-531 (smaller funds: compilation or statement of accounts) is the exception 12-512.04 refers to.'
+- 'Pre-need insurance or annuity funding: check 12-1101/12-1102 definitions and 12-1108 to 12-1121.'
+- 'Pre-need audits: check 12-1108 to 12-1121 for any audit or examination power.'

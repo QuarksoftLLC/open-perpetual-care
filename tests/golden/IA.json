@@ -98,7 +98,7 @@
       "rule_id": "ia-interment-rights",
       "status": "late",
       "trace": {
-       "change_note": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -136,7 +136,7 @@
       "rule_id": "ia-interment-rights",
       "status": "overdue",
       "trace": {
-       "change_note": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -174,7 +174,7 @@
       "rule_id": "ia-interment-rights",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
@@ -212,7 +212,7 @@
       "rule_id": "ia-interment-rights",
       "status": "pending",
       "trace": {
-       "change_note": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",

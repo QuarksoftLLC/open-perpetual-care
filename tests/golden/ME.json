@@ -69,13 +69,15 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Deposit: At least 30% of proceeds received, in full and in installments, from the sale of lots and plots.",
-    "Deposit timing: Section 1306 sets no deposit deadline.",
+    "Deposit timing: Section 1306 sets no deposit deadline (13 MRSA 1306, read in full).",
+    "Penalty: Failing to comply with chapter 83 on the establishment, maintenance or operation of a cemetery, community mausoleum, crematory or columbarium is a Class E crime, fine $100 to $500 (13 MRSA 1035).",
     "Pre-need: regulator is Maine Board of Funeral Service.",
     "Trust: All money paid is deposited in a separate account held as mortuary trustee.",
     "Deposit timing: Within 10 days after receipt.",
     "Penalty: Soliciting a prearranged funeral is a Class E crime.",
+    "Penalty: Violating 32 MRSA 1401 (prearranged funeral or burial plans) is a Class E crime. Other prosecution and disciplinary action under the chapter are not precluded (32 MRSA 1401(6)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -127,7 +129,6 @@
      "S3: no ME deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no ME deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "ME: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified.",
      "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },

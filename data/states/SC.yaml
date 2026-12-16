@@ -1,6 +1,6 @@
 state: SC
 name: South Carolina
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Perpetual care cemeteries deposit the greater of 10% or $40 per grave or niche, the greater of 5% or $100 per
   crypt, and 8 cents per square inch of marker base, within 60 days of final payment. Preneed funeral payments are 100%
   trust funds deposited within 30 days.
@@ -24,7 +24,12 @@ perpetual_care:
   - Church cemeteries
   - Nature preserve cemeteries
   - Family burial grounds
-  minimum_fund: null
+  minimum_fund:
+    amount: 15000
+    text: Applicant for a license sets up the care and maintenance trust with an initial deposit of at least $15,000 (S.C.
+      Code 40-8-90(A)(1)(b)).
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
   deposits:
   - id: sc-grave
     item: ground
@@ -115,7 +120,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
+  audit_thresholds: Care and maintenance fund records examined annually by a licensed public accountant, no dollar threshold
+    (40-8-100(A)). Merchandise account report signed by a licensed accountant (40-8-110(G)).
   penalties:
   - text: 'Operating a cemetery in violation of the chapter is a misdemeanor: fine $250 to $10,000, or 30 days to 12 months,
       or both.'
@@ -126,9 +132,24 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+  - text: 'Late trustee or merchandise reports: $25 to $100 per day (40-8-110(L)).'
+    per_day: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t40c008.php
+    id: sc-pc-penalty-late-report
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from scstatehouse.gov 40-8-110(L). Swept 2026-12-15: PASS.'
   verified: true
   notes: 'Preneed cemetery merchandise: 100% of seller''s actual cost into a merchandise account within 60 days after
     contract completion (40-8-110(F)).'
+  confirmed_none:
+    unitrust:
+      text: No unitrust or total-return payout. Net income only is used for care, maintenance and administration (40-8-110(B),(E)).
+      source: https://www.scstatehouse.gov/code/t40c008.php
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral contracts
@@ -154,8 +175,11 @@ preneed:
     source: https://www.scstatehouse.gov/code/t32c007.php
     id: sc-pn-all
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    effective_from: '2009-07-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -164,23 +188,54 @@ preneed:
     source: https://www.scstatehouse.gov/code/t32c007.php
     id: sc-pn-deposit-deadline
     retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  seller_retention: null
+    effective_from: '2009-07-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Start date from scstatehouse.gov 32-7-20 HISTORY: 2009 Act No. 70, eff July 1, 2009. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  seller_retention: 10% of annual trust earnings for administration (32-7-20(I)); 10% of amount paid on purchaser default
+    (32-7-20(K)); 10% of final-year earnings on refund (32-7-30).
   holders: Financial institution, in the name of the trustee.
   income: Interest and accretions stay with principal.
-  cancellation: null
+  cancellation: 'Revocable contracts: refund within 30 days of written demand; provider may keep 10% of final-year earnings.
+    Not for irrevocable contracts (32-7-30).'
   insurance_funding_allowed: true
-  reports: []
+  reports:
+  - name: Monthly contract listing and service charges to the Department
+    due:
+      kind: other
+      text: Within 60 days after the last day of the month of sale; $10 civil penalty per contract not reported (32-7-50(C)).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t32c007.php
+    id: sc-pn-report-contract-listing
+    retrieved: '2026-12-15'
+    effective_from: '2012-06-18'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from scstatehouse.gov 32-7-50; HISTORY: 2012 Act No. 261, eff June 18, 2012. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   audit_thresholds: Department examines each provider at least once every two years.
-  penalties: []
+  penalties:
+  - text: 'Willful violations: $10,000 or less involved is a misdemeanor, fine up to $25,000 and/or up to 6 months; over
+      $10,000 is a felony, fine at least $25,000 and/or up to 10 years, plus for felony convictions a sales suspension
+      of 2 to 10 years by amount (32-7-100(A)).'
+    per_day: null
+    verified: true
+    source: https://www.scstatehouse.gov/code/t32c007.php
+    id: sc-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2024-07-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from scstatehouse.gov 32-7-100; HISTORY: 2024 Act No. 223, eff July 1, 2024. Swept 2026-12-15:
+      fixed: ''Violations'' -> ''Willful violations'' (source says wilfully); suspension tied to felony convictions as
+      the source says.'
+    prior_version: unknown
   verified: true
   notes: null
 sources_checked:
 - https://www.scstatehouse.gov/code/t40c008.php
 - https://www.scstatehouse.gov/code/t32c007.php
-unverified_items:
-- Preneed annual report or contract listing deadline (32-7-50).
-- Preneed penalties (32-7-100).
-- Refund and cancellation terms (32-7-30).
+unverified_items: []
 notes: null

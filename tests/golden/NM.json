@@ -69,8 +69,8 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
-    "Keep the minimum fund: $25,000 initial deposit to the care fund (58-17-11).",
+    "Perpetual care: regulator is Director, Financial Institutions Division, New Mexico Regulation and Licensing Department.",
+    "Keep the minimum fund: $25,000 initial deposit to the care fund, or a $35,000 surety bond instead; at least $25,000 must always remain (58-17-11).",
     "Deposit: 25% of the lot or land sales price unless the director approves less.",
     "Deposit: 10% of the crypt sales price.",
     "Deposit: 10% of the niche sales price.",
@@ -78,8 +78,9 @@
     "File: Annual registration statement to the Financial Institutions Division (58-17-10), On or before June 30 each year, under oath, with a $50 fee. (for FYE 2025-12-31: 2026-06-30)",
     "Penalty: Late filing fee of $10 a day, up to $300 (58-17-10).",
     "Pre-need (some rules unverified): regulator is New Mexico Office of Superintendent of Insurance.",
-    "Trust: All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
-    "Penalty: Misdemeanor, fine $100 to $1,000 (unverified).",
+    "Trust: All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
+    "File: Seller accountings to the Superintendent of Insurance, As the superintendent directs by regulation or order.",
+    "Penalty: Misdemeanor, fine $100 to $1,000; each sale and each day of noncompliance with an order is a separate offense (59A-49-8).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -115,7 +116,9 @@
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
-        "NMSA 58-17-10 (annual registration)"
+        "NMSA 58-17-10 (annual registration)",
+        "NMSA 1978 Section 58-17-9",
+        "NMSA 1978 Section 58-17-3 (definitions)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -153,7 +156,9 @@
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
-        "NMSA 58-17-10 (annual registration)"
+        "NMSA 58-17-10 (annual registration)",
+        "NMSA 1978 Section 58-17-9",
+        "NMSA 1978 Section 58-17-3 (definitions)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -191,7 +196,9 @@
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
-        "NMSA 58-17-10 (annual registration)"
+        "NMSA 58-17-10 (annual registration)",
+        "NMSA 1978 Section 58-17-9",
+        "NMSA 1978 Section 58-17-3 (definitions)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -214,7 +221,7 @@
     "lines": [
      {
       "amount": "6000.00",
-      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "basis": "All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
       "due": null,
       "fund": "Pre-need trust",
       "note": "",
@@ -222,7 +229,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -237,20 +244,22 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
-        "NMSA 1978 Section 59A-49-6"
+        "NMSA 1978 Section 59A-49-6",
+        "NMSA 1978 Section 59A-49-8",
+        "NMSA 1978 Section 59A-49-5"
        ],
        "verified": false,
-       "verified_as_of": null
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
      {
       "amount": "4000.00",
-      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "basis": "All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
       "due": null,
       "fund": "Pre-need trust",
       "note": "",
@@ -258,7 +267,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
@@ -273,20 +282,22 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
-        "NMSA 1978 Section 59A-49-6"
+        "NMSA 1978 Section 59A-49-6",
+        "NMSA 1978 Section 59A-49-8",
+        "NMSA 1978 Section 59A-49-5"
        ],
        "verified": false,
-       "verified_as_of": null
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
      {
       "amount": "800.00",
-      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "basis": "All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
       "due": null,
       "fund": "Pre-need trust",
       "note": "",
@@ -294,7 +305,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
@@ -309,20 +320,22 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
-        "NMSA 1978 Section 59A-49-6"
+        "NMSA 1978 Section 59A-49-6",
+        "NMSA 1978 Section 59A-49-8",
+        "NMSA 1978 Section 59A-49-5"
        ],
        "verified": false,
-       "verified_as_of": null
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
      {
       "amount": "1500.00",
-      "basis": "All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
+      "basis": "All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no forfeiture (59A-49-6(A)).",
       "due": null,
       "fund": "Pre-need trust",
       "note": "",
@@ -330,7 +343,7 @@
       "rule_id": "nm-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
+       "change_note": "Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP 403 Cloudflare challenge).",
        "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
@@ -345,14 +358,16 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-14",
+       "retrieved": "2026-12-15",
        "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
-        "NMSA 1978 Section 59A-49-6"
+        "NMSA 1978 Section 59A-49-6",
+        "NMSA 1978 Section 59A-49-8",
+        "NMSA 1978 Section 59A-49-5"
        ],
        "verified": false,
-       "verified_as_of": null
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      }
@@ -363,7 +378,8 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -379,6 +395,19 @@
      "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/",
      "status": "due_soon",
      "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "As the superintendent directs by regulation or order.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Seller accountings to the Superintendent of Insurance",
+     "rule": "nm-pn-report-seller-accountings@unknown",
+     "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
+     "status": "check",
+     "verified": false
     }
    ]
   }

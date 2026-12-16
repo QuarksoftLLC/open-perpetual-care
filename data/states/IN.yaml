@@ -1,6 +1,6 @@
 state: IN
 name: Indiana
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Indiana cemeteries keep an irrevocable perpetual care fund. Earth burial plots pay the greater of 15% of price
   or $0.80 per square foot, mausoleum crypts the greater of 8% or $100, and niches $20. New cemeteries start with $100,000
   (after 1997-06-30). Prepaid funeral and merchandise contracts are funded 100% in trust, escrow or an assigned insurance
@@ -25,7 +25,14 @@ perpetual_care:
   - cite: IC 23-14-48-9 (penalties)
     url: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     verified: true
-  applies_to: Cemeteries in Indiana not exempted by IC 23-14-48-1.
+  - cite: IC 23-14-48-2 and 2.6 (principal, withdrawals, unitrust)
+    url: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    verified: true
+  - cite: IC 23-14-48-7 (accounting, report, audit)
+    url: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    verified: true
+  applies_to: Every cemetery in Indiana except those exempted by IC 23-14-48-1. Each location is a separate cemetery (IC
+    23-14-48-8).
   exemptions:
   - Cemeteries owned by a municipal corporation or other governmental unit.
   - Religious cemeteries.
@@ -70,25 +77,31 @@ perpetual_care:
     effective_from: unknown
     verified_as_of: '2026-12-14'
   deposit_deadline:
-    kind: other
-    days: null
-    text: Paid in proportion from each payment on the sale price. Timing not confirmed.
-    verified: false
+    kind: days_after_month_end
+    days: 30
+    text: Cash deposited with the trustee within 30 days after the end of the month in which payments on the sale are
+      received, or the month of a non-sale transfer (IC 23-14-48-3(b)). Only on the original sale, not resales.
+    verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  principal: Irrevocable fund. Income and appreciation withdrawals go to perpetual care, including immediate maintenance
-    needs.
-  income: Withdrawals of income or appreciation are devoted to perpetual care of the cemetery.
+    verified_as_of: '2026-12-15'
+    change_note: 'Read IC 23-14-48-3(b) in the State Board 9.10.20 law compilation (in.gov); was unverified "timing not
+      confirmed", now 30 days after month end. Swept 2026-12-15: PASS.'
+  principal: Irrevocable fund; principal stays intact. Without unitrust conversion, up to 50% of yearly appreciation may
+    be withdrawn within 45 days after fiscal year end (IC 23-14-48-2).
+  income: Income may be withdrawn quarterly; withdrawals go only to perpetual care, including immediate maintenance needs
+    (IC 23-14-48-2).
   unitrust:
     allowed: true
     max_percent: null
-    text: IC 23-14-48-2.6 allows conversion to a total return unitrust. Rate not captured.
-    verified: false
+    text: A trust fund may convert to a total return unitrust under IC 30-2-15. No fixed rate in IC 23-14-48-2.6; a distribution
+      is allowed only if market value exceeds 80% of principal at conversion plus later required contributions.
+    verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
-  trustee: Financial institution designated by the owner for the initial deposit. Other trustee rules not captured.
+  trustee: The owner designates a financial institution as trustee for the initial deposit, by affidavit (IC 23-14-48-4,
+    -5). Trustee keeps the fund segregated from owner money (IC 23-14-48-3(d)).
   reports:
   - name: Perpetual care fund accounting and report to the State Board (IC 23-14-48-7)
     due:
@@ -104,7 +117,24 @@ perpetual_care:
     id: in-pc-report-perpetual-care-fund-accounting-and-repor
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      the Board's statute and rule book, 9.10.20 edition.
+      the Board's statute and rule book, 9.10.20 edition. Rechecked IC 23-14-48-7 text 2026-12-15.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - name: Annual report to the State Board covering the perpetual care fund (IC 30-2-13-31, applied by IC 30-2-13-1(c))
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Board form, notarized, within 90 days after the fiscal year end. Shows trust-subject receipts, amount required
+        and actually placed in trust, and the trustee.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    id: in-pc-report-annual-report-ic-30-2-13-31
+    retrieved: '2026-12-15'
+    change_note: 'Added from IC 30-2-13-31 and 30-2-13-1(c) in the State Board 9.10.20 compilation. Swept 2026-12-15:
+      PASS.'
     effective_from: unknown
     verified_as_of: '2026-12-15'
   audit_thresholds: null
@@ -116,8 +146,15 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
+  verified: true
   notes: A consumer protection fund for cemetery maintenance exists under IC 23-14-48.5 (up to $50,000 per application).
+  confirmed_none:
+    audit_thresholds:
+      text: No routine audit or dollar threshold. The Board may audit or order an audit, at the cemetery's cost, only
+        if the trustee is not complying with reporting (IC 23-14-48-7(c)).
+      source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral services and merchandise (IC 30-2-13)
@@ -131,7 +168,11 @@ preneed:
   - cite: IC 30-2-13-38 (penalties)
     url: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     verified: true
-  applies_to: Sellers of prepaid funeral and cemetery services or merchandise contracts entered after 1999-06-30.
+  - cite: IC 30-2-13-11 (trustee), 30-2-13-18 (trustee fees), 30-2-13-30 and 31 (records, annual report)
+    url: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    verified: true
+  applies_to: Sellers of prepaid funeral and cemetery services or merchandise; IC 30-2-13-12.5 governs contracts entered
+    after 1999-06-30.
   trust_rules:
   - line: all
     percent: 100
@@ -154,12 +195,34 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: None found in the statute text read.
-  holders: Trust or escrow under IC 30-2-10 or IC 23-14-49-1. Insurance policies assigned irrevocably to a trustee.
-  income: Not captured.
-  cancellation: Purchaser may revoke within 30 days of signing for a refund without interest. Then irrevocable.
+  seller_retention: 'Trust: seller may elect within 10 days after the contract turns irrevocable to take up to 10% of
+    the contract price. Escrow: optional admin fee up to 10% of contract price (IC 30-2-13-12.5(c)(1)(B), (d)(6)).'
+  holders: Trust or escrow with a bank, trust company, savings association or credit union with an Indiana office; for
+    insurance-funded contracts, a life insurer or trust entity (IC 30-2-13-11). Policies irrevocably assigned to a trustee
+    (IC 30-2-13-12.5(b)).
+  income: 'Trust: interest and dividends reinvested and added to principal. Escrow: seller may take monthly interest and
+    appreciation if the escrow stays at least at undelivered contract value less fees taken. Trustee may take reasonable
+    fees and taxes (IC 30-2-13-12.5, 30-2-13-18).'
+  cancellation: Only the purchaser may revoke, by written notice, within 30 days after signing; refund without interest.
+    Irrevocable after that (IC 30-2-13-12.5(b)(2)-(3)).
   insurance_funding_allowed: true
-  reports: []
+  reports:
+  - name: Seller annual report to the State Board of Funeral and Cemetery Service (IC 30-2-13-31)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: On the Board form, signed and notarized, within 90 days after the seller's fiscal year end, with fees. One
+        report per location.
+    form_url: null
+    cpa_audit: No CPA audit required. Board may audit seller records at any reasonable time (IC 30-2-13-30(b)).
+    verified: true
+    source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    id: in-pn-report-annual-report-ic-30-2-13-31
+    retrieved: '2026-12-15'
+    change_note: 'Added from IC 30-2-13-31 in the State Board 9.10.20 compilation (in.gov). Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Violations are uncured deceptive acts. Misusing trust or escrow funds is a Class C felony. Selling without a
@@ -170,14 +233,19 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  verified: false
-  notes: Annual reporting duties not captured this pass.
+  verified: true
+  notes: Seller records kept 10 years or 3 years after full performance (IC 30-2-13-30). Trustee releases funds only on
+    documented delivery (832 IAC 6-1-3).
+  confirmed_none:
+    audit_thresholds:
+      text: No audit threshold or required CPA audit. The Board may audit seller records at any reasonable time (IC 30-2-13-30(b)).
+      source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
 - https://iga.in.gov/laws/2025/ic/titles/23 (JavaScript app, not readable)
+- https://law.justia.com/codes/indiana/ (403, not available)
 unverified_items:
-- Whether the 2020 Board compilation matches current code.
-- Perpetual care deposit deadline.
-- Perpetual care and preneed annual report names, due dates and forms.
-- Unitrust rate cap.
-- Preneed income and admin fee rules.
+- Whether the 2020 Board compilation matches current code (iga.in.gov is a JavaScript app, not readable; Justia returned
+  403).

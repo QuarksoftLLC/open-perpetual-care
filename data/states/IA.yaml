@@ -1,6 +1,6 @@
 state: IA
 name: Iowa
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Perpetual care cemeteries put the greater of $50 or 20% of each interment rights sale into the care fund, within
   15 days after the month of final payment, and report to the Insurance Commissioner within four months of year end. Pre-need
   sellers trust 80% (guaranteed) or 100% (nonguaranteed) within 15 days.
@@ -40,6 +40,9 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+    change_note: 'effective_from from 523I.807 history (2005 Acts ch 128 §62, never amended; Iowa acts take effect July
+      1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa''s default
+      July 1 date, not printed in the source.'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 15
@@ -50,10 +53,15 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+    change_note: 'effective_from from 523I.807 history (2005 Acts ch 128 §62, never amended; Iowa acts take effect July
+      1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa''s default
+      July 1 date, not printed in the source.'
   principal: A two-thirds board vote may withdraw up to 20% of principal for land or repairs.
-  income: null
+  income: Distributions may be used as the fund instrument authorizes, including mowing, upkeep, equipment, staff and
+    records (523I.811). Commissioner rules govern withdrawal of capital gains.
   unitrust: null
-  trustee: null
+  trustee: Irrevocable trust with a trustee with perpetual succession (523I.806, .809). A financial institution may serve.
+    If the fund exceeds $200,000 the cemetery and its affiliates may not be trustee, except government cemeteries (523I.810(1)(f)).
   reports:
   - name: Perpetual care cemetery annual report
     due:
@@ -87,6 +95,19 @@ perpetual_care:
     verified_as_of: '2026-12-14'
   verified: true
   notes: null
+  confirmed_none:
+    unitrust:
+      text: Iowa Code 523I sets no unitrust or total-return percentage. 523I.811(2) leaves capital gains withdrawals to
+        commissioner rules (191 IAC, not read).
+      source: https://www.legis.iowa.gov/docs/code/523I.pdf
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: 523I sets no required CPA audit. 523I.213A lets a cemetery avoid exam cost with an optional independent CPA
+        audit.
+      source: https://www.legis.iowa.gov/docs/code/523I.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed trust (Iowa Code chapter 523A)
@@ -139,7 +160,8 @@ preneed:
     verified_as_of: '2026-12-14'
   seller_retention: Up to 20% on guaranteed agreements. Trust principal may not be invaded.
   holders: Financial institution trustee.
-  income: null
+  income: Interest stays in trust. Seller may withdraw income above the CPI inflation adjustment, up to 50% of the year's
+    income; purchaser keeps credit for it on cancellation (523A.201(8)).
   cancellation: Rescission at least three business days after signing.
   insurance_funding_allowed: true
   reports:
@@ -189,8 +211,14 @@ preneed:
     verified_as_of: '2026-12-14'
   verified: true
   notes: Insurance and annuity funding allowed under 523A.401 and 523A.402.
+  confirmed_none:
+    audit_thresholds:
+      text: 523A sets no dollar threshold for an audit. The commissioner examines at least every 5 years unless the seller
+        files an annual independent CPA audit, and may require an audit (523A.206).
+      source: https://www.legis.iowa.gov/docs/code/523A.pdf
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://www.legis.iowa.gov/docs/code/523I.pdf
 - https://www.legis.iowa.gov/docs/code/523A.pdf
-unverified_items:
-- Care fund trustee and income distribution rules (523I.809, 523I.811 not read in detail).
+unverified_items: []

@@ -69,17 +69,20 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board of Funeral, Cemetery, and Consumer Services.",
+    "Perpetual care: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board of Funeral, Cemetery, and Consumer Services.",
+    "Keep the minimum fund: A license applicant must have a care and maintenance trust fund of at least $50,000, over and above the $50,000 net worth requirement (497.263(3)(a)).",
     "Deposit: 10% of the price of each burial right, at least $25 per burial right (sales after 1993-09-30). Deposited as payments come in.",
     "Deposit: General endowments for care of the cemetery are deposited in full when received.",
     "Deposit timing: No later than 30 days after the close of the month the payment was received.",
     "File: Care and maintenance trust fund financial report (Fla. Stat. 497.269), On or before April 1 each year. The trustee files on forms set by rule. (for FYE 2025-12-31: 2026-04-01)",
+    "Penalty: Administrative fine up to $5,000 per count, plus license suspension or revocation (497.153(5)(a)).",
     "Pre-need: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services.",
     "Trust: 70% of the price collected for services sold and facilities rented.",
     "Trust: 100% of the price collected for cash advance items.",
     "Trust: Greater of 30% of price collected or 110% of wholesale cost, per item.",
     "Deposit timing: Within 30 days after the end of the month the payment is received.",
     "File: Trustee annual report to the Department, On or before April 1 each year for the prior calendar year. (for FYE 2025-12-31: 2026-04-01)",
+    "Penalty: Administrative fine up to $5,000 per count, plus license suspension or revocation (497.153(5)(a)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -114,7 +117,11 @@
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
         "Fla. Stat. 497.268",
-        "Fla. Stat. 497.269 (trust fund reports)"
+        "Fla. Stat. 497.269 (trust fund reports)",
+        "Fla. Stat. 497.263 (cemetery license, $50,000 trust)",
+        "Fla. Stat. 497.266 (trust fund, trustee, withdrawals)",
+        "Fla. Stat. 497.2675 (withdrawal methods)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -166,7 +173,10 @@
        "rule": "fl-pn-services@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -202,7 +212,10 @@
        "rule": "fl-pn-merchandise@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -238,7 +251,10 @@
        "rule": "fl-pn-cash-advance@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"
@@ -332,7 +348,11 @@
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
         "Fla. Stat. 497.268",
-        "Fla. Stat. 497.269 (trust fund reports)"
+        "Fla. Stat. 497.269 (trust fund reports)",
+        "Fla. Stat. 497.263 (cemetery license, $50,000 trust)",
+        "Fla. Stat. 497.266 (trust fund, trustee, withdrawals)",
+        "Fla. Stat. 497.2675 (withdrawal methods)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
        "verified": true,
        "verified_as_of": "2026-12-14"

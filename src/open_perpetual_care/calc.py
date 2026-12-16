@@ -65,6 +65,9 @@ def in_effect(rule: dict, on: date | None) -> bool:
     if on is None:
         return rule.get("effective_to") is None
     start, end = _pd(rule.get("effective_from")), _pd(rule.get("effective_to"))
+    if start is not None and on < start and rule.get("prior_version") == "unknown":
+        # We know when this text took effect but don't have the version before it: use this one, with a warning.
+        start = None
     return (start is None or start <= on) and (end is None or on < end)
 
 
@@ -415,6 +418,10 @@ def _flag_unverified(res: Result, section: dict, on: date | None = None) -> None
     def _line_day(ln):
         ev = ln.trace.get("evaluated_on")
         return date.fromisoformat(ev) if ev else on
+    if any(_line_day(ln) and ln.trace.get("effective_from") not in (None, "unknown")
+           and _line_day(ln) < date.fromisoformat(ln.trace["effective_from"]) for ln in res.lines):
+        res.warnings.append("This date is before the current text of some rules took effect, and we don't have the "
+                            "earlier version. The amounts use the current rule.")
     if (any(_line_day(ln) and _before_check(ln.trace.get("effective_from"), ln.trace.get("verified_as_of"), _line_day(ln))
             for ln in res.lines)
             or (on and dl and _before_check(dl.get("effective_from"), dl.get("verified_as_of"), on))):

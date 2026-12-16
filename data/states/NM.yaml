@@ -1,30 +1,40 @@
 state: NM
 name: New Mexico
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Endowed care cemeteries deposit 25% of each grave sale and 10% of each crypt or niche sale within 30 days after
   the month of payment, after a $25,000 initial deposit. Prearranged funeral plan money is held in trust at a New Mexico
   bank or savings and loan under the Insurance Code.
 perpetual_care:
   status: required
   program_name: Endowed Care Cemetery Act
-  regulator: null
+  regulator:
+    name: Director, Financial Institutions Division, New Mexico Regulation and Licensing Department
+    url: https://www.rld.nm.gov/financial-institutions/
   statutes:
   - cite: NMSA 1978 Section 58-17-6
     url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
     verified: true
   - cite: NMSA 1978 Section 58-17-11
-    url: null
-    verified: false
+    url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-11/
+    verified: true
   - cite: NMSA 58-17-10 (annual registration)
     url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
     verified: true
-  applies_to: Endowed care cemeteries.
+  - cite: NMSA 1978 Section 58-17-9
+    url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-9/
+    verified: true
+  - cite: NMSA 1978 Section 58-17-3 (definitions)
+    url: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-3/
+    verified: true
+  applies_to: Cemetery authorities operating an endowed or perpetual care cemetery, or the designated portion with a care
+    fund (58-17-3).
   exemptions: []
   minimum_fund:
     amount: 25000
-    text: $25,000 initial deposit to the care fund (58-17-11).
-    verified: false
-    source: null
+    text: $25,000 initial deposit to the care fund, or a $35,000 surety bond instead; at least $25,000 must always remain
+      (58-17-11).
+    verified: true
+    source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-11/
   deposits:
   - id: nm-grave
     item: ground
@@ -66,10 +76,12 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  principal: Held in trust in perpetuity.
-  income: Only income is used for endowed care (58-17-9, unverified).
+  principal: Held in an irrevocable trust; only income is available for endowed care; the $25,000 initial deposit may
+    be withdrawn only above $25,000 with director approval (58-17-9, 58-17-11).
+  income: Only net investment income is used for endowed care, never to improve unsold property (58-17-9(A)).
   unitrust: null
-  trustee: State or federally chartered institution (unverified).
+  trustee: State or federally chartered depository institution or trust company; individual trustees unrelated to the
+    cemetery only if the director is told such services are unavailable (58-17-9(A)).
   reports:
   - name: Annual registration statement to the Financial Institutions Division (58-17-10)
     due:
@@ -98,48 +110,91 @@ perpetual_care:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
     effective_from: unknown
     verified_as_of: '2026-12-15'
-  verified: false
-  notes: Regulator is the director under the Act, likely in the Regulation and Licensing Department, Financial Institutions
-    Division (unverified).
+  verified: true
+  notes: null
+  confirmed_none:
+    unitrust:
+      text: 58-17-9 is income-only; the text read has no unitrust or percentage payout. FindLaw showed only subsections
+        A-B, investment powers not seen.
+      source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-9/
+      verified: false
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No CPA audit or threshold seen in 58-17-6, -9, -10 or -11; annual sworn registration statement only (58-17-10).
+        Director examination powers not read.
+      source: https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearranged funeral plans (Insurance Code Article 49)
   regulator:
     name: New Mexico Office of Superintendent of Insurance
-    url: null
+    url: https://www.osi.state.nm.us/
   statutes:
   - cite: NMSA 1978 Section 59A-49-6
     url: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
-    verified: false
-  applies_to: Sellers of prearranged funeral plans.
+    verified: true
+  - cite: NMSA 1978 Section 59A-49-8
+    url: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-8/
+    verified: true
+  - cite: NMSA 1978 Section 59A-49-5
+    url: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-5/
+    verified: true
+  applies_to: Licensed sellers of prearranged funeral plans under Insurance Code Article 49.
   trust_rules:
   - line: all
     percent: 100
-    description: All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).
+    description: All money paid under funeral plan agreements, with interest, is held in trust for the purpose paid; no
+      forfeiture (59A-49-6(A)).
     verified: false
     source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
     id: nm-pn-all
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified 2026-12-15 against FindLaw reprint of 59A-49-6. Swept 2026-12-15: source not readable (HTTP
+      403 Cloudflare challenge).'
   deposit_deadline: null
   seller_retention: null
-  holders: Bank or savings and loan in New Mexico with federally insured deposits (unverified).
-  income: null
-  cancellation: null
+  holders: 'A trustee under a written agreement between depositor and trustee; statute names no depository type (59A-49-6(B)).
+    Corrected: earlier record said NM bank or S&L.'
+  income: Interest accruals stay in the same trust; on refund, accrued interest is paid less trust operating costs (59A-49-6).
+  cancellation: On written demand by the beneficiary or guardian, trustee returns the money with accrued interest less
+    trust operating costs (59A-49-6(B)).
   insurance_funding_allowed: true
-  reports: []
+  reports:
+  - name: Seller accountings to the Superintendent of Insurance
+    due:
+      kind: other
+      days: null
+      date: null
+      text: As the superintendent directs by regulation or order.
+    form_url: null
+    cpa_audit: null
+    verified: false
+    source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+    id: nm-pn-report-seller-accountings
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from 59A-49-6(C), FindLaw reprint. Swept 2026-12-15: source not readable (HTTP 403
+      Cloudflare challenge).'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
-  - text: Misdemeanor, fine $100 to $1,000 (unverified).
+  - text: Misdemeanor, fine $100 to $1,000; each sale and each day of noncompliance with an order is a separate offense
+      (59A-49-8).
     verified: false
-    source: null
+    source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-8/
     id: nm-pn-penalty-1
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    change_note: 'Verified 2026-12-15 against FindLaw reprint of 59A-49-8. Swept 2026-12-15: source not readable (HTTP
+      403 Cloudflare challenge).'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
   verified: false
-  notes: GAO 2011 table reported no trust rule for NM, which conflicts with 59A-49-6 excerpts.
+  notes: 59A-49-5(A) allows life insurance designed to fund funeral plans. GAO 2011 reported no NM trust rule; the statute
+    does require trust.
   confirmed_none:
     deposit_deadline:
       text: NMSA 59A-49-6(B) says funds go into trust but sets no time limit. 13.4.2 NMAC may set one and was not readable
@@ -147,16 +202,28 @@ preneed:
       source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
       verified: false
       retrieved: '2026-12-15'
+    seller_retention:
+      text: 59A-49-6(A) puts all money paid in trust; no retention allowed in the statute.
+      source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit or threshold in 59A-49-6; accountings only as the superintendent directs. NMAC rule not read.
+      source: https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/
 - https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/
 - https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/
+- https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-11/
+- https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-9/
+- https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-3/
+- https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-8/
+- https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-5/
 unverified_items:
-- Perpetual care regulator name.
-- $25,000 initial deposit (58-17-11).
-- Income-only rule and trustee type (58-17-9).
-- Perpetual care reports.
-- Pre-need trust percentage, deadline and penalties (59A-49-6).
-- 'NMSA 1978 Section 58-17-11: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- 'minimum_fund: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- NMSA 58-17-6 and 58-17-11 (Justia) are behind a login wall. Use nmonesource.com. (checked 2026-12-15)
+- NMAC rules for prearranged funeral plans (deposit deadline, audits) not read; 59A-49-6 sets no deadline.
+- 58-17-9 investment subsections (C+) not seen on FindLaw; check for unitrust/total return.
+- 'nm-pn-all: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'
+- 'nm-pn-report-seller-accountings: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'
+- 'nm-pn-penalty-1: source not readable in the 2026-12-15 sweep (HTTP 403 Cloudflare challenge)'

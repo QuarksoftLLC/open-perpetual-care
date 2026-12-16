@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care: regulator is North Carolina Cemetery Commission.",
+    "Keep the minimum fund: New cemetery license applicants establish a care and maintenance trust with an initial deposit of at least $50,000 (G.S. 65-55(c)(2)).",
     "Deposit: Greater of $100 or 10% of retail price per grave space (condition to advertise perpetual care).",
     "Deposit: Greater of $100 or 10% of retail price per niche.",
     "Deposit: Greater of $100 or 10% of retail price per mausoleum crypt.",
@@ -84,6 +85,9 @@
     "Trust: 60% of proceeds from preneed cemetery services (G.S. 65-66).",
     "Deposit timing: Funeral: within 5 business days. Cemetery merchandise (65-66): by the last day of the month after receipt.",
     "File: Preneed licensee annual report to the Board, On or before March 31 for the prior calendar year. (for FYE 2025-12-31: 2026-03-31)",
+    "Penalty: Embezzling or misusing preneed funds is a Class C felony at $100,000 or more, otherwise Class H; each act a separate offense.",
+    "Penalty: Other willful violations of Article 13D are a Class 1 misdemeanor, each a separate offense.",
+    "Penalty: Board may revoke or refuse a license, impose probation, and accept a compromise or probation penalty of up to $5,000.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {

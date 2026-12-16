@@ -1,6 +1,6 @@
 state: AZ
 name: Arizona
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Endowed-care cemeteries deposit $2.75 per square foot of grave, $36 per niche and $120 per crypt within 30 days
   after the contract is paid in full, and may add up to 15% voluntarily. Prearranged funeral money funded by trust is
   deposited within five business days.
@@ -9,17 +9,31 @@ perpetual_care:
   program_name: Endowed-care fund
   regulator:
     name: Arizona Department of Real Estate
-    url: null
+    url: https://azre.gov
   statutes:
   - cite: A.R.S. 32-2194.28
     url: https://www.azleg.gov/ars/32/02194-28.htm
     verified: true
   - cite: A.R.S. 32-2194.26 (initial deposit)
-    url: https://azleg.gov/ars/32/02194-26.htm
-    verified: false
+    url: https://www.azleg.gov/ars/32/02194-26.htm
+    verified: true
+  - cite: A.R.S. 32-2194.27 (use of income; trustee)
+    url: https://www.azleg.gov/ars/32/02194-27.htm
+    verified: true
+  - cite: A.R.S. 32-2194.30 (use of funds; prudent investor)
+    url: https://www.azleg.gov/ars/32/02194-30.htm
+    verified: true
+  - cite: A.R.S. 32-2194.08 (administrative penalties)
+    url: https://www.azleg.gov/ars/32/02194-08.htm
+    verified: true
   applies_to: Perpetual or endowed-care cemeteries.
   exemptions: []
-  minimum_fund: null
+  minimum_fund:
+    amount: 10000
+    text: 'Before selling as endowed care, an irrevocable trust with a cash deposit scaled to population within 15 miles:
+      $10,000 (<10k), $15,000 (10k-15k), $20,000 (15k-25k), $30,000 (25k-50k), $50,000 (50k+) (A.R.S. 32-2194.26).'
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-26.htm
   deposits:
   - id: az-grave
     item: ground
@@ -58,20 +72,43 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  principal: Trust stays permanently intact. Only income is spent on care (A.R.S. 32-2194.27, unverified).
+  principal: Principal stays permanently intact. Only income or the unitrust amount is spent, on care of endowed-care
+    plots; never to develop unsold areas (A.R.S. 32-2194.27, 32-2194.30).
   income: null
-  unitrust: null
-  trustee: null
+  unitrust:
+    allowed: true
+    max_percent: null
+    text: Trustee may convert the fund to a total return unitrust without court approval and administer it under A.R.S.
+      14-11014 (A.R.S. 32-2194.27).
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-27.htm
+  trustee: A financial institution authorized to do business in Arizona; no cemetery officer, director or owner may have
+    a financial interest in it (A.R.S. 32-2194.27).
   reports: []
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - text: Civil penalty up to $1,000 per infraction, assessed by the commissioner after a hearing. Actions to recover
+      penalties are brought by the attorney general in superior court.
+    verified: true
+    source: https://www.azleg.gov/ars/32/02194-08.htm
+    id: az-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from A.R.S. 32-2194.08 on azleg.gov. Swept 2026-12-15: fixed: "Real Estate Commissioner" -> "the
+      commissioner" (source does not name the Real Estate Commissioner); collection wording matched to 32-2194.08(B).'
+  verified: true
   notes: A cemetery may voluntarily deposit up to 15% of gross price.
   confirmed_none:
     reports:
-      text: No annual endowed care fund report found in A.R.S. 32-2194.01, .25, .27, .29 or .30. The rules in A.A.C. Title
-        4, Ch. 28 were not read.
-      source: https://www.azleg.gov/ars/32/02194-27.htm
+      text: No endowed care fund report is set in A.R.S. 32-2194.24 to .30 (read). The A.A.C. Title 4 Ch. 28 rules could
+        not be read (azsos.gov 403), so a rule-level report is not ruled out.
+      source: https://www.azleg.gov/ars/32/02194-30.htm
+      verified: false
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit requirement in A.R.S. 32-2194.24 to .30 (read). A.A.C. Title 4 Ch. 28 not readable (azsos.gov 403).
+      source: https://www.azleg.gov/ars/32/02194-30.htm
       verified: false
       retrieved: '2026-12-15'
 preneed:
@@ -79,25 +116,43 @@ preneed:
   program_name: Prearranged funeral agreements funded by trust
   regulator:
     name: Department of Insurance and Financial Institutions
-    url: null
+    url: https://difi.az.gov
   statutes:
   - cite: A.R.S. 32-1391.05
     url: https://www.azleg.gov/ars/32/01391-05.htm
     verified: true
   - cite: A.R.S. 32-1391.06 (service fees)
     url: https://www.azleg.gov/ars/32/01391-06.htm
-    verified: false
+    verified: true
+  - cite: A.R.S. 32-1391.02 (funding by insurance or trust)
+    url: https://www.azleg.gov/ars/32/01391-02.htm
+    verified: true
+  - cite: A.R.S. 32-1391.03 (DIFI examinations)
+    url: https://www.azleg.gov/ars/32/01391-03.htm
+    verified: true
+  - cite: A.R.S. 32-1391.07 (cancellation)
+    url: https://www.azleg.gov/ars/32/01391-07.htm
+    verified: true
+  - cite: A.R.S. 32-1391.16 (annual report)
+    url: https://www.azleg.gov/ars/32/01391-16.htm
+    verified: true
+  - cite: A.R.S. 32-1391.18 (violations; penalties)
+    url: https://www.azleg.gov/ars/32/01391-18.htm
+    verified: true
   applies_to: Funeral establishments selling prearranged funeral agreements funded by trust.
   trust_rules:
   - line: all
     percent: 100
-    description: All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).
+    description: All money paid under a trust-funded agreement is deposited, less an initial service fee of up to 15%
+      (A.R.S. 32-1391.06).
     verified: true
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-all
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+    change_note: 'Service fee now read in A.R.S. 32-1391.06 on azleg.gov; dropped "(unverified)". Swept 2026-12-15: PASS
+      (also: https://www.azleg.gov/ars/32/01391-06.htm for the up-to-15% initial service fee, read 2026-12-15).'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -109,28 +164,58 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: Initial service fee up to 15% of total (A.R.S. 32-1391.06, unverified).
-  holders: Federally insured accounts up to the insurance limit, or direct US government obligations.
-  income: null
-  cancellation: null
-  insurance_funding_allowed: null
-  reports: []
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Annual report under A.R.S. 32-1391.16 not read.
+  seller_retention: Initial service fee up to 15% of the total (no more than half of any installment), plus an annual
+    fee up to 10% of the prior year's trust interest (A.R.S. 32-1391.06).
+  holders: 'Prearranged funeral trust account at a financial institution doing business in Arizona: federally insured
+    accounts up to the insured amount, or direct US government obligations (generally max 3-year maturity); at least 5%
+    always in insured accounts (A.R.S. 32-1391.05).'
+  income: Accrued interest stays in trust as property of the beneficiary (or estate), less the annual service fee and
+    taxes/admin charges (A.R.S. 32-1391.05, 32-1391.06).
+  cancellation: Purchaser may cancel in writing any time and gets the remaining trust funds; within 3 business days of
+    signing, a full refund including the service fee. Refund within 5 business days (A.R.S. 32-1391.07).
+  insurance_funding_allowed: true
+  reports:
+  - name: Annual prearranged funeral sales and trust account report
+    due:
+      kind: other
+      text: By May 1 for the prior calendar year, sworn by the owner(s).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.azleg.gov/ars/32/01391-16.htm
+    id: az-pn-report-annual
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from A.R.S. 32-1391.16 on azleg.gov. Swept 2026-12-15: PASS.'
+  audit_thresholds: DIFI examines each establishment within its first 12 months of selling, then at least every 3 years,
+    at up to $520 per examiner-day (A.R.S. 32-1391.03).
+  penalties:
+  - text: Reckless violation is a class 1 misdemeanor. Violator is civilly liable for three times the injured person's
+      damages; the prevailing plaintiff gets legal costs including reasonable attorney fees.
+    verified: true
+    source: https://www.azleg.gov/ars/32/01391-18.htm
+    id: az-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from A.R.S. 32-1391.18 on azleg.gov. Swept 2026-12-15: fixed: attorney fees wording matched to
+      32-1391.18(B) (awarded to prevailing plaintiff).'
+  verified: true
+  notes: null
 sources_checked:
 - https://www.azleg.gov/ars/32/02194-28.htm
 - https://www.azleg.gov/ars/32/01391-05.htm
 - https://www.azleg.gov/ars/32/02194-27.htm
+- https://www.azleg.gov/ars/32/02194-26.htm
+- https://www.azleg.gov/ars/32/02194-08.htm
+- https://www.azleg.gov/ars/32/02194-30.htm
+- https://www.azleg.gov/ars/32/01391-02.htm
+- https://www.azleg.gov/ars/32/01391-03.htm
+- https://www.azleg.gov/ars/32/01391-06.htm
+- https://www.azleg.gov/ars/32/01391-07.htm
+- https://www.azleg.gov/ars/32/01391-16.htm
+- https://www.azleg.gov/ars/32/01391-18.htm
 unverified_items:
-- Initial endowed-care fund deposit (A.R.S. 32-2194.26).
-- Pre-need 15% service fee (A.R.S. 32-1391.06).
-- Pre-need annual report (A.R.S. 32-1391.16).
-- Pre-need cemetery merchandise trust rules.
-- Reports and penalties for endowed care.
-- 'Arizona Department of Real Estate: source not available (the cited site refused an automated request or has no text),
-  2026-12-15'
-- 'Department of Insurance and Financial Institutions: source not available (the cited site refused an automated request
-  or has no text), 2026-12-15'
-- azre.gov and difi.az.gov home pages have no cemetery or pre-need text. Need the rule pages. (checked 2026-12-15)
+- 'Endowed care reports/audit: A.A.C. Title 4 Ch. 28 (apps.azsos.gov) returned 403; statutes set none. Check the rules
+  when readable.'

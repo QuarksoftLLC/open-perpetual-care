@@ -1,9 +1,10 @@
 state: GA
 name: Georgia
-last_reviewed: '2026-12-14'
-summary: Perpetual care cemeteries deposit 15% of burial right price (CPI-indexed minimum, reported $75) and 7.5% of mausoleum,
-  niche and crypt sales. Preneed dealers trust 100% of funeral services, cash advances and caskets, 35% of monuments and
-  burial services. Figures come from an older code mirror and are not verified against the current code.
+last_reviewed: '2026-12-15'
+summary: Perpetual care cemeteries deposit 15% of burial right price (CPI-indexed minimum, statute $50) and 7.5% of mausoleum,
+  niche and crypt sales within 30 days after month end. Preneed dealers trust 100% of funeral services, cash advances
+  and caskets, 35% of monuments and burial services. HB 1254 moved oversight to the Secretary of State on 2026-07-01 without
+  changing the rates.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund
@@ -12,24 +13,35 @@ perpetual_care:
     url: null
   statutes:
   - cite: O.C.G.A. 10-14-6
-    url: https://law.onecle.com/georgia/title-10/10-14-6.html
-    verified: false
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+    verified: true
+  - cite: O.C.G.A. 10-14-12 (separate accounts, owner as trustee, annual reports)
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-12/
+    verified: true
+  - cite: O.C.G.A. 10-14-19 (enforcement, civil penalties)
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-19/
+    verified: true
   - cite: Ga. Comp. R. & Regs. r. 590-3-3-.05
     url: https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.05
     verified: true
-  applies_to: Cemeteries that promise or guarantee perpetual care.
+  - cite: Ga. Comp. R. & Regs. r. 590-3-3-.02 (annual report)
+    url: https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.02
+    verified: true
+  applies_to: Every cemetery or cemetery company required to register under the chapter, for sales of lots, graves, niches,
+    mausoleums, columbaria, urns or crypts with perpetual care promised (O.C.G.A. 10-14-6(b)).
   exemptions: []
   minimum_fund:
     amount: 10000
-    text: Initial deposit of $10,000 to the irrevocable trust (older code text).
-    verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
+    text: Initial deposit of $10,000 before selling any burial right, for trust funds set up on or after 2000-07-01. Not
+      counted toward periodic deposits (O.C.G.A. 10-14-6(b)(2), (d)).
+    verified: true
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
   deposits:
   - id: ga-burial-right
     item: ground
     fund: null
-    description: 15% of the sales price of each burial right. Statute minimum $50, CPI-indexed by the Secretary of State
-      (reported $75).
+    description: 15% of the sales price of each burial right. Minimum $50 per burial right, CPI-adjusted by the Secretary
+      of State every three years from 2003-07-01 (reported $75 from 2026-07-01, not verified).
     percent: 15
     basis: gross_price
     min_amount: 50
@@ -37,10 +49,13 @@ perpetual_care:
     flat_amount: null
     cap: null
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-14'
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01)
+      amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15:
+      not readable (FindLaw HTTP 403); values unchanged.'
   - id: ga-crypt
     item: crypt
     fund: null
@@ -52,10 +67,13 @@ perpetual_care:
     flat_amount: null
     cap: null
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-14'
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01)
+      amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15:
+      not readable (FindLaw HTTP 403); values unchanged.'
   - id: ga-niche
     item: niche
     fund: null
@@ -67,45 +85,87 @@ perpetual_care:
     flat_amount: null
     cap: null
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
-    retrieved: '2026-12-14'
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01)
+      amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15:
+      not readable (FindLaw HTTP 403); values unchanged.'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
-    text: Not later than 30 days after the last day of the month of payment. Installment deposits completed within six
-      years.
+    text: Within 30 days after the end of the month in which payment is made. Installment sales deposit at least a pro
+      rata share of each principal payment, all within six years of the contract (10-14-6(c)).
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
     id: ga-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  principal: Irrevocable trust. Sales after 2000-07-01 go to a separate fund (rule 590-3-3-.05).
-  income: An owner that has sold over 50% of available lots may withdraw 95% of trust income (rule 590-3-3-.05).
-  unitrust: null
-  trustee: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-6 (current as of 2024-03-28). HB 1254 (eff. 2026-07-01)
+      amends only 10-14-6(b), (e), (j) per the committee substitute; subsection (c) rates unchanged. Swept 2026-12-15:
+      not readable (FindLaw HTTP 403); values unchanged.'
+  principal: Irrevocable trust. No withdrawals except as the chapter allows or by court order. Shortfalls deposited within
+    15 days of discovery or notice (10-14-6(f), (g)). Sales after 2000-07-01 go to a separate fund (rule 590-3-3-.05).
+  income: Income is retained until the owner is unregistered 90+ days, a receiver manages the cemetery, or less than 50%
+    of lots are unsold; then 95% is paid for care and maintenance, no more than monthly (10-14-6(e)).
+  unitrust:
+    allowed: true
+    max_percent: 4
+    text: Owner or receiver may elect the unitrust method of O.C.G.A. 53-12-362 with 60 days written notice to trustee
+      and Secretary of State; "income" may be defined as 4% of average net fair market value over up to three years (10-14-6(a),
+      (e)(2)). Secretary may limit it.
+    verified: true
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+  trustee: FDIC- or NCUA-insured bank, savings institution or credit union, or a depository or trustee approved by the
+    Secretary of State (10-14-6(b)(3)). The owner may act as trustee only with Secretary of State approval (10-14-12(c)).
   reports:
-  - name: Trustee annual financial report to the Secretary of State
+  - name: Cemetery owner annual report to the Secretary of State
     due:
-      kind: other
+      kind: fixed_date
       days: null
-      date: null
-      text: Yearly; due date not confirmed.
+      date: 03-31
+      text: Annual report in the Secretary of State's form, received during business hours or sent certified mail return-receipt
+        postmarked by March 31 each year, with supporting documents including a calendar year-end bank statement (rule
+        590-3-3-.02).
     form_url: null
     cpa_audit: null
-    verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-6.html
+    verified: true
+    source: https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.02
     id: ga-pc-report-trustee-annual-financial-report-to-the-s
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: null
+    retrieved: '2026-12-15'
+    effective_from: '2005-06-08'
+    verified_as_of: '2026-12-15'
+    change_note: 'Due date from rule 590-3-3-.02 (Cornell LII reprint), version eff. 2005-06-08 per its history notes.
+      Swept 2026-12-15: fixed: removed cites 10-14-6(i), 10-14-12(g) and the separate trustee yearly report, which rule
+      590-3-3-.02 does not contain; name no longer says "perpetual care trust" (rule says annual report); added the supporting-documents
+      detail from the rule. Date 2005-06-08 matches the rule history.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: 'Willful violation of 10-14-11, 17 or 18 or a rule or order: civil penalty up to $10,000 per violation, $100,000
+      max per proceeding (10-14-19(f)). Owners and officers jointly and severally liable for trust deficiencies (10-14-6(j)).'
+    per_day: null
+    verified: false
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-19/
+    id: ga-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from FindLaw reprint of O.C.G.A. 10-14-19. Swept 2026-12-15: not readable (FindLaw HTTP 403);
+      values unchanged.'
   verified: false
-  notes: Code reorganized effective 2026-07-01 per search leads; current text not read yet. Some sources are pending re-verification
-    (2026-12-15). See unverified items.
+  notes: 'Statute text read from FindLaw reprint (current as of 2024-03-28). HB 1254 (Act 473) took effect 2026-07-01:
+    it moves the State Board of Cemeterians duties to the Secretary of State and makes wording changes to 10-14-6(b),
+    (e), (j) and 10-14-7(i); no deposit rate or deadline changed in the committee substitute read.'
+  confirmed_none:
+    audit_thresholds:
+      text: No CPA audit or dollar threshold in O.C.G.A. 10-14-6 or 10-14-12 or rule 590-3-3-.02. Secretary of State may
+        audit records and order more frequent reports after late or deficient filings (10-14-12(g)).
+      source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-12/
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed escrow or trust account
@@ -114,109 +174,168 @@ preneed:
     url: null
   statutes:
   - cite: O.C.G.A. 10-14-7
-    url: https://law.onecle.com/georgia/title-10/10-14-7.html
-    verified: false
-  applies_to: Preneed dealers selling merchandise or services in advance.
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
+    verified: true
+  - cite: O.C.G.A. 10-14-7.1 (funeral services trust)
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7-1/
+    verified: true
+  - cite: O.C.G.A. 10-14-19 (civil penalties)
+    url: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-19/
+    verified: true
+  applies_to: Preneed dealers selling burial or funeral merchandise or services on a preneed basis (O.C.G.A. 10-14-7(a)(1));
+    funeral services also under 10-14-7.1.
   trust_rules:
   - line: services
     percent: 100
     wholesale_multiple: null
     description: 100% of the sales price of preneed funeral services.
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-services
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
   - line: cash_advance
     percent: 100
     wholesale_multiple: null
     description: Full amount of cash advance items.
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-cash-advance
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
   - line: merchandise
     percent: 100
     wholesale_multiple: 1.1
     description: 'Caskets: at least 100% of sales price and not less than 110% of wholesale.'
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-merchandise
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
   - line: cemetery_merchandise
     percent: 35
     wholesale_multiple: 1.2
     description: 'Monuments and other non-casket merchandise: at least 35% of price, not less than 120% of wholesale.
       Installation cost 100%.'
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-cemetery-merchandise
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
   - line: cemetery_services
     percent: 35
-    wholesale_multiple: null
-    description: 'Preneed burial services: at least 35% of sales price.'
+    wholesale_multiple: 1.2
+    description: 'Preneed burial services: at least 35% of sales price and not less than 120% of wholesale (10-14-7(a)(5)).'
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-cemetery-services
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Corrected: wholesale_multiple null -> 1.2. Swept 2026-12-15: not readable
+      (FindLaw HTTP 403); values unchanged.'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
     text: Not later than 30 days after the last day of the month the payment is received.
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  seller_retention: null
-  holders: null
-  income: null
-  cancellation: null
-  insurance_funding_allowed: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
+  seller_retention: None of the trusted amount before delivery or performance; the untrusted part (up to 65% of monuments
+    and burial services) is kept (10-14-7(a), (e)).
+  holders: State or national bank, savings institution, savings bank or insured credit union located and doing business
+    in Georgia, or another organization approved by the Secretary of State (10-14-7(c)).
+  income: Funds stay in the account until delivery or performance; on a purchaser-requested release the dealer may keep
+    the lesser of 10% or half the interest earned (10-14-7(e), (g)).
+  cancellation: On purchaser request funds are released to the purchaser less an administrative fee of the lesser of 10%
+    or half the return earned (10-14-7(g)). Funeral services trusts refund 100% less taxes and a 3% charge (10-14-7.1).
+  insurance_funding_allowed: true
   reports:
   - name: Trustee annual financial report to the Secretary of State
     due:
       kind: other
       days: null
       date: null
-      text: Yearly; due date not confirmed.
+      text: Yearly, in the form the Secretary of State designates; no due date in statute (10-14-7(h)).
     form_url: null
     cpa_audit: null
     verified: false
-    source: https://law.onecle.com/georgia/title-10/10-14-7.html
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
     id: ga-pn-report-trustee-annual-financial-report-to-the-s
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: 'Verified against FindLaw reprint of O.C.G.A. 10-14-7 (current as of 2024-03-28). HB 1254 amends only
+      10-14-7(i) per the committee substitute. Swept 2026-12-15: not readable (FindLaw HTTP 403); values unchanged.'
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: Civil penalty up to $10,000 per willful violation, $100,000 max per proceeding (10-14-19(f)). Dealer and officers
+      jointly and severally liable for deficiencies (10-14-7(j)).
+    per_day: null
+    verified: false
+    source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-19/
+    id: ga-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from FindLaw reprint of O.C.G.A. 10-14-19. Swept 2026-12-15: not readable (FindLaw HTTP 403);
+      values unchanged.'
   verified: false
-  notes: Shortfalls must be corrected within 15 days of discovery (older code text).
+  notes: 'Shortfalls deposited within 15 days of discovery or notice (10-14-7(f)). Insurance: 10-14-7.1(f) lets a funeral
+    director pass escrowed preneed funds within 60 days to a trust or a policy of insurance for preneed services.'
+  confirmed_none:
+    audit_thresholds:
+      text: No CPA audit or threshold in O.C.G.A. 10-14-7, 10-14-7.1 or 10-14-12.
+      source: https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-12/
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
+- https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-12/
+- https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-19/
+- https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-6/
+- https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7-1/
+- https://codes.findlaw.com/ga/title-10-commerce-and-trade/ga-code-sect-10-14-7/
 - https://law.onecle.com/georgia/title-10/10-14-6.html
 - https://law.onecle.com/georgia/title-10/10-14-7.html
+- https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.02
 - https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-590-3-3-.05
+- https://www.legis.ga.gov/api/legislation/document/20252026/245502
 unverified_items:
-- All O.C.G.A. 10-14-6 and 10-14-7 figures (read from an older mirror only).
-- Current CPI-adjusted minimum deposit ($75 reported).
-- Effect of the 2026-07-01 code reorganization.
-- Report due dates.
-- Penalties.
+- Current CPI-adjusted minimum burial right deposit ($75 from 2026-07-01 per search lead; sos.ga.gov FAQ returned 403).
+- HB 1254 enrolled text not read (committee substitute LC 56 0646S read); confirm no deposit numbers changed and get the
+  post-2026-07-01 text of 10-14-4, 4.1, 5, 6, 7, 12 and 29.
+- Preneed annual report due date (rule chapter for preneed dealers not read).
 - Exemptions.
-- Insurance funding.
-- 'Georgia Secretary of State, Cemeteries and Funeral Services Division: source not available (the cited site refused
-  an automated request or has no text), 2026-12-15'
-- O.C.G.A. 10-14-4, 4.1, 5, 6, 7, 12 and 29 are amended effective 2026-07-01 (Justia TOC, read 2026-12-15). Read the new
-  text. These are probably new dated rule versions.
+- 'sos.ga.gov FAQ: source not available (HTTP 403), 2026-12-15'
+- 'ga-burial-right: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-crypt: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-niche: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pc-deposit-deadline: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pc-penalty-1: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-services: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-cash-advance: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-merchandise: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-cemetery-merchandise: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-cemetery-services: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-deposit-deadline: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-report-trustee-annual-financial-report-to-the-s: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
+- 'ga-pn-penalty-1: source not readable in the 2026-12-15 sweep (FindLaw HTTP 403)'
 notes: null

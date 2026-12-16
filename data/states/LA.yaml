@@ -1,6 +1,6 @@
 state: LA
 name: Louisiana
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Perpetual or endowed care cemeteries need a $50,000 trust fund and deposit at least 10% of each interment space
   price. The cemetery reports within 90 days of business year end. Cemetery pre-need sales trust 70% of services and merchandise
   within 20 days after month end. Funeral pre-need money is trusted or sent to an insurer.
@@ -23,8 +23,22 @@ perpetual_care:
   - cite: R.S. 8:456
     url: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     verified: true
-  applies_to: Perpetual or endowed care cemeteries.
-  exemptions: []
+  - cite: R.S. 8:459 (exemptions)
+    url: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    verified: true
+  - cite: R.S. 8:460 (penalties)
+    url: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    verified: true
+  - cite: R.S. 8:461 (examination)
+    url: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    verified: true
+  - cite: R.S. 8:466 (annual report to board)
+    url: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    verified: true
+  applies_to: Cemeteries selling interment spaces with perpetual or endowed care, unless exempt under R.S. 8:459.
+  exemptions:
+  - Family burial grounds (R.S. 8:459).
+  - Religious, fraternal, municipal, state or federal cemeteries (R.S. 8:459).
   minimum_fund:
     amount: 50000
     text: A $50,000 trust fund must exist before selling spaces as perpetual or endowed care.
@@ -45,14 +59,17 @@ perpetual_care:
   deposit_deadline:
     kind: other
     days: null
-    text: Deposit deadline not found in R.S. 8:454.1.
-    verified: false
-    source: null
+    text: Chapter 7 (R.S. 8:451-467) sets no deposit deadline. The annual report under R.S. 8:466 lists deposits due and
+      the dates deposited. Board rules not read.
+    verified: true
+    source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-deposit-deadline
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
-  principal: Principal is preserved. The fund or its income is never used for development.
+    verified_as_of: '2026-12-15'
+    change_note: 'Read full Chapter 7 text on lcb.la.gov 2026-12-15; statute has no deadline. Swept 2026-12-15: PASS.'
+  principal: Principal stays permanently intact; only income (net income or board-approved total return) is spent, and
+    never to develop unsold ground. Principal and income are exempt from seizure (R.S. 8:454.1(A),(D)).
   income: Net income, or a board-approved total return method.
   unitrust:
     allowed: true
@@ -60,7 +77,8 @@ perpetual_care:
     text: Total return percentage approved by the board, not over 4% of average fair market value (R.S. 8:454.2).
     verified: true
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
-  trustee: Federally insured financial institution or trust company in Louisiana with trust powers.
+  trustee: Federally insured financial institution or trust company located in Louisiana with trust powers; master trust
+    funds allowed with board approval (R.S. 8:454(B)-(C)).
   reports:
   - name: Cemetery annual report
     due:
@@ -87,9 +105,43 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
-  verified: false
+  - name: Cemetery authority annual report to the board (R.S. 8:466)
+    due:
+      kind: fixed_date
+      date: 06-30
+      text: On or before June 30 each year, on the board form, certified by the preparing accountant or auditor. Filing
+        fee up to $5 per contract.
+    form_url: null
+    cpa_audit: Certified by the accountant or auditor preparing it (R.S. 8:466(B)).
+    verified: true
+    source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    id: la-pc-report-cemetery-authority-annual-report-to-boa
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from R.S. 8:466 in the board Chapter 7 compilation. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  audit_thresholds: Board examines the care funds once every three years, and on cause, missed reports, or a petition
+    by 25 space owners. Exam cost capped at $500 unless irregularities found (R.S. 8:461).
+  penalties:
+  - text: Fine up to $1,000, up to 6 months jail, or both, on conviction for any violation of Chapter 7 (R.S. 8:460).
+    per_day: null
+    verified: true
+    source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    id: la-pc-penalty-1
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from R.S. 8:460. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - text: $100 late charge if report filing fees are unpaid 6 months after business year end (R.S. 8:466(C)).
+    per_day: null
+    verified: true
+    source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
+    id: la-pc-penalty-2
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from R.S. 8:466. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  verified: true
   notes: null
 preneed:
   status: required
@@ -136,10 +188,14 @@ preneed:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
-  seller_retention: null
-  holders: Funeral funds in individual accounts or CDs naming the establishment and recipient.
-  income: Funeral trust interest stays for the recipient's benefit.
-  cancellation: null
+  seller_retention: Cemetery keeps the share above the 70% trusted (R.S. 8:502(A)); full deposit due within 7 years of
+    sale (8:502(D)). Funeral funds go to a trust account or insurer (R.S. 37:865(B)).
+  holders: 'Cemetery: trustee under a written trust instrument, as in R.S. 8:454(B) (8:502(C),(F)). Funeral: financial
+    institution accounts naming the establishment and recipient, no commingling (37:865(A)-(B)).'
+  income: Cemetery trust income allocated at least yearly to each account by balance (8:502(E)). Funeral trust interest
+    is for the recipient's exclusive benefit (37:865(B)(1)).
+  cancellation: 'Funeral: on written cancellation, refund to the extent R.S. 37:864 permits; if goods and services are
+    not provided, the balance goes to the refund designee or estate (37:865(E),(I)). Cemetery pre-need: none in R.S. 8:502.'
   insurance_funding_allowed: true
   reports:
   - name: Funeral trust accounts annual report (sworn affidavit)
@@ -151,18 +207,29 @@ preneed:
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=631302
     id: la-pn-report-funeral-trust-accounts-annual-report-swo
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  audit_thresholds: null
+    retrieved: '2026-12-15'
+    effective_from: '2009-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Start date from history line "Acts 2008, No. 799, §1, eff. Jan. 1, 2009" on legis.la.gov. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  audit_thresholds: No CPA audit threshold. Funeral establishments file an annual sworn affidavit of trust accounts and
+    the board inspects records at least once a year (37:865(D)).
   penalties: []
-  verified: false
-  notes: Funeral trust percentage split under R.S. 37:865(H) not read.
+  verified: true
+  notes: 'Funeral trust split under R.S. 37:865(H) is not a fixed percent: guaranteed vs nonguaranteed shares are each
+    category cost over total funeral cost, rounded.'
+  confirmed_none:
+    penalties:
+      text: No penalty in R.S. 8:502 or 37:865. Penalty sections elsewhere in Title 8 ch. 10 and Title 37 ch. 10 not read.
+      source: https://legis.la.gov/Legis/LawPrint.aspx?d=631302
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
 - https://legis.la.gov/Legis/LawPrint.aspx?d=106406
 - https://legis.la.gov/Legis/LawPrint.aspx?d=631302
 unverified_items:
-- Perpetual care deposit deadline.
-- Funeral pre-need trust percentage (R.S. 37:865(H)).
-- Exemptions from perpetual care rules.
+- Perpetual care deposit timing in Cemetery Board rules (LAC Title 46, Part XXIII) not read.
+- Funeral refund terms in R.S. 37:864 not read.
+- Pre-need penalty sections (Title 8 ch. 10, Title 37) not read.

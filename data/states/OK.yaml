@@ -2,8 +2,9 @@ state: OK
 name: Oklahoma
 last_reviewed: '2026-12-14'
 summary: For-profit perpetual care cemeteries trust at least 10% of each burial space price within 30 days after the month
-  of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid funeral benefits
-  are also permitted by the Department, but the trust percentage was not confirmed.
+  of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid funeral sellers
+  trust 100% of funds (after keeping the first 10% on guaranteed contracts, 35% of outer enclosures) within 10 days and
+  report by March 15.
 perpetual_care:
   status: required
   program_name: Perpetual Care Fund Act
@@ -16,6 +17,9 @@ perpetual_care:
     verified: true
   - cite: 36 O.S. Section 7103
     url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    verified: true
+  - cite: 36 O.S. 7103, 7105, 7106, 7110 (OSCN)
+    url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
     verified: true
   applies_to: Cemeteries selling burial spaces with perpetual care, other than exempt entities.
   exemptions:
@@ -31,39 +35,61 @@ perpetual_care:
     percent: 10
     basis: gross_price
     verified: true
-    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
+    retrieved: '2026-12-15'
+    effective_from: '2016-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 36 O.S. 7103(A) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
     text: Within 30 days after the end of the month the final payment on the burial space is received.
     verified: true
-    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
     id: ok-pc-deposit-deadline
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  principal: null
-  income: null
-  unitrust: null
-  trustee: Invested under the Oklahoma Trust Act (36 O.S. 7105).
+    retrieved: '2026-12-15'
+    effective_from: '2016-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 36 O.S. 7103(C) on oscn.net; last amended Laws 2016, c. 118, eff. November 1, 2016. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  principal: Permanent trust; only income is used for care. Capital gains taxes are paid from principal. A fund at or
+    under the FDIC limit may be a CD pledged to the Insurance Department, no withdrawal without the Commissioner's approval
+    (36 O.S. 7103(A), (D), (F)).
+  income: Used only for care of lots, walks, drives and improvements, office upkeep and records. Cemetery elects net ordinary
+    income or a unitrust payout up to 5% (36 O.S. 7103(A), (E); 7105).
+  unitrust:
+    allowed: true
+    max_percent: 5
+    text: Cemetery may elect distributions of up to 5% of average fair market value instead of net income, on written
+      notice to the trustee and Commissioner 30 days before the calendar year. After withdrawal the fund must exceed 80%
+      of prior year-end value plus new contributions, else income only. Commissioner may limit it (36 O.S. 7103(E)).
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
+  trustee: A financial institution authorized by law, under a written trust agreement; a co-trustee may serve but never
+    with sole access. Invested under the Oklahoma Trust Act (36 O.S. 7103(C), 7105).
   reports:
   - name: Perpetual care annual report
     due:
       kind: fixed_date
       date: 03-15
-      text: March 15, filed electronically, covering January to December. $200 fee.
+      text: March 15, filed electronically, covering the preceding calendar year, with any applicable fees.
     form_url: null
-    cpa_audit: null
+    cpa_audit: None. Trustee certifies the deposit figures and lists assets, cash and income in the report (36 O.S. 7106(B)(5)).
     verified: true
-    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74344
     id: ok-pc-report-perpetual-care-annual-report
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  audit_thresholds: null
+    retrieved: '2026-12-15'
+    effective_from: '2023-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 36 O.S. 7106(B) on oscn.net; last amended Laws 2023, SB 544, c. 213, eff. November 1, 2023. Swept
+      2026-12-15: fixed: removed "$200 fee" (that is the subsection A permit application fee; 7106(B) says only "any applicable
+      fees").'
+    prior_version: unknown
+  audit_thresholds: No CPA audit requirement or size threshold. Commissioner may examine any cemetery's books at any time,
+    at the owner's cost (36 O.S. 7106(D)).
   penalties:
   - text: Fines up to $1,000 per occurrence after a hearing (36 O.S. 7112(B)).
     verified: true
@@ -72,8 +98,25 @@ perpetual_care:
     retrieved: '2026-12-14'
     effective_from: unknown
     verified_as_of: '2026-12-14'
+  - id: ok-pc-penalty-2
+    text: Misdemeanor on conviction, fine $100 to $2,500 (36 O.S. 7110).
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74349
+    retrieved: '2026-12-15'
+    effective_from: '1993-09-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from 36 O.S. 7110 on oscn.net; text last amended Laws 1993, c. 218, eff. September 1, 1993 (renumbered
+      from 8 O.S. 169 in 2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   verified: true
   notes: Formerly 8 O.S. 161 et seq., renumbered to Title 36 in 2010.
+  confirmed_none:
+    minimum_fund:
+      text: No minimum or initial fund deposit in the Perpetual Care Fund Act; deposits are 10% of each burial space price
+        (36 O.S. 7103).
+      source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral benefits permit
@@ -90,18 +133,30 @@ preneed:
   - cite: 36 O.S. 6125 (trust deposits)
     url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     verified: true
-  applies_to: Sellers of prepaid funeral benefits.
+  - cite: 36 O.S. 6125.2 (insurance or annuity funding)
+    url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87388
+    verified: true
+  - cite: 36 O.S. 6128, 6129, 6129.1 (reports and examination)
+    url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87391
+    verified: true
+  - cite: 36 O.S. 6130 (penalties)
+    url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87394
+    verified: true
+  applies_to: Organizations holding an Insurance Commissioner permit to sell prepaid funeral benefits (36 O.S. 6121, 6123).
   trust_rules:
   - id: ok-pn-all
     line: all
     percent: 100
-    description: 100% of funds collected on prepaid funeral contracts, except outer enclosures.
+    description: 100% of funds collected, except outer enclosures. On guaranteed-price contracts the seller may first
+      keep the first 10% of the purchase price, then trusts 100% of the rest (36 O.S. 6125(A)(1)).
     verified: true
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
-    effective_from: unknown
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Corrected:
+      description now notes the 10% first-funds retention on guaranteed contracts. Swept 2026-12-15: PASS.'
+    effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   - id: ok-pn-outer-burial-container
     line: outer_burial_container
     percent: 65
@@ -109,9 +164,11 @@ preneed:
     verified: true
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
-    effective_from: unknown
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
+    effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 10
@@ -120,38 +177,117 @@ preneed:
     source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
     id: ok-pn-deposit-deadline
     retrieved: '2026-12-15'
-    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
-    effective_from: unknown
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
+    effective_from: '2018-11-01'
     verified_as_of: '2026-12-15'
-  seller_retention: null
-  holders: Financial institution under a trust agreement. Cash bond, fidelity bond or letter of credit of $300,000 or
-    15% of funds collected, whichever is less.
-  income: null
-  cancellation: null
+    prior_version: unknown
+  seller_retention: First 10% of the purchase price on guaranteed-price contracts; first 35% of outer enclosure retail
+    price; interest above the minimum rate; admin fee up to .001146 of the fund per month (36 O.S. 6125(A), (D), (J)).
+  holders: Trust fund in Oklahoma, invested as allowed by Article 16 of the Insurance Code; the organization stays designated
+    trustor. Bond (cash, letter of credit or fidelity) of $300,000 or 15% of funds collected, whichever is less (36 O.S.
+    6125(A)(3), (I)).
+  income: 'Guaranteed contracts: interest is added to principal. Interest must be at least the qualified investments''
+    savings rate; the organization may keep interest above that minimum and deduct the monthly admin fee (36 O.S. 6125(B),
+    (D), (J)).'
+  cancellation: Buyer may withdraw the net value (principal plus minimum interest less taxes and fees) by signed request;
+    on guaranteed contracts the withheld 10% is also refunded, and never less than original principal. Buyer may elect
+    irrevocability after 30 days (36 O.S. 6125(B), (E), (G)).
   insurance_funding_allowed: true
   reports:
-  - name: Prepaid funeral annual report
+  - name: Prepaid funeral annual report and annual statement of financial condition
     due:
-      kind: with_license_renewal
-      text: Filed at permit renewal (36 O.S. 6129).
+      kind: fixed_date
+      date: 03-15
+      text: 'On or before March 15: annual report of undischarged contracts and trust amounts as of December 31, $50 filing
+        fee (6128), and annual statement of financial condition of each fund (6129).'
     form_url: null
     cpa_audit: null
     verified: true
-    source: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87391
     id: ok-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-14'
-    effective_from: unknown
-    verified_as_of: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Some sources are pending re-verification (2026-12-15). See unverified items.
+    retrieved: '2026-12-15'
+    effective_from: '2025-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Corrected: was "filed at permit renewal (6129)". 36 O.S. 6128 and 6129 on oscn.net set March 15; both
+      last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15: fixed: removed CPA-examination
+      claim (36 O.S. 6129.1 is not in the cited 6128 source). also: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87392
+      for the 6129 annual statement due March 15.'
+    prior_version: unknown
+  audit_thresholds: 'Every organization operating a prepaid funeral trust: annual financial examination of each trust
+    by a licensed public accountant or CPA, by March 15, and whenever the Commissioner requires (36 O.S. 6129.1).'
+  penalties:
+  - id: ok-pn-penalty-1
+    text: 'Violation is a felony: up to 10 years, fine up to $10,000 and restitution, each violation separate. Commissioner
+      may censure, suspend or revoke, or fine up to $1,000 per occurrence (36 O.S. 6130).'
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87394
+    retrieved: '2026-12-15'
+    effective_from: '2025-11-01'
+    effective_to: '2026-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: '36 O.S. 6130 Version 1 on oscn.net (Laws 2025, HB 1498, c. 55, eff. November 1, 2025), superseded 2026-01-01.
+      Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  - id: ok-pn-penalty-2
+    text: Violation is a Class D1 felony, fine up to $10,000 and restitution, each violation separate. Commissioner may
+      order show cause and censure, suspend or revoke, or fine $100 to $1,000 (36 O.S. 6130).
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87394
+    retrieved: '2026-12-15'
+    effective_from: '2026-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: '36 O.S. 6130 Version 2 on oscn.net (Laws 2025, HB 2104, c. 486, eff. January 1, 2026). Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  - id: ok-pn-penalty-3
+    text: 'Selling without a valid permit: misdemeanor, fine up to $1,000 or 60 days to 1 year in jail, or both, per act
+      (36 O.S. 6125(L)).'
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+    retrieved: '2026-12-15'
+    effective_from: '2018-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read 36 O.S. 6125 on oscn.net; last amended Laws 2018, SB 1296, c. 171, eff. November 1, 2018. Swept
+      2026-12-15: PASS.'
+    prior_version: unknown
+  - id: ok-pn-penalty-4
+    text: 'Late annual statement: censure, suspension or revocation, or administrative penalty up to $1,000 per occurrence
+      (36 O.S. 6129).'
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87392
+    retrieved: '2026-12-15'
+    effective_from: '2025-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: '36 O.S. 6129 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  - id: ok-pn-penalty-5
+    text: 'Breaking the insurance or annuity funding rules: misdemeanor, fine $100 to $500 or 1 to 6 months, or both (36
+      O.S. 6125.2(D)).'
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87388
+    retrieved: '2026-12-15'
+    effective_from: '2025-11-01'
+    verified_as_of: '2026-12-15'
+    change_note: '36 O.S. 6125.2 on oscn.net; last amended Laws 2025, HB 1498, c. 55, eff. November 1, 2025. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  verified: true
+  notes: Insurance or annuity assignment funding allowed under 36 O.S. 6125.2. 36 O.S. 6125.1, 6136.18 and OAC 365:25-9
+    not re-read. Justia blocked 6125/7103 behind a login, so oscn.net was used.
 sources_checked:
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
 - https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74341
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74343
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74344
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=74349
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87388
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87391
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87392
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87393
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87394
 unverified_items:
-- Prepaid funeral trust percentage and deposit deadline (36 O.S. 6125).
-- Perpetual care minimum fund.
-- Perpetual care principal and income rules.
-- 36 O.S. 6125 and 7103 (Justia) are behind a login wall. Use oscn.net. (checked 2026-12-15)
+- 36 O.S. 7112 (penalty-1 source) not re-read on oscn.net; record rests on the OID page.
