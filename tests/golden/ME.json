@@ -69,13 +69,15 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Deposit: At least 30% of proceeds received, in full and in installments, from the sale of lots and plots.",
-    "Deposit timing: Section 1306 sets no deposit deadline.",
+    "Deposit timing: Section 1306 sets no deposit deadline (13 MRSA 1306, read in full).",
+    "Penalty: Failing to comply with chapter 83 on the establishment, maintenance or operation of a cemetery, community mausoleum, crematory or columbarium is a Class E crime, fine $100 to $500 (13 MRSA 1035).",
     "Pre-need: regulator is Maine Board of Funeral Service.",
     "Trust: All money paid is deposited in a separate account held as mortuary trustee.",
     "Deposit timing: Within 10 days after receipt.",
     "Penalty: Soliciting a prearranged funeral is a Class E crime.",
+    "Penalty: Violating 32 MRSA 1401 (prearranged funeral or burial plans) is a Class E crime. Other prosecution and disciplinary action under the chapter are not precluded (32 MRSA 1401(6)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -91,7 +93,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -106,12 +108,13 @@
        },
        "math": "30% x $5,000.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "me-lot@base",
+       "rule": "me-lot@unknown",
        "source": "https://www.legislature.maine.gov/statutes/13/title13sec1306.html",
        "statutes": [
         "13 MRSA Section 1306"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -126,7 +129,7 @@
      "S3: no ME deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no ME deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "ME: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -142,7 +145,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -157,13 +160,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -178,7 +182,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -193,13 +197,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -214,7 +219,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -229,13 +234,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -250,7 +256,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -265,13 +271,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "me-pn-all@base",
+       "rule": "me-pn-all@unknown",
        "source": "https://www.legislature.maine.gov/statutes/32/title32sec1401.html",
        "statutes": [
         "32 MRSA Section 1401",
         "32 MRSA Section 1402 (no solicitation)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -281,7 +288,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": []
   }

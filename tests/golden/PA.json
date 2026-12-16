@@ -80,12 +80,14 @@
     "File: Interim report to the State Real Estate Commission (cemetery company as trustee), On or before January 31 of each even-numbered year. Lists contributions, withdrawals and lots deeded. (for FYE 2025-12-31: 2026-01-31)",
     "Penalty: Officer or member operating in violation is guilty of a misdemeanor, fine up to $1,000, up to one year in prison, or both (9 Pa.C.S. 310).",
     "Penalty: State Real Estate Commission may fine up to $1,000 or suspend or revoke registration (9 Pa.C.S. 312).",
-    "Pre-need: regulator is State Board of Funeral Directors (funeral); State Real Estate Commission (cemetery sellers).",
+    "Pre-need (some rules unverified): regulator is State Board of Funeral Directors (funeral); State Real Estate Commission (cemetery sellers).",
     "Trust: Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust with a Pennsylvania bank.",
     "Trust: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale price into a merchandise trust fund.",
     "Trust: Same 70% rule applies to personal services sold for future need.",
     "Deposit timing: 70% sellers deposit to the trust within 30 days after the end of the month of final payment, and hold payments in a special account at each month end until then. Funeral directors deposit forthwith.",
     "File: Prepaid contract report to the State Board of Funeral Directors, Within 90 days of a contract. Fulfilled contracts reported within 30 days.",
+    "File: Merchandise trust fund financial report to the orphans court (trustee, 70% sellers), Every two years, before December 1 (Act 459 sec. 6, 63 P.S. 480.6).",
+    "Penalty: Knowing violation or failure to deposit: misdemeanor, fine $500 to $1,000, up to one year in prison, or both; responsible corporate officer serves any prison term (Act 459 sec. 10, 63 P.S. 480.10).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -100,8 +102,8 @@
       "rule_id": "pa-lot",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
+       "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -116,12 +118,13 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-lot@base",
+       "rule": "pa-lot@1994-02-01",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,8 +138,8 @@
       "rule_id": "pa-crypt",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
+       "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,12 +154,13 @@
        },
        "math": "greater of (15% x $7,000.00 = $1,050.00, minimum $50.00 = $50.00) = $1,050.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-crypt@base",
+       "rule": "pa-crypt@1994-02-01",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -170,8 +174,8 @@
       "rule_id": "pa-niche",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the Department of State PDF). Swept 2026-12-15: PASS.",
+       "effective_from": "1994-02-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,12 +190,13 @@
        },
        "math": "minimum $25.00 = $25.00, x 2 units = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-niche@base",
+       "rule": "pa-niche@1994-02-01",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -219,8 +224,8 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
+       "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,14 +240,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@2008-07-12",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -256,8 +262,8 @@
       "rule_id": "pa-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
+       "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -272,14 +278,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@2008-07-12",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -293,8 +300,8 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
+       "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -309,14 +316,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@2008-07-12",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -330,8 +338,8 @@
       "rule_id": "pa-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note). Swept 2026-12-15: PASS.",
+       "effective_from": "2008-07-12",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -346,14 +354,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@2008-07-12",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -363,7 +372,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -374,7 +385,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee account in the court of common pleas (institutional trustee)",
-     "rule": "pa-pc-report-trustee-account-in-the-court-of-common-p@base",
+     "rule": "pa-pc-report-trustee-account-in-the-court-of-common-p@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "check",
      "verified": true
@@ -387,7 +398,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company as trustee)",
-     "rule": "pa-pc-report-biennial-account-to-court-of-common-plea@base",
+     "rule": "pa-pc-report-biennial-account-to-court-of-common-plea@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "late",
      "verified": true
@@ -400,7 +411,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Interim report to the State Real Estate Commission (cemetery company as trustee)",
-     "rule": "pa-pc-report-interim-report-to-the-state-real-estate-@base",
+     "rule": "pa-pc-report-interim-report-to-the-state-real-estate-@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "late",
      "verified": true
@@ -413,10 +424,23 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid contract report to the State Board of Funeral Directors",
-     "rule": "pa-pn-report-prepaid-contract-report-to-the-state-boa@base",
+     "rule": "pa-pn-report-prepaid-contract-report-to-the-state-boa@2008-07-12",
      "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
      "status": "check",
      "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Every two years, before December 1 (Act 459 sec. 6, 63 P.S. 480.6).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "preneed",
+     "report": "Merchandise trust fund financial report to the orphans court (trustee, 70% sellers)",
+     "rule": "pa-pn-report-merchandise-trust-orphans-court@1964-01-01",
+     "source": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0",
+     "status": "check",
+     "verified": false
     }
    ]
   }

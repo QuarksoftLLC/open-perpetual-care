@@ -25,6 +25,9 @@ Please don't send client or consumer records. We never need them.
 5. Run `python3 scripts/validate.py`, `python3 scripts/lock.py --add` (new versions only) and `python3 -m pytest -q`.
 6. Add a line to `CHANGELOG.md` under Unreleased.
 7. Open a pull request. A maintainer checks the source before merging.
+8. Keep pull request text, commit messages and data notes in the project's voice. Don't name people, internal
+   hosts, or internal tools or agents. Say "the maintainers" or "Quarksoft", and describe how a source was read
+   (for example "read by a person in a normal browser"), not who read it or on which machine.
 
 ## Code
 

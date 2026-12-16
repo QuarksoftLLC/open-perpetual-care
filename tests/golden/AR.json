@@ -74,9 +74,14 @@
     "Deposit: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.",
     "Deposit: 5% of gross proceeds of each niche sale.",
     "Deposit timing: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts go to escrow first.",
+    "File: Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015), Within 75 days after December 31 (March 16, or March 15 in a leap year). The trustee files it under oath with the State Board. (for FYE 2025-12-31: 2026-03-15)",
+    "Penalty: A trustee who files late may have to pay an added contribution to the fund of up to $50 a day until the report is filed (20-17-1015(c)(3)).",
+    "Penalty: A late or missing deposit costs $10 a day as an added contribution to the fund, capped at the greater of $5,000 or the actual cost of the contract property or lots (20-17-1016(c)).",
     "Pre-need (some rules unverified): regulator is Arkansas Insurance Department.",
-    "Trust: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-    "File: Prepaid funeral annual report, On or before March 15 each year (23-40-119). (for FYE 2025-12-31: 2026-03-15)",
+    "Trust: GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
+    "Deposit timing: Deposit with the trustee within 20 business days after receipt.",
+    "File: Prepaid funeral annual report, On or before March 15 each year, to the Insurance Commissioner, with a fee from $200 to $6,000 based on outstanding contracts (23-40-119). (for FYE 2025-12-31: 2026-03-15)",
+    "Penalty: Up to $100 a day for each day the reports or fees are late, unless the Commissioner grants an extension (23-40-119(e)). An officer who still has not filed 30 days after notice commits a violation (23-40-119(b)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -92,7 +97,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -107,13 +112,15 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-ground@base",
+       "rule": "ar-ground@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -128,7 +135,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -143,13 +150,15 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-crypt@base",
+       "rule": "ar-crypt@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -164,7 +173,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -179,13 +188,15 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-niche@base",
+       "rule": "ar-niche@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -197,23 +208,24 @@
     },
     "warnings": [
      "S4: no AR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AR: no per-interment deposit rule in the dataset."
+     "AR: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
     "lines": [
      {
       "amount": "6000.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
+      "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P1",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -228,27 +240,29 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
      {
       "amount": "4000.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
+      "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P2",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -263,27 +277,29 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
      {
       "amount": "800.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
+      "due": "2026-07-23",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P3",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -298,27 +314,29 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
      {
       "amount": "1500.00",
-      "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "basis": "GAO 2011 table reports 100% trusting. A search snippet of 23-40-114(a) (Justia 2017) says all contract proceeds go to a trustee; full text not read.",
+      "due": "2026-07-17",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P4",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Swept 2026-12-15: not readable (rule has no source URL to fetch); values unchanged.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -333,12 +351,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -349,22 +369,36 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
     {
      "days_late": 107,
      "due": "2026-03-15",
-     "due_text": "On or before March 15 each year (23-40-119).",
+     "due_text": "Within 75 days after December 31 (March 16, or March 15 in a leap year). The trustee files it under oath with the State Board.",
+     "form_url": null,
+     "penalty_estimate": "1070.00",
+     "program": "perpetual_care",
+     "report": "Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015)",
+     "rule": "ar-pc-report-trustee-annual-report-on-the-permanent-m@unknown",
+     "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/",
+     "status": "late",
+     "verified": true
+    },
+    {
+     "days_late": 107,
+     "due": "2026-03-15",
+     "due_text": "On or before March 15 each year, to the Insurance Commissioner, with a fee from $200 to $6,000 based on outstanding contracts (23-40-119).",
      "form_url": null,
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid funeral annual report",
-     "rule": "ar-pn-report-prepaid-funeral-annual-report@base",
-     "source": null,
+     "rule": "ar-pn-report-prepaid-funeral-annual-report@unknown",
+     "source": "https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/",
      "status": "late",
-     "verified": false
+     "verified": true
     }
    ]
   }

@@ -70,6 +70,7 @@
   "expect": {
    "checklist": [
     "Perpetual care: regulator is County auditor of the county where the cemetery is located (state auditor prescribes forms).",
+    "Keep the minimum fund: No opening deposit. Once built, the fund may not be drawn below $1,000 per acre of cemetery land (Minn. Stat. 306.79).",
     "Deposit: At least 20% of the proceeds of all cemetery lot sales (306.78).",
     "Deposit: At least 10% of the proceeds of all mausoleum burial space sales, including crypts and niches (306.78).",
     "Deposit: At least 10% of the proceeds of mausoleum niche sales (306.78 burial space includes niches).",
@@ -97,7 +98,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -112,7 +113,7 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-lot@base",
+       "rule": "mn-lot@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
         "Minn. Stat. 306.761",
@@ -120,7 +121,8 @@
         "Minn. Stat. 306.79",
         "Minn. Stat. 306.80"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,7 +137,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,7 +152,7 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-mausoleum@base",
+       "rule": "mn-mausoleum@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
         "Minn. Stat. 306.761",
@@ -158,7 +160,8 @@
         "Minn. Stat. 306.79",
         "Minn. Stat. 306.80"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -173,7 +176,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,7 +191,7 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-mausoleum-niche@base",
+       "rule": "mn-mausoleum-niche@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/306.78",
        "statutes": [
         "Minn. Stat. 306.761",
@@ -196,7 +199,8 @@
         "Minn. Stat. 306.79",
         "Minn. Stat. 306.80"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -208,7 +212,8 @@
     },
     "warnings": [
      "S4: no MN deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MN: no per-interment deposit rule in the dataset."
+     "MN: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -224,7 +229,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -239,12 +244,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-pn-all@base",
+       "rule": "mn-pn-all@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
         "Minn. Stat. 149A.97"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -259,7 +265,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -274,12 +280,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-pn-all@base",
+       "rule": "mn-pn-all@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
         "Minn. Stat. 149A.97"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -294,7 +301,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -309,12 +316,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-pn-all@base",
+       "rule": "mn-pn-all@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
         "Minn. Stat. 149A.97"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -329,7 +337,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -344,12 +352,13 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "mn-pn-all@base",
+       "rule": "mn-pn-all@unknown",
        "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
        "statutes": [
         "Minn. Stat. 149A.97"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -359,7 +368,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -370,7 +381,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual permanent care fund report to the county auditor",
-     "rule": "mn-pc-report-annual-permanent-care-fund-report-to-the@base",
+     "rule": "mn-pc-report-annual-permanent-care-fund-report-to-the@unknown",
      "source": "https://www.revisor.mn.gov/statutes/cite/306.761",
      "status": "check",
      "verified": true
@@ -383,7 +394,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual report to the association",
-     "rule": "mn-pc-report-trustee-annual-report-to-the-association@base",
+     "rule": "mn-pc-report-trustee-annual-report-to-the-association@unknown",
      "source": "https://www.revisor.mn.gov/statutes/cite/306.80",
      "status": "late",
      "verified": true
@@ -396,7 +407,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual preneed trust report to the commissioner of health",
-     "rule": "mn-pn-report-annual-preneed-trust-report-to-the-commi@base",
+     "rule": "mn-pn-report-annual-preneed-trust-report-to-the-commi@unknown",
      "source": "https://www.revisor.mn.gov/statutes/cite/149A.97",
      "status": "late",
      "verified": true

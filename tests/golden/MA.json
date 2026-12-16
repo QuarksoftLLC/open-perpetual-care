@@ -69,13 +69,17 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Deposit: At least 30% of the proceeds of crypt sales in a community mausoleum, paid in full or in installments.",
-    "Deposit: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt is paid goes to the permanent care and improvement fund.",
-    "Pre-need (some rules unverified): regulator is Board of Registration in Embalming and Funeral Directing.",
+    "Deposit: No fixed percentage. Lot sale proceeds go only to cemetery upkeep, buying more cemetery land and building the permanent care and improvement fund. Up to 50% of gross lot receipts may pay fixed land or improvement debt. Proceeds of personal property and surplus land go to that debt first, the rest into the fund.",
+    "Deposit timing: No day count is set. Lot proceeds go to upkeep, land and the fund with no deadline (c. 114 Sec. 43C). For crypts, at least 30% of proceeds as received, in full or in installments (Sec. 43J).",
+    "File: Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180 Sec. 26A), On or before November 1 each year. A cemetery corporation certifies that it holds perpetual care funds in trust and attaches the trust agreement. $15 fee. (for FYE 2025-12-31: 2026-11-01)",
+    "Penalty: Violating c. 114 on running a cemetery or mausoleum: fine $100 to $500, or up to 6 months in prison, or both.",
+    "Pre-need: regulator is Board of Registration in Embalming and Funeral Directing.",
     "Trust: All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
-    "Deposit timing: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14 days.",
-    "File: Massachusetts State Board Pre-Need Funeral Contract Report, Form exists on mass.gov. Due date not confirmed.",
+    "Deposit timing: Within 5 business days after the cooling-off period in 239 CMR 4.07(1) ends (239 CMR 4.09(2); same rule in 4.08(2)).",
+    "File: Massachusetts State Board Pre-Need Funeral Contract Report, On or before January 31 each year, covering contracts of the prior year, funding methods, holders and record locations (239 CMR 4.12). (for FYE 2025-12-31: 2026-01-31)",
+    "Penalty: A violation of 239 CMR 4.00 is a violation of M.G.L. c. 112 Sec. 84A(j), may also be gross misconduct under c. 112 Sec. 61, and is grounds for Board disciplinary action.",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -91,7 +95,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -106,14 +110,20 @@
        },
        "math": "30% x $12,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-crypt@base",
+       "rule": "ma-crypt@unknown",
        "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J",
        "statutes": [
         "M.G.L. c. 114, Sec. 43C",
         "M.G.L. c. 114, Sec. 43J (community mausoleums)",
-        "M.G.L. c. 114, Sec. 25 (town cemeteries)"
+        "M.G.L. c. 114, Sec. 25 (town cemeteries)",
+        "M.G.L. c. 180 Sec. 26A (annual report)",
+        "M.G.L. c. 114, Sec. 5 (trust funds)",
+        "M.G.L. c. 114, Sec. 5C (fiduciary duty)",
+        "M.G.L. c. 114, Sec. 43K (mausoleum fund custodian)",
+        "M.G.L. c. 114, Sec. 43N (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -127,7 +137,8 @@
      "S1: no MA deposit rule in effect on 2026-05-10 for item 'ground'.",
      "S3: no MA deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no MA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MA: no per-interment deposit rule in the dataset."
+     "MA: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -142,8 +153,8 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
+       "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -157,14 +168,17 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@2017-01-27",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
-        "M.G.L. c. 112, Sec. 84B"
+        "239 CMR 4.07, 4.12, 4.13",
+        "M.G.L. c. 112, Sec. 84A (Board discipline)",
+        "M.G.L. c. 112, Sec. 84B (itemized price statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -178,8 +192,8 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
+       "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -193,14 +207,17 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@2017-01-27",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
-        "M.G.L. c. 112, Sec. 84B"
+        "239 CMR 4.07, 4.12, 4.13",
+        "M.G.L. c. 112, Sec. 84A (Board discipline)",
+        "M.G.L. c. 112, Sec. 84B (itemized price statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -214,8 +231,8 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
+       "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -229,14 +246,17 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@2017-01-27",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
-        "M.G.L. c. 112, Sec. 84B"
+        "239 CMR 4.07, 4.12, 4.13",
+        "M.G.L. c. 112, Sec. 84A (Board discipline)",
+        "M.G.L. c. 112, Sec. 84B (itemized price statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -250,8 +270,8 @@
       "rule_id": "ma-pn-all",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the Cornell LII reprint history line: amended by Mass Register Issue S1331, eff. 1/27/2017. Swept 2026-12-15: PASS.",
+       "effective_from": "2017-01-27",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -265,14 +285,17 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ma-pn-all@2017-01-27",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
-        "M.G.L. c. 112, Sec. 84B"
+        "239 CMR 4.07, 4.12, 4.13",
+        "M.G.L. c. 112, Sec. 84A (Board discipline)",
+        "M.G.L. c. 112, Sec. 84B (itemized price statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -287,16 +310,29 @@
    "reports": [
     {
      "days_late": 0,
-     "due": null,
-     "due_text": "Form exists on mass.gov. Due date not confirmed.",
+     "due": "2026-11-01",
+     "due_text": "On or before November 1 each year. A cemetery corporation certifies that it holds perpetual care funds in trust and attaches the trust agreement. $15 fee.",
+     "form_url": "https://www.sec.state.ma.us/divisions/corporations/download/180npcar.pdf",
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180 Sec. 26A)",
+     "rule": "ma-pc-report-nonprofit-annual-report-to-the-secretary@unknown",
+     "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A",
+     "status": "upcoming",
+     "verified": true
+    },
+    {
+     "days_late": 150,
+     "due": "2026-01-31",
+     "due_text": "On or before January 31 each year, covering contracts of the prior year, funding methods, holders and record locations (239 CMR 4.12).",
      "form_url": "https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report",
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Massachusetts State Board Pre-Need Funeral Contract Report",
-     "rule": "ma-pn-report-massachusetts-state-board-pre-need-funer@base",
-     "source": "https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report",
-     "status": "check",
-     "verified": false
+     "rule": "ma-pn-report-massachusetts-state-board-pre-need-funer@2017-01-27",
+     "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-12",
+     "status": "late",
+     "verified": true
     }
    ]
   }

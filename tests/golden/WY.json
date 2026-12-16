@@ -69,14 +69,21 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Wyoming Department of Insurance.",
+    "Perpetual care: regulator is Wyoming Department of Insurance.",
     "Keep the minimum fund: Initial $10,000 cash. After the fund reaches $20,000, $1,000 may be withdrawn per $2,000 added, with commissioner approval.",
     "Deposit: At least 90 cents per square foot of lot sold (W.S. 35-8-103).",
+    "Deposit: Mausoleum vaults or crypts: 20% of the purchase price to the perpetual care fund (W.S. 35-8-103).",
+    "Deposit: Community mausoleum or columbarium: 20% of each cell, vault, crypt, room or niche sale once sales pass $50,000, after a $10,000 initial deposit; crypts at least $100 (W.S. 35-8-404).",
     "Deposit timing: Within 30 days after the close of the month the payment was received. Pro rata on installments.",
     "File: Privately Owned Cemetery Annual Report, On or before March 1 each year. 30-day extension on written request. $60 renewal fee. (for FYE 2025-12-31: 2026-03-01)",
-    "Penalty: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).",
-    "Pre-need (some rules unverified): regulator is Wyoming Department of Insurance.",
+    "Penalty: Selling lots without complying, or using proceeds for private gain: misdemeanor, fine up to $100, up to 3 months jail, or both (W.S. 35-8-105).",
+    "Penalty: Mausoleum and columbarium act violations: fine up to $750, up to 6 months, or both (W.S. 35-8-407).",
+    "Penalty: Insurance code violations: misdemeanor up to $1,000 and/or 6 months; civil penalty up to $5,000 per offense, $50,000 a year (W.S. 26-1-107).",
+    "Pre-need: regulator is Wyoming Department of Insurance.",
+    "Trust: At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+    "Deposit timing: Within 30 days after receipt.",
     "File: Preneed annual trust report and license renewal, No later than March 1 each year. 30-day extension on written request. (for FYE 2025-12-31: 2026-03-01)",
+    "Penalty: Violation of the pre-need chapter: misdemeanor, fine up to $500, up to 6 months, or both (W.S. 26-32-103).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -91,8 +98,8 @@
       "rule_id": "wy-lot-sqft",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Rechecked 90 cents per sq ft against wyoleg.gov Title 35 PDF, 35-8-103, 2026-12-15.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -107,40 +114,282 @@
        },
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-lot-sqft@base",
+       "rule": "wy-lot-sqft@unknown",
        "source": "https://wyoleg.gov/statutes/compress/title35.pdf",
        "statutes": [
         "W.S. 35-8-103 (perpetual care fund)",
-        "W.S. 35-8-404 (mausoleum and columbarium trust)",
+        "W.S. 35-8-105 (penalty)",
+        "W.S. 35-8-404 (community mausoleum and columbarium trust)",
+        "W.S. 35-8-407 (penalty, mausoleums)",
         "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     },
+     {
+      "amount": "2400.00",
+      "basis": "Mausoleum vaults or crypts: 20% of the purchase price to the perpetual care fund (W.S. 35-8-103).",
+      "due": "2026-06-30",
+      "fund": "Perpetual care trust fund (privately owned cemeteries)",
+      "note": "",
+      "ref": "S2",
+      "rule_id": "wy-crypt-20pct",
+      "status": "pending",
+      "trace": {
+       "change_note": "Checked against the official wyoleg.gov Title 35 PDF 2026-12-15: 35-8-103 says the mausoleum perpetual care fund is 20% of the purchase price. Matches. Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "cost": "7000",
+        "item": "crypt",
+        "paid_in_full": null,
+        "price": "12000",
+        "quantity": 1,
+        "received": "2026-05-10",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "20% x $12,000.00 = $2,400.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-crypt-20pct@unknown",
+       "source": "https://wyoleg.gov/statutes/compress/title35.pdf",
+       "statutes": [
+        "W.S. 35-8-103 (perpetual care fund)",
+        "W.S. 35-8-105 (penalty)",
+        "W.S. 35-8-404 (community mausoleum and columbarium trust)",
+        "W.S. 35-8-407 (penalty, mausoleums)",
+        "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     },
+     {
+      "amount": "1200.00",
+      "basis": "Community mausoleum or columbarium: 20% of each cell, vault, crypt, room or niche sale once sales pass $50,000, after a $10,000 initial deposit; crypts at least $100 (W.S. 35-8-404).",
+      "due": "2026-07-30",
+      "fund": "Perpetual care trust fund (privately owned cemeteries)",
+      "note": "",
+      "ref": "S3",
+      "rule_id": "wy-niche-20pct",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator. Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-06-15",
+       "inputs": {
+        "cost": null,
+        "item": "niche",
+        "paid_in_full": null,
+        "price": "3000",
+        "quantity": 2,
+        "received": "2026-06-15",
+        "sqft": null,
+        "variant": null
+       },
+       "math": "20% x $3,000.00 = $600.00, x 2 units = $1,200.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-niche-20pct@unknown",
+       "source": "https://wyoleg.gov/statutes/compress/title35.pdf",
+       "statutes": [
+        "W.S. 35-8-103 (perpetual care fund)",
+        "W.S. 35-8-105 (penalty)",
+        "W.S. 35-8-404 (community mausoleum and columbarium trust)",
+        "W.S. 35-8-407 (penalty, mausoleums)",
+        "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
     ],
     "state": "WY",
-    "total": "180.00",
+    "total": "3780.00",
     "totals": {
-     "Perpetual care trust fund (privately owned cemeteries)": "180.00"
+     "Perpetual care trust fund (privately owned cemeteries)": "3780.00"
     },
     "warnings": [
-     "S2: no WY deposit rule in effect on 2026-05-10 for item 'crypt'.",
-     "S3: no WY deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no WY deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WY: no per-interment deposit rule in the dataset."
+     "WY: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
-    "lines": [],
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "wy-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "contract_price": null,
+        "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@unknown",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "W.S. 26-32-103 (penalty)",
+        "W.S. 26-32-201 (life insurer funeral contracts)",
+        "Wyoming Insurance Department Rules, Chapter 2, Sections 3 and 8"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-06-09",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "wy-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "contract_price": null,
+        "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@unknown",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "W.S. 26-32-103 (penalty)",
+        "W.S. 26-32-201 (life insurer funeral contracts)",
+        "Wyoming Insurance Department Rules, Chapter 2, Sections 3 and 8"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-07-25",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "wy-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "contract_price": null,
+        "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-25",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@unknown",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "W.S. 26-32-103 (penalty)",
+        "W.S. 26-32-201 (life insurer funeral contracts)",
+        "Wyoming Insurance Department Rules, Chapter 2, Sections 3 and 8"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     },
+     {
+      "amount": "1500.00",
+      "basis": "At least 100% of all funds received, deposited with an approved depository or invested under the rules.",
+      "due": "2026-07-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "wy-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": "Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2; rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30 days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "contract_price": null,
+        "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-20",
+        "variant": null,
+        "wholesale_cost": "700"
+       },
+       "math": "100% x $1,500.00 = $1,500.00",
+       "retrieved": "2026-12-15",
+       "rule": "wy-pn-all@unknown",
+       "source": "https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3",
+       "statutes": [
+        "W.S. 26-32-101 (as amended 2025 HB0181)",
+        "W.S. 26-32-102 (funds held as a trust)",
+        "W.S. 26-32-103 (penalty)",
+        "W.S. 26-32-201 (life insurer funeral contracts)",
+        "Wyoming Insurance Department Rules, Chapter 2, Sections 3 and 8"
+       ],
+       "verified": true,
+       "verified_as_of": "2026-12-15"
+      },
+      "verified": true
+     }
+    ],
     "state": "WY",
-    "total": "0.00",
-    "totals": {},
+    "total": "12300.00",
+    "totals": {
+     "Pre-need trust": "12300.00"
+    },
     "warnings": [
-     "P1: no WY trust rule in effect on 2026-05-10 for line 'services'.",
-     "P2: no WY trust rule in effect on 2026-05-10 for line 'merchandise'.",
-     "P3: no WY trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no WY trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -152,7 +401,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Privately Owned Cemetery Annual Report",
-     "rule": "wy-pc-report-privately-owned-cemetery-annual-report@base",
+     "rule": "wy-pc-report-privately-owned-cemetery-annual-report@unknown",
      "source": "https://doi.wyo.gov/companies/cemeteries",
      "status": "late",
      "verified": true
@@ -165,7 +414,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Preneed annual trust report and license renewal",
-     "rule": "wy-pn-report-preneed-annual-trust-report-and-license-@base",
+     "rule": "wy-pn-report-preneed-annual-trust-report-and-license-@unknown",
      "source": "https://doi.wyo.gov/companies/pre-need-funeral",
      "status": "late",
      "verified": true

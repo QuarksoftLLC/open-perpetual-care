@@ -69,14 +69,18 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Montana Board of Funeral Service.",
+    "Perpetual care: regulator is Montana Board of Funeral Service.",
     "Deposit: Not less than 15% of the gross proceeds of each sale of a lot, grave space, crypt, niche or burial right.",
-    "Deposit timing: No deadline in 37-19-822. May be set by board rule.",
+    "Deposit timing: No deposit deadline in 37-19-822. It requires depositing not less than 15% of the gross proceeds of each sale, as determined by the board.",
     "File: Accounting or audit on board request, When the board requires it. CPA: Board may require an audit.",
+    "File: Permit renewal accounting of the perpetual care fund (every 5 years), With each 5-year permit renewal: amounts paid in and income received over the prior 5 years, total due to the fund, and count and dollar amount of paid-in-full sales.",
+    "Penalty: Board sanctions include license suspension or revocation and a fine up to $1,000 per violation (MCA 37-1-312).",
+    "Penalty: Board may order added contributions to the perpetual care fund, up to $1,000, when a cemetery is not properly cared for (MCA 37-19-807).",
     "Pre-need: regulator is Montana Board of Funeral Service.",
     "Trust: All money paid is held in trust until the contract is fulfilled or terminated. Lots, graves, crypts, niches and burial rights are exempt if title passes at payment.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Depository annual report to the department, Before February 1 each year, by the bank, S&L or credit union holding the money. (for FYE 2025-12-31: 2026-02-01)",
+    "Penalty: Board sanctions include license suspension or revocation and a fine up to $1,000 per violation (MCA 37-1-312).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -92,7 +96,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -107,14 +111,16 @@
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-any-sale@base",
+       "rule": "mt-any-sale@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
         "MCA 37-19-822 (cemetery perpetual care and maintenance fund)",
         "MCA 37-19-803 (application, exceptions)",
-        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)"
+        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)",
+        "MCA 37-19-807, 37-19-808, 37-19-814 (board powers, audits, permit renewal accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -129,7 +135,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -144,14 +150,16 @@
        },
        "math": "15% x $12,000.00 = $1,800.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-any-sale@base",
+       "rule": "mt-any-sale@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
         "MCA 37-19-822 (cemetery perpetual care and maintenance fund)",
         "MCA 37-19-803 (application, exceptions)",
-        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)"
+        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)",
+        "MCA 37-19-807, 37-19-808, 37-19-814 (board powers, audits, permit renewal accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -166,7 +174,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -181,14 +189,16 @@
        },
        "math": "15% x $3,000.00 = $450.00, x 2 units = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-any-sale@base",
+       "rule": "mt-any-sale@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
         "MCA 37-19-822 (cemetery perpetual care and maintenance fund)",
         "MCA 37-19-803 (application, exceptions)",
-        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)"
+        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)",
+        "MCA 37-19-807, 37-19-808, 37-19-814 (board powers, audits, permit renewal accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -203,7 +213,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -218,14 +228,16 @@
        },
        "math": "15% x $500.00 = $75.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-any-sale@base",
+       "rule": "mt-any-sale@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
        "statutes": [
         "MCA 37-19-822 (cemetery perpetual care and maintenance fund)",
         "MCA 37-19-803 (application, exceptions)",
-        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)"
+        "MCA 35-20-310 (cemetery associations, 15% to permanent care fund)",
+        "MCA 37-19-807, 37-19-808, 37-19-814 (board powers, audits, permit renewal accounting)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -237,7 +249,7 @@
     },
     "warnings": [
      "MT: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -253,7 +265,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -268,14 +280,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-pn-all@base",
+       "rule": "mt-pn-all@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
         "MCA 37-19-827 (prearranged funeral contract, trust requirement)",
         "MCA 37-19-828 (funeral trust fund, deposit of money)",
         "MCA 37-19-829 (report of entity holding deposited money)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -290,7 +303,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -305,14 +318,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-pn-all@base",
+       "rule": "mt-pn-all@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
         "MCA 37-19-827 (prearranged funeral contract, trust requirement)",
         "MCA 37-19-828 (funeral trust fund, deposit of money)",
         "MCA 37-19-829 (report of entity holding deposited money)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -327,7 +341,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -342,14 +356,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-pn-all@base",
+       "rule": "mt-pn-all@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
         "MCA 37-19-827 (prearranged funeral contract, trust requirement)",
         "MCA 37-19-828 (funeral trust fund, deposit of money)",
         "MCA 37-19-829 (report of entity holding deposited money)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -364,7 +379,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -379,14 +394,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "mt-pn-all@base",
+       "rule": "mt-pn-all@unknown",
        "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0270/0370-0190-0080-0270.html",
        "statutes": [
         "MCA 37-19-827 (prearranged funeral contract, trust requirement)",
         "MCA 37-19-828 (funeral trust fund, deposit of money)",
         "MCA 37-19-829 (report of entity holding deposited money)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -396,7 +412,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -407,8 +425,21 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Accounting or audit on board request",
-     "rule": "mt-pc-report-accounting-or-audit-on-board-request@base",
+     "rule": "mt-pc-report-accounting-or-audit-on-board-request@unknown",
      "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0220/0370-0190-0080-0220.html",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "With each 5-year permit renewal: amounts paid in and income received over the prior 5 years, total due to the fund, and count and dollar amount of paid-in-full sales.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Permit renewal accounting of the perpetual care fund (every 5 years)",
+     "rule": "mt-pc-report-permit-renewal-accounting@unknown",
+     "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0140/0370-0190-0080-0140.html",
      "status": "check",
      "verified": true
     },
@@ -420,7 +451,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Depository annual report to the department",
-     "rule": "mt-pn-report-depository-annual-report-to-the-departme@base",
+     "rule": "mt-pn-report-depository-annual-report-to-the-departme@unknown",
      "source": "https://mca.legmt.gov/bills/2024/mca/title_0370/chapter_0190/part_0080/section_0290/0370-0190-0080-0290.html",
      "status": "late",
      "verified": true

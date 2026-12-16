@@ -1,9 +1,9 @@
 state: WA
 name: Washington
-last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries deposit 10% of the gross price of each grave, niche or crypt by the 20th of the
-  month after final payment, and a new cemetery deposits $25,000 first. Cemetery prearrangement contracts trust
-  50% of price or the wholesale or direct cost if higher, by the 20th of the next month.
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries deposit 10% of the gross price of each grave, niche or crypt by the 20th of the month
+  after final payment, and a new cemetery deposits $25,000 first. Cemetery prearrangement contracts trust 50% of price
+  or the wholesale or direct cost if higher, by the 20th of the next month.
 perpetual_care:
   status: required
   program_name: Endowment care fund
@@ -14,8 +14,16 @@ perpetual_care:
   - cite: RCW 68.40.010
     url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     verified: true
-  applies_to: Endowment care cemeteries.
-  exemptions: []
+  - cite: RCW 68.44.150 (annual report)
+    url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
+    verified: true
+  - cite: 'RCW 68.44 (endowment care fund: trustees, investments, use)'
+    url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44&full=true
+    verified: true
+  applies_to: Endowment care cemeteries; not cemeteries run by a coroner, county, city, town or cemetery district (RCW
+    68.44.180).
+  exemptions:
+  - Cemeteries operated by a coroner, county, city, town or cemetery district (RCW 68.44.180).
   minimum_fund:
     amount: 25000
     text: A new cemetery deposits $25,000 before selling any interment right.
@@ -30,6 +38,8 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wa-niche
     item: niche
     description: 10% of gross sales price per niche.
@@ -38,6 +48,8 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: wa-crypt
     item: crypt
     description: 10% of gross sales price per crypt.
@@ -46,24 +58,67 @@ perpetual_care:
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
-    text: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the
-      normal rate.
+    text: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the normal
+      rate.
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     id: wa-pc-deposit-deadline
     retrieved: '2026-12-14'
-  principal: null
-  income: null
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  principal: Inviolable; may be reduced only as RCW 11.100.020 allows. Trustee fees may not come from principal (RCW 68.44.020,
+    .140).
+  income: Income only, for general care, maintenance and embellishment of the cemetery (RCW 68.44.170).
   unitrust: null
-  trustee: null
-  reports: []
+  trustee: At least three trustees appointed by the cemetery (directors may serve), or a single bank or trust company.
+    Each trustee files an acceptance with the board (RCW 68.44.110-.130, .115).
+  reports:
+  - name: Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Within 90 days after the end of the calendar or fiscal year, signed by an officer or trustee. Kept 7 years
+        and open to plot owners (RCW 68.40.040).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
+    id: wa-pc-report-annual-endowment-care-trust-fund-report
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - id: wa-pc-penalty-1
+    text: 'Making or receiving a loan in violation of RCW 68.44.030: class C felony for each director or officer who authorizes
+      or consents and for the borrower (RCW 68.44.060).'
+    verified: true
+    source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.060
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from RCW 68.44 on app.leg.wa.gov (official). Swept 2026-12-15: fixed: removed the list of prohibited
+      borrowers (officers, directors, trustees, relatives, the cemetery), which is in RCW 68.44.030, not the cited 68.44.060.'
+  verified: true
   notes: null
+  confirmed_none:
+    audit_thresholds:
+      text: No audit required. The annual report is signed by an officer or trustee (RCW 68.44.150).
+      source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust or percentage payout. Only income may be spent; principal inviolable (RCW 68.44.020, .170).
+      source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.020
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearrangement trust (cemetery)
@@ -74,7 +129,11 @@ preneed:
   - cite: RCW 68.46.030
     url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     verified: true
-  applies_to: Cemetery authorities selling prearrangement contracts for merchandise and services.
+  - cite: 'RCW 68.46 (prearrangement contracts: depositories, reports, cancellation)'
+    url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46&full=true
+    verified: true
+  applies_to: Cemetery authorities selling prearrangement contracts for merchandise and services; not coroner, county,
+    city, town or cemetery district cemeteries (RCW 68.46.020, .125).
   trust_rules:
   - line: cemetery_merchandise
     percent: 50
@@ -84,6 +143,8 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_services
     percent: 50
     description: 50% of contract price or the direct cost of services, whichever is higher.
@@ -91,6 +152,8 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-cemetery-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -99,19 +162,58 @@ preneed:
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
     id: wa-pn-deposit-deadline
     retrieved: '2026-12-14'
-  seller_retention: Up to 50% of price, subject to the wholesale or direct cost floor.
-  holders: null
-  income: null
-  cancellation: null
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  seller_retention: Nothing unless the seller has a bond on file with the board; then it may keep the nontrustable part
+    (up to 50%, subject to the wholesale or direct cost floor) (RCW 68.46.030).
+  holders: State or federal commercial bank, trust company, mutual savings bank, S&L or credit union, in an account named
+    as the prearrangement trust fund (RCW 68.46.040).
+  income: Interest stays with the contract and is paid out with principal on delivery or cancellation (RCW 68.46.050,
+    .060).
+  cancellation: Buyer may cancel in writing; refund within 30 days of 50% of money received, less delivered items, plus
+    interest earned. 100% refund if the seller closes or is insolvent (RCW 68.46.060, .070).
   insurance_funding_allowed: null
-  reports: []
-  audit_thresholds: null
-  penalties: []
-  verified: false
+  reports:
+  - name: Prearrangement trust fund financial report
+    due:
+      kind: other
+      text: Filed with the board and kept at the office; revised at least annually. Signed by two officers and the preparer.
+    form_url: null
+    cpa_audit: Only if the board requires it for good cause.
+    verified: true
+    source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.090
+    id: wa-pn-report-prearrangement-trust-fund-financial-report
+    retrieved: '2026-12-15'
+    change_note: 'Added from RCW 68.46.090 on app.leg.wa.gov (official). Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  audit_thresholds: No dollar threshold. CPA audit only if the board requires it for good cause. Board may exempt sellers
+    of under 20 contracts a year that trust 100% (RCW 68.46.090, .130).
+  penalties:
+  - id: wa-pn-penalty-1
+    text: Underfunding the trust is grounds for discipline against the seller and its prearrangement sales license (RCW
+      68.46.030).
+    verified: true
+    source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from RCW 68.46.030 on app.leg.wa.gov (official). Swept 2026-12-15: PASS.'
+  verified: true
   notes: Funeral home pre-need (RCW 18.39) was not researched in this pass.
+  confirmed_none:
+    insurance_funding_allowed:
+      text: RCW 68.46 (cemetery prearrangement) does not mention insurance funding. Funeral home pre-need under RCW 18.39
+        not read.
+      source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.46&full=true
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
 - https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
 - https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
+- https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
+- https://app.leg.wa.gov/RCW/default.aspx?cite=68.44&full=true
+- https://app.leg.wa.gov/RCW/default.aspx?cite=68.46&full=true
 unverified_items:
-- Funeral home pre-need trust rules under RCW 18.39.
-- Annual reports and penalties for both programs.
+- Funeral home pre-need trust rules and insurance funding under RCW 18.39.
+- Fines under the Uniform Regulation of Business and Professions Act (RCW 18.235) not read.

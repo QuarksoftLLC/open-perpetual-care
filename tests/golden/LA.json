@@ -69,13 +69,16 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Louisiana Cemetery Board.",
+    "Perpetual care: regulator is Louisiana Cemetery Board.",
     "Keep the minimum fund: A $50,000 trust fund must exist before selling spaces as perpetual or endowed care.",
     "Deposit: At least 10% of the gross sales price of each interment space. Free spaces deposit 10% of fair market value.",
-    "Deposit timing: Deposit deadline not found in R.S. 8:454.1.",
+    "Deposit timing: Chapter 7 (R.S. 8:451-467) sets no deposit deadline. The annual report under R.S. 8:466 lists deposits due and the dates deposited. Board rules not read.",
     "File: Cemetery annual report, Within 90 days after the close of the business year (R.S. 8:455). (for FYE 2025-12-31: 2026-03-31)",
     "File: Trustee annual report, Within 60 days after receipt of the cemetery report (R.S. 8:456).",
-    "Pre-need (some rules unverified): regulator is Louisiana Cemetery Board (cemetery); Louisiana State Board of Embalmers and Funeral Directors (funeral).",
+    "File: Cemetery authority annual report to the board (R.S. 8:466), On or before June 30 each year, on the board form, certified by the preparing accountant or auditor. Filing fee up to $5 per contract. (for FYE 2025-12-31: 2026-06-30) CPA: Certified by the accountant or auditor preparing it (R.S. 8:466(B)).",
+    "Penalty: Fine up to $1,000, up to 6 months jail, or both, on conviction for any violation of Chapter 7 (R.S. 8:460).",
+    "Penalty: $100 late charge if report filing fees are unpaid 6 months after business year end (R.S. 8:466(C)).",
+    "Pre-need: regulator is Louisiana Cemetery Board (cemetery); Louisiana State Board of Embalmers and Funeral Directors (funeral).",
     "Trust: Greater of 70% of price less sales tax or 125% of wholesale cost per item.",
     "Trust: 70% of the price charged for each service.",
     "Deposit timing: Cemetery pre-need within 20 days after the close of the month of receipt. Funeral funds within 5 business days after the 10-day cancellation period.",
@@ -95,7 +98,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,15 +113,20 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
         "R.S. 8:454.1",
         "R.S. 8:455",
-        "R.S. 8:456"
+        "R.S. 8:456",
+        "R.S. 8:459 (exemptions)",
+        "R.S. 8:460 (penalties)",
+        "R.S. 8:461 (examination)",
+        "R.S. 8:466 (annual report to board)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -133,7 +141,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -148,15 +156,20 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
         "R.S. 8:454.1",
         "R.S. 8:455",
-        "R.S. 8:456"
+        "R.S. 8:456",
+        "R.S. 8:459 (exemptions)",
+        "R.S. 8:460 (penalties)",
+        "R.S. 8:461 (examination)",
+        "R.S. 8:466 (annual report to board)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +184,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,15 +199,20 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
         "R.S. 8:454.1",
         "R.S. 8:455",
-        "R.S. 8:456"
+        "R.S. 8:456",
+        "R.S. 8:459 (exemptions)",
+        "R.S. 8:460 (penalties)",
+        "R.S. 8:461 (examination)",
+        "R.S. 8:466 (annual report to board)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -209,7 +227,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -224,15 +242,20 @@
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "la-space@base",
+       "rule": "la-space@unknown",
        "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
        "statutes": [
         "R.S. 8:454",
         "R.S. 8:454.1",
         "R.S. 8:455",
-        "R.S. 8:456"
+        "R.S. 8:456",
+        "R.S. 8:459 (exemptions)",
+        "R.S. 8:460 (penalties)",
+        "R.S. 8:461 (examination)",
+        "R.S. 8:466 (annual report to board)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -244,7 +267,7 @@
     },
     "warnings": [
      "LA: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -256,7 +279,8 @@
      "P1: no LA trust rule in effect on 2026-05-10 for line 'services'.",
      "P2: no LA trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no LA trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no LA trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no LA trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -268,7 +292,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Cemetery annual report",
-     "rule": "la-pc-report-cemetery-annual-report@base",
+     "rule": "la-pc-report-cemetery-annual-report@unknown",
      "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
      "status": "late",
      "verified": true
@@ -281,9 +305,22 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual report",
-     "rule": "la-pc-report-trustee-annual-report@base",
+     "rule": "la-pc-report-trustee-annual-report@unknown",
      "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
      "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": "2026-06-30",
+     "due_text": "On or before June 30 each year, on the board form, certified by the preparing accountant or auditor. Filing fee up to $5 per contract.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Cemetery authority annual report to the board (R.S. 8:466)",
+     "rule": "la-pc-report-cemetery-authority-annual-report-to-boa@unknown",
+     "source": "https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf",
+     "status": "due_soon",
      "verified": true
     },
     {
@@ -294,7 +331,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Funeral trust accounts annual report (sworn affidavit)",
-     "rule": "la-pn-report-funeral-trust-accounts-annual-report-swo@base",
+     "rule": "la-pn-report-funeral-trust-accounts-annual-report-swo@2009-01-01",
      "source": "https://legis.la.gov/Legis/LawPrint.aspx?d=631302",
      "status": "check",
      "verified": true

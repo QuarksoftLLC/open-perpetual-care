@@ -1,10 +1,9 @@
 state: MN
 name: Minnesota
 last_reviewed: '2026-12-14'
-summary: Cemetery associations with a permanent care and improvement fund put at least 20% of lot sales and 10%
-  of mausoleum space sales into the fund, paid quarterly. Cemeteries over ten acres must have a fund and report
-  to the county auditor. Pre-need funeral money is 100% trusted within 15 calendar days, reported to the Department
-  of Health by March 31.
+summary: Cemetery associations with a permanent care and improvement fund put at least 20% of lot sales and 10% of mausoleum
+  space sales into the fund, paid quarterly. Cemeteries over ten acres must have a fund and report to the county auditor.
+  Pre-need funeral money is 100% trusted within 15 calendar days, reported to the Department of Health by March 31.
 perpetual_care:
   status: required
   program_name: Permanent care and improvement fund
@@ -24,12 +23,16 @@ perpetual_care:
   - cite: Minn. Stat. 306.80
     url: https://www.revisor.mn.gov/statutes/cite/306.80
     verified: true
-  applies_to: Cemetery associations over ten acres (306.761), associations near cities over 50,000 (306.76), and
-    mausoleum or columbarium operators with a fund.
+  applies_to: Cemetery associations over ten acres (306.761), associations near cities over 50,000 (306.76), and mausoleum
+    or columbarium operators with a fund.
   exemptions:
-  - Cemeteries, mausoleums and columbaria owned by a municipality, church or religious association are exempt from
-    306.761.
-  minimum_fund: null
+  - Cemeteries, mausoleums and columbaria owned by a municipality, church or religious association are exempt from 306.761.
+  minimum_fund:
+    amount: 0
+    text: No opening deposit. Once built, the fund may not be drawn below $1,000 per acre of cemetery land (Minn. Stat.
+      306.79).
+    verified: true
+    source: https://www.revisor.mn.gov/statutes/cite/306.79
   deposits:
   - id: mn-lot
     item: ground
@@ -39,6 +42,8 @@ perpetual_care:
     verified: true
     source: https://www.revisor.mn.gov/statutes/cite/306.78
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mn-mausoleum
     item: crypt
     description: At least 10% of the proceeds of all mausoleum burial space sales, including crypts and niches (306.78).
@@ -47,6 +52,8 @@ perpetual_care:
     verified: true
     source: https://www.revisor.mn.gov/statutes/cite/306.78
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: mn-mausoleum-niche
     item: niche
     description: At least 10% of the proceeds of mausoleum niche sales (306.78 burial space includes niches).
@@ -55,6 +62,8 @@ perpetual_care:
     verified: true
     source: https://www.revisor.mn.gov/statutes/cite/306.78
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -63,8 +72,10 @@ perpetual_care:
     source: https://www.revisor.mn.gov/statutes/cite/306.78
     id: mn-pc-deposit-deadline
     retrieved: '2026-12-14'
-  principal: Principal stays intact. A two-thirds board vote may withdraw up to 50% for land, buildings or roads,
-    but the fund may not fall below $1,000 per acre.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  principal: Principal stays intact. A two-thirds board vote may withdraw up to 50% for land, buildings or roads, but
+    the fund may not fall below $1,000 per acre.
   income: Trustees turn over net income at least semiannually. Income unspent for a year returns to principal.
   unitrust: null
   trustee: One or more trust companies or a board of at least three individuals, appointed by two-thirds vote. Trustee
@@ -80,6 +91,8 @@ perpetual_care:
     source: https://www.revisor.mn.gov/statutes/cite/306.761
     id: mn-pc-report-annual-permanent-care-fund-report-to-the
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Trustee annual report to the association
     due:
       kind: fixed_date
@@ -91,6 +104,8 @@ perpetual_care:
     source: https://www.revisor.mn.gov/statutes/cite/306.80
     id: mn-pc-report-trustee-annual-report-to-the-association
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Knowing violation of 306.761 is a misdemeanor, a gross misdemeanor for a second offense.
@@ -99,8 +114,21 @@ perpetual_care:
     source: https://www.revisor.mn.gov/statutes/cite/306.761
     id: mn-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Municipal cemetery funds under 306.41 let the board set any part of the lot price for the fund.
+  confirmed_none:
+    unitrust:
+      text: No unitrust or total-return option. Net income is turned over for care and maintenance (Minn. Stat. 306.79).
+      source: https://www.revisor.mn.gov/statutes/cite/306.79
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No audit or CPA requirement. Annual notarized report to the county auditor only (Minn. Stat. 306.761, 306.79).
+      source: https://www.revisor.mn.gov/statutes/cite/306.761
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed arrangement trust (149A.97)
@@ -111,8 +139,8 @@ preneed:
   - cite: Minn. Stat. 149A.97
     url: https://www.revisor.mn.gov/statutes/cite/149A.97
     verified: true
-  applies_to: Funeral providers taking money for goods or services delivered at need, including burial site goods
-    and services, other than approved insurance.
+  applies_to: Funeral providers taking money for goods or services delivered at need, including burial site goods and
+    services, other than approved insurance.
   trust_rules:
   - line: all
     percent: 100
@@ -121,6 +149,8 @@ preneed:
     source: https://www.revisor.mn.gov/statutes/cite/149A.97
     id: mn-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 15
@@ -129,12 +159,13 @@ preneed:
     source: https://www.revisor.mn.gov/statutes/cite/149A.97
     id: mn-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: None. Funds distributed in full with no administrative fees. Finance charges banned.
-  holders: Insured bank, savings association or credit union, in a separate account with depositor and purchaser
-    as trustees.
+  holders: Insured bank, savings association or credit union, in a separate account with depositor and purchaser as trustees.
   income: Interest stays in the trust. Excess at death goes to the estate.
-  cancellation: Revocable trusts refund principal and interest within 15 business days of notice. Irrevocable trusts
-    refund all paid if cancelled within three business days.
+  cancellation: Revocable trusts refund principal and interest within 15 business days of notice. Irrevocable trusts refund
+    all paid if cancelled within three business days.
   insurance_funding_allowed: true
   reports:
   - name: Annual preneed trust report to the commissioner of health
@@ -148,7 +179,10 @@ preneed:
     source: https://www.revisor.mn.gov/statutes/cite/149A.97
     id: mn-pn-report-annual-preneed-trust-report-to-the-commi
     retrieved: '2026-12-14'
-  audit_thresholds: null
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  audit_thresholds: No threshold. The commissioner may require an independent third-party audit of preneed trust accounts
+    every other year, paid by the provider (Minn. Stat. 149A.97 subd. 7).
   penalties:
   - text: Any violation is grounds for disciplinary action under 149A.04 to 149A.10.
     per_day: null
@@ -156,11 +190,14 @@ preneed:
     source: https://www.revisor.mn.gov/statutes/cite/149A.97
     id: mn-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: null
 sources_checked:
 - https://www.revisor.mn.gov/statutes/cite/306/full
 - https://www.revisor.mn.gov/statutes/cite/149A.97
+- https://www.revisor.mn.gov/statutes/cite/306.79
 unverified_items:
 - Regulator URL for preneed (Department of Health mortuary science page).
 - Whether cemetery preneed merchandise sold by non-funeral providers has separate trust rules.

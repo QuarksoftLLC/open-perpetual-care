@@ -1,16 +1,16 @@
 state: MI
 name: Michigan
 last_reviewed: '2026-12-14'
-summary: Michigan cemeteries keep an irrevocable endowment and perpetual care trust fund. They start it with $50,000
-  and deposit at least 15% of burial, entombment and columbarium right sales monthly, minimum $20 per sale. Prepaid
-  funeral and cemetery contract funds are held 100% in escrow (80% for cemetery merchandise), with an optional commission
-  of up to 10% outside escrow. Both acts need annual reports before July 1.
+summary: Michigan cemeteries keep an irrevocable endowment and perpetual care trust fund. They start it with $50,000 and
+  deposit at least 15% of burial, entombment and columbarium right sales monthly, minimum $20 per sale. Prepaid funeral
+  and cemetery contract funds are held 100% in escrow (80% for cemetery merchandise), with an optional commission of up
+  to 10% outside escrow. Both acts need annual reports before July 1.
 perpetual_care:
   status: required
   program_name: Endowment and perpetual care trust fund
   regulator:
-    name: Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial
-      Licensing Bureau
+    name: Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing
+      Bureau (the act's "cemetery commissioner", MCL 456.522(k))
     url: null
   statutes:
   - cite: MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)
@@ -22,11 +22,11 @@ perpetual_care:
   - cite: MCL 456.538 and 456.541 (penalties)
     url: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     verified: true
-  applies_to: Cemeteries registered under the Cemetery Regulation Act.
+  applies_to: Cemeteries registered under the Cemetery Regulation Act (MCL 456.530, 456.536(1)).
   exemptions:
   - Cemeteries owned and operated by a municipal corporation, church or religious institution.
-  - Nonprofit earth-burial cemeteries of 10 acres or less with a burial before 1968-09-15 (exempt from section 16
-    trust deposits, not its reporting).
+  - Nonprofit earth-burial cemeteries of 10 acres or less with a burial before 1968-09-15 (exempt from section 16 trust
+    deposits, not its reporting).
   minimum_fund:
     amount: 50000
     text: At least $50,000 deposited before any sale of burial, entombment or columbarium rights (since 2009-01-12).
@@ -35,14 +35,20 @@ perpetual_care:
   deposits:
   - id: mi-rights-15pct
     item: any_sale
-    description: At least 15% of all proceeds from sales of burial, entombment or columbarium rights. No deposit
-      for a single burial right sale below $20.
+    description: Each month, at least 15% of all proceeds received during the previous month from sales of burial, entombment
+      or columbarium rights. No total deposit for a single burial right sale or assignment may be less than $20.
     percent: 15
     basis: payment
     min_amount: 20
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2010-12-21'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326,
+      Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: "$20" was described as an exemption below $20; MCL 456.536(6)
+      makes $20 the minimum deposit per single burial right sale (value 20 unchanged).'
+    prior_version: unknown
   deposit_deadline:
     kind: other
     days: null
@@ -50,15 +56,20 @@ perpetual_care:
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-deposit-deadline
-    retrieved: '2026-12-14'
-  principal: Held in perpetuity. Paid to the cemetery only by court order on the commissioner's petition. Trustee
-    fees may come from principal.
-  income: Used only for endowment and perpetual care. Not for salaries of officers, directors, partners, members
-    or managers.
+    retrieved: '2026-12-15'
+    effective_from: '2010-12-21'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326,
+      Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  principal: Held in perpetuity by the trustee. Paid to the cemetery only by court order on the commissioner's petition.
+    Trustee fees and costs may be paid from principal (MCL 456.536(1), (4)).
+  income: Used only for endowment and perpetual care. Not for salaries of officers, directors, partners, members or managers.
   unitrust: null
-  trustee: One or more regulated financial institutions with trust powers, under the Michigan prudent investor rule.
+  trustee: One or more regulated financial institutions with trust powers, under irrevocable trust agreements and the
+    Michigan prudent investor rule. Commissioner gets 14 days notice of a new trustee (MCL 456.536(4)).
   reports:
-  - name: Annual endowment and perpetual care trust fund report to LARA
+  - name: Annual endowment and perpetual care trust fund report to the commissioner
     due:
       kind: fixed_date
       date: 07-01
@@ -68,33 +79,63 @@ perpetual_care:
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-report-annual-endowment-and-perpetual-care-trus
-    retrieved: '2026-12-14'
-  audit_thresholds: CPA certification for every cemetery report.
+    retrieved: '2026-12-15'
+    effective_from: '2010-12-21'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 456.536 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 326,
+      Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: fixed: "to LARA" -> "to the commissioner" (source names the commissioner,
+      not LARA).'
+    prior_version: unknown
+  audit_thresholds: 'Every cemetery: the annual report''s fund figures (balances, receipts, deposits, income use) must
+    be certified by a CPA. Small pre-1968 nonprofit cemeteries of 10 acres or less are audited at the commissioner''s
+    discretion (MCL 456.536(13), 456.530(2)).'
   penalties:
   - text: Administrative fine up to $5,000 per violation.
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-1
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2009-01-12'
+    verified_as_of: '2026-12-15'
+    change_note: 'MCL 456.538(3) on legislature.mi.gov; History: Am. 2008, Act 478, Imd. Eff. Jan. 12, 2009. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   - text: Misdemeanor, fine up to $10,000. Individuals also face up to 1 year imprisonment.
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-2
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2009-01-12'
+    verified_as_of: '2026-12-15'
+    change_note: 'MCL 456.541 on legislature.mi.gov; History: Am. 2008, Act 478, Imd. Eff. Jan. 12, 2009. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   - text: Late registration filing fee of $10 per day after June 1.
     per_day: 10
     verified: true
     source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
     id: mi-pc-penalty-3
-    retrieved: '2026-12-14'
-  verified: false
-  notes: Cemetery merchandise trusts also exist under MCL 456.536(9)-(10). Vaults need the greater of $100 or 130%
-    of cost. The Clayton Smart case (about $70 million in trust losses, 2004 to 2007) drove the 2008 reforms (secondary).
+    retrieved: '2026-12-15'
+    effective_from: '2009-01-12'
+    verified_as_of: '2026-12-15'
+    change_note: 'MCL 456.535(2) on legislature.mi.gov; History: Am. 2008, Act 478, Imd. Eff. Jan. 12, 2009. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  verified: true
+  notes: Cemetery merchandise trusts also exist under MCL 456.536(9)-(10). Vaults need the greater of $100 or 130% of
+    cost. The Clayton Smart case (about $70 million in trust losses, 2004 to 2007) drove the 2008 reforms (secondary).
+  confirmed_none:
+    unitrust:
+      text: No unitrust or percentage-of-value payout in the Cemetery Regulation Act. Only interest or income may be used,
+        exclusively for endowment and perpetual care (MCL 456.536(1), (8)).
+      source: https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid Funeral and Cemetery Sales Act escrow
   regulator:
-    name: Michigan Department of Licensing and Regulatory Affairs (LARA)
+    name: Michigan Department of Licensing and Regulatory Affairs (LARA) (the act's "department")
     url: null
   statutes:
   - cite: MCL 328.222 (1986 PA 255, sec. 12)
@@ -111,12 +152,17 @@ preneed:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: All funds received are held in escrow. A commission up to 10% of contract price may be charged
-      on top and is not escrowed.
+    description: All funds received are held in escrow. A commission up to 10% of contract price may be charged on top
+      and is not escrowed.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-all
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2010-12-21'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327,
+      Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - line: cemetery_merchandise
     percent: 80
     wholesale_multiple: null
@@ -124,7 +170,12 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-cemetery-merchandise
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2009-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 328.222(2)(e) on legislature.mi.gov: 80% applies to funds received after 2008-12-31 (60-75%
+      phase-in before). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -132,47 +183,69 @@ preneed:
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-deposit-deadline
-    retrieved: '2026-12-14'
-  seller_retention: Optional commission up to 10% of contract price, outside escrow.
-  holders: Seller (non-guaranteed contracts only), a depository, a trust company, or a qualifying Michigan nonprofit
-    owned by 250+ funeral homes or 30+ cemeteries.
-  income: Escrow agent fees capped at 1% of principal plus prior income per year.
-  cancellation: Refund of 90% to 100% of principal and income depending on commission charged (MCL 328.223).
+    retrieved: '2026-12-15'
+    effective_from: '2010-12-21'
+    verified_as_of: '2026-12-15'
+    change_note: 'Re-read MCL 328.222 on legislature.mi.gov; effective_from from its History line (Am. 2010, Act 327,
+      Imd. Eff. Dec. 21, 2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  seller_retention: Optional commission up to 10% of contract price, outside escrow; on installments, pro rata per payment
+    (MCL 328.222(3)).
+  holders: Seller or provider (non-guaranteed contracts only), a depository, a trust company, or a Michigan nonprofit
+    owned by 250+ funeral homes or 30+ cemeteries with the buyer's separate written OK (MCL 328.222(4), (12)).
+  income: Held and invested like principal. Escrow agent fees and expenses capped at 1% of principal plus prior income
+    per year. Cemeteries using the 80% merchandise option may draw net income once a year, less a CPI amount (MCL 328.222(8)).
+  cancellation: 'Buyer may cancel any time before death on 30 days notice. Refund is at least 90% of principal and income
+    with no commission, 95% if commission was 5% or less, 100% if over 5%. Cemetery merchandise under the 80% option:
+    100% of price paid plus Detroit CPI increase (MCL 328.223).'
   insurance_funding_allowed: true
   reports:
   - name: Annual CPA report on escrowed funds
     due:
       kind: fixed_date
       date: 07-01
-      text: Prepared and dated on or before July 1 for the prior calendar year, on department forms.
+      text: CPA report prepared and dated on or before July 1 of the year after the calendar year it covers, on department
+        forms (MCL 328.218(2)).
     form_url: null
     cpa_audit: Michigan-licensed CPA report required.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-report-annual-cpa-report-on-escrowed-funds
     retrieved: '2026-12-15'
-  audit_thresholds: Every registrant holding or depositing escrow funds.
+    effective_from: '2005-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Settled July 1 vs July 15: MCL 328.218(2) (History: Am. 2004, Act 21, Eff. Jan. 1, 2005) requires the
+      CPA report be prepared and dated on or before July 1. The LFC-100 "received by July 15" is LARA filing practice,
+      not statute. MCL 328.226 is about unwritten contracts and interest, not reports. Swept 2026-12-15: fixed: removed
+      the LARA LFC-100 "July 15" sentence (not in the cited statute PDF, no readable second source cited).'
+    prior_version: unknown
+  audit_thresholds: Every registrant that serves as or deposits with an escrow agent needs an annual Michigan CPA report.
+    A registrant with no contracts may file a sworn statement instead. Department may audit, charging up to $1,000 (MCL
+    328.218(2), (4), (5)).
   penalties:
   - text: Converting funds or failing to escrow is a felony, $5,000 fine or up to 5 years, or both, per violation.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-penalty-1
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: '2005-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'MCL 328.232 on legislature.mi.gov; History: Am. 2004, Act 21, Eff. Jan. 1, 2005. Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - text: Other violations are misdemeanors, fine up to $1,000 or up to 1 year.
     verified: true
     source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
     id: mi-pn-penalty-2
-    retrieved: '2026-12-14'
-  verified: false
-  notes: Insurance-funded contracts reference assignment under MCL 500.2080. LARA guide pages returned HTTP 403.
+    retrieved: '2026-12-15'
+    effective_from: '2005-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'MCL 328.232 on legislature.mi.gov; History: Am. 2004, Act 21, Eff. Jan. 1, 2005. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  verified: true
+  notes: Insurance-funded contracts are recognized via assignment under MCL 500.2080(6) (MCL 328.229). Escrow agents may
+    not buy life insurance or annuities with escrowed funds (MCL 328.224(2)). LARA guide pages returned HTTP 403.
 sources_checked:
 - https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf
 - https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf
 unverified_items:
-- LARA filing date practice (guide says June 30 or July 15; guide pages blocked with 403).
-- Exact day of month for perpetual care deposits.
 - Form URL currency (2017 LFC100).
-- 'Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations, Securities and Commercial Licensing
-  Bureau: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- 'Michigan Department of Licensing and Regulatory Affairs (LARA): source not available (the cited site refused
-  an automated request or has no text), 2026-12-15'

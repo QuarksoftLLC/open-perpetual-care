@@ -1,9 +1,9 @@
 state: MO
 name: Missouri
-last_reviewed: '2026-12-14'
-summary: Endowed care is optional in Missouri, but a cemetery that calls itself endowed care must trust 15% of each
-  grave sale (min $20) and 10% of crypt and niche sales, deposited monthly once paid in full. Pre-need funeral payments
-  go 100% into trust within 60 days, and the seller may draw up to 5% plus 10% back.
+last_reviewed: '2026-12-15'
+summary: Endowed care is optional in Missouri, but a cemetery that calls itself endowed care must trust 15% of each grave
+  sale (min $20) and 10% of crypt and niche sales, deposited monthly once paid in full. Pre-need funeral payments go 100%
+  into trust within 60 days, and the seller may draw up to 5% plus 10% back.
 perpetual_care:
   status: partial
   program_name: Endowed care trust fund
@@ -22,6 +22,9 @@ perpetual_care:
     verified: true
   - cite: RSMo 214.340
     url: https://revisor.mo.gov/main/OneSection.aspx?section=214.340
+    verified: true
+  - cite: RSMo 214.410 (penalties)
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=214.410
     verified: true
   applies_to: Cemeteries that operate as, or represent themselves as, endowed care cemeteries.
   exemptions:
@@ -42,6 +45,10 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: mo-crypt-community
     item: crypt
     description: Community mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -51,6 +58,10 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: mo-niche-community
     item: niche
     description: Community mausoleum niche. At least 10% of gross sales price or $50, whichever is greater.
@@ -60,6 +71,10 @@ perpetual_care:
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: mo-crypt-garden
     item: crypt
     description: Garden mausoleum crypt. At least 10% of gross sales price or $100, whichever is greater.
@@ -70,8 +85,11 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: garden
-    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
-      crypt rule.
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''garden'' so it no longer stacks with the default
+      crypt rule. effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    prior_version: unknown
   - id: mo-niche-garden
     item: niche
     description: Garden mausoleum niche. At least 10% of gross sales price or $25, whichever is greater.
@@ -82,8 +100,11 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: garden
-    change_note: Fixed after independent review 2026-12-14. Variant 'garden' so it no longer stacks with the default
-      niche rule.
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''garden'' so it no longer stacks with the default
+      niche rule. effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    prior_version: unknown
   - id: mo-lawn-crypt
     item: crypt
     description: Lawn crypt. At least 10% of gross sales price or $75, whichever is greater.
@@ -94,8 +115,11 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     retrieved: '2026-12-14'
     variant: lawn
-    change_note: Fixed after independent review 2026-12-14. Variant 'lawn' so it no longer stacks with the default
-      crypt rule.
+    change_note: 'Fixed after independent review 2026-12-14. Variant ''lawn'' so it no longer stacks with the default
+      crypt rule. effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    prior_version: unknown
   deposit_deadline:
     kind: other
     days: null
@@ -104,30 +128,59 @@ perpetual_care:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.320
     id: mo-pc-deposit-deadline
     retrieved: '2026-12-14'
-  principal: No principal distribution except under a unitrust election (per prior research).
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 214.320 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  principal: No principal may be distributed except under a unitrust election (RSMo 214.330.2).
   income: Income may be paid to the operator at least annually, no later than 60 days after trust year end. Undistributed
     income then becomes principal.
-  unitrust: null
-  trustee: Trustee must be a state or federally chartered financial institution with Missouri trust powers (per
-    prior research). Records kept in Missouri or producible within 15 business days.
+  unitrust:
+    allowed: true
+    max_percent: null
+    text: Operator may elect a unitrust under RSMo 469.411 in the trust agreement; 214.330 sets no rate (RSMo 214.330.2).
+    verified: true
+    source: https://revisor.mo.gov/main/OneSection.aspx?section=214.330
+  trustee: State or federally chartered financial institution with Missouri trust powers; records kept in Missouri or
+    producible there within 15 business days (RSMo 214.330.1).
   reports:
   - name: Annual endowed care trust fund report
     due:
       kind: days_after_fiscal_year_end
       days: 90
-      text: Placed in the cemetery office within 90 days of trust fiscal year end. A copy is filed with the division
-        as a condition of license renewal.
+      text: Placed in the cemetery office within 90 days of trust fiscal year end. A copy is filed with the division as
+        a condition of license renewal.
     form_url: null
     cpa_audit: null
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=214.340
     id: mo-pc-report-annual-endowed-care-trust-fund-report
     retrieved: '2026-12-14'
+    effective_from: '2010-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 214.340 version note (eff. 8/28/2010). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: Willful violation of 214.320-.340, .360, .385 or .387 is a class E felony. Other willful violations are a misdemeanor
+      (up to $500 / 6 months). Administrative penalty up to $5,000 per violation per day.
+    verified: true
+    source: https://revisor.mo.gov/main/OneSection.aspx?section=214.410
+    id: mo-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2017-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from revisor.mo.gov 214.410; eff. 1/1/2017 per its version note. Swept 2026-12-15: PASS.'
+    prior_version: unknown
   verified: true
-  notes: An operator who funded the initial deposit from its own money may deposit half the grave and community
-    mausoleum minimums until recouped (214.320.2).
+  notes: An operator who funded the initial deposit from its own money may deposit half the grave and community mausoleum
+    minimums until recouped (214.320.2).
+  confirmed_none:
+    audit_thresholds:
+      text: No CPA audit or threshold. Report items certified by a trustee officer and the operator (RSMo 214.340).
+      source: https://revisor.mo.gov/main/OneSection.aspx?section=214.340
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Trust-funded guaranteed preneed contract (Chapter 436)
@@ -141,17 +194,28 @@ preneed:
   - cite: RSMo 436.460
     url: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
     verified: true
-  applies_to: Preneed sellers of funeral contracts. Cemetery operators are exempt from Chapter 436 for cemetery
-    items (214.320.5).
+  - cite: RSMo 436.456 (cancellation)
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=436.456
+    verified: true
+  - cite: RSMo 436.485 (penalties)
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=436.485
+    verified: true
+  applies_to: Preneed sellers of funeral contracts. Cemetery operators are exempt from Chapter 436 for cemetery items
+    (214.320.5).
   trust_rules:
   - line: all
     percent: 100
-    description: All payments deposited into the preneed trust. Seller may then draw up to 5% as an origination
-      fee plus up to 10% of face value, so at least 85% stays in trust.
+    description: All payments deposited into the preneed trust. Seller may then draw up to the first 5% of the contract
+      total as an origination fee, plus up to 10% of face value.
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-all
     retrieved: '2026-12-14'
+    effective_from: '2009-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009). Swept 2026-12-15:
+      fixed: removed "so at least 85% stays in trust" (our inference, not stated in 436.430).'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_receipt
     days: 60
@@ -160,28 +224,57 @@ preneed:
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.430
     id: mo-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: '2009-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from from revisor.mo.gov 436.430 note (L. 2009 S.B. 1, eff. 8/28/2009). Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   seller_retention: Up to 5% origination fee plus up to 10% of face value.
-  holders: State or federally chartered financial institution with Missouri trust powers, not controlled by the
-    seller.
+  holders: State or federally chartered financial institution with Missouri trust powers, not controlled by the seller.
   income: Income accrues; admin costs paid from income, never principal. Net income goes to seller at final disposition.
-  cancellation: null
+  cancellation: 'Revocable contract: purchaser may cancel in writing before services. Trust-funded: trustee pays 100%
+    of trust property (incl. amounts withdrawn under 436.430, excl. income) within 15 days. Insurance policy must be cancelled
+    separately (RSMo 436.456).'
   insurance_funding_allowed: true
   reports:
   - name: Seller annual report to the board
     due:
       kind: other
-      text: Annual. Exact due date not captured.
+      text: By October 31 each year (or a date set by board rule). Missing it suspends the seller license.
     form_url: null
     cpa_audit: null
     verified: true
     source: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
     id: mo-pn-report-seller-annual-report-to-the-board
     retrieved: '2026-12-14'
+    effective_from: '2009-08-28'
+    verified_as_of: '2026-12-14'
+    change_note: 'Due date added and effective_from set from revisor.mo.gov 436.460 (eff. 8/28/2009). Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: Knowing and willful violation is a class D felony, each violation separate. Any violation is also a violation
+      of 407.020; the court may revoke or suspend the license.
+    verified: true
+    source: https://revisor.mo.gov/main/OneSection.aspx?section=436.485
+    id: mo-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2017-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from revisor.mo.gov 436.485; eff. 1/1/2017 per its version note. Swept 2026-12-15: fixed: removed
+      "(merchandising practices)" label, not in 436.485.'
+    prior_version: unknown
   verified: true
-  notes: Rewritten by 2009 SB 1 after the National Prearranged Services collapse. 436.460 also covers insurance
-    and joint account funded contracts.
+  notes: Rewritten by 2009 SB 1 after the National Prearranged Services collapse. 436.460 also covers insurance and joint
+    account funded contracts.
+  confirmed_none:
+    audit_thresholds:
+      text: No CPA audit or threshold. Seller consents to a board investigation, examination and, if necessary, audit
+        (RSMo 436.460).
+      source: https://revisor.mo.gov/main/OneSection.aspx?section=436.460
+      verified: true
+      retrieved: '2026-12-15'
 sources_checked:
 - https://revisor.mo.gov/main/OneSection.aspx?section=214.310
 - https://revisor.mo.gov/main/OneSection.aspx?section=214.320
@@ -189,8 +282,7 @@ sources_checked:
 - https://revisor.mo.gov/main/OneSection.aspx?section=214.340
 - https://revisor.mo.gov/main/OneSection.aspx?section=436.430
 - https://revisor.mo.gov/main/OneSection.aspx?section=436.460
-unverified_items:
-- Unitrust election details and principal rule (214.330 not fully read).
-- Preneed annual report due date.
-- Penalties for endowed care and preneed violations.
-- Regulator page URLs.
+- https://revisor.mo.gov/main/OneSection.aspx?section=214.410
+- https://revisor.mo.gov/main/OneSection.aspx?section=436.456
+- https://revisor.mo.gov/main/OneSection.aspx?section=436.485
+unverified_items: []

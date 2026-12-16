@@ -97,7 +97,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -112,14 +112,15 @@
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "co-grave@base",
+       "rule": "co-grave@unknown",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
         "C.R.S. 6-24-106 (endowment care fund)",
         "C.R.S. 6-24-107 (reports)",
         "C.R.S. 6-24-111 (violations, penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -134,7 +135,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -149,14 +150,15 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "co-crypt@base",
+       "rule": "co-crypt@unknown",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
         "C.R.S. 6-24-106 (endowment care fund)",
         "C.R.S. 6-24-107 (reports)",
         "C.R.S. 6-24-111 (violations, penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +173,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,14 +188,15 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "co-niche@base",
+       "rule": "co-niche@unknown",
        "source": "https://colorado.public.law/statutes/crs_6-24-106",
        "statutes": [
         "C.R.S. 6-24-106 (endowment care fund)",
         "C.R.S. 6-24-107 (reports)",
         "C.R.S. 6-24-111 (violations, penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -205,7 +208,8 @@
     },
     "warnings": [
      "S4: no CO deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "CO: no per-interment deposit rule in the dataset."
+     "CO: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -221,7 +225,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -236,7 +240,7 @@
        },
        "math": "75% x $6,000.00 = $4,500.00",
        "retrieved": "2026-12-14",
-       "rule": "co-pn-all@base",
+       "rule": "co-pn-all@unknown",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
         "C.R.S. 10-15-107 (deposit of funds with trustee)",
@@ -244,7 +248,8 @@
         "C.R.S. 10-15-104 (annual report)",
         "C.R.S. 10-15-123 (repeal September 1, 2029)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -259,7 +264,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -274,7 +279,7 @@
        },
        "math": "75% x $4,000.00 = $3,000.00",
        "retrieved": "2026-12-14",
-       "rule": "co-pn-all@base",
+       "rule": "co-pn-all@unknown",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
         "C.R.S. 10-15-107 (deposit of funds with trustee)",
@@ -282,7 +287,8 @@
         "C.R.S. 10-15-104 (annual report)",
         "C.R.S. 10-15-123 (repeal September 1, 2029)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -297,7 +303,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -312,7 +318,7 @@
        },
        "math": "75% x $800.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "co-pn-all@base",
+       "rule": "co-pn-all@unknown",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
         "C.R.S. 10-15-107 (deposit of funds with trustee)",
@@ -320,7 +326,8 @@
         "C.R.S. 10-15-104 (annual report)",
         "C.R.S. 10-15-123 (repeal September 1, 2029)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -335,7 +342,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -350,7 +357,7 @@
        },
        "math": "75% x $1,500.00 = $1,125.00",
        "retrieved": "2026-12-14",
-       "rule": "co-pn-all@base",
+       "rule": "co-pn-all@unknown",
        "source": "https://colorado.public.law/statutes/crs_10-15-107",
        "statutes": [
         "C.R.S. 10-15-107 (deposit of funds with trustee)",
@@ -358,7 +365,8 @@
         "C.R.S. 10-15-104 (annual report)",
         "C.R.S. 10-15-123 (repeal September 1, 2029)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -368,7 +376,9 @@
     "totals": {
      "Pre-need trust": "9225.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -379,7 +389,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment care fund report kept on file",
-     "rule": "co-pc-report-annual-endowment-care-fund-report-kept-o@base",
+     "rule": "co-pc-report-annual-endowment-care-fund-report-kept-o@unknown",
      "source": "https://colorado.public.law/statutes/crs_6-24-107",
      "status": "late",
      "verified": true
@@ -392,7 +402,7 @@
      "penalty_estimate": "9100.00",
      "program": "preneed",
      "report": "Preneed annual report to the commissioner",
-     "rule": "co-pn-report-preneed-annual-report-to-the-commissione@base",
+     "rule": "co-pn-report-preneed-annual-report-to-the-commissione@unknown",
      "source": "https://colorado.public.law/statutes/crs_10-15-103",
      "status": "late",
      "verified": true

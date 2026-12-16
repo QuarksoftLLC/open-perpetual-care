@@ -69,14 +69,15 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care (some rules unverified): regulator is Connecticut Department of Public Health (certifies the mausoleum/columbarium maintenance fund before use, 19a-311).",
     "Deposit: Not less than $100 from the proceeds of each crypt sale in a mausoleum.",
     "Deposit: 10% of the proceeds of each mausoleum room sale.",
     "Deposit: 10% of the sale price of each niche in a mausoleum or columbarium.",
     "Deposit timing: On partial payment plans a proportional share of each payment goes to the fund. No day count is given.",
     "File: Treasurer report on the perpetual fund, copy filed with the probate court, Annually on or before July 1. (for FYE 2025-12-31: 2026-07-01)",
     "Penalty: A treasurer who fails to file the report with the probate court is fined not more than $50.",
-    "Pre-need: regulator is Connecticut Department of Public Health (funeral service licensing, chapter 385).",
+    "Penalty: Violating 19a-312 (mausoleum/columbarium maintenance fund): fine up to $500, up to 6 months prison, or both (19a-314).",
+    "Pre-need (some rules unverified): regulator is Connecticut Department of Public Health (funeral service licensing, chapter 385).",
     "Trust: Any money or securities received under a funeral service contract go into an escrow account. Contracts funded by assigning a life insurance death benefit are excluded.",
     "Deposit timing: Not later than 15 days after receipt. Escrow agent notifies the purchaser within 10 days of the first deposit.",
     "File: Annual statement to each contract party, Annually. Shows the amount credited and the escrow agent's name and address.",
@@ -95,8 +96,8 @@
       "rule_id": "ct-crypt",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 19a-312 history note: P.A. 19-57 (current subsec. (a) text) effective July 1, 2019. Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2019-07-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,16 +111,18 @@
         "variant": null
        },
        "math": "$100.00 flat = $100.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-crypt@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-crypt@2019-07-01",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
         "Conn. Gen. Stat. Sec. 19a-312 (mausoleums and columbariums)",
-        "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)"
+        "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)",
+        "Conn. Gen. Stat. Sec. 19a-311 and 19a-314 (DPH certificate; penalty)"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "600.00",
@@ -131,8 +134,8 @@
       "rule_id": "ct-niche",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 19a-312 history note: P.A. 19-57 (current subsec. (a) text) effective July 1, 2019. Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2019-07-01",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -146,16 +149,18 @@
         "variant": null
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-niche@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-niche@2019-07-01",
        "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
        "statutes": [
         "Conn. Gen. Stat. Sec. 19a-312 (mausoleums and columbariums)",
-        "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)"
+        "Conn. Gen. Stat. Sec. 19a-301 (perpetual funds, accounting)",
+        "Conn. Gen. Stat. Sec. 19a-311 and 19a-314 (DPH certificate; penalty)"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "CT",
@@ -166,7 +171,9 @@
     "warnings": [
      "S1: no CT deposit rule in effect on 2026-05-10 for item 'ground'.",
      "S4: no CT deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "CT: no per-interment deposit rule in the dataset."
+     "CT: no per-interment deposit rule in the dataset.",
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
     ]
    },
    "preneed": {
@@ -181,8 +188,8 @@
       "rule_id": "ct-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 42-202 history note: P.A. 12-36 effective May 14, 2012 (last amendment). Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2012-05-14",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -196,15 +203,16 @@
         "wholesale_cost": null
        },
        "math": "100% x $6,000.00 = $6,000.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-pn-all@2012-05-14",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "4000.00",
@@ -216,8 +224,8 @@
       "rule_id": "ct-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 42-202 history note: P.A. 12-36 effective May 14, 2012 (last amendment). Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2012-05-14",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -231,15 +239,16 @@
         "wholesale_cost": "1500"
        },
        "math": "100% x $4,000.00 = $4,000.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-pn-all@2012-05-14",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "800.00",
@@ -251,8 +260,8 @@
       "rule_id": "ct-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 42-202 history note: P.A. 12-36 effective May 14, 2012 (last amendment). Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2012-05-14",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -266,15 +275,16 @@
         "wholesale_cost": null
        },
        "math": "100% x $800.00 = $800.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-pn-all@2012-05-14",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      },
      {
       "amount": "1500.00",
@@ -286,8 +296,8 @@
       "rule_id": "ct-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from the 42-202 history note: P.A. 12-36 effective May 14, 2012 (last amendment). Official cga.ct.gov text. Swept 2026-12-15: not readable (cga.ct.gov TLS certificate fails verification); values unchanged.",
+       "effective_from": "2012-05-14",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -301,15 +311,16 @@
         "wholesale_cost": "700"
        },
        "math": "100% x $1,500.00 = $1,500.00",
-       "retrieved": "2026-12-14",
-       "rule": "ct-pn-all@base",
+       "retrieved": "2026-12-15",
+       "rule": "ct-pn-all@2012-05-14",
        "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
        "statutes": [
         "Conn. Gen. Stat. Secs. 42-200 to 42-207c"
        ],
-       "verified": true
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": true
+      "verified": false
      }
     ],
     "state": "CT",
@@ -317,7 +328,10 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "The deposit deadline for this state is not verified."
+    ]
    },
    "reports": [
     {
@@ -328,7 +342,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Treasurer report on the perpetual fund, copy filed with the probate court",
-     "rule": "ct-pc-report-treasurer-report-on-the-perpetual-fund-c@base",
+     "rule": "ct-pc-report-treasurer-report-on-the-perpetual-fund-c@unknown",
      "source": "https://cga.ct.gov/current/pub/chap_368j.htm",
      "status": "due_soon",
      "verified": true
@@ -341,10 +355,10 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual statement to each contract party",
-     "rule": "ct-pn-report-annual-statement-to-each-contract-party@base",
+     "rule": "ct-pn-report-annual-statement-to-each-contract-party@2012-05-14",
      "source": "https://cga.ct.gov/current/pub/chap_743c.htm",
      "status": "check",
-     "verified": true
+     "verified": false
     }
    ]
   }

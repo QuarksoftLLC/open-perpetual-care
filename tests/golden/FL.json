@@ -69,16 +69,20 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board of Funeral, Cemetery, and Consumer Services.",
+    "Perpetual care: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services; Board of Funeral, Cemetery, and Consumer Services.",
+    "Keep the minimum fund: A license applicant must have a care and maintenance trust fund of at least $50,000, over and above the $50,000 net worth requirement (497.263(3)(a)).",
     "Deposit: 10% of the price of each burial right, at least $25 per burial right (sales after 1993-09-30). Deposited as payments come in.",
     "Deposit: General endowments for care of the cemetery are deposited in full when received.",
     "Deposit timing: No later than 30 days after the close of the month the payment was received.",
+    "File: Care and maintenance trust fund financial report (Fla. Stat. 497.269), On or before April 1 each year. The trustee files on forms set by rule. (for FYE 2025-12-31: 2026-04-01)",
+    "Penalty: Administrative fine up to $5,000 per count, plus license suspension or revocation (497.153(5)(a)).",
     "Pre-need: regulator is Florida Department of Financial Services, Division of Funeral, Cemetery, and Consumer Services.",
     "Trust: 70% of the price collected for services sold and facilities rented.",
     "Trust: 100% of the price collected for cash advance items.",
     "Trust: Greater of 30% of price collected or 110% of wholesale cost, per item.",
     "Deposit timing: Within 30 days after the end of the month the payment is received.",
     "File: Trustee annual report to the Department, On or before April 1 each year for the prior calendar year. (for FYE 2025-12-31: 2026-04-01)",
+    "Penalty: Administrative fine up to $5,000 per count, plus license suspension or revocation (497.153(5)(a)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -94,7 +98,7 @@
       "status": "on_time",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Floor applies once per burial right, so the calculator works on the full price, not each payment.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,12 +113,18 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $25.00 = $25.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "fl-burial-right@base",
+       "rule": "fl-burial-right@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
-        "Fla. Stat. 497.268"
+        "Fla. Stat. 497.268",
+        "Fla. Stat. 497.269 (trust fund reports)",
+        "Fla. Stat. 497.263 (cemetery license, $50,000 trust)",
+        "Fla. Stat. 497.266 (trust fund, trustee, withdrawals)",
+        "Fla. Stat. 497.2675 (withdrawal methods)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -128,7 +138,8 @@
      "S2: no FL deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no FL deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no FL deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "FL: no per-interment deposit rule in the dataset."
+     "FL: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -144,7 +155,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -159,12 +170,16 @@
        },
        "math": "70% x $6,000.00 = $4,200.00",
        "retrieved": "2026-12-14",
-       "rule": "fl-pn-services@base",
+       "rule": "fl-pn-services@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -179,7 +194,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -194,12 +209,16 @@
        },
        "math": "greater of (30% x $4,000.00 = $1,200.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $1,650.00",
        "retrieved": "2026-12-14",
-       "rule": "fl-pn-merchandise@base",
+       "rule": "fl-pn-merchandise@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -214,7 +233,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -229,12 +248,16 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "fl-pn-cash-advance@base",
+       "rule": "fl-pn-cash-advance@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
        "statutes": [
-        "Fla. Stat. 497.458"
+        "Fla. Stat. 497.458",
+        "Fla. Stat. 497.459 (cancellation)",
+        "Fla. Stat. 497.451 (preneed insurance)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -245,10 +268,24 @@
      "Pre-need trust": "6650.00"
     },
     "warnings": [
-     "P4: no FL trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no FL trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
+    {
+     "days_late": 90,
+     "due": "2026-04-01",
+     "due_text": "On or before April 1 each year. The trustee files on forms set by rule.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Care and maintenance trust fund financial report (Fla. Stat. 497.269)",
+     "rule": "fl-pc-report-care-and-maintenance-trust-fund-financia@unknown",
+     "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.269",
+     "status": "late",
+     "verified": true
+    },
     {
      "days_late": 90,
      "due": "2026-04-01",
@@ -257,7 +294,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Trustee annual report to the Department",
-     "rule": "fl-pn-report-trustee-annual-report-to-the-department@base",
+     "rule": "fl-pn-report-trustee-annual-report-to-the-department@unknown",
      "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.458",
      "status": "late",
      "verified": true
@@ -292,7 +329,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Floor applies once per burial right, so the calculator works on the full price, not each payment.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -307,12 +344,18 @@
        },
        "math": "greater of (10% x $200.00 = $20.00, minimum $25.00 = $25.00) = $25.00",
        "retrieved": "2026-12-14",
-       "rule": "fl-burial-right@base",
+       "rule": "fl-burial-right@unknown",
        "source": "https://www.flsenate.gov/Laws/Statutes/2025/497.268",
        "statutes": [
-        "Fla. Stat. 497.268"
+        "Fla. Stat. 497.268",
+        "Fla. Stat. 497.269 (trust fund reports)",
+        "Fla. Stat. 497.263 (cemetery license, $50,000 trust)",
+        "Fla. Stat. 497.266 (trust fund, trustee, withdrawals)",
+        "Fla. Stat. 497.2675 (withdrawal methods)",
+        "Fla. Stat. 497.153 (discipline)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -322,14 +365,18 @@
     "totals": {
      "Care and maintenance trust fund": "25.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "preneed": {
     "lines": [],
     "state": "FL",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    }
   }
  }

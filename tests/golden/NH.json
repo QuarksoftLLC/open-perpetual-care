@@ -69,7 +69,10 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is New Hampshire Attorney General (receives cemetery corporation and town trust fund reports, RSA 289:12, RSA 31:38).",
+    "File: Copy of annual financial report to the Attorney General (RSA 289:12), Yearly. No due date in the statute. Not needed if the law otherwise requires filing the report with a town, city, county or state agency.",
+    "File: Town trustees of trust funds annual report to the Attorney General, Department of Revenue Administration and governing body (RSA 31:38), Annually, with the auditor's report. No due date in the statute. CPA: Auditor's report is filed with it (RSA 31:38).",
+    "Penalty: Violating RSA 289 or its regulations is a violation (RSA 289:8).",
     "Pre-need: regulator is Board of Registration of Funeral Directors and Embalmers, Office of Professional Licensure and Certification.",
     "Trust: All money paid is deposited in a separate account held as mortuary trustee.",
     "Deposit timing: Within 30 days after receipt.",
@@ -101,8 +104,8 @@
       "rule_id": "nh-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from RSA 325:45 Source line \"1998, 231:1, eff. Aug. 23, 1998\" (gc.nh.gov). Swept 2026-12-15: PASS.",
+       "effective_from": "1998-08-23",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -117,13 +120,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nh-pn-all@base",
+       "rule": "nh-pn-all@1998-08-23",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
         "RSA 325:45",
         "RSA 325:46-a"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -137,8 +141,8 @@
       "rule_id": "nh-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from RSA 325:45 Source line \"1998, 231:1, eff. Aug. 23, 1998\" (gc.nh.gov). Swept 2026-12-15: PASS.",
+       "effective_from": "1998-08-23",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -153,13 +157,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nh-pn-all@base",
+       "rule": "nh-pn-all@1998-08-23",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
         "RSA 325:45",
         "RSA 325:46-a"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -173,8 +178,8 @@
       "rule_id": "nh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from RSA 325:45 Source line \"1998, 231:1, eff. Aug. 23, 1998\" (gc.nh.gov). Swept 2026-12-15: PASS.",
+       "effective_from": "1998-08-23",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -189,13 +194,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "nh-pn-all@base",
+       "rule": "nh-pn-all@1998-08-23",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
         "RSA 325:45",
         "RSA 325:46-a"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -209,8 +215,8 @@
       "rule_id": "nh-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from RSA 325:45 Source line \"1998, 231:1, eff. Aug. 23, 1998\" (gc.nh.gov). Swept 2026-12-15: PASS.",
+       "effective_from": "1998-08-23",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -225,13 +231,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "nh-pn-all@base",
+       "rule": "nh-pn-all@1998-08-23",
        "source": "https://gc.nh.gov/rsa/html/XXX/325/325-mrg.htm",
        "statutes": [
         "RSA 325:45",
         "RSA 325:46-a"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -243,7 +250,34 @@
     },
     "warnings": []
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Yearly. No due date in the statute. Not needed if the law otherwise requires filing the report with a town, city, county or state agency.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Copy of annual financial report to the Attorney General (RSA 289:12)",
+     "rule": "nh-pc-report-copy-of-annual-financial-report-to-the-a@1994-08-07",
+     "source": "https://gc.nh.gov/rsa/html/XXVI/289/289-12.htm",
+     "status": "check",
+     "verified": true
+    },
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "Annually, with the auditor's report. No due date in the statute.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Town trustees of trust funds annual report to the Attorney General, Department of Revenue Administration and governing body (RSA 31:38)",
+     "rule": "nh-pc-report-town-trustees-rsa-31-38@2014-07-26",
+     "source": "https://gc.nh.gov/rsa/html/III/31/31-mrg.htm",
+     "status": "check",
+     "verified": true
+    }
+   ]
   }
  }
 ]

@@ -1,10 +1,10 @@
 state: WY
 name: Wyoming
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Privately owned cemeteries keep an irrevocable perpetual care trust in a Wyoming bank, start it with $10,000,
-  deposit within 30 days after month end, and file an annual report with the Department of Insurance by March 1.
-  The per-sale deposit amount is in statute and was not confirmed. Preneed funeral funds are supervised by the Department
-  of Insurance; the trust percentage was not found.
+  deposit at least 90 cents per square foot of lot sold and 20% of mausoleum crypt prices within 30 days after month end,
+  and file an annual report with the Department of Insurance by March 1. Preneed funeral funds are 100% deposited within
+  30 days under Department of Insurance rules.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund (privately owned cemeteries)
@@ -15,13 +15,20 @@ perpetual_care:
   - cite: W.S. 35-8-103 (perpetual care fund)
     url: https://wyoleg.gov/statutes/compress/title35.pdf
     verified: true
-  - cite: W.S. 35-8-404 (mausoleum and columbarium trust)
-    url: null
-    verified: false
+  - cite: W.S. 35-8-105 (penalty)
+    url: https://wyoleg.gov/statutes/compress/title35.pdf
+    verified: true
+  - cite: W.S. 35-8-404 (community mausoleum and columbarium trust)
+    url: https://wyoleg.gov/statutes/compress/title35.pdf
+    verified: true
+  - cite: W.S. 35-8-407 (penalty, mausoleums)
+    url: https://wyoleg.gov/statutes/compress/title35.pdf
+    verified: true
   - cite: Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)
     url: https://wyoleg.gov/arules/2012/rules/ARR23-010.PDF
     verified: true
-  applies_to: Cemeteries organized by any person except municipal corporations and cemetery districts.
+  applies_to: Cemeteries organized by any individual, group, corporation or association, except municipal corporations
+    and cemetery districts (W.S. 35-8-103). Community mausoleums and columbaria (35-8-404).
   exemptions:
   - Municipal corporations and duly organized cemetery districts.
   - Private cemeteries managed under contract with a municipality or cemetery district, at commissioner discretion.
@@ -39,6 +46,36 @@ perpetual_care:
     verified: true
     source: https://wyoleg.gov/statutes/compress/title35.pdf
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Rechecked 90 cents per sq ft against wyoleg.gov Title 35 PDF, 35-8-103, 2026-12-15.
+  - id: wy-crypt-20pct
+    item: crypt
+    fund: null
+    percent: 20
+    basis: gross_price
+    description: 'Mausoleum vaults or crypts: 20% of the purchase price to the perpetual care fund (W.S. 35-8-103).'
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title35.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Checked against the official wyoleg.gov Title 35 PDF 2026-12-15: 35-8-103 says the mausoleum perpetual
+      care fund is 20% of the purchase price. Matches. Swept 2026-12-15: PASS.'
+  - id: wy-niche-20pct
+    item: niche
+    fund: null
+    percent: 20
+    basis: gross_price
+    description: 'Community mausoleum or columbarium: 20% of each cell, vault, crypt, room or niche sale once sales pass
+      $50,000, after a $10,000 initial deposit; crypts at least $100 (W.S. 35-8-404).'
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title35.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from wyoleg.gov Title 35 PDF, 35-8-404(a). The $50,000 sales threshold is not modeled by the calculator.
+      Swept 2026-12-15: PASS.'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -47,10 +84,15 @@ perpetual_care:
     source: https://wyoleg.gov/arules/2012/rules/ARR23-010.PDF
     id: wy-pc-deposit-deadline
     retrieved: '2026-12-14'
-  principal: Seller strictly accountable for corpus. No withdrawals without commissioner approval.
-  income: All income and interest used only for perpetual care.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  principal: Fund operated as a perpetual trust; not subject to attachment or garnishment (W.S. 35-8-103). No withdrawals
+    without commissioner approval (Ins. Rules Ch. 28).
+  income: Income used for the care of the graves and lots for which deposits were made (W.S. 35-8-103); mausoleum fund
+    income for upkeep (35-8-404).
   unitrust: null
-  trustee: Irrevocable fund in a licensed Wyoming bank, trust company or federal savings and loan.
+  trustee: Licensed Wyoming bank, trust company or federal building and loan association; commissioner approves investments
+    (W.S. 35-8-103).
   reports:
   - name: Privately Owned Cemetery Annual Report
     due:
@@ -63,16 +105,49 @@ perpetual_care:
     source: https://doi.wyo.gov/companies/cemeteries
     id: wy-pc-report-privately-owned-cemetery-annual-report
     retrieved: '2026-12-14'
-  audit_thresholds: null
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  audit_thresholds: Commissioner may require an audit of all cemetery books as the need arises (W.S. 35-8-103) and regularly
+    audits mausoleum funds (35-8-404). No dollar threshold.
   penalties:
-  - text: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).
+  - text: 'Selling lots without complying, or using proceeds for private gain: misdemeanor, fine up to $100, up to 3 months
+      jail, or both (W.S. 35-8-105).'
     per_day: null
-    verified: false
-    source: https://doi.wyo.gov/companies/cemeteries
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title35.pdf
     id: wy-pc-penalty-1
-    retrieved: '2026-12-14'
-  verified: false
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Replaced department citation with statute text read on wyoleg.gov. Swept 2026-12-15: PASS.'
+  - text: 'Mausoleum and columbarium act violations: fine up to $750, up to 6 months, or both (W.S. 35-8-407).'
+    per_day: null
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title35.pdf
+    id: wy-pc-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read on wyoleg.gov Title 35 PDF. Swept 2026-12-15: PASS.'
+  - text: 'Insurance code violations: misdemeanor up to $1,000 and/or 6 months; civil penalty up to $5,000 per offense,
+      $50,000 a year (W.S. 26-1-107).'
+    per_day: null
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title26.pdf
+    id: wy-pc-penalty-3
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 26-1-107 on wyoleg.gov Title 26 PDF. Swept 2026-12-15: fixed: removed "cited by the department"
+      (not in source).'
+  verified: true
   notes: Surety bond of at least 5% of amounts received, minimum $10,000 (Chapter 28 Section 4).
+  confirmed_none:
+    unitrust:
+      text: No unitrust or percentage payout in W.S. 35-8-103 or 35-8-404.
+      source: https://wyoleg.gov/statutes/compress/title35.pdf
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid or prearranged funeral contracts
@@ -81,22 +156,57 @@ preneed:
     url: https://doi.wyo.gov/companies/pre-need-funeral
   statutes:
   - cite: W.S. 26-32-101 (as amended 2025 HB0181)
-    url: https://www.wyoleg.gov/2025/Enroll/HB0181.pdf
+    url: https://wyoleg.gov/statutes/compress/title26.pdf
     verified: true
   - cite: W.S. 26-32-102 (funds held as a trust)
-    url: null
-    verified: false
-  applies_to: Anyone selling caskets, vaults, monuments, burial supplies or funeral services before death for later
-    delivery.
-  trust_rules: []
-  deposit_deadline: null
-  seller_retention: null
-  holders: Wyoming bank, trust company or federal savings and loan, or an irrevocable preneed trust invested under
-    W.S. 4-10-901 and 4-10-902.
-  income: Earnings on an irrevocable trust may go to the seller, but only when corpus is withdrawn.
-  cancellation: No cancellation or refund demand after funds go into an irrevocable preneed trust. Buyers get notice
-    of cancellation rights.
-  insurance_funding_allowed: null
+    url: https://wyoleg.gov/statutes/compress/title26.pdf
+    verified: true
+  - cite: W.S. 26-32-103 (penalty)
+    url: https://wyoleg.gov/statutes/compress/title26.pdf
+    verified: true
+  - cite: W.S. 26-32-201 (life insurer funeral contracts)
+    url: https://wyoleg.gov/statutes/compress/title26.pdf
+    verified: true
+  - cite: Wyoming Insurance Department Rules, Chapter 2, Sections 3 and 8
+    url: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    verified: true
+  applies_to: Anyone residing or doing business in Wyoming who sells caskets, vaults, monuments, burial supplies or funeral
+    services before death for later delivery (W.S. 26-32-101(a)).
+  trust_rules:
+  - id: wy-pn-all
+    line: all
+    percent: 100
+    description: At least 100% of all funds received, deposited with an approved depository or invested under the rules.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    retrieved: '2026-12-15'
+    change_note: 'Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2;
+      rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30
+      days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 30
+    text: Within 30 days after receipt.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+    id: wy-pn-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: 'Read on Cornell LII (unofficial reprint, no date) 2026-12-15. LII marks Sec. 2-1 to 2-3 as version 2;
+      rules.wyo.gov not checked for post-HB0181 changes. Text: not less than 100% of funds received deposited within 30
+      days of receipt (Ch. 2 Sec. 3). Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  seller_retention: On buyer cancellation the seller keeps accrued interest and, by implication, 20% of principal (Ins.
+    Rules Ch. 2 Sec. 8). None on seller default.
+  holders: Wyoming bank, trust company or federal savings and loan, or an irrevocable pre-need funeral trust invested
+    under W.S. 4-10-901 and 4-10-902 (W.S. 26-32-101(a)).
+  income: Earnings of an irrevocable pre-need trust may go to the seller but are withdrawn only when the corpus is withdrawn
+    (W.S. 26-32-101(a)).
+  cancellation: 'Buyer cancels: seller returns 80% of principal on deposit and may keep the interest (Ins. Rules Ch. 2
+    Sec. 8). No cancellation once funds are in an irrevocable pre-need trust (W.S. 26-32-101(a)).'
+  insurance_funding_allowed: true
   reports:
   - name: Preneed annual trust report and license renewal
     due:
@@ -109,21 +219,31 @@ preneed:
     source: https://doi.wyo.gov/companies/pre-need-funeral
     id: wy-pn-report-preneed-annual-trust-report-and-license-
     retrieved: '2026-12-14'
-  audit_thresholds: Department supervises and audits the funds.
-  penalties: []
-  verified: false
-  notes: Trust percentage and deadline are set by department rule, not found. GAO-12-91SP (2011) lists 100% for
-    funeral goods and services, unverified.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  audit_thresholds: Department supervises and audits the funds, no dollar threshold (W.S. 26-32-101(a)).
+  penalties:
+  - text: 'Violation of the pre-need chapter: misdemeanor, fine up to $500, up to 6 months, or both (W.S. 26-32-103).'
+    per_day: null
+    verified: true
+    source: https://wyoleg.gov/statutes/compress/title26.pdf
+    id: wy-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read on wyoleg.gov Title 26 PDF. Swept 2026-12-15: PASS.'
+  verified: true
+  notes: 'Insurance-funded funeral contracts: life insurers may contract with funeral directors, regulated by rule (W.S.
+    26-32-201). Ch. 2 rule text from an undated reprint; HB0181 (2025) required new notice rules.'
 sources_checked:
 - https://wyoleg.gov/arules/2012/rules/ARR23-010.PDF
 - https://doi.wyo.gov/companies/cemeteries
 - https://doi.wyo.gov/companies/pre-need-funeral
 - https://www.wyoleg.gov/2025/Enroll/HB0181.pdf
 - https://wyoleg.gov/statutes/compress/title35.pdf
+- https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
+- https://wyoleg.gov/statutes/compress/title26.pdf
+- https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SS-2-8
 unverified_items:
-- Per-sale perpetual care deposit (90 cents per square foot, W.S. 35-8-103) and any crypt or mausoleum amount.
-- W.S. 35-8-404 mausoleum trust terms.
-- Preneed trust percentage and deposit deadline (GAO 2011 says 100%).
-- W.S. 26-1-107 penalty text.
-- Insurance-funded preneed.
-notes: Some sources are pending re-verification (2026-12-15). See unverified items.
+- 'Insurance Department rules adopted after 2025 HB0181 (rules.wyo.gov): confirm Ch. 2 Sec. 3 and 8 text still current.'
+notes: null

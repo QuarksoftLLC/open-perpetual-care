@@ -69,9 +69,10 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Deposit: At least $100 for each cemetery lot sold.",
     "Deposit timing: No day count found. Lots sold on contract send 30% of each payment until the $100 is paid.",
+    "File: Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04), Audit as of June 30. The report is filed with the county clerk within 30 days after June 30. (for FYE 2025-12-31: 2026-07-30) CPA: CPA audit every year, unless section 12-531 provides otherwise.",
     "Penalty: Each day of violation of 12-512.01 to 12-512.08 is a separate offense.",
     "Pre-need: regulator is Director of Insurance (Nebraska Department of Insurance).",
     "Trust: Seller keeps the first 15% of the retail price; the rest of pre-need funeral and burial sales is trusted.",
@@ -93,7 +94,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -108,14 +109,16 @@
        },
        "math": "$100.00 flat = $100.00",
        "retrieved": "2026-12-14",
-       "rule": "ne-lot@base",
+       "rule": "ne-lot@unknown",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.02",
        "statutes": [
         "Neb. Rev. Stat. 12-512.01",
         "Neb. Rev. Stat. 12-512.02",
-        "Neb. Rev. Stat. 12-509 to 12-511"
+        "Neb. Rev. Stat. 12-509 to 12-511",
+        "Neb. Rev. Stat. 12-512.04 (audit)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -129,7 +132,8 @@
      "S2: no NE deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no NE deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no NE deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NE: no per-interment deposit rule in the dataset."
+     "NE: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -145,7 +149,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -160,13 +164,14 @@
        },
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
-       "rule": "ne-pn-all@base",
+       "rule": "ne-pn-all@unknown",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
         "Neb. Rev. Stat. 12-1101 to 12-1121",
         "Neb. Rev. Stat. 12-1104"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -181,7 +186,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -196,13 +201,14 @@
        },
        "math": "85% x $4,000.00 = $3,400.00",
        "retrieved": "2026-12-14",
-       "rule": "ne-pn-all@base",
+       "rule": "ne-pn-all@unknown",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
         "Neb. Rev. Stat. 12-1101 to 12-1121",
         "Neb. Rev. Stat. 12-1104"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -217,7 +223,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -232,13 +238,14 @@
        },
        "math": "85% x $800.00 = $680.00",
        "retrieved": "2026-12-14",
-       "rule": "ne-pn-all@base",
+       "rule": "ne-pn-all@unknown",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
         "Neb. Rev. Stat. 12-1101 to 12-1121",
         "Neb. Rev. Stat. 12-1104"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -253,7 +260,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -268,13 +275,14 @@
        },
        "math": "85% x $1,500.00 = $1,275.00",
        "retrieved": "2026-12-14",
-       "rule": "ne-pn-all@base",
+       "rule": "ne-pn-all@unknown",
        "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104",
        "statutes": [
         "Neb. Rev. Stat. 12-1101 to 12-1121",
         "Neb. Rev. Stat. 12-1104"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -284,9 +292,24 @@
     "totals": {
      "Pre-need trust": "10455.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-07-30",
+     "due_text": "Audit as of June 30. The report is filed with the county clerk within 30 days after June 30.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04)",
+     "rule": "ne-pc-report-annual-cpa-audit-of-the-perpetual-care-t@unknown",
+     "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04",
+     "status": "due_soon",
+     "verified": true
+    },
     {
      "days_late": 29,
      "due": "2026-06-01",
@@ -295,7 +318,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual pre-need seller report to the Director",
-     "rule": "ne-pn-report-annual-pre-need-seller-report-to-the-dir@base",
+     "rule": "ne-pn-report-annual-pre-need-seller-report-to-the-dir@unknown",
      "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-1110",
      "status": "late",
      "verified": true

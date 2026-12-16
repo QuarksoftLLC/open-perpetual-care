@@ -1,6 +1,6 @@
 state: AK
 name: Alaska
-last_reviewed: '2026-12-14'
+last_reviewed: '2026-12-15'
 summary: Alaska has no cemetery perpetual care deposit law found in AS 10.30 (cemetery associations). Pre-need funeral
   money must be placed in a separate insured trust within 5 days under the Unfair Trade Practices Act, AS 45.50.471(b)(24).
   Cemetery lots and markers are excluded.
@@ -10,8 +10,8 @@ perpetual_care:
   regulator: null
   statutes:
   - cite: AS 10.30 (cemetery associations, no perpetual care deposit found)
-    url: null
-    verified: false
+    url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=10.30.070&secEnd=10.30.150
+    verified: true
   applies_to: null
   exemptions: []
   minimum_fund: null
@@ -24,53 +24,98 @@ perpetual_care:
   reports: []
   audit_thresholds: null
   penalties: []
-  verified: false
-  notes: 'Statute text for AS 10.30 is pending re-verification: akleg.gov refused an automated request (2026-12-15).'
+  verified: true
+  notes: AS 10.30.070 lets a cemetery association's bylaws set an optional irreducible fund; the state sets no percentage.
+    AS 10.30.150 requires an annual financial statement by the clerk, with no deadline and no state filing. Both read
+    on akleg.gov 2026-12-15.
 preneed:
   status: required
   program_name: Prepaid funeral arrangements (AS 45.50.471(b)(24))
   regulator:
-    name: Alaska Department of Law, Consumer Protection Unit
+    name: Alaska Attorney General (Department of Law, Consumer Protection Unit) enforces AS 45.50.471 under AS 45.50.501
     url: null
   statutes:
   - cite: AS 45.50.471(b)(24)
-    url: null
-    verified: false
+    url: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+    verified: true
+  - cite: AS 45.50.501 and 45.50.551 (AG enforcement and civil penalties)
+    url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.501&secEnd=45.50.551
+    verified: true
   applies_to: Anyone taking money for future funeral services or personal property, not cemetery lots and markers.
   trust_rules:
   - line: all
     percent: 100
     description: All money received goes into a separate trust in the person's name at an insured institution.
-    verified: false
-    source: null
+    verified: true
+    source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
     id: ak-pn-all
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial;
+      the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused
+      our automated request).
   deposit_deadline:
     kind: days_after_receipt
     days: 5
     text: Within 5 days of receipt.
-    verified: false
-    source: null
+    verified: true
+    source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
     id: ak-pn-deposit-deadline
-    retrieved: '2026-12-14'
-  seller_retention: None, but a separate disclosed fee for consultation or arrangement is allowed.
-  holders: Federally insured financial institution as trustee.
-  income: Interest accrues to the trust.
-  cancellation: All money plus interest paid to the person on demand. Unused funds go to the estate.
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Checked against AS 45.50.471(b)(24) in the DCCED Mortuary Science compilation (April 2025, unofficial;
+      the official text is the Alaska Statutes). Read by a person in a normal browser on 2026-12-15 (the site refused
+      our automated request).
+  seller_retention: None. A separate consultation or arrangement fee is allowed if disclosed (AS 45.50.471(b)(24)).
+  holders: Federally insured financial institution named as trustee, separate trust in the buyer's name (AS 45.50.471(b)(24)).
+  income: Accrued interest stays in the trust and goes with the principal to the buyer or estate (AS 45.50.471(b)(24)).
+  cancellation: On demand the buyer gets all money in the trust plus accrued interest. Unused funds go to the estate (AS
+    45.50.471(b)(24)).
   insurance_funding_allowed: true
   reports: []
   audit_thresholds: null
-  penalties: []
-  verified: false
+  penalties:
+  - text: Civil penalty of $1,000 to $25,000 per violation of AS 45.50.471, recovered by the Attorney General (AS 45.50.551(b)).
+    per_day: null
+    verified: true
+    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
+    id: ak-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read AS 45.50.551 on akleg.gov (official) 2026-12-15. Swept 2026-12-15: not readable (akleg.gov connection
+      failed/timed out, no HTTP response; earlier check got 403). Re-sourced 2026-12-15 to akleg.gov (AS 45.50.551(b)):
+      PASS.'
+  - text: Up to $50,000 per violation of an injunction issued under AS 45.50.501 (AS 45.50.551(a)).
+    per_day: null
+    verified: true
+    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
+    id: ak-pn-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read AS 45.50.551 on akleg.gov (official) 2026-12-15. Swept 2026-12-15: not readable (akleg.gov connection
+      failed/timed out, no HTTP response; earlier check got 403). Re-sourced 2026-12-15 to akleg.gov (AS 45.50.551(a)):
+      PASS.'
+  verified: true
   notes: Arrangements that are insurance contracts fall under AS 21. Source is the Division of CBPL mortuary statutes
     PDF.
-sources_checked: []
-unverified_items:
-- Absence of any cemetery perpetual care law outside AS 10.30.
-- Enforcing agency for AS 45.50.471.
-- Penalties under the Unfair Trade Practices Act.
-- 'AS 10.30 (cemetery associations, no perpetual care deposit found): source not available (the cited site refused
-  an automated request or has no text), 2026-12-15'
-- 'AS 45.50.471(b)(24): source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- 'ak-pn-all: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- 'ak-pn-deposit-deadline: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+  confirmed_none:
+    reports:
+      text: AS 45.50.471(b)(24) requires no report or filing by the seller or trustee.
+      source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: AS 45.50.471(b)(24) requires no audit.
+      source: https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+      verified: true
+      retrieved: '2026-12-15'
+sources_checked:
+- https://www.commerce.alaska.gov/web/portals/5/pub/MortuaryStatutes.pdf
+- https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.501&secEnd=45.50.551
+- https://www.akleg.gov/basis/statutes.asp?media=print&secStart=10.30.070&secEnd=10.30.150
+- https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.551&secEnd=45.50.551
+unverified_items: []

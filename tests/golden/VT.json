@@ -69,16 +69,21 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is the state regulator.",
+    "Perpetual care: regulator is the state regulator.",
     "Deposit: Not less than 20% of the sale price of each lot or space.",
     "Deposit: Not less than $100 from each community mausoleum crypt sale.",
     "Deposit: 10% of the sale price of each niche.",
     "Deposit: 10% of proceeds of each mausoleum room sale.",
-    "Deposit timing: Deposit from initial sale proceeds. Installments pay the same share of each payment. No day count found.",
-    "Pre-need (some rules unverified): regulator is Vermont Secretary of State, Office of Professional Regulation.",
-    "Trust: Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.",
-    "Deposit timing: Director's rules govern timely escrow. Not confirmed.",
+    "Deposit timing: No day count. The 20% comes out of the initial proceeds of each lot sale (18 V.S.A. 5436). For community mausoleum crypts, rooms and niches, each partial payment pays its proportional share (5578).",
+    "File: Annual perpetual care fund report at the annual meeting, At each annual meeting, countersigned by the president. Copies to the town clerk and the Probate Division.",
+    "Penalty: Operating as a cemetery association without authority or evading the lot-sale rules: fine $1,000 to $10,000 (18 V.S.A. 5434).",
+    "Penalty: Violating the community mausoleum sections (5571 to 5578): fine $100 to $500, 10 days to 3 months jail, or both, per offense (18 V.S.A. 5579).",
+    "Pre-need: regulator is Vermont Secretary of State, Office of Professional Regulation (Director).",
+    "Trust: Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
+    "Deposit timing: Escrow account opened within 10 business days of the first payment; each later payment deposited within 10 business days (Rule 6.2(B)).",
     "File: Annual account information to the buyer, Annually, in a format set by the Director.",
+    "Penalty: Failing to comply with rules adopted by the Director (Office of Professional Regulation) relating to funeral goods and services is unprofessional conduct (26 V.S.A. 1257(b)(3); 1257(b) also includes conduct in 3 V.S.A. 129a).",
+    "Penalty: The establishment owner is liable to the state for all Funeral Services Trust Account money paid out on its defaulted contracts (Rule 7.4).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -93,8 +98,8 @@
       "rule_id": "vt-lot",
       "status": "n/a",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Start date from 18 V.S.A. 5436 history: amended 2021, No. 169 (Adj. Sess.), 17, eff. Jan. 1, 2023 (official site). Swept 2026-12-15: PASS.",
+       "effective_from": "2023-01-01",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,13 +114,15 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-lot@base",
+       "rule": "vt-lot@2023-01-01",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05436",
        "statutes": [
         "18 V.S.A. Section 5436",
-        "18 V.S.A. Section 5578"
+        "18 V.S.A. Section 5578",
+        "18 V.S.A. chapter 121 (5308, 5309, 5434, 5438, 5579)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -130,7 +137,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -145,13 +152,15 @@
        },
        "math": "minimum $100.00 = $100.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-crypt@base",
+       "rule": "vt-crypt@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
         "18 V.S.A. Section 5436",
-        "18 V.S.A. Section 5578"
+        "18 V.S.A. Section 5578",
+        "18 V.S.A. chapter 121 (5308, 5309, 5434, 5438, 5579)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -166,7 +175,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -181,13 +190,15 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-niche@base",
+       "rule": "vt-niche@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
         "18 V.S.A. Section 5436",
-        "18 V.S.A. Section 5578"
+        "18 V.S.A. Section 5578",
+        "18 V.S.A. chapter 121 (5308, 5309, 5434, 5438, 5579)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -200,23 +211,23 @@
     "warnings": [
      "S4: no VT deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "VT: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
     "lines": [
      {
-      "amount": "0.00",
-      "basis": "Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.",
-      "due": null,
+      "amount": "6000.00",
+      "basis": "Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
+      "due": "2026-05-22",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P1",
       "rule_id": "vt-pn-all",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
+       "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -229,29 +240,31 @@
         "variant": null,
         "wholesale_cost": null
        },
-       "math": "",
+       "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
-       "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
+       "rule": "vt-pn-all@2003-08-15",
+       "source": "https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X",
        "statutes": [
-        "26 V.S.A. Section 1272"
+        "26 V.S.A. Section 1272",
+        "26 V.S.A. 1271 to 1277; 04-030-110 Rules of the Board of Funeral Service"
        ],
-       "verified": false
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
-      "amount": "0.00",
-      "basis": "Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.",
-      "due": null,
+      "amount": "4000.00",
+      "basis": "Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
+      "due": "2026-05-22",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P2",
       "rule_id": "vt-pn-all",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
+       "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -264,29 +277,31 @@
         "variant": null,
         "wholesale_cost": "1500"
        },
-       "math": "",
+       "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
-       "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
+       "rule": "vt-pn-all@2003-08-15",
+       "source": "https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X",
        "statutes": [
-        "26 V.S.A. Section 1272"
+        "26 V.S.A. Section 1272",
+        "26 V.S.A. 1271 to 1277; 04-030-110 Rules of the Board of Funeral Service"
        ],
-       "verified": false
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
-      "amount": "0.00",
-      "basis": "Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.",
-      "due": null,
+      "amount": "800.00",
+      "basis": "Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
+      "due": "2026-07-09",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P3",
       "rule_id": "vt-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
+       "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -299,29 +314,31 @@
         "variant": null,
         "wholesale_cost": null
        },
-       "math": "",
+       "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
-       "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
+       "rule": "vt-pn-all@2003-08-15",
+       "source": "https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X",
        "statutes": [
-        "26 V.S.A. Section 1272"
+        "26 V.S.A. Section 1272",
+        "26 V.S.A. 1271 to 1277; 04-030-110 Rules of the Board of Funeral Service"
        ],
-       "verified": false
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      },
      {
-      "amount": "0.00",
-      "basis": "Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.",
-      "due": null,
+      "amount": "1500.00",
+      "basis": "Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee up to 5% on revocation.",
+      "due": "2026-07-03",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P4",
       "rule_id": "vt-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule Log 03-24). Was percent null. Swept 2026-12-15: PASS.",
+       "effective_from": "2003-08-15",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -334,29 +351,41 @@
         "variant": null,
         "wholesale_cost": "700"
        },
-       "math": "",
+       "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
-       "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
+       "rule": "vt-pn-all@2003-08-15",
+       "source": "https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X",
        "statutes": [
-        "26 V.S.A. Section 1272"
+        "26 V.S.A. Section 1272",
+        "26 V.S.A. 1271 to 1277; 04-030-110 Rules of the Board of Funeral Service"
        ],
-       "verified": false
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "VT",
-    "total": "0.00",
+    "total": "12300.00",
     "totals": {
-     "Pre-need trust": "0.00"
+     "Pre-need trust": "12300.00"
     },
-    "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false).",
-     "The deposit deadline for this state is not verified."
-    ]
+    "warnings": []
    },
    "reports": [
+    {
+     "days_late": 0,
+     "due": null,
+     "due_text": "At each annual meeting, countersigned by the president. Copies to the town clerk and the Probate Division.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual perpetual care fund report at the annual meeting",
+     "rule": "vt-pc-report-annual-meeting@unknown",
+     "source": "https://legislature.vermont.gov/statutes/fullchapter/18/121",
+     "status": "check",
+     "verified": true
+    },
     {
      "days_late": 0,
      "due": null,
@@ -365,7 +394,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual account information to the buyer",
-     "rule": "vt-pn-report-annual-account-information-to-the-buyer@base",
+     "rule": "vt-pn-report-annual-account-information-to-the-buyer@2025-07-01",
      "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
      "status": "check",
      "verified": true

@@ -98,8 +98,8 @@
       "rule_id": "ia-interment-rights",
       "status": "late",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,14 +114,15 @@
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $50.00 = $50.00) = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-interment-rights@base",
+       "rule": "ia-interment-rights@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
         "Iowa Code 523I.805",
         "Iowa Code 523I.807",
         "Iowa Code 523I.813"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,8 +136,8 @@
       "rule_id": "ia-interment-rights",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,14 +152,15 @@
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $50.00 = $50.00) = $2,400.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-interment-rights@base",
+       "rule": "ia-interment-rights@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
         "Iowa Code 523I.805",
         "Iowa Code 523I.807",
         "Iowa Code 523I.813"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -172,8 +174,8 @@
       "rule_id": "ia-interment-rights",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,14 +190,15 @@
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00, x 2 units = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-interment-rights@base",
+       "rule": "ia-interment-rights@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
         "Iowa Code 523I.805",
         "Iowa Code 523I.807",
         "Iowa Code 523I.813"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -209,8 +212,8 @@
       "rule_id": "ia-interment-rights",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "effective_from from 523I.807 history (2005 Acts ch 128 \u00a762, never amended; Iowa acts take effect July 1). Read official Iowa Code 2026 PDF. Start date reverted to unknown: 2005-07-01 was inferred from Iowa's default July 1 date, not printed in the source.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -225,14 +228,15 @@
        },
        "math": "greater of (20% x $500.00 = $100.00, minimum $50.00 = $50.00) = $100.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-interment-rights@base",
+       "rule": "ia-interment-rights@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
        "statutes": [
         "Iowa Code 523I.805",
         "Iowa Code 523I.807",
         "Iowa Code 523I.813"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -243,7 +247,8 @@
      "Perpetual care cemetery care fund (Iowa Cemetery Act)": "4700.00"
     },
     "warnings": [
-     "IA: no per-interment deposit rule in the dataset."
+     "IA: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -259,7 +264,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -274,14 +279,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-nonguaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
         "Iowa Code 523A.202",
         "Iowa Code 523A.204"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -296,7 +302,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -311,14 +317,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-nonguaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
         "Iowa Code 523A.202",
         "Iowa Code 523A.204"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -333,7 +340,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -348,14 +355,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-nonguaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
         "Iowa Code 523A.202",
         "Iowa Code 523A.204"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -370,7 +378,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -385,14 +393,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ia-pn-all-nonguaranteed@base",
+       "rule": "ia-pn-all-nonguaranteed@unknown",
        "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
        "statutes": [
         "Iowa Code 523A.201",
         "Iowa Code 523A.202",
         "Iowa Code 523A.204"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -402,7 +411,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -413,7 +424,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Perpetual care cemetery annual report",
-     "rule": "ia-pc-report-perpetual-care-cemetery-annual-report@base",
+     "rule": "ia-pc-report-perpetual-care-cemetery-annual-report@unknown",
      "source": "https://www.legis.iowa.gov/docs/code/523I.pdf",
      "status": "check",
      "verified": true
@@ -426,7 +437,7 @@
      "penalty_estimate": "380.00",
      "program": "preneed",
      "report": "Preneed seller annual report",
-     "rule": "ia-pn-report-preneed-seller-annual-report@base",
+     "rule": "ia-pn-report-preneed-seller-annual-report@unknown",
      "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
      "status": "late",
      "verified": true
@@ -439,7 +450,7 @@
      "penalty_estimate": "605.00",
      "program": "preneed",
      "report": "Financial institution annual report",
-     "rule": "ia-pn-report-financial-institution-annual-report@base",
+     "rule": "ia-pn-report-financial-institution-annual-report@unknown",
      "source": "https://www.legis.iowa.gov/docs/code/523A.pdf",
      "status": "late",
      "verified": true

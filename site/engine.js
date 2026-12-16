@@ -71,7 +71,10 @@
   // ------------------------------------------------------------ versions
   function inEffect(rule, on) {
     if (!on) return rule.effective_to == null;
-    const s = D(rule.effective_from), e = D(rule.effective_to);
+    let s = rule.effective_from === "unknown" ? null : D(rule.effective_from);
+    const e = D(rule.effective_to);
+    // We know when this text took effect but don't have the version before it: use this one, with a warning.
+    if (s && on < s && rule.prior_version === "unknown") s = null;
     return (!s || s <= on) && (!e || on < e);
   }
   const versionKey = (r) => `${r.id ?? "?"}@${r.effective_from || "base"}`;
@@ -84,6 +87,7 @@
       rule: versionKey(rule),
       effective_from: rule.effective_from ?? null,
       effective_to: rule.effective_to ?? null,
+      verified_as_of: rule.verified_as_of ?? null,
       evaluated_on: on ? iso(on) : null,
       inputs, math,
       source: rule.source ?? null,
@@ -151,6 +155,15 @@
       res.warnings.push("Some amounts use rules not yet checked against the statute (verified: false).");
     const dl = pickDeadline(section.deposit_deadline, on);
     if (dl && !dl.verified) res.warnings.push("The deposit deadline for this state is not verified.");
+    if (res.lines.some((l) => l.trace.effective_from && l.trace.effective_from !== "unknown" && l.trace.evaluated_on
+        && D(l.trace.evaluated_on) < D(l.trace.effective_from)))
+      res.warnings.push("This date is before the current text of some rules took effect, and we don't have the "
+        + "earlier version. The amounts use the current rule.");
+    const before = (ef, va, day) => ef === "unknown" && !!va && !!day && day < D(va);
+    if (res.lines.some((l) => before(l.trace.effective_from, l.trace.verified_as_of, l.trace.evaluated_on ? D(l.trace.evaluated_on) : on))
+        || (dl && before(dl.effective_from, dl.verified_as_of, on)))
+      res.warnings.push("This date is before we confirmed some of these rules in force, and their start dates "
+        + "aren't known yet (effective_from: unknown). The law may have been different then.");
   }
 
   // ------------------------------------------------------------ perpetual care
@@ -347,5 +360,6 @@
     return items;
   }
 
-  return { perpetualCare, preneed, reportStatus, checklist, inEffect, versionKey, fmt, moneyStr, micros };
+  return { perpetualCare, preneed, reportStatus, checklist, inEffect, versionKey, fmt, moneyStr, micros,
+    reportDue, depositDue, pickDeadline };
 });

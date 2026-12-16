@@ -78,12 +78,13 @@
     "File: Annual registration statement to the administrator, By December 31 each year, or within 30 days after a non-calendar fiscal year end. $150 filing fee. (for FYE 2025-12-31: 2026-12-31) CPA: Prepared by an independent CPA (or Canadian chartered accountant).",
     "Penalty: Misdemeanor, each violation separate. Fine $100 to $300, or up to 6 months jail for a person, or both.",
     "Penalty: After 30 days notice of a missed report, the attorney general may seek an injunction or receiver. The administrator may freeze the fund.",
-    "Pre-need: regulator is Idaho Board of Morticians (certificating authority).",
+    "Pre-need: regulator is Idaho State Board of Morticians (funeral establishments) or Idaho State Board of Cemeterians (cemeterians); public cemeteries certified by their governing body (54-1132, 54-1138).",
     "Trust: 50% of payments for a marker, monument or secondary container. Seller may instead keep the first 25% of total price. None if bought and stored in a bonded warehouse.",
     "Trust: 85% of amounts received for all other funeral or cemetery merchandise or services.",
     "Trust: 85% of amounts received for other funeral merchandise.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Certified audit report per seller, At least annually. CPA: Certified audit report required.",
+    "Penalty: Violating 54-1129 to 54-1143 is a misdemeanor unless a felony elsewhere. Enforced by the Board of Morticians or Board of Cemeterians (54-1138).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -99,7 +100,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,7 +115,7 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $10.00 = $10.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "id-adult-grave@base",
+       "rule": "id-adult-grave@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
         "Idaho Code 27-407 (trust fund required before sale of lots)",
@@ -122,7 +123,8 @@
         "Idaho Code 27-411 (annual registration statement)",
         "Idaho Code 27-423 (violations, misdemeanors)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -137,7 +139,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,7 +154,7 @@
        },
        "math": "$25.00 flat = $25.00",
        "retrieved": "2026-12-14",
-       "rule": "id-crypt@base",
+       "rule": "id-crypt@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
         "Idaho Code 27-407 (trust fund required before sale of lots)",
@@ -160,7 +162,8 @@
         "Idaho Code 27-411 (annual registration statement)",
         "Idaho Code 27-423 (violations, misdemeanors)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -175,7 +178,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -190,7 +193,7 @@
        },
        "math": "$5.00 flat = $5.00, x 2 units = $10.00",
        "retrieved": "2026-12-14",
-       "rule": "id-niche@base",
+       "rule": "id-niche@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title27/T27CH4/SECT27-407",
        "statutes": [
         "Idaho Code 27-407 (trust fund required before sale of lots)",
@@ -198,7 +201,8 @@
         "Idaho Code 27-411 (annual registration statement)",
         "Idaho Code 27-423 (violations, misdemeanors)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -210,7 +214,8 @@
     },
     "warnings": [
      "S4: no ID deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "ID: no per-interment deposit rule in the dataset."
+     "ID: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -226,7 +231,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -241,12 +246,14 @@
        },
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
-       "rule": "id-pn-services@base",
+       "rule": "id-pn-services@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -261,7 +268,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -276,12 +283,14 @@
        },
        "math": "85% x $4,000.00 = $3,400.00",
        "retrieved": "2026-12-14",
-       "rule": "id-pn-merchandise@base",
+       "rule": "id-pn-merchandise@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -296,7 +305,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -311,12 +320,14 @@
        },
        "math": "50% x $1,500.00 = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "id-pn-outer-burial-container@base",
+       "rule": "id-pn-outer-burial-container@unknown",
        "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
        "statutes": [
-        "Idaho Code 54-1134 (prearrangement trust fund deposits)"
+        "Idaho Code 54-1134 (prearrangement trust fund deposits)",
+        "Idaho Code 54-1129 to 54-1138 (prearrangement sales)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -327,7 +338,8 @@
      "Pre-need trust": "9250.00"
     },
     "warnings": [
-     "P3: no ID trust rule in effect on 2026-06-25 for line 'cash_advance'."
+     "P3: no ID trust rule in effect on 2026-06-25 for line 'cash_advance'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -339,7 +351,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual registration statement to the administrator",
-     "rule": "id-pc-report-annual-registration-statement-to-the-adm@base",
+     "rule": "id-pc-report-annual-registration-statement-to-the-adm@unknown",
      "source": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title27/T27CH4.pdf",
      "status": "upcoming",
      "verified": true
@@ -352,7 +364,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Certified audit report per seller",
-     "rule": "id-pn-report-certified-audit-report-per-seller@base",
+     "rule": "id-pn-report-certified-audit-report-per-seller@unknown",
      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title54/T54CH11/SECT54-1134",
      "status": "check",
      "verified": true

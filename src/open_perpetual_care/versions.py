@@ -14,12 +14,12 @@ from typing import Iterator
 
 LOGIC_FIELDS = {
     "deposits": ("item", "variant", "fund", "percent", "basis", "min_amount", "per_sqft", "flat_amount", "cap",
-                 "deposit_deadline", "effective_from", "effective_to"),
+                 "deposit_deadline", "effective_from", "effective_to", "prior_version"),
     "trust_rules": ("line", "variant", "percent", "wholesale_multiple", "retention", "deposit_deadline",
-                    "effective_from", "effective_to"),
-    "deposit_deadline": ("kind", "days", "months", "effective_from", "effective_to"),
-    "reports": ("name", "due", "effective_from", "effective_to"),
-    "penalties": ("per_day", "report_id", "effective_from", "effective_to"),
+                    "effective_from", "effective_to", "prior_version"),
+    "deposit_deadline": ("kind", "days", "months", "effective_from", "effective_to", "prior_version"),
+    "reports": ("name", "due", "effective_from", "effective_to", "prior_version"),
+    "penalties": ("per_day", "report_id", "effective_from", "effective_to", "prior_version"),
 }
 # Section-level fields that change answers (a program switched off, or a fund renamed in every trace).
 META_FIELDS = ("status", "program_name")
@@ -43,7 +43,8 @@ def iter_versions(state: dict) -> Iterator[tuple[str, dict, str]]:
 
 def fingerprint(rule: dict, kind: str) -> str:
     fields = META_FIELDS if kind == "meta" else LOGIC_FIELDS[kind]
-    logic = {k: rule.get(k) for k in fields}
+    # prior_version only joins the hash when set, so adding it didn't change existing fingerprints.
+    logic = {k: rule.get(k) for k in fields if not (k == "prior_version" and rule.get(k) is None)}
     blob = json.dumps(logic, sort_keys=True, default=str)
     return hashlib.sha256(blob.encode()).hexdigest()[:16]
 
@@ -71,4 +72,4 @@ def timeline(state: dict) -> list[dict]:
             "text": r.get("description") or r.get("text") or r.get("name"),
             "verified": bool(r.get("verified")), "source": r.get("source"),
         })
-    return sorted(rows, key=lambda x: (x["effective_from"] or "0000", x["key"]))
+    return sorted(rows, key=lambda x: (x["effective_from"] if x["effective_from"] not in (None, "unknown") else "0000", x["key"]))

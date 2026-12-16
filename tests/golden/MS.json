@@ -104,7 +104,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -119,13 +119,14 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $0.40/sq ft x 200 sq ft = $80.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "ms-ground@base",
+       "rule": "ms-ground@unknown",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
         "Miss. Code Ann. Section 41-43-37",
         "Miss. Code Ann. Section 41-43-38"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -140,7 +141,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -155,13 +156,14 @@
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ms-crypt@base",
+       "rule": "ms-crypt@unknown",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
         "Miss. Code Ann. Section 41-43-37",
         "Miss. Code Ann. Section 41-43-38"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -176,7 +178,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -191,13 +193,14 @@
        },
        "math": "greater of (5% x $3,000.00 = $150.00, minimum $10.00 = $10.00) = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "ms-niche@base",
+       "rule": "ms-niche@unknown",
        "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
        "statutes": [
         "Miss. Code Ann. Section 41-43-37",
         "Miss. Code Ann. Section 41-43-38"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -209,7 +212,8 @@
     },
     "warnings": [
      "S4: no MS deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MS: no per-interment deposit rule in the dataset."
+     "MS: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -225,7 +229,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -240,13 +244,14 @@
        },
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
-       "rule": "ms-pn-services@base",
+       "rule": "ms-pn-services@unknown",
        "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
        "statutes": [
         "Miss. Code Ann. Section 75-63-59",
         "Miss. Code Ann. Section 75-63-67"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -261,7 +266,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -276,13 +281,14 @@
        },
        "math": "85% x $4,000.00 = $3,400.00",
        "retrieved": "2026-12-14",
-       "rule": "ms-pn-merchandise@base",
+       "rule": "ms-pn-merchandise@unknown",
        "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
        "statutes": [
         "Miss. Code Ann. Section 75-63-59",
         "Miss. Code Ann. Section 75-63-67"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -294,7 +300,8 @@
     },
     "warnings": [
      "P3: no MS trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no MS trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no MS trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -306,7 +313,7 @@
      "penalty_estimate": "910.00",
      "program": "perpetual_care",
      "report": "Cemetery annual report to the Secretary of State",
-     "rule": "ms-pc-report-cemetery-annual-report-to-the-secretary-@base",
+     "rule": "ms-pc-report-cemetery-annual-report-to-the-secretary-@unknown",
      "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
      "status": "late",
      "verified": true
@@ -319,7 +326,7 @@
      "penalty_estimate": "910.00",
      "program": "perpetual_care",
      "report": "Trustee accounting of the perpetual care fund",
-     "rule": "ms-pc-report-trustee-accounting-of-the-perpetual-care@base",
+     "rule": "ms-pc-report-trustee-accounting-of-the-perpetual-care@unknown",
      "source": "https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf",
      "status": "late",
      "verified": true
@@ -332,7 +339,7 @@
      "penalty_estimate": "9100.00",
      "program": "preneed",
      "report": "Preneed establishment annual sales report",
-     "rule": "ms-pn-report-preneed-establishment-annual-sales-repor@base",
+     "rule": "ms-pn-report-preneed-establishment-annual-sales-repor@unknown",
      "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
      "status": "late",
      "verified": true
@@ -345,7 +352,7 @@
      "penalty_estimate": "9100.00",
      "program": "preneed",
      "report": "Trust institution statement of trust activity",
-     "rule": "ms-pn-report-trust-institution-statement-of-trust-act@base",
+     "rule": "ms-pn-report-trust-institution-statement-of-trust-act@unknown",
      "source": "https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf",
      "status": "late",
      "verified": true

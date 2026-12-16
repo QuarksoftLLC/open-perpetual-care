@@ -1,10 +1,9 @@
 state: CA
 name: California
-last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150
-  niche or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale
-  (rule operative 2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve
-  of up to 10%.
+last_reviewed: '2026-12-15'
+summary: Endowment care cemeteries deposit the greater of 10% of net price or a floor ($250 grave or crypt, $150 niche
+  or scattering) per sale, capped at $10,000 for interment spaces, at or by completion of the initial sale (rule operative
+  2024-01-01). Pre-need funeral money is held in trust in full, less an optional revocation reserve of up to 10%.
 perpetual_care:
   status: required
   program_name: Endowment care fund
@@ -15,17 +14,28 @@ perpetual_care:
   - cite: Health and Safety Code Section 8738
     url: https://california.public.law/codes/ca_health_and_safety_code_section_8738
     verified: true
-  applies_to: Endowment care cemeteries under Health and Safety Code Division 8.
+  - cite: Health and Safety Code 8725-8738.2 (endowment care funds, trustees, unitrust)
+    url: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    verified: true
+  - cite: Business and Professions Code 7612.2, 7612.6-7612.10, 7613-7613.1 (exclusions, annual report, audit, examination)
+    url: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    verified: true
+  applies_to: Cemetery authorities that place a cemetery under endowment care (H&S 8725). The Cemetery Act excludes religious,
+    public and pre-1939 private or fraternal parks under 10 acres unless they collect care deposits (BPC 7612.2).
   exemptions: []
   minimum_fund:
-    amount: 25000
-    text: $25,000 before selling, or $35,000 for cemeteries established on or after 1977-01-01 (H&S 8738.1).
-    verified: false
-    source: null
+    amount: 35000
+    text: A new endowment care cemetery must deposit an extra $35,000 before its first sale ($25,000 if established before
+      1977-01-01) (H&S 8738.1).
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
   deposits:
   - id: ca-grave
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: ground
     description: Greater of 10% of net price or $250 per grave, capped at $10,000.
     percent: 10
@@ -33,11 +43,14 @@ perpetual_care:
     min_amount: 250
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-niche
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: niche
     description: Greater of 10% of net price or $150 per niche, capped at $10,000.
     percent: 10
@@ -45,11 +58,14 @@ perpetual_care:
     min_amount: 150
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-crypt
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: crypt
     description: Greater of 10% of net price or $250 per crypt, capped at $10,000.
     percent: 10
@@ -57,24 +73,28 @@ perpetual_care:
     min_amount: 250
     cap: 10000
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-scattering
     effective_from: '2024-01-01'
-    change_note: H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01.
+    change_note: 'H&S 8738 as re-added by Stats. 2021 ch. 442 (AB 651), operative 2024-01-01. Swept 2026-12-15: source
+      not readable (HTTP 403 Cloudflare challenge). Values unchanged; also: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+      prints the same H&S 8738 text operative 2024-01-01. Merge: re-sourced to the Bureau''s 2023 compilation, which prints
+      the operative-2024 text of H&S 8738 with these values (confirmed by the sweep agent).'
     item: scattering
     description: Greater of 10% of net price or $150 for scattering in a garden or open area. No cap stated.
     percent: 10
     basis: net_price
     min_amount: 150
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
   - id: ca-grave
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: ground
     description: Greater of 6% of net price or $200 per grave, capped at $6,000.
     percent: 6
@@ -84,11 +104,13 @@ perpetual_care:
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
+    prior_version: unknown
   - id: ca-niche
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: niche
     description: Greater of 6% of net price or $100 per niche, capped at $6,000.
     percent: 6
@@ -98,11 +120,13 @@ perpetual_care:
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
+    prior_version: unknown
   - id: ca-crypt
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: crypt
     description: Greater of 6% of net price or $200 per crypt, capped at $6,000.
     percent: 6
@@ -112,11 +136,13 @@ perpetual_care:
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
+    prior_version: unknown
   - id: ca-scattering
     effective_from: '2023-01-01'
     effective_to: '2024-01-01'
-    change_note: H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
-      Text from the Bureau 2023 law compilation.
+    change_note: 'H&S 8738 as added by Stats. 2021 ch. 442 sec. 6 (AB 651), operative 2023-01-01, repealed 2024-01-01.
+      Text from the Bureau 2023 law compilation. Swept 2026-12-15: PASS. Operative 2023-01-01 and repeal 2024-01-01 printed
+      in the source.'
     item: scattering
     description: Greater of 6% of net price or $100 for scattering in a garden or open area. No cap.
     percent: 6
@@ -125,23 +151,79 @@ perpetual_care:
     verified: true
     source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     retrieved: '2026-12-14'
+    prior_version: unknown
   deposit_deadline:
     kind: other
     days: null
     text: At the time of or not later than completion of the initial sale.
     verified: true
-    source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     id: ca-pc-deposit-deadline
-    retrieved: '2026-12-14'
-  principal: null
+    retrieved: '2026-12-15'
+    effective_from: '2024-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'H&S 8738(b) as re-added by Stats 2021 ch 442 sec. 7 (AB 651), operative 2024-01-01 per the Bureau 2023
+      law compilation. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  principal: Principal must be invested; only income may be spent, on care, maintenance and embellishment (H&S 8726(a)).
+    Net capital gains not reserved become principal (H&S 8726.1(a)(6)).
   income: null
-  unitrust: null
-  trustee: null
-  reports: []
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Official leginfo.legislature.ca.gov returned 403; text read on california.public.law.
+  unitrust:
+    allowed: true
+    max_percent: 5
+    text: With prior Bureau approval (applications from 2021-01-01) a fund may convert from net income to a unitrust distribution
+      of no more than 5% of fair market value (H&S 8726(b), 8726.1(b), 8726.2).
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+  trustee: The cemetery authority, its directors, a board of at least 3 trustees (no more than one with a proprietary
+    interest, all California residents), or a bank or trust company as sole trustee (H&S 8725, 8731-8733.5).
+  reports:
+  - name: Endowment Care Fund and Special Care Fund annual report to the Cemetery and Funeral Bureau
+    due:
+      kind: fixed_date
+      days: null
+      date: 06-01
+      text: On or before June 1, or within five months after fiscal year end (BPC 7612.6, 7612.7). Filing fee $500, $750
+        if late.
+    form_url: https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf
+    cpa_audit: 'Every year: an audit report on the endowment and special care funds, signed by a California CPA or public
+      accountant.'
+    verified: true
+    source: https://www.cfb.ca.gov/audits/2025ecfscf_report_netincome.pdf
+    id: ca-pc-report-endowment-care-fund-and-special-care-fun
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      the Bureau's own 2025 report form.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  audit_thresholds: No dollar threshold. Every cemetery files an annual CPA audit of the endowment and special care funds
+    (BPC 7612.6(b)). The Bureau examines each fund at least every five years, and on a missed report, a qualified audit
+    opinion or a valid complaint (BPC 7613.1).
+  penalties:
+  - text: The Bureau may fine up to $400 a month, for up to five months, for a late report (BPC 7612.10).
+    per_day: null
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    id: ca-pc-penalty-late-report
+    retrieved: '2026-12-15'
+    change_note: 'Re-read in BPC 7612.10 (Bureau 2023 law compilation): added Stats 2015 ch 395 (AB 180), effective 2016-01-01,
+      not amended since. Swept 2026-12-15: PASS.'
+    effective_from: '2016-01-01'
+    verified_as_of: '2026-12-15'
+    prior_version: unknown
+  - id: ca-pc-penalty-misuse
+    text: 'Violating the endowment or special care fund collection, investment or use rules: county jail up to 6 months
+      and/or fine up to $500, or 16 months to 3 years; licensees also face discipline (H&S 8785).'
+    per_day: null
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from H&S 8785 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
+  verified: true
+  notes: Official leginfo.legislature.ca.gov returned 403 (bot challenge). Statute and regulation text read in the Bureau
+    official 2023 Cemetery and Funeral Laws and Regulations compilation.
 preneed:
   status: required
   program_name: Preneed funeral trust
@@ -152,7 +234,14 @@ preneed:
   - cite: Business and Professions Code Section 7735
     url: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
     verified: true
-  applies_to: Funeral establishments taking money for future funeral services or merchandise.
+  - cite: Business and Professions Code 7735-7746 (preneed funeral trusts)
+    url: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    verified: true
+  - cite: 16 CCR 1261-1277.5 (preneed funds, reports)
+    url: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    verified: true
+  applies_to: Licensed funeral establishments taking money for funeral services or merchandise not immediately needed
+    (BPC 7735). Not cemetery property, commodities or services, or merchandise delivered when paid (BPC 7741).
   trust_rules:
   - line: all
     percent: 100
@@ -162,32 +251,99 @@ preneed:
     source: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
     id: ca-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Re-read BPC 7735 in the Bureau 2023 law compilation; text matches.
   deposit_deadline:
-    kind: other
-    days: null
-    text: Deposit deadline not captured in this pass.
-    verified: false
-    source: null
+    kind: days_after_receipt
+    days: 30
+    text: Placed in trust with a trustee within 30 days of receipt by the funeral establishment (BPC 7737(a)).
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
     id: ca-pn-deposit-deadline
-    retrieved: '2026-12-14'
-  seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions
-    or expenses.
-  holders: null
-  income: Income may pay a reasonable annual administration fee and taxes on earnings. The rest accumulates in trust.
-  cancellation: Revocable, less a revocation reserve of up to 10% of corpus.
+    retrieved: '2026-12-15'
+    effective_from: '2023-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Filled from BPC 7737(a), operative 2023-01-01 (Stats 2021 ch 514, AB 293) per the Bureau 2023 law compilation.
+      Older 7737 text not in the compilation. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  seller_retention: Revocation fee of up to 10% of corpus, reserved from trust income, kept on cancellation (BPC 7735,
+    7737(b)(2)). No corpus for commissions, admin expenses or taxes. No fee if the establishment closes (BPC 7737(d)).
+  holders: A bank or trust company authorized in California, or at least three persons (one may be a funeral home employee)
+    (BPC 7736). Corpus may sit in FDIC-insured institutions or NCUSIF-insured credit unions (BPC 7737.5, 7737.7).
+  income: Income may pay a reasonable annual admin fee (withdrawals capped at 4% of the trust balance a year, 16 CCR 1265)
+    and taxes on earnings; the rest accumulates in trust (BPC 7735).
+  cancellation: 'Revocable: the trustor may demand corpus plus income in writing any time before services are provided,
+    less a revocation fee up to the 10% reserve. May be made irrevocable for public assistance eligibility (BPC 7737(b)).'
   insurance_funding_allowed: null
-  reports: []
-  audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Pre-need cemetery merchandise and services trusts were not researched in this pass.
+  reports:
+  - id: ca-pn-report-annual-preneed-trust
+    name: Annual preneed trust report (form 21 P-4A) to the Cemetery and Funeral Bureau
+    due:
+      kind: fixed_date
+      days: null
+      date: 05-01
+      text: On or before May 1, or within 120 days after fiscal year end with Bureau permission; also on license transfer
+        and 30 days before closing (16 CCR 1269).
+    form_url: null
+    cpa_audit: 'Commingled funds: annual independent certified audit filed within 120 days of fiscal year end (BPC 7737.3).'
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from 16 CCR 1269 and BPC 7737.3 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
+  - id: ca-pn-report-nonreporting-declaration
+    name: Declaration of nonreporting status (exempt or combined-report funeral establishments)
+    due:
+      kind: fixed_date
+      days: null
+      date: 05-01
+      text: On or before May 1 each year, and on ownership transfer or closing (BPC 7746).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from BPC 7746 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
+  audit_thresholds: No dollar threshold. Commingled preneed trust funds need an annual independent certified audit filed
+    within 120 days of fiscal year end (BPC 7737.3; 16 CCR 1269(d)).
+  penalties:
+  - id: ca-pn-penalty-willful
+    text: 'Willful violation of the preneed article: county jail up to 6 months and/or fine up to $500, or 16 months to
+      3 years; licensees also face discipline (BPC 7739).'
+    per_day: null
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+    effective_from: '2011-10-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'From BPC 7739; last amended Stats 2011 ch 15 (AB 109), operative 2011-10-01, per the compilation history
+      line. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  - id: ca-pn-penalty-agreement-copy
+    text: 'Knowingly failing to give the survivor a copy of a paid preneed agreement: civil fine of three times the agreement
+      cost or $1,000, whichever is greater (BPC 7745).'
+    per_day: null
+    verified: true
+    source: https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from BPC 7745 in the Bureau 2023 law compilation. Swept 2026-12-15: PASS.'
+  verified: true
+  notes: Covers funeral preneed trusts (BPC 7735 ff). Cemetery preneed merchandise and services trusts (H&S 8775 ff special
+    care) were not researched in this pass. Insurance-funded preneed falls under the Insurance Code, not read.
 sources_checked:
 - https://california.public.law/codes/ca_health_and_safety_code_section_8738
 - https://california.public.law/codes/ca_bus_and_prof_code_section_7735
+- https://www.cfb.ca.gov/laws_regs/ca_cemetery_23e.pdf
 unverified_items:
 - Endowment care deposit amounts before 2023-01-01 (older flat per-square-foot table) are not in the dataset yet.
-- Endowment care deposit and annual report rules beyond H&SC 8738.
-- Pre-need funeral deposit deadline.
-- Pre-need cemetery merchandise and services trust rules.
-- Reports and penalties for both programs.
+- Pre-need cemetery merchandise and services trust rules (H&S 8775 ff special care trusts).
+- 'Pre-need insurance funding: the Bureau Pre-need Q&A (https://www.cfb.ca.gov/consumer/pre_need.shtml) lists life and
+  funeral insurance as prepayment methods, but the Insurance Code text was not read, so insurance_funding_allowed is left
+  blank.'
 notes: Some statute sources are an unofficial reprint (public.law); the official site refused our automated requests.

@@ -1,10 +1,9 @@
 state: PA
 name: Pennsylvania
-last_reviewed: '2026-12-14'
-summary: Non-church cemetery companies set aside each year at least 15% of lot sales (or $1 per square foot), and
-  15% of crypt and niche construction cost (min $50 and $25), into a permanent lot care fund with a qualified trustee.
-  Funeral directors trust 100% of pre-need money. Other pre-need sellers trust 70% within 30 days after the month
-  of final payment.
+last_reviewed: '2026-12-15'
+summary: Non-church cemetery companies set aside each year at least 15% of lot sales (or $1 per square foot), and 15%
+  of crypt and niche construction cost (min $50 and $25), into a permanent lot care fund with a qualified trustee. Funeral
+  directors trust 100% of pre-need money. Other pre-need sellers trust 70% within 30 days after the month of final payment.
 perpetual_care:
   status: required
   program_name: Permanent lot care fund
@@ -17,13 +16,13 @@ perpetual_care:
     verified: true
   applies_to: Cemetery companies registered with the State Real Estate Commission.
   exemptions:
-  - Cemeteries owned or controlled by a bona fide church, religious congregation or fraternal organization, or an
-    association they created, need no registration (9 Pa.C.S. 304(a)(2)).
+  - Cemeteries owned or controlled by a bona fide church, religious congregation or fraternal organization, or an association
+    they created, need no registration (9 Pa.C.S. 304(a)(2)).
   - Churches and religious congregations are exempt from the initial deposit (301(b)).
   minimum_fund:
     amount: 25000
-    text: A new cemetery company deposits at least $25,000 with a qualified trustee before selling lots. Certain
-      existing companies deposit $50,000. The initial sum may be returned once periodic deposits equal it.
+    text: A new cemetery company deposits at least $25,000 with a qualified trustee before selling lots. Certain existing
+      companies deposit $50,000. The initial sum may be returned once periodic deposits equal it.
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
   deposits:
@@ -36,28 +35,43 @@ perpetual_care:
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     retrieved: '2026-12-14'
+    effective_from: '1994-02-01'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
+      Department of State PDF). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: pa-crypt
     item: crypt
-    description: 15% of the construction cost of each crypt sold, or $50 per crypt, whichever is greater. Basis
-      is construction cost, not price. Section 303 could also be read as the minimum applying to the 15% figure
-      itself; this reading needs confirming.
+    description: 15% of the construction cost of each crypt sold, or $50 per crypt, whichever is greater. Basis is construction
+      cost, not price. Section 303 could also be read as the minimum applying to the 15% figure itself; this reading needs
+      confirming.
     percent: 15
     basis: construction_cost
     min_amount: 50
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     retrieved: '2026-12-14'
+    effective_from: '1994-02-01'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
+      Department of State PDF). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: pa-niche
     item: niche
-    description: 15% of the construction cost of each niche sold, or $25 per niche, whichever is greater. Basis
-      is construction cost, not price. Section 303 could also be read as the minimum applying to the 15% figure
-      itself; this reading needs confirming.
+    description: 15% of the construction cost of each niche sold, or $25 per niche, whichever is greater. Basis is construction
+      cost, not price. Section 303 could also be read as the minimum applying to the 15% figure itself; this reading needs
+      confirming.
     percent: 15
     basis: construction_cost
     min_amount: 25
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     retrieved: '2026-12-14'
+    effective_from: '1994-02-01'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
+      Department of State PDF). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   deposit_deadline:
     kind: other
     days: null
@@ -66,6 +80,11 @@ perpetual_care:
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: '1994-02-01'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 9 Pa.C.S. 303 amended Dec. 3, 1993, P.L.485, No.71, eff. 60 days (history line in the
+      Department of State PDF). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   principal: Held by a qualified trustee for perpetual care, maintenance and repair of the cemetery.
   income: An institutional trustee pays net income to the cemetery company semiannually.
   unitrust: null
@@ -80,8 +99,10 @@ perpetual_care:
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-report-trustee-account-in-the-court-of-common-p
     retrieved: '2026-12-14'
-  - name: Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company
-      as trustee)
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  - name: Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company as
+      trustee)
     due:
       kind: fixed_date
       date: 01-31
@@ -90,6 +111,8 @@ perpetual_care:
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-report-biennial-account-to-court-of-common-plea
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Interim report to the State Real Estate Commission (cemetery company as trustee)
     due:
       kind: fixed_date
@@ -99,23 +122,36 @@ perpetual_care:
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-report-interim-report-to-the-state-real-estate-
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Accounts are audited, adjudicated and confirmed by the court.
   penalties:
-  - text: Officer or member operating in violation is guilty of a misdemeanor, fine up to $1,000, up to one year
-      in prison, or both (9 Pa.C.S. 310).
+  - text: Officer or member operating in violation is guilty of a misdemeanor, fine up to $1,000, up to one year in prison,
+      or both (9 Pa.C.S. 310).
     per_day: null
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - text: State Real Estate Commission may fine up to $1,000 or suspend or revoke registration (9 Pa.C.S. 312).
     per_day: null
     verified: true
     source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
     id: pa-pc-penalty-2
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Statute text read from the Department of State PDF of the Burial Grounds chapter.
+  confirmed_none:
+    unitrust:
+      text: 9 Pa.C.S. 307 has an institutional trustee pay net income semiannually; no unitrust or percentage payout in
+        Chapter 3. 20 Pa.C.S. Chapter 81 (principal and income) not checked.
+      source: https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral contracts and Future Interment Law merchandise trust
@@ -132,50 +168,68 @@ preneed:
   - cite: 49 Pa. Code 13.224
     url: https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
     verified: true
-  applies_to: Licensed funeral directors (100%). Cemeteries and other sellers of personal property or services for
-    future need (70%).
+  applies_to: Licensed funeral directors (100%). Cemeteries and other sellers of personal property or services for future
+    need (70%).
   trust_rules:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or
-      in trust with a Pennsylvania bank.
+    description: Funeral directors deposit all prepaid money, including service or arrangement fees, in escrow or in trust
+      with a Pennsylvania bank.
     verified: true
     source: https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
     id: pa-pn-all
     retrieved: '2026-12-14'
+    effective_from: '2008-07-12'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 49 Pa. Code 13.224 last amended 38 Pa.B. 3794, eff. 2008-07-12 (Cornell LII source note).
+      Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - line: cemetery_merchandise
     percent: 70
     wholesale_multiple: null
-    description: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale
-      price into a merchandise trust fund.
-    verified: true
+    description: Non-funeral-director sellers of goods or services for future need deposit 70% of the retail sale price
+      into a merchandise trust fund.
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-merchandise
     retrieved: '2026-12-15'
+    effective_from: '1964-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment. Swept
+      2026-12-15: source not readable (palegis.us HTTP 403); values unchanged, verified set false.'
+    prior_version: unknown
   - line: cemetery_services
     percent: 70
     wholesale_multiple: null
     description: Same 70% rule applies to personal services sold for future need.
-    verified: true
+    verified: false
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-cemetery-services
     retrieved: '2026-12-15'
+    effective_from: '1964-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'effective_from: Act 459 of 1963 sec. 13, eff. 1964-01-01; official PDF shows no later amendment. Swept
+      2026-12-15: source not readable (palegis.us HTTP 403); values unchanged, verified set false.'
+    prior_version: unknown
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 30
-    text: 70% sellers deposit to the trust within 30 days after the end of the month of final payment, and hold
-      payments in a special account at each month end until then. Funeral directors deposit forthwith.
+    text: 70% sellers deposit to the trust within 30 days after the end of the month of final payment, and hold payments
+      in a special account at each month end until then. Funeral directors deposit forthwith.
     verified: true
     source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
     id: pa-pn-deposit-deadline
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: 30% for 480.2 sellers. None for funeral directors.
-  holders: A Pennsylvania banking institution authorized to perform trust functions (480.2) or a Pennsylvania bank
-    escrow or trust (funeral).
-  income: null
-  cancellation: On purchaser default before final payment, a 480.2 seller may keep 30% as liquidated damages and
-    refunds the rest of the special account.
+  holders: A Pennsylvania banking institution authorized to perform trust functions (480.2) or a Pennsylvania bank escrow
+    or trust (funeral).
+  income: Interest stays with each contract and is paid out on performance. On cancellation after an out-of-state move
+    the buyer gets principal and the interest goes back to the seller (Act 459 secs. 4, 5).
+  cancellation: On purchaser default before final payment, a 480.2 seller may keep 30% as liquidated damages and refunds
+    the rest of the special account.
   insurance_funding_allowed: null
   reports:
   - name: Prepaid contract report to the State Board of Funeral Directors
@@ -186,22 +240,69 @@ preneed:
     source: https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
     id: pa-pn-report-prepaid-contract-report-to-the-state-boa
     retrieved: '2026-12-14'
+    effective_from: '2008-07-12'
+    verified_as_of: '2026-12-14'
+    change_note: 'effective_from: 49 Pa. Code 13.224 last amended eff. 2008-07-12 (Cornell LII). Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  - name: Merchandise trust fund financial report to the orphans court (trustee, 70% sellers)
+    due:
+      kind: other
+      text: Every two years, before December 1 (Act 459 sec. 6, 63 P.S. 480.6).
+    verified: false
+    source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
+    id: pa-pn-report-merchandise-trust-orphans-court
+    retrieved: '2026-12-15'
+    effective_from: '1964-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from official Act 459 of 1963 PDF (palegis.us). Swept 2026-12-15: source not readable (palegis.us
+      HTTP 403); values unchanged, verified set false.'
+    prior_version: unknown
   audit_thresholds: null
-  penalties: []
-  verified: true
+  penalties:
+  - text: 'Knowing violation or failure to deposit: misdemeanor, fine $500 to $1,000, up to one year in prison, or both;
+      responsible corporate officer serves any prison term (Act 459 sec. 10, 63 P.S. 480.10).'
+    per_day: null
+    verified: false
+    source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
+    id: pa-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '1964-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from official Act 459 of 1963 PDF. Swept 2026-12-15: source not readable (palegis.us HTTP 403);
+      values unchanged, verified set false.'
+    prior_version: unknown
+  verified: false
   notes: Commonwealth Court held in 1985 funeral directors may not use the 70% route (secondary lead, unverified).
+  confirmed_none:
+    audit_thresholds:
+      text: No audit or threshold in Act 459. The orphans court may at any time require a report and records (sec. 6).
+        49 Pa. Code 13.224 has none either.
+      source: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
+      verified: true
+      retrieved: '2026-12-15'
+    insurance_funding_allowed:
+      text: Neither Act 459 nor 49 Pa. Code 13.224 mentions insurance or annuity funding; 13.224 requires escrow or trust
+        with a Pennsylvania bank. 63 P.S. 479.13(c) not re-read for this point.
+      source: https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
+      verified: false
+      retrieved: '2026-12-15'
 sources_checked:
+- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-479-13/
+- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-480-2/
 - https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf
 - https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224
 - https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1951&ActNum=0522.&SessInd=0
 - https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1963&ActNum=0459.&SessInd=0
-- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-480-2/
-- https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-479-13/
 unverified_items:
-- Whether insurance funding is allowed for pre-need.
-- Treatment of trust income for 70% merchandise trusts.
 - Whether bills to raise the 70% rule (HB 2458 of 2014, HB 1069 of 2017) passed.
 - Regulator page URLs were not fetched.
-- 'PA 9 P.S. 303: whether the $50 and $25 crypt and niche minimums are floors on the deposit (our reading) or on
-  the 15% calculation.'
+- 'PA 9 P.S. 303: whether the $50 and $25 crypt and niche minimums are floors on the deposit (our reading) or on the 15%
+  calculation.'
+- Whether insurance-funded prepaid funeral contracts are allowed (63 P.S. 479.13(c)); not in Act 459 or 13.224.
+- 'Unitrust: check 20 Pa.C.S. Chapter 81 for a cemetery-trust unitrust option.'
+- 'pa-pn-cemetery-merchandise: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
+- 'pa-pn-cemetery-services: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
+- 'pa-pn-report-merchandise-trust-orphans-court: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP
+  403)'
+- 'pa-pn-penalty-1: source not readable in the 2026-12-15 sweep (palegis.us returned HTTP 403)'
 notes: null

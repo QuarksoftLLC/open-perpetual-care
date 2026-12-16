@@ -98,8 +98,8 @@
       "rule_id": "ky-grave",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,14 +114,15 @@
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $20.00 = $20.00) = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-grave@base",
+       "rule": "ky-grave@2014-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
        "statutes": [
         "KRS 367.952",
         "KRS 367.946 (registration and annual report)",
         "KRS 367.991 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -135,8 +136,8 @@
       "rule_id": "ky-mausoleum-crypt",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,14 +152,15 @@
        },
        "math": "greater of (5% x $12,000.00 = $600.00, minimum $50.00 = $50.00) = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-mausoleum-crypt@base",
+       "rule": "ky-mausoleum-crypt@2014-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
        "statutes": [
         "KRS 367.952",
         "KRS 367.946 (registration and annual report)",
         "KRS 367.991 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -172,8 +174,8 @@
       "rule_id": "ky-niche",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,14 +190,15 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $15.00 = $15.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-niche@base",
+       "rule": "ky-niche@2014-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
        "statutes": [
         "KRS 367.952",
         "KRS 367.946 (registration and annual report)",
         "KRS 367.991 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -222,8 +225,8 @@
       "rule_id": "ky-pn-all",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -238,7 +241,7 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-pn-all@base",
+       "rule": "ky-pn-all@2026-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554",
        "statutes": [
         "KRS 367.934",
@@ -247,7 +250,8 @@
         "KRS 367.954 (cemetery merchandise)",
         "KRS 367.940 (agent license and annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -261,8 +265,8 @@
       "rule_id": "ky-pn-all",
       "status": "on_time",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -277,7 +281,7 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-pn-all@base",
+       "rule": "ky-pn-all@2026-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554",
        "statutes": [
         "KRS 367.934",
@@ -286,7 +290,8 @@
         "KRS 367.954 (cemetery merchandise)",
         "KRS 367.940 (agent license and annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -300,8 +305,8 @@
       "rule_id": "ky-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -316,7 +321,7 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-pn-all@base",
+       "rule": "ky-pn-all@2026-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554",
        "statutes": [
         "KRS 367.934",
@@ -325,7 +330,8 @@
         "KRS 367.954 (cemetery merchandise)",
         "KRS 367.940 (agent license and annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -339,8 +345,8 @@
       "rule_id": "ky-pn-all",
       "status": "pending",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.934 (applies to contracts on or after that date) \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2026-07-15",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -355,7 +361,7 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-pn-all@base",
+       "rule": "ky-pn-all@2026-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57554",
        "statutes": [
         "KRS 367.934",
@@ -364,7 +370,8 @@
         "KRS 367.954 (cemetery merchandise)",
         "KRS 367.940 (agent license and annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -374,7 +381,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before the current text of some rules took effect, and we don't have the earlier version. The amounts use the current rule."
+    ]
    },
    "reports": [
     {
@@ -385,7 +394,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual registrant report to the Attorney General",
-     "rule": "ky-pc-report-annual-registrant-report-to-the-attorney@base",
+     "rule": "ky-pc-report-annual-registrant-report-to-the-attorney@1992-07-14",
      "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35120",
      "status": "check",
      "verified": true
@@ -398,7 +407,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual agent report to the Attorney General",
-     "rule": "ky-pn-report-annual-agent-report-to-the-attorney-gene@base",
+     "rule": "ky-pn-report-annual-agent-report-to-the-attorney-gene@1992-07-14",
      "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35117",
      "status": "check",
      "verified": true
@@ -447,8 +456,8 @@
       "rule_id": "ky-mausoleum-crypt",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-02-10",
        "inputs": {
@@ -463,14 +472,15 @@
        },
        "math": "greater of (5% x $10,000.00 = $500.00, minimum $50.00 = $50.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-mausoleum-crypt@base",
+       "rule": "ky-mausoleum-crypt@2014-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
        "statutes": [
         "KRS 367.952",
         "KRS 367.946 (registration and annual report)",
         "KRS 367.991 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -484,8 +494,8 @@
       "rule_id": "ky-underground-crypt",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default crypt rule.",
-       "effective_from": null,
+       "change_note": "Fixed after independent review 2026-12-14. Variant 'underground' so it no longer stacks with the default crypt rule. 2026-12-15: effective_from from the KRS 367.952 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2014-07-15",
        "effective_to": null,
        "evaluated_on": "2026-02-10",
        "inputs": {
@@ -500,14 +510,15 @@
        },
        "math": "greater of (5% x $10,000.00 = $500.00, minimum $25.00 = $25.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-underground-crypt@base",
+       "rule": "ky-underground-crypt@2014-07-15",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43162",
        "statutes": [
         "KRS 367.952",
         "KRS 367.946 (registration and annual report)",
         "KRS 367.991 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -531,8 +542,8 @@
       "rule_id": "ky-pn-cemetery-merchandise",
       "status": "overdue",
       "trace": {
-       "change_note": "Fixed after independent review 2026-12-14. Own deadline, six months from contract.",
-       "effective_from": null,
+       "change_note": "Fixed after independent review 2026-12-14. Own deadline, six months from contract. 2026-12-15: effective_from from the KRS 367.954 \"Effective\" line on apps.legislature.ky.gov. Swept 2026-12-15: PASS.",
+       "effective_from": "2024-04-05",
        "effective_to": null,
        "evaluated_on": "2026-02-10",
        "inputs": {
@@ -547,7 +558,7 @@
        },
        "math": "40% x $2,000.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ky-pn-cemetery-merchandise@base",
+       "rule": "ky-pn-cemetery-merchandise@2024-04-05",
        "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54565",
        "statutes": [
         "KRS 367.934",
@@ -556,7 +567,8 @@
         "KRS 367.954 (cemetery merchandise)",
         "KRS 367.940 (agent license and annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }

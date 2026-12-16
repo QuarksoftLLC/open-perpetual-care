@@ -1,10 +1,10 @@
 state: NC
 name: North Carolina
-last_reviewed: '2026-12-14'
-summary: Licensed cemeteries keep a care and maintenance trust; perpetual care may be advertised only if at least
-  the greater of $100 or 10% per grave, niche or crypt is deposited, by the end of the month after final payment.
-  Preneed funeral funds go to trust within 5 business days, with up to 10% retained. Cemetery preneed merchandise
-  and services trust 60%.
+last_reviewed: '2026-12-15'
+summary: Licensed cemeteries keep a care and maintenance trust; perpetual care may be advertised only if at least the
+  greater of $100 or 10% per grave, niche or crypt is deposited, by the end of the month after final payment. Preneed
+  funeral funds go to trust within 5 business days, with up to 10% retained. Cemetery preneed merchandise and services
+  trust 60%.
 perpetual_care:
   status: required
   program_name: Care and maintenance trust fund
@@ -32,7 +32,12 @@ perpetual_care:
   - Cemeteries owned and operated by governmental agencies or churches
   - Fraternal cemeteries operated at least 50 years before 1975-09-01
   - Article 13D preneed licensees for licensed activity
-  minimum_fund: null
+  minimum_fund:
+    amount: 50000
+    text: New cemetery license applicants establish a care and maintenance trust with an initial deposit of at least $50,000
+      (G.S. 65-55(c)(2)).
+    verified: true
+    source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_65/Article_9.html
   deposits:
   - id: nc-grave
     item: ground
@@ -47,6 +52,8 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nc-niche
     item: niche
     fund: null
@@ -60,6 +67,8 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: nc-crypt
     item: crypt
     fund: null
@@ -73,15 +82,19 @@ perpetual_care:
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-63.html
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
-    text: By the last day of the month after the month final payment is received; full amount within four years
-      of the contract.
+    text: By the last day of the month after the month final payment is received; full amount within four years of the
+      contract.
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-64.html
     id: nc-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Corpus may not be withdrawn without written Commission consent. Converting cemeteries deposit the greater
     of $50 per sold space or $50,000.
   income: Fees and expenses paid from net income, not corpus; cemetery pays any shortfall.
@@ -100,6 +113,8 @@ perpetual_care:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-65.html
     id: nc-pc-report-trustee-financial-report-to-the-commissi
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Cemetery care and maintenance work report
     due:
       kind: days_after_fiscal_year_end
@@ -112,7 +127,11 @@ perpetual_care:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-62.html
     id: nc-pc-report-cemetery-care-and-maintenance-work-repor
     retrieved: '2026-12-14'
-  audit_thresholds: null
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  audit_thresholds: No dollar threshold. Trust records kept by a non-bank trustee are audited annually by an independent
+    CPA within 90 days after fiscal year end; Commission may examine records and charge for special audits (G.S. 65-60.1(c),
+    65-53(6)).
   penalties:
   - text: Late deposit fee of $1 per day per grave space, niche or crypt sold.
     per_day: 1
@@ -120,15 +139,26 @@ perpetual_care:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-64.html
     id: nc-pc-penalty-1
     retrieved: '2026-12-14'
-  - text: Violation is a Class 1 misdemeanor; each missed deposit is a separate offense; delinquent deposits of
-      $20,000 or more are a Class I felony.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  - text: Violation is a Class 1 misdemeanor; each missed deposit is a separate offense; delinquent deposits of $20,000
+      or more are a Class I felony.
     per_day: null
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-71.html
     id: nc-pc-penalty-2
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: G.S. 65-63 frames the amount as the minimum for advertising perpetual care.
+  confirmed_none:
+    unitrust:
+      text: Article 9 has no unitrust or percentage distribution rule; fees and expenses come from net income, never corpus
+        (G.S. 65-64(a)).
+      source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_65/Article_9.html
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral trust (Article 13D)
@@ -145,18 +175,20 @@ preneed:
   - cite: G.S. 65-66
     url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-66.html
     verified: true
-  applies_to: Preneed licensees (funeral). Cemetery preneed merchandise and services fall under G.S. 65-66 and the
-    Cemetery Commission.
+  applies_to: Preneed licensees (funeral). Cemetery preneed merchandise and services fall under G.S. 65-66 and the Cemetery
+    Commission.
   trust_rules:
   - line: all
     percent: 90
     wholesale_multiple: null
-    description: All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written
-      disclosure, so at least 90% is trusted.
+    description: All trust-funded preneed funeral payments go to trust; licensee may retain up to 10% with written disclosure,
+      so at least 90% is trusted.
     verified: true
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html
     id: nc-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_merchandise
     percent: 60
     wholesale_multiple: null
@@ -165,6 +197,8 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-66.html
     id: nc-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_services
     percent: 60
     wholesale_multiple: null
@@ -173,6 +207,8 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-66.html
     id: nc-pn-cemetery-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
@@ -181,10 +217,14 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html
     id: nc-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 10% of payments, disclosed in writing in advance.
   holders: Insured account at a financial institution, in trust, in the licensee's name as trustee.
   income: Interest and accretions stay with principal; taxes and fiduciary return costs may be charged.
-  cancellation: null
+  cancellation: 'Revocable trust contract: purchaser gets the full trust balance within 30 days of written request; licensee
+    may keep its disclosed retention of up to 10%. Irrevocable contracts are revoked only by court order or limited Board
+    order (G.S. 90-210.65, 90-210.61(a)(2)).'
   insurance_funding_allowed: true
   reports:
   - name: Preneed licensee annual report to the Board
@@ -199,8 +239,40 @@ preneed:
     source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.68.html
     id: nc-pn-report-preneed-licensee-annual-report-to-the-bo
     retrieved: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  audit_thresholds: No CPA audit or dollar threshold; the Board audits and inspects preneed trusts and records, and licensees
+    file an annual report by March 31 (G.S. 90-210.68, 90-210.70(d)).
+  penalties:
+  - text: Embezzling or misusing preneed funds is a Class C felony at $100,000 or more, otherwise Class H; each act a
+      separate offense.
+    per_day: null
+    verified: true
+    source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
+    id: nc-pn-penalty-embezzlement
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from G.S. 90-210.70(a), official ncleg.gov Article 13D text. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - text: Other willful violations of Article 13D are a Class 1 misdemeanor, each a separate offense.
+    per_day: null
+    verified: true
+    source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
+    id: nc-pn-penalty-misdemeanor
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from G.S. 90-210.70(b), ncleg.gov. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - text: Board may revoke or refuse a license, impose probation, and accept a compromise or probation penalty of up to
+      $5,000.
+    per_day: null
+    verified: true
+    source: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
+    id: nc-pn-penalty-board
+    retrieved: '2026-12-15'
+    change_note: 'Added 2026-12-15 from G.S. 90-210.69(c), ncleg.gov. Swept 2026-12-15: PASS.'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   verified: true
   notes: null
 sources_checked:
@@ -214,8 +286,8 @@ sources_checked:
 - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_65/GS_65-71.html
 - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.61.html
 - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-210.68.html
+- https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_65/Article_9.html
+- https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_90/Article_13D.html
 unverified_items:
 - Whether a deposit beyond the 65-63 advertising minimum is required of non-advertising cemeteries.
-- Preneed funeral penalties.
-- Revocable contract refund terms.
 notes: null

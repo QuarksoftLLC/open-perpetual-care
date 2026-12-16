@@ -1,9 +1,9 @@
 state: VT
 name: Vermont
 last_reviewed: '2026-12-14'
-summary: Cemetery associations formed after June 1, 1933 put at least 20% of each lot sale into a perpetual care
-  fund. Community mausoleums add $100 per crypt and 10% of rooms and niches. Prepaid funeral money goes to escrow
-  at a federally insured depository, backed by a $6 per funeral Funeral Services Trust Account.
+summary: Cemetery associations formed after June 1, 1933 put at least 20% of each lot sale into a perpetual care fund.
+  Community mausoleums add $100 per crypt and 10% of rooms and niches. Prepaid funeral money goes to escrow at a federally
+  insured depository, backed by a $6 per funeral Funeral Services Trust Account.
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -14,6 +14,9 @@ perpetual_care:
     verified: true
   - cite: 18 V.S.A. Section 5578
     url: https://legislature.vermont.gov/statutes/section/18/121/05578
+    verified: true
+  - cite: 18 V.S.A. chapter 121 (5308, 5309, 5434, 5438, 5579)
+    url: https://legislature.vermont.gov/statutes/fullchapter/18/121
     verified: true
   applies_to: Cemetery associations established after June 1, 1933, and community mausoleums and columbaria.
   exemptions:
@@ -28,6 +31,11 @@ perpetual_care:
     verified: true
     source: https://legislature.vermont.gov/statutes/section/18/121/05436
     retrieved: '2026-12-14'
+    effective_from: '2023-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: 'Start date from 18 V.S.A. 5436 history: amended 2021, No. 169 (Adj. Sess.), 17, eff. Jan. 1, 2023 (official
+      site). Swept 2026-12-15: PASS.'
+    prior_version: unknown
   - id: vt-crypt
     item: crypt
     description: Not less than $100 from each community mausoleum crypt sale.
@@ -35,6 +43,8 @@ perpetual_care:
     verified: true
     source: https://legislature.vermont.gov/statutes/section/18/121/05578
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: vt-niche
     item: niche
     description: 10% of the sale price of each niche.
@@ -43,6 +53,8 @@ perpetual_care:
     verified: true
     source: https://legislature.vermont.gov/statutes/section/18/121/05578
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: vt-room
     item: other
     description: 10% of proceeds of each mausoleum room sale.
@@ -51,55 +63,140 @@ perpetual_care:
     verified: true
     source: https://legislature.vermont.gov/statutes/section/18/121/05578
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
-    text: Deposit from initial sale proceeds. Installments pay the same share of each payment. No day count found.
-    verified: false
-    source: null
+    text: No day count. The 20% comes out of the initial proceeds of each lot sale (18 V.S.A. 5436). For community mausoleum
+      crypts, rooms and niches, each partial payment pays its proportional share (5578).
+    verified: true
+    source: https://legislature.vermont.gov/statutes/fullchapter/18/121
     id: vt-pc-deposit-deadline
     retrieved: '2026-12-14'
-  principal: null
-  income: null
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 18 V.S.A. ch. 121 on legislature.vermont.gov; no deadline in days. Swept 2026-12-15: fixed: partial-payment
+      rule was attached to lot sales; 5578 covers only mausoleum crypts, rooms and niches.'
+  principal: Principal is kept and invested in listed safe instruments (up to 35% stocks); only income is spent on care
+    (18 V.S.A. 5306, 5309, 5437).
+  income: Income goes to care of graves, grounds and monuments as the trust directs (18 V.S.A. 5306, 5435).
   unitrust: null
-  trustee: null
-  reports: []
+  trustee: Held in a state or national bank, or by the association treasurer as custodian under a bond approved by the
+    Probate Division. Kept separate from other funds (18 V.S.A. 5308, 5438).
+  reports:
+  - name: Annual perpetual care fund report at the annual meeting
+    due:
+      kind: other
+      text: At each annual meeting, countersigned by the president. Copies to the town clerk and the Probate Division.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+    id: vt-pc-report-annual-meeting
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Added from 18 V.S.A. 5438(b), official site. Swept 2026-12-15: PASS.'
   audit_thresholds: null
-  penalties: []
-  verified: false
-  notes: Separate accounts required (18 V.S.A. 5438), not fetched.
+  penalties:
+  - text: 'Operating as a cemetery association without authority or evading the lot-sale rules: fine $1,000 to $10,000
+      (18 V.S.A. 5434).'
+    per_day: null
+    verified: true
+    source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+    id: vt-pc-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: '2023-01-01'
+    verified_as_of: '2026-12-15'
+    change_note: '18 V.S.A. 5434, amended 2021 No. 169 (Adj. Sess.) 15, eff. Jan. 1, 2023, official site. Swept 2026-12-15:
+      PASS.'
+    prior_version: unknown
+  - text: 'Violating the community mausoleum sections (5571 to 5578): fine $100 to $500, 10 days to 3 months jail, or
+      both, per offense (18 V.S.A. 5579).'
+    per_day: null
+    verified: true
+    source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+    id: vt-pc-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 18 V.S.A. 5579, official site. Swept 2026-12-15: PASS.'
+  verified: true
+  notes: Statutes read on legislature.vermont.gov, 18 V.S.A. chapter 121.
+  confirmed_none:
+    regulator:
+      text: No state agency oversees perpetual care funds. The Probate Division approves treasurer bonds and gets report
+        copies (18 V.S.A. 5308, 5438).
+      source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+      verified: true
+      retrieved: '2026-12-15'
+    audit_thresholds:
+      text: No independent audit for associations. Town cemetery accounts are audited by town auditors (18 V.S.A. 5380).
+      source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+      verified: true
+      retrieved: '2026-12-15'
+    minimum_fund:
+      text: No opening minimum fund in chapter 121; only the per-sale percentages.
+      source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+      verified: true
+      retrieved: '2026-12-15'
+    unitrust:
+      text: No unitrust option in chapter 121.
+      source: https://legislature.vermont.gov/statutes/fullchapter/18/121
+      verified: true
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prepaid funeral contracts (26 V.S.A. chapter 21)
   regulator:
-    name: Vermont Secretary of State, Office of Professional Regulation
-    url: null
+    name: Vermont Secretary of State, Office of Professional Regulation (Director)
+    url: https://sos.vermont.gov/funeral-service/
   statutes:
   - cite: 26 V.S.A. Section 1272
     url: https://legislature.vermont.gov/statutes/section/26/021/01272
     verified: true
+  - cite: 26 V.S.A. 1271 to 1277; 04-030-110 Rules of the Board of Funeral Service
+    url: https://legislature.vermont.gov/statutes/fullchapter/26/021
+    verified: true
   applies_to: Funeral directors and establishments selling prepaid funeral arrangements.
   trust_rules:
   - line: all
-    percent: null
-    description: Prepaid funds held in escrow at a federally insured depository. Percentage set by rule, not found.
-    verified: false
-    source: https://legislature.vermont.gov/statutes/section/26/021/01272
+    percent: 100
+    description: Every payment goes into the escrow account (100%). The funeral director may keep only a transaction fee
+      up to 5% on revocation.
+    verified: true
+    source: https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X
     id: vt-pn-all
     retrieved: '2026-12-14'
+    effective_from: '2003-08-15'
+    verified_as_of: '2026-12-15'
+    change_note: 'Board of Funeral Service Rule 6.2(B), Cornell LII reprint; rules last amended eff. Aug. 15, 2003 (Rule
+      Log 03-24). Was percent null. Swept 2026-12-15: PASS.'
+    prior_version: unknown
   deposit_deadline:
-    kind: other
-    days: null
-    text: Director's rules govern timely escrow. Not confirmed.
-    verified: false
-    source: null
+    kind: business_days_after_receipt
+    days: 10
+    text: Escrow account opened within 10 business days of the first payment; each later payment deposited within 10 business
+      days (Rule 6.2(B)).
+    verified: true
+    source: https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X
     id: vt-pn-deposit-deadline
-    retrieved: '2026-12-14'
-  seller_retention: null
-  holders: Federally insured depository institution.
-  income: Reasonable admin costs, taxes and bank fees may come out of escrow income.
-  cancellation: null
-  insurance_funding_allowed: null
+    retrieved: '2026-12-15'
+    effective_from: '2003-08-15'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rule 6.2(B), Cornell LII reprint; rules amended eff. Aug. 15, 2003. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  seller_retention: Transaction fee up to 5% of the total on revocation (Rule 6.1(B)). Up to 5% on transfer or buyer default
+    (26 V.S.A. 1274).
+  holders: Federally insured depository, or a Vermont-chartered insurance or trust company; others need approval and a
+    bond. Trustee is the funeral director, buyer or a trust company (26 V.S.A. 1272; Rules 6.2, 6.3, 6.5).
+  income: Earnings stay in the account and are refunded with principal. Admin costs capped at the lesser of 2% of the
+    account or half of last year's earnings (Rule 6.5(C)).
+  cancellation: Buyer may revoke until midnight of the third day after signing. Revocable contracts refund all payments
+    plus earnings less a fee up to 5%. If no escrow notice within 20 business days, buyer may cancel any time with no
+    fees (Rules 6.1, 6.5(F)).
+  insurance_funding_allowed: true
   reports:
   - name: Annual account information to the buyer
     due:
@@ -111,16 +208,44 @@ preneed:
     source: https://legislature.vermont.gov/statutes/section/26/021/01272
     id: vt-pn-report-annual-account-information-to-the-buyer
     retrieved: '2026-12-14'
-  audit_thresholds: null
-  penalties: []
-  verified: false
+    effective_from: '2025-07-01'
+    verified_as_of: '2026-12-14'
+    change_note: '26 V.S.A. 1272 last amended 2025, No. 58, 10, eff. July 1, 2025 (official site). Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  audit_thresholds: No routine audit or threshold. The Director may order an audit when an investigation finds financial
+    discrepancies; records open to inspection (26 V.S.A. 1272(9); Rules 3.8, 6.7).
+  penalties:
+  - text: Failing to comply with rules adopted by the Director (Office of Professional Regulation) relating to funeral
+      goods and services is unprofessional conduct (26 V.S.A. 1257(b)(3); 1257(b) also includes conduct in 3 V.S.A. 129a).
+    per_day: null
+    verified: true
+    source: https://legislature.vermont.gov/statutes/fullchapter/26/021
+    id: vt-pn-penalty-1
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: 'Read 26 V.S.A. 1257, official site. Swept 2026-12-15: fixed: removed "subject to OPR discipline" claim,
+      not in source; cite narrowed to 1257(b)(3).'
+  - text: The establishment owner is liable to the state for all Funeral Services Trust Account money paid out on its
+      defaulted contracts (Rule 7.4).
+    per_day: null
+    verified: true
+    source: https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X
+    id: vt-pn-penalty-2
+    retrieved: '2026-12-15'
+    effective_from: '2003-08-15'
+    verified_as_of: '2026-12-15'
+    change_note: 'Rule 7.4, Cornell LII reprint. Swept 2026-12-15: PASS.'
+    prior_version: unknown
+  verified: true
   notes: $6 per funeral fee funds the Funeral Services Trust Account, waived when it holds $200,000 or more.
 sources_checked:
 - https://legislature.vermont.gov/statutes/section/18/121/05436
 - https://legislature.vermont.gov/statutes/section/18/121/05578
 - https://legislature.vermont.gov/statutes/section/26/021/01272
+- https://legislature.vermont.gov/statutes/fullchapter/18/121
+- https://legislature.vermont.gov/statutes/fullchapter/26/021
+- https://www.law.cornell.edu/regulations/vermont/04-110-Code-Vt-R-04-030-110-X
 unverified_items:
-- Perpetual care regulator, deadline, reports and penalties.
-- Prepaid escrow percentage and deadline under OPR rules.
-- Prepaid funeral regulator URL.
-- 'Vermont Secretary of State, Office of Professional Regulation: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- Regulator URL https://sos.vermont.gov/funeral-service/ not fetched (OPR page has links only).
+- OPR rules on Cornell LII date from 2003; check whether OPR has since replaced them.

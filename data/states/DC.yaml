@@ -1,9 +1,9 @@
 state: DC
 name: District of Columbia
-last_reviewed: '2026-12-14'
-summary: No perpetual care trust deposit rule was found in DC Code Title 43. Cemetery associations must spend lot
-  sale proceeds on the burial ground and may hold lot care trusts. Pre-need funeral contracts are governed by 17
-  DCMR 3117, but the trust percentage and deadline could not be read.
+last_reviewed: '2026-12-15'
+summary: No perpetual care trust deposit rule was found in DC Code Title 43. Cemetery associations must spend lot sale
+  proceeds on the burial ground and may hold lot care trusts. Pre-need funeral contracts are governed by 17 DCMR 3117,
+  but the trust percentage and deadline could not be read.
 perpetual_care:
   status: none
   program_name: null
@@ -42,20 +42,77 @@ preneed:
   - cite: DC Code 3-420 (rules authority, Funeral Services Regulatory Act of 1984)
     url: https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/3/sections/3-420.xml
     verified: true
+  - cite: DC Code 3-417 (penalties, Funeral Services Regulatory Act)
+    url: https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/3/sections/3-417.xml
+    verified: true
   applies_to: Funeral services establishments.
-  trust_rules: []
-  deposit_deadline: null
+  trust_rules:
+  - id: dc-pn-escrow
+    line: all
+    percent: null
+    description: Pre-need money held in an escrow account, one per contract or a common account, at a federally insured
+      institution (17 DCMR 3117.9). Percentage not confirmed.
+    verified: false
+    source: https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: null
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
+  deposit_deadline:
+    id: dc-pn-deposit-deadline
+    kind: days_after_receipt
+    days: 10
+    text: Reportedly deposited in an interest-bearing, federally insured escrow account within 10 days of receipt (17
+      DCMR 3117). Not confirmed.
+    verified: false
+    source: https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: null
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
   seller_retention: null
-  holders: null
-  income: null
-  cancellation: null
-  insurance_funding_allowed: null
-  reports: []
+  holders: A federally insured bank escrow account in the funeral services establishment name (17 DCMR 3117.9, 3199).
+    Not confirmed.
+  income: Interest on an individual escrow account belongs to the purchaser (17 DCMR 3117.11). Not confirmed.
+  cancellation: On sale of the establishment, purchasers may continue the contract or get a refund (17 DCMR 3117.6). General
+    refund terms not read.
+  insurance_funding_allowed: true
+  reports:
+  - id: dc-pn-report-contract-list
+    name: Chronological list of pre-need contracts, given to the Board on request; contract list with bank records on
+      sale of the establishment
+    due:
+      kind: other
+      text: On Board request, and on sale or transfer of the establishment (17 DCMR 3117). Not confirmed.
+    verified: false
+    source: https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-3117
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: null
+    change_note: 'Lead from web search snippets of a 17 DCMR 3117 reprint; rule text not read. Swept 2026-12-15: not readable,
+      values unchanged.'
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - id: dc-pn-penalty-criminal
+    text: 'Violating the Funeral Services Regulatory Act or its rules: fine $300 to $1,000 and/or up to 90 days; each
+      act a separate offense; civil fines as an alternative sanction (DC Code 3-417).'
+    per_day: null
+    verified: true
+    source: https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/3/sections/3-417.xml
+    retrieved: '2026-12-15'
+    effective_from: '1985-10-05'
+    verified_as_of: '2026-12-15'
+    change_note: 'Read DC Code 3-417 on the DC Council law-xml publication; last amended by D.C. Law 6-42, dated Oct.
+      5, 1985 in the history line. Swept 2026-12-15: fixed: removed the 17 DCMR 3117 and DC Code 3-408 license-discipline
+      claims (not in 3-417); added separate-offense line from 3-417.'
+    prior_version: unknown
   verified: false
-  notes: The rule text on DCRegs sits behind a form postback and was not read. Search snippets say the buyer can
-    permit funds to move into insurance or a trust account. Treat that as a lead only.
+  notes: 17 DCMR 3117 (effective 2012-05-11, 59 DCR 4766) text sits behind DCRegs form postbacks; casetext reprint is
+    gone (HTTP 410). Escrow, deadline, holder, income and refund lines are leads from search snippets of a reprint. With
+    the buyer written permission funds may reportedly move to insurance or a trust account (3117.10(a)). The DC Code (Title
+    3 Ch. 4) has no pre-need trust section.
 sources_checked:
 - https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/43/sections/43-106.xml
 - https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/43/sections/43-113.xml
@@ -65,8 +122,20 @@ sources_checked:
 - https://code.dccouncil.gov/us/dc/council/code/sections/43-106
 - https://code.dccouncil.gov/us/dc/council/code/sections/43-113
 - https://code.dccouncil.gov/us/dc/council/code/titles/3/chapters/4
+- https://raw.githubusercontent.com/DCCouncil/law-xml/main/us/dc/council/code/titles/3/sections/3-417.xml
+- https://code.dccouncil.gov/us/dc/council/code/titles/3/chapters/4
+- https://dcregs.dc.gov/Common/NoticeDetail.aspx?NoticeId=N0023203
 unverified_items:
 - Whether DC has any perpetual care trust requirement outside Title 43 Chapter 1.
-- Pre-need trust or escrow percentage, deadline and holder under 17 DCMR 3117.
-- Pre-need reporting and penalties.
+- 'dc-pn-escrow: source not available (17 DCMR 3117 text only via DCRegs form postback; casetext returned 410, 2026-12-15).'
+- 'dc-pn-deposit-deadline: source not available (same; 10-day figure is a search-snippet lead).'
+- 'dc-pn-report-contract-list: source not available (same).'
+- Pre-need seller retention, audit requirements, and confirmation of holders, income, refund and insurance-funding lines
+  once 17 DCMR 3117 text is readable.
+- 'dc-pn-escrow: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule text opens
+  only through a form postback)'
+- 'dc-pn-deposit-deadline: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule text
+  opens only through a form postback)'
+- 'dc-pn-report-contract-list: source not readable in the 2026-12-15 sweep (DCRegs section page lists notices only; rule
+  text opens only through a form postback)'
 notes: Statute sources are the DC Council's official open-data publication of the DC Code (law-xml on GitHub).

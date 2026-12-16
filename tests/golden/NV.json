@@ -78,12 +78,14 @@
     "Deposit: 20% of the cost of each privately built mausoleum crypt.",
     "Deposit: 12 cents per square inch of top face for markers and monument foundations.",
     "Deposit timing: No later than 30 days after the end of the month in which final payment is received.",
-    "File: Annual financial statement to the Administrator, Annually on the prescribed form with a $10 fee. Due date not captured.",
+    "File: Annual financial statement to the Administrator, Annually on the Administrator's form with a $10 fee (NRS 452.160(3)). The statute sets no due date.",
     "Penalty: Certificate of authority may be revoked after 10 days notice if the annual statement is not received.",
-    "Pre-need (some rules unverified): regulator is Commissioner of Insurance, Nevada Division of Insurance.",
-    "Trust: Price less sales commission (capped at 25%) is deposited. Trust must hold 125% of trust liabilities.",
+    "Pre-need: regulator is Commissioner of Insurance, Nevada Division of Insurance.",
+    "Trust: Funeral: all payments less sales commission (max 25%, NRS 689.305) go to trust within 15 days after month end (689.315), so at least 75%. Trust must hold 125% of trust liabilities (689.325).",
+    "Trust: Cemetery burial merchandise and services: payments less sales commission (max 40%, NRS 689.555) go to trust (689.560), so at least 60%.",
     "Deposit timing: Within 15 days after the end of the month in which payment was received, after deducting commission.",
     "File: Quarterly trust financial statement, Within 15 days after the first day of each calendar quarter, with a $10 fee.",
+    "Penalty: Certificate of authority or permit may be revoked after 10 days notice if the quarterly trust statement is not received (NRS 689.325(5), 689.565(5)); other violations are a misdemeanor (689.730).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -99,7 +101,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,7 +116,7 @@
        },
        "math": "$5.00/sq ft x 200 sq ft = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-grave@base",
+       "rule": "nv-grave@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -122,7 +124,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -137,7 +140,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,7 +155,7 @@
        },
        "math": "$125.00 flat = $125.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-crypt@base",
+       "rule": "nv-crypt@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -160,7 +163,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -175,7 +179,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -190,7 +194,7 @@
        },
        "math": "$40.00 flat = $40.00, x 2 units = $80.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-niche@base",
+       "rule": "nv-niche@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -198,7 +202,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -210,14 +215,15 @@
     },
     "warnings": [
      "S4: no NV deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NV: no per-interment deposit rule in the dataset."
+     "NV: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
     "lines": [
      {
       "amount": "4500.00",
-      "basis": "Price less sales commission (capped at 25%) is deposited. Trust must hold 125% of trust liabilities.",
+      "basis": "Funeral: all payments less sales commission (max 25%, NRS 689.305) go to trust within 15 days after month end (689.315), so at least 75%. Trust must hold 125% of trust liabilities (689.325).",
       "due": "2026-06-15",
       "fund": "Pre-need trust",
       "note": "",
@@ -225,8 +231,8 @@
       "rule_id": "nv-pn-services",
       "status": "overdue",
       "trace": {
-       "change_note": null,
-       "effective_from": null,
+       "change_note": "Pass 2: read NRS 689.305, 689.315, 689.325 on leg.state.nv.us (official). Swept 2026-12-15: PASS.",
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -240,16 +246,17 @@
         "wholesale_cost": null
        },
        "math": "75% x $6,000.00 = $4,500.00",
-       "retrieved": "2026-12-14",
-       "rule": "nv-pn-services@base",
+       "retrieved": "2026-12-15",
+       "rule": "nv-pn-services@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-689.html",
        "statutes": [
         "NRS 689.305 to 689.325 (funeral)",
-        "NRS 689.560 to 689.565 (cemetery)"
+        "NRS 689.450 to 689.595 (cemetery)"
        ],
-       "verified": false
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
-      "verified": false
+      "verified": true
      }
     ],
     "state": "NV",
@@ -261,19 +268,19 @@
      "P2: no NV trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no NV trust rule in effect on 2026-06-25 for line 'cash_advance'.",
      "P4: no NV trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
     {
      "days_late": 0,
      "due": null,
-     "due_text": "Annually on the prescribed form with a $10 fee. Due date not captured.",
+     "due_text": "Annually on the Administrator's form with a $10 fee (NRS 452.160(3)). The statute sets no due date.",
      "form_url": null,
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual financial statement to the Administrator",
-     "rule": "nv-pc-report-annual-financial-statement-to-the-admini@base",
+     "rule": "nv-pc-report-annual-financial-statement-to-the-admini@unknown",
      "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
      "status": "check",
      "verified": true
@@ -286,7 +293,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Quarterly trust financial statement",
-     "rule": "nv-pn-report-quarterly-trust-financial-statement@base",
+     "rule": "nv-pn-report-quarterly-trust-financial-statement@unknown",
      "source": "https://www.leg.state.nv.us/nrs/nrs-689.html",
      "status": "check",
      "verified": true

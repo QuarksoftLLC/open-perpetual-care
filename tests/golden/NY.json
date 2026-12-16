@@ -76,7 +76,7 @@
     "Deposit timing: At the time of sale for lot proceeds. At the time payment is received for the $35 interment deposit. No day count is given.",
     "File: Annual report to the Cemetery Board (N-PCL 1508), On or before March 15 for calendar-year filers (N-PCL 1508). Non-calendar fiscal years: 75 days after year end. (for FYE 2025-12-31: 2026-03-15) CPA: CPA audit required when financial assets are $10M or more, annual receipts $1M or more, or no full body burial is offered.",
     "Penalty: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.",
-    "Pre-need (some rules unverified): regulator is NY Department of Health, Bureau of Funeral Directing.",
+    "Pre-need: regulator is NY Department of Health (Commissioner), funeral directing under Public Health Law Art. 34.",
     "Trust: 100% of all money paid for undelivered goods and services, no commingling.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Annual CPA audit of pre-need funds, Within 120 days after year end, by a NY-licensed CPA. (for FYE 2025-12-31: 2026-04-30) CPA: Required every year.",
@@ -96,7 +96,7 @@
       "status": "n/a",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Statute ties it to lot, plot or part sales, not every sale.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,14 +111,15 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-lot-pmf@base",
+       "rule": "ny-lot-pmf@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
         "N-PCL Article 15, Section 1507",
         "N-PCL Section 1508 (annual reports)",
         "N-PCL Section 1503 (application of article)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -133,7 +134,7 @@
       "status": "n/a",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Statute ties it to lot, plot or part sales, not every sale.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -148,14 +149,15 @@
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-lot-current@base",
+       "rule": "ny-lot-current@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
         "N-PCL Article 15, Section 1507",
         "N-PCL Section 1508 (annual reports)",
         "N-PCL Section 1503 (application of article)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -170,7 +172,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-30",
        "inputs": {
@@ -179,14 +181,15 @@
        },
        "math": "$35.00 flat = $35.00, x 25 interments = $875.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-interment@base",
+       "rule": "ny-interment@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
         "N-PCL Article 15, Section 1507",
         "N-PCL Section 1508 (annual reports)",
         "N-PCL Section 1503 (application of article)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -200,7 +203,8 @@
     "warnings": [
      "S2: no NY deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no NY deposit rule in effect on 2026-06-15 for item 'niche'.",
-     "S4: no NY deposit rule in effect on 2026-06-01 for item 'scattering'."
+     "S4: no NY deposit rule in effect on 2026-06-01 for item 'scattering'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -216,7 +220,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -231,12 +235,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-pn-all@base",
+       "rule": "ny-pn-all@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
-        "General Business Law Section 453"
+        "General Business Law Section 453",
+        "Public Health Law 3440 ff. (Art. 34, practice of funeral directing)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -251,7 +257,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -266,12 +272,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-pn-all@base",
+       "rule": "ny-pn-all@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
-        "General Business Law Section 453"
+        "General Business Law Section 453",
+        "Public Health Law 3440 ff. (Art. 34, practice of funeral directing)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -286,7 +294,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -301,12 +309,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-pn-all@base",
+       "rule": "ny-pn-all@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
-        "General Business Law Section 453"
+        "General Business Law Section 453",
+        "Public Health Law 3440 ff. (Art. 34, practice of funeral directing)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -321,7 +331,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -336,12 +346,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-pn-all@base",
+       "rule": "ny-pn-all@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
        "statutes": [
-        "General Business Law Section 453"
+        "General Business Law Section 453",
+        "Public Health Law 3440 ff. (Art. 34, practice of funeral directing)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -351,7 +363,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -362,7 +376,7 @@
      "penalty_estimate": "10700.00",
      "program": "perpetual_care",
      "report": "Annual report to the Cemetery Board (N-PCL 1508)",
-     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@base",
+     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@unknown",
      "source": "https://dos.ny.gov/division-cemeteries",
      "status": "late",
      "verified": true
@@ -375,7 +389,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual CPA audit of pre-need funds",
-     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@base",
+     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@unknown",
      "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
      "status": "late",
      "verified": true
@@ -400,7 +414,7 @@
     "Deposit timing: At the time of sale for lot proceeds. At the time payment is received for the $35 interment deposit. No day count is given.",
     "File: Annual report to the Cemetery Board (N-PCL 1508), On or before March 15 for calendar-year filers (N-PCL 1508). Non-calendar fiscal years: 75 days after year end. (for FYE 2025-12-31: 2026-03-15) CPA: CPA audit required when financial assets are $10M or more, annual receipts $1M or more, or no full body burial is offered.",
     "Penalty: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.",
-    "Pre-need (some rules unverified): regulator is NY Department of Health, Bureau of Funeral Directing.",
+    "Pre-need: regulator is NY Department of Health (Commissioner), funeral directing under Public Health Law Art. 34.",
     "Trust: 100% of all money paid for undelivered goods and services, no commingling.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Annual CPA audit of pre-need funds, Within 120 days after year end, by a NY-licensed CPA. (for FYE 2025-12-31: 2026-04-30) CPA: Required every year.",
@@ -420,7 +434,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-30",
        "inputs": {
@@ -429,14 +443,15 @@
        },
        "math": "$35.00 flat = $35.00, x 40 interments = $1,400.00",
        "retrieved": "2026-12-14",
-       "rule": "ny-interment@base",
+       "rule": "ny-interment@unknown",
        "source": "https://www.nysenate.gov/legislation/laws/NPC/1507",
        "statutes": [
         "N-PCL Article 15, Section 1507",
         "N-PCL Section 1508 (annual reports)",
         "N-PCL Section 1503 (application of article)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -446,14 +461,18 @@
     "totals": {
      "Permanent Maintenance Fund": "1400.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "preneed": {
     "lines": [],
     "state": "NY",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -464,7 +483,7 @@
      "penalty_estimate": "10700.00",
      "program": "perpetual_care",
      "report": "Annual report to the Cemetery Board (N-PCL 1508)",
-     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@base",
+     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@unknown",
      "source": "https://dos.ny.gov/division-cemeteries",
      "status": "late",
      "verified": true
@@ -477,7 +496,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual CPA audit of pre-need funds",
-     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@base",
+     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@unknown",
      "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
      "status": "late",
      "verified": true
@@ -509,7 +528,7 @@
     "Deposit timing: At the time of sale for lot proceeds. At the time payment is received for the $35 interment deposit. No day count is given.",
     "File: Annual report to the Cemetery Board (N-PCL 1508), On or before March 15 for calendar-year filers (N-PCL 1508). Non-calendar fiscal years: 75 days after year end. (for FYE 2025-12-31: 2026-03-15) CPA: CPA audit required when financial assets are $10M or more, annual receipts $1M or more, or no full body burial is offered.",
     "Penalty: Forfeit $100 for each day a required report is late. The Cemetery Board may extend or waive.",
-    "Pre-need (some rules unverified): regulator is NY Department of Health, Bureau of Funeral Directing.",
+    "Pre-need: regulator is NY Department of Health (Commissioner), funeral directing under Public Health Law Art. 34.",
     "Trust: 100% of all money paid for undelivered goods and services, no commingling.",
     "Deposit timing: Within 10 business days of receipt.",
     "File: Annual CPA audit of pre-need funds, Within 120 days after year end, by a NY-licensed CPA. (for FYE 2025-12-31: 2026-04-30) CPA: Required every year.",
@@ -522,7 +541,8 @@
     "total": "0.00",
     "totals": {},
     "warnings": [
-     "crypt: no NY deposit rule in effect on 2026-05-01 for item 'crypt'."
+     "crypt: no NY deposit rule in effect on 2026-05-01 for item 'crypt'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -530,7 +550,9 @@
     "state": "NY",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -541,7 +563,7 @@
      "penalty_estimate": "10700.00",
      "program": "perpetual_care",
      "report": "Annual report to the Cemetery Board (N-PCL 1508)",
-     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@base",
+     "rule": "ny-pc-report-annual-report-to-the-cemetery-board-n-pc@unknown",
      "source": "https://dos.ny.gov/division-cemeteries",
      "status": "late",
      "verified": true
@@ -554,7 +576,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual CPA audit of pre-need funds",
-     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@base",
+     "rule": "ny-pn-report-annual-cpa-audit-of-pre-need-funds@unknown",
      "source": "https://www.nysenate.gov/legislation/laws/GBS/453",
      "status": "late",
      "verified": true

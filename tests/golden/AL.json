@@ -84,6 +84,8 @@
     "Trust: Memorials: 110% of wholesale cost.",
     "Trust: 100% of amount collected for cash advance items.",
     "Deposit timing: Within 30 days after the end of the month the contract is paid in full. Installment contracts since 2015-01-01 deposit within 30 days after each month once collections pass the non-trust share.",
+    "File: Annual preneed contract activity report with trustee certification (Ala. Code 34-13-192(a)), Annual report of the prior calendar year. The Board page states \"within 90 days of the end of the reporting period... (due April 1st)\" only in its passage on inactive certificate holders. (for FYE 2025-12-31: 2026-04-01)",
+    "Penalty: Fine of $50 per day for failure to file the annual statement, and $50 per day for failure to file the trust statement (Board fees and fines page, citing Regulation 482-3-002).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -99,7 +101,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,13 +116,14 @@
        },
        "math": "15% x $5,000.00 = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "al-grave@base",
+       "rule": "al-grave@unknown",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
         "Ala. Code 34-13-265 to 34-13-277",
         "Ala. Code 34-13-269"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,7 +138,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,13 +153,14 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "al-crypt@base",
+       "rule": "al-crypt@unknown",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
         "Ala. Code 34-13-265 to 34-13-277",
         "Ala. Code 34-13-269"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +175,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,13 +190,14 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "al-niche@base",
+       "rule": "al-niche@unknown",
        "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
        "statutes": [
         "Ala. Code 34-13-265 to 34-13-277",
         "Ala. Code 34-13-269"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -204,7 +209,8 @@
     },
     "warnings": [
      "S4: no AL deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AL: no per-interment deposit rule in the dataset."
+     "AL: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -220,7 +226,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,13 +241,14 @@
        },
        "math": "75% x $6,000.00 = $4,500.00",
        "retrieved": "2026-12-14",
-       "rule": "al-pn-services@base",
+       "rule": "al-pn-services@unknown",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
         "Ala. Code 34-13-231",
         "Ala. Code 34-13-171"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -256,7 +263,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -271,13 +278,14 @@
        },
        "math": "75% x $4,000.00 = $3,000.00",
        "retrieved": "2026-12-14",
-       "rule": "al-pn-merchandise@base",
+       "rule": "al-pn-merchandise@unknown",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
         "Ala. Code 34-13-231",
         "Ala. Code 34-13-171"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -292,7 +300,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -307,13 +315,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "al-pn-cash-advance@base",
+       "rule": "al-pn-cash-advance@unknown",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
         "Ala. Code 34-13-231",
         "Ala. Code 34-13-171"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -328,7 +337,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -343,13 +352,14 @@
        },
        "math": "60% x $1,500.00 = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "al-pn-outer-burial-container@base",
+       "rule": "al-pn-outer-burial-container@unknown",
        "source": "https://fsb.alabama.gov/preneed-funding-vehicle-types/",
        "statutes": [
         "Ala. Code 34-13-231",
         "Ala. Code 34-13-171"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -359,7 +369,9 @@
     "totals": {
      "Pre-need trust": "9200.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -370,10 +382,23 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment care trust activity report",
-     "rule": "al-pc-report-annual-endowment-care-trust-activity-rep@base",
+     "rule": "al-pc-report-annual-endowment-care-trust-activity-rep@unknown",
      "source": "https://fsb.alabama.gov/cemeteries/endowment-care-information/",
      "status": "late",
      "verified": true
+    },
+    {
+     "days_late": 90,
+     "due": "2026-04-01",
+     "due_text": "Annual report of the prior calendar year. The Board page states \"within 90 days of the end of the reporting period... (due April 1st)\" only in its passage on inactive certificate holders.",
+     "form_url": null,
+     "penalty_estimate": "4500.00",
+     "program": "preneed",
+     "report": "Annual preneed contract activity report with trustee certification (Ala. Code 34-13-192(a))",
+     "rule": "al-pn-report-annual-activity@unknown",
+     "source": "https://fsb.alabama.gov/preneed/reporting/",
+     "status": "late",
+     "verified": false
     }
    ]
   }

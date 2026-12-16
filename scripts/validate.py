@@ -18,6 +18,12 @@ SCHEMA = json.loads((ROOT / "data" / "schema.json").read_text())
 STATES = ROOT / "data" / "states"
 
 
+
+def _start(rule: dict) -> str:
+    """Start date for overlap checks. 'unknown' (start not confirmed) is treated as an open start."""
+    s = rule.get("effective_from")
+    return "0000" if not s or s == "unknown" else s
+
 def extra_checks(code: str, rec: dict) -> list[str]:
     errs: list[str] = []
     if rec.get("state") != code:
@@ -39,8 +45,8 @@ def extra_checks(code: str, rec: dict) -> list[str]:
             for rid, vers in by_id.items():
                 for i, a in enumerate(vers):
                     for b in vers[i + 1:]:
-                        a0, a1 = a.get("effective_from") or "0000", a.get("effective_to") or "9999"
-                        b0, b1 = b.get("effective_from") or "0000", b.get("effective_to") or "9999"
+                        a0, a1 = _start(a), a.get("effective_to") or "9999"
+                        b0, b1 = _start(b), b.get("effective_to") or "9999"
                         if a0 < b1 and b0 < a1:
                             errs.append(f"{part}: versions of {rid} overlap in time")
         for d in sec.get("deposits", []) or []:
@@ -78,8 +84,8 @@ def extra_checks(code: str, rec: dict) -> list[str]:
                         continue
                     same = (a.get(field) == b.get(field) and a.get("variant") == b.get("variant")
                             and (a.get("fund") or None) == (b.get("fund") or None))
-                    a0, a1 = a.get("effective_from") or "0000", a.get("effective_to") or "9999"
-                    b0, b1 = b.get("effective_from") or "0000", b.get("effective_to") or "9999"
+                    a0, a1 = _start(a), a.get("effective_to") or "9999"
+                    b0, b1 = _start(b), b.get("effective_to") or "9999"
                     if same and a0 < b1 and b0 < a1:
                         errs.append(f"{part}: {a.get('id')} and {b.get('id')} both apply to {field} "
                                     f"'{a.get(field)}' at the same time; give one a variant or a fund")
@@ -90,7 +96,7 @@ def extra_checks(code: str, rec: dict) -> list[str]:
                     if a is not b and a.get("id") and a.get("id") == b.get("id") \
                             and a.get("effective_from") == b.get("effective_from"):
                         errs.append(f"{part}: two versions of {a['id']} share effective_from")
-                if a.get("effective_from") and a.get("effective_to") and a["effective_to"] <= a["effective_from"]:
+                if _start(a) != "0000" and a.get("effective_to") and a["effective_to"] <= a["effective_from"]:
                     errs.append(f"{part}: {a.get('id')} effective_to is not after effective_from")
     return errs
 

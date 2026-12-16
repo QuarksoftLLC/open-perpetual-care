@@ -69,15 +69,18 @@
   },
   "expect": {
    "checklist": [
-    "Perpetual care (some rules unverified): regulator is Oregon Mortuary and Cemetery Board.",
+    "Perpetual care: regulator is Oregon Mortuary and Cemetery Board.",
     "Deposit: At least 15% of gross sales price per grave, minimum $5.",
     "Deposit: At least 9% of gross sales price for a grave sold with a grave liner installed at the time of sale.",
     "Deposit: At least 5% of gross sales price per niche.",
     "Deposit: At least 5% of gross sales price per crypt or private mausoleum.",
     "Deposit timing: Within 30 days from receipt of a payment. Installment sales deposit the same percent of each payment.",
-    "Pre-need (some rules unverified): regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
+    "File: Annual endowment care fund statement to the DCBS director (ORS 97.810(4)), Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year) or $100. City and county cemeteries are exempt. (for FYE 2025-12-31: 2026-03-16) CPA: None required. The director may demand a sworn detailed report at any time.",
+    "Penalty: Operating a cemetery, mausoleum or columbarium contrary to listed ORS ch. 97 sections, including 97.810, 97.820, 97.830 and 97.840 to 97.846, is a Class B misdemeanor (ORS 97.990(4)).",
+    "Pre-need: regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
     "Trust: Guaranteed contracts. Deposit 90%, provider keeps 10%.",
     "Deposit timing: Within five business days after the provider receives the funds.",
+    "Penalty: Violating ORS 97.931, 97.933, 97.941 or 97.943 is a Class A misdemeanor (ORS 97.994). Salespersons: civil penalty up to $1,000 per violation plus suspension or revocation (ORS 97.931(3)).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
    "perpetual_care": {
@@ -93,7 +96,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -108,13 +111,15 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $5.00 = $5.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "or-grave@base",
+       "rule": "or-grave@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -129,7 +134,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -144,13 +149,15 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "or-crypt@base",
+       "rule": "or-crypt@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -165,7 +172,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -180,13 +187,15 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "or-niche@base",
+       "rule": "or-niche@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -198,7 +207,8 @@
     },
     "warnings": [
      "S4: no OR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "OR: no per-interment deposit rule in the dataset."
+     "OR: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -214,7 +224,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -229,13 +239,14 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -250,7 +261,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -265,13 +276,14 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -286,7 +298,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -301,13 +313,14 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -322,7 +335,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -337,13 +350,14 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -353,9 +367,25 @@
     "totals": {
      "Pre-need trust": "11070.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year) or $100. City and county cemeteries are exempt.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment care fund statement to the DCBS director (ORS 97.810(4))",
+     "rule": "or-pc-report-annual-endowment-care-fund-statement-to@unknown",
+     "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors097.html",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  }
 ]
