@@ -4,6 +4,10 @@ Every change to a rule is listed here. Law changes are new rule versions (see do
 
 ## Unreleased
 
+- 2026-12-15 Coverage report: `scripts/coverage.py` scores 24 operator-facing fields per state as filled, pending,
+  not available or not researched, and ranks the gaps (docs/COVERAGE.md, data/coverage.json). The site shows a
+  "Beta, coverage in progress" banner with those numbers. The "% verified" tile now says what it counts. Fixed
+  the page laying out wider than a phone screen (the rule history table). No rule data changed.
 - 2026-12-15 Restored citations: re-fetched each of the 41 citations pulled earlier today once, with an honest
   user-agent, 10 seconds apart. 19 loaded and are the cited sections. They're restored (AR, IL, NM, WA, plus
   sources_checked in GA, IN, NJ, PA, DC), and their "not available" notes are dropped. Where re-sourcing had

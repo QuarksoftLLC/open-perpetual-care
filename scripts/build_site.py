@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 from open_perpetual_care.data import all_states  # noqa: E402
 from open_perpetual_care.versions import timeline  # noqa: E402
+sys.path.insert(0, str(ROOT / "scripts"))
+import coverage  # noqa: E402
 
 
 def git_history(code: str) -> list[dict]:
@@ -38,12 +40,21 @@ def git_history(code: str) -> list[dict]:
     return out
 
 
+def _coverage_summary() -> dict:
+    """The banner numbers and per-state counts. Full gap list stays in data/coverage.json."""
+    cov = coverage.build()
+    return {"totals": cov["totals"], "fields": cov["fields"], "percent_filled": cov["percent_filled"],
+            "states_ready": cov["states_ready"],
+            "states": {c: s["counts"] for c, s in cov["states"].items()}}
+
+
 def main() -> int:
     states = all_states()
     payload = {
         "states": states,
         "timeline": {c: timeline(s) for c, s in states.items()},
         "history": {c: git_history(c) for c in states},
+        "coverage": _coverage_summary(),
     }
     (ROOT / "site" / "data.json").write_text(json.dumps(payload, separators=(",", ":"), default=str))
     print(f"site/data.json: {len(states)} states")
