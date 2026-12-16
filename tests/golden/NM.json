@@ -75,6 +75,8 @@
     "Deposit: 10% of the crypt sales price.",
     "Deposit: 10% of the niche sales price.",
     "Deposit timing: Within 30 days after the close of the month a payment is received. Installments deposit the pro rata share.",
+    "File: Annual registration statement to the Financial Institutions Division (58-17-10), On or before June 30 each year, under oath, with a $50 fee. (for FYE 2025-12-31: 2026-06-30)",
+    "Penalty: Late filing fee of $10 a day, up to $300 (58-17-10).",
     "Pre-need (some rules unverified): regulator is New Mexico Office of Superintendent of Insurance.",
     "Trust: All money paid is held in trust until the obligation is fulfilled (from search excerpt, not read).",
     "Penalty: Misdemeanor, fine $100 to $1,000 (unverified).",
@@ -112,7 +114,8 @@
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
-        "NMSA 1978 Section 58-17-11"
+        "NMSA 1978 Section 58-17-11",
+        "NMSA 58-17-10 (annual registration)"
        ],
        "verified": true
       },
@@ -148,7 +151,8 @@
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
-        "NMSA 1978 Section 58-17-11"
+        "NMSA 1978 Section 58-17-11",
+        "NMSA 58-17-10 (annual registration)"
        ],
        "verified": true
       },
@@ -184,7 +188,8 @@
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
-        "NMSA 1978 Section 58-17-11"
+        "NMSA 1978 Section 58-17-11",
+        "NMSA 58-17-10 (annual registration)"
        ],
        "verified": true
       },
@@ -353,7 +358,21 @@
      "Some amounts use rules not yet checked against the statute (verified: false)."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-06-30",
+     "due_text": "On or before June 30 each year, under oath, with a $50 fee.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual registration statement to the Financial Institutions Division (58-17-10)",
+     "rule": "nm-pc-report-annual-registration-statement-to-the-fin@unknown",
+     "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-10/",
+     "status": "due_soon",
+     "verified": true
+    }
+   ]
   }
  }
 ]

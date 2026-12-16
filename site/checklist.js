@@ -74,7 +74,10 @@
     return due;
   }
 
-  function src(r) { return { verified: !!(r && r.verified), source: (r && r.source) || null }; }
+  function src(r) {
+    return { verified: !!(r && r.verified), source: (r && r.source) || null,
+      start_unknown: !!(r && r.effective_from === "unknown"), as_of: (r && r.verified_as_of) || null };
+  }
 
   function deadlineItem(sec, label, asOf) {
     const dl = OPC.pickDeadline(sec.deposit_deadline, asOf);
@@ -87,6 +90,9 @@
   }
 
   function reportItems(sec, asOf, fyeMd, withAudit) {
+    const none = sec.confirmed_none && sec.confirmed_none.reports;
+    if (!(sec.reports || []).length && none)
+      return [{ kind: "text", label: "No annual report found in the law", text: none.text, verified: !!none.verified, source: none.source || null }];
     return (sec.reports || []).filter((r) => OPC.inEffect(r, asOf)).map((r) => {
       const due = nextReportDue(r, asOf, fyeMd);
       return {

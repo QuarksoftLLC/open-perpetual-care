@@ -56,7 +56,8 @@ def _pick_variant(rules: list[dict], variant: str | None) -> list[dict]:
 # ---------------------------------------------------------------- versions
 
 def _pd(s: str | None) -> date | None:
-    return date.fromisoformat(s) if s else None
+    # "unknown" means we have the rule but haven't confirmed its start date: treat it as an open start.
+    return date.fromisoformat(s) if s and s != "unknown" else None
 
 
 def in_effect(rule: dict, on: date | None) -> bool:
@@ -410,6 +411,9 @@ def _flag_unverified(res: Result, section: dict, on: date | None = None) -> None
     dl = pick_deadline(section.get("deposit_deadline"), on)
     if dl and not dl.get("verified"):
         res.warnings.append("The deposit deadline for this state is not verified.")
+    if any(str(ln.trace.get("rule", "")).endswith("@unknown") for ln in res.lines) or (dl and dl.get("effective_from") == "unknown"):
+        res.warnings.append("Some rules used here have no confirmed start date (effective_from: unknown). "
+                            "Answers for past dates may not match the law then.")
 
 
 # ---------------------------------------------------------------- reports and checklist

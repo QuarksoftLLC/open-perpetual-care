@@ -75,6 +75,7 @@
     "Deposit: 10% of gross sales price per niche.",
     "Deposit: 10% of gross sales price per crypt.",
     "Deposit timing: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the normal rate.",
+    "File: Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150), Within 90 days after the end of the calendar or fiscal year, signed by an officer or trustee. Kept 7 years and open to plot owners (RCW 68.40.040). (for FYE 2025-12-31: 2026-03-31)",
     "Pre-need (some rules unverified): regulator is Washington State Funeral and Cemetery Board, Department of Licensing.",
     "Trust: 50% of contract price or the wholesale cost, whichever is higher.",
     "Trust: 50% of contract price or the direct cost of services, whichever is higher.",
@@ -112,7 +113,8 @@
        "rule": "wa-grave@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
-        "RCW 68.40.010"
+        "RCW 68.40.010",
+        "RCW 68.44.150 (annual report)"
        ],
        "verified": true
       },
@@ -147,7 +149,8 @@
        "rule": "wa-crypt@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
-        "RCW 68.40.010"
+        "RCW 68.40.010",
+        "RCW 68.44.150 (annual report)"
        ],
        "verified": true
       },
@@ -182,7 +185,8 @@
        "rule": "wa-niche@base",
        "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010",
        "statutes": [
-        "RCW 68.40.010"
+        "RCW 68.40.010",
+        "RCW 68.44.150 (annual report)"
        ],
        "verified": true
       },
@@ -211,7 +215,21 @@
      "P4: no WA trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
     ]
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 91,
+     "due": "2026-03-31",
+     "due_text": "Within 90 days after the end of the calendar or fiscal year, signed by an officer or trustee. Kept 7 years and open to plot owners (RCW 68.40.040).",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150)",
+     "rule": "wa-pc-report-annual-endowment-care-trust-fund-report@unknown",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  }
 ]

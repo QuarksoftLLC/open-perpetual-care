@@ -128,7 +128,7 @@ function itemHtml(i) {
   const head = i.kind === "regulator" || i.kind === "statute" ? `${esc(i.label)}: ${esc(i.text)}` : esc(i.label);
   return `<div class="mi${i.kind === "none" ? " none" : ""}"><div class="top"><span class="lab">${head}${i.fund ? `<span class="fund">to ${esc(i.fund)}</span>` : ""}</span>${right}</div>
     ${showText ? `<p>${esc(showText)}</p>` : ""}${i.example ? `<p class="ex">${esc(i.example)}</p>` : ""}${i.audit ? `<p>CPA audit: ${esc(i.audit)}</p>` : ""}
-    <div class="meta">${vpill(i.verified)} ${url}${i.form_url ? ` ${link(i.form_url, "form")}` : ""}</div></div>`;
+    <div class="meta">${vpill(i.verified)} ${url}${i.form_url ? ` ${link(i.form_url, "form")}` : ""}${i.start_unknown ? ` <span class="pill mut" title="We have this rule but haven't confirmed when it took effect">in force as of ${esc(i.as_of || "")}, start date not confirmed</span>` : ""}</div></div>`;
 }
 
 // Statute citations collapse into one card so the list stays short.

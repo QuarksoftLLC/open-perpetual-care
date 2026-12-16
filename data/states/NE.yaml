@@ -1,9 +1,9 @@
 state: NE
 name: Nebraska
 last_reviewed: '2026-12-14'
-summary: Nebraska cemetery associations place at least $100 per lot sold into a perpetual care trust fund run by
-  trustees who are not officers. Pre-need sellers are licensed by the Director of Insurance and trust 85% of most
-  pre-need sales within 60 days of receipt.
+summary: Nebraska cemetery associations place at least $100 per lot sold into a perpetual care trust fund run by trustees
+  who are not officers. Pre-need sellers are licensed by the Director of Insurance and trust 85% of most pre-need sales
+  within 60 days of receipt.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund
@@ -17,6 +17,9 @@ perpetual_care:
     verified: true
   - cite: Neb. Rev. Stat. 12-509 to 12-511
     url: https://nebraskalegislature.gov/laws/statutes.php?statute=12-509
+    verified: true
+  - cite: Neb. Rev. Stat. 12-512.04 (audit)
+    url: https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04
     verified: true
   applies_to: Cemetery associations.
   exemptions: []
@@ -41,7 +44,22 @@ perpetual_care:
   income: Income is used for perpetual care of the cemetery.
   unitrust: null
   trustee: Trustees who are not officers or members of the association.
-  reports: []
+  reports:
+  - name: Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04)
+    due:
+      kind: fixed_date
+      days: null
+      date: 07-30
+      text: Audit as of June 30. The report is filed with the county clerk within 30 days after June 30.
+    form_url: null
+    cpa_audit: CPA audit every year, unless section 12-531 provides otherwise.
+    verified: true
+    source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04
+    id: ne-pc-report-annual-cpa-audit-of-the-perpetual-care-t
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Each day of violation of 12-512.01 to 12-512.08 is a separate offense.
@@ -68,8 +86,7 @@ preneed:
   trust_rules:
   - line: all
     percent: 85
-    description: Seller keeps the first 15% of the retail price; the rest of pre-need funeral and burial sales is
-      trusted.
+    description: Seller keeps the first 15% of the retail price; the rest of pre-need funeral and burial sales is trusted.
     verified: true
     source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104
     id: ne-pn-all
@@ -82,8 +99,8 @@ preneed:
     source: https://nebraskalegislature.gov/laws/statutes.php?statute=12-1103
     id: ne-pn-deposit-deadline
     retrieved: '2026-12-14'
-  seller_retention: First 15% of retail price. Completed lots, crypts and niches are excluded. Unbuilt crypts keep
-    35% or all with an approved letter of credit or bond.
+  seller_retention: First 15% of retail price. Completed lots, crypts and niches are excluded. Unbuilt crypts keep 35%
+    or all with an approved letter of credit or bond.
   holders: Trustee under a master trust or a separate trust account for the purchaser.
   income: null
   cancellation: Purchaser may make the first $4,000 (CPI indexed) irrevocable.
@@ -113,7 +130,9 @@ sources_checked:
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-1103
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-1104
 - https://nebraskalegislature.gov/laws/statutes.php?statute=12-1110
+- https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04
 unverified_items:
 - Whether any state agency oversees cemetery perpetual care funds.
 - Perpetual care exemptions (religious, municipal).
 - Whether insurance-funded pre-need is allowed.
+- 'Whether 12-531 (smaller funds: compilation or statement of accounts) is the exception 12-512.04 refers to.'

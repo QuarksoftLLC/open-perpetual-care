@@ -75,6 +75,9 @@
     "File: Perpetual care annual report, March 15, filed electronically, covering January to December. $200 fee. (for FYE 2025-12-31: 2026-03-15)",
     "Penalty: Fines up to $1,000 per occurrence after a hearing (36 O.S. 7112(B)).",
     "Pre-need (some rules unverified): regulator is Oklahoma Insurance Department.",
+    "Trust: 100% of funds collected on prepaid funeral contracts, except outer enclosures.",
+    "Trust: 65% of the retail price of outer enclosures. The seller may keep the first 35%.",
+    "Deposit timing: Within 10 days after collection.",
     "File: Prepaid funeral annual report, Filed at permit renewal (36 O.S. 6129).",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
@@ -235,15 +238,163 @@
     ]
    },
    "preneed": {
-    "lines": [],
+    "lines": [
+     {
+      "amount": "6000.00",
+      "basis": "100% of funds collected on prepaid funeral contracts, except outer enclosures.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P1",
+      "rule_id": "ok-pn-all",
+      "status": "overdue",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "6000",
+        "contract_price": null,
+        "line": "services",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $6,000.00 = $6,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ok-pn-all@unknown",
+       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
+       "statutes": [
+        "36 O.S. Sections 6121 to 6136.18",
+        "OAC 365:25-9-1 to 365:25-9-8",
+        "36 O.S. 6125 (trust deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "4000.00",
+      "basis": "100% of funds collected on prepaid funeral contracts, except outer enclosures.",
+      "due": "2026-05-20",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P2",
+      "rule_id": "ok-pn-all",
+      "status": "on_time",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-05-10",
+       "inputs": {
+        "amount": "4000",
+        "contract_price": null,
+        "line": "merchandise",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-05-10",
+        "variant": null,
+        "wholesale_cost": "1500"
+       },
+       "math": "100% x $4,000.00 = $4,000.00",
+       "retrieved": "2026-12-15",
+       "rule": "ok-pn-all@unknown",
+       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
+       "statutes": [
+        "36 O.S. Sections 6121 to 6136.18",
+        "OAC 365:25-9-1 to 365:25-9-8",
+        "36 O.S. 6125 (trust deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "800.00",
+      "basis": "100% of funds collected on prepaid funeral contracts, except outer enclosures.",
+      "due": "2026-07-05",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P3",
+      "rule_id": "ok-pn-all",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-06-25",
+       "inputs": {
+        "amount": "800",
+        "contract_price": null,
+        "line": "cash_advance",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-25",
+        "variant": null,
+        "wholesale_cost": null
+       },
+       "math": "100% x $800.00 = $800.00",
+       "retrieved": "2026-12-15",
+       "rule": "ok-pn-all@unknown",
+       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
+       "statutes": [
+        "36 O.S. Sections 6121 to 6136.18",
+        "OAC 365:25-9-1 to 365:25-9-8",
+        "36 O.S. 6125 (trust deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     },
+     {
+      "amount": "975.00",
+      "basis": "65% of the retail price of outer enclosures. The seller may keep the first 35%.",
+      "due": "2026-06-30",
+      "fund": "Pre-need trust",
+      "note": "",
+      "ref": "P4",
+      "rule_id": "ok-pn-outer-burial-container",
+      "status": "pending",
+      "trace": {
+       "change_note": "Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.",
+       "effective_from": "unknown",
+       "effective_to": null,
+       "evaluated_on": "2026-06-20",
+       "inputs": {
+        "amount": "1500",
+        "contract_price": null,
+        "line": "outer_burial_container",
+        "paid_before": null,
+        "paid_in_full": null,
+        "received": "2026-06-20",
+        "variant": null,
+        "wholesale_cost": "700"
+       },
+       "math": "65% x $1,500.00 = $975.00",
+       "retrieved": "2026-12-15",
+       "rule": "ok-pn-outer-burial-container@unknown",
+       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386",
+       "statutes": [
+        "36 O.S. Sections 6121 to 6136.18",
+        "OAC 365:25-9-1 to 365:25-9-8",
+        "36 O.S. 6125 (trust deposits)"
+       ],
+       "verified": true
+      },
+      "verified": true
+     }
+    ],
     "state": "OK",
-    "total": "0.00",
-    "totals": {},
+    "total": "11775.00",
+    "totals": {
+     "Pre-need trust": "11775.00"
+    },
     "warnings": [
-     "P1: no OK trust rule in effect on 2026-05-10 for line 'services'.",
-     "P2: no OK trust rule in effect on 2026-05-10 for line 'merchandise'.",
-     "P3: no OK trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no OK trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "reports": [

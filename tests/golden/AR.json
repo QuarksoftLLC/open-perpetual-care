@@ -74,8 +74,11 @@
     "Deposit: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.",
     "Deposit: 5% of gross proceeds of each niche sale.",
     "Deposit timing: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts go to escrow first.",
+    "File: Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015), Within 75 days after December 31 (March 16, or March 15 in a leap year). The trustee files it under oath with the State Board. (for FYE 2025-12-31: 2026-03-15)",
+    "Penalty: A trustee who files late may have to pay an added contribution to the fund of up to $50 a day until the report is filed (20-17-1015(c)(3)).",
     "Pre-need (some rules unverified): regulator is Arkansas Insurance Department.",
     "Trust: GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
+    "Deposit timing: Deposit with the trustee within 20 business days after receipt.",
     "File: Prepaid funeral annual report, On or before March 15 each year (23-40-119). (for FYE 2025-12-31: 2026-03-15)",
     "This is a reference, not legal advice. Check the statute and your regulator."
    ],
@@ -111,7 +114,8 @@
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
        "verified": true
       },
@@ -147,7 +151,8 @@
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
        "verified": true
       },
@@ -183,7 +188,8 @@
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
-        "Ark. Code Ann. 20-17-1016"
+        "Ark. Code Ann. 20-17-1016",
+        "Ark. Code 20-17-1015 (annual report)"
        ],
        "verified": true
       },
@@ -205,12 +211,12 @@
      {
       "amount": "6000.00",
       "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P1",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "overdue",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -231,7 +237,8 @@
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
        "verified": false
       },
@@ -240,12 +247,12 @@
      {
       "amount": "4000.00",
       "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "due": "2026-06-05",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P2",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "on_time",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -266,7 +273,8 @@
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
        "verified": false
       },
@@ -275,12 +283,12 @@
      {
       "amount": "800.00",
       "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "due": "2026-07-23",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P3",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -301,7 +309,8 @@
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
        "verified": false
       },
@@ -310,12 +319,12 @@
      {
       "amount": "1500.00",
       "basis": "GAO 2011 table reports 100% trusting. Not confirmed in statute (23-40-114 not read).",
-      "due": null,
+      "due": "2026-07-17",
       "fund": "Pre-need trust",
       "note": "",
       "ref": "P4",
       "rule_id": "ar-pn-all",
-      "status": "n/a",
+      "status": "pending",
       "trace": {
        "change_note": null,
        "effective_from": null,
@@ -336,7 +345,8 @@
        "rule": "ar-pn-all@base",
        "source": null,
        "statutes": [
-        "Ark. Code Ann. 23-40-101 et seq."
+        "Ark. Code Ann. 23-40-101 et seq.",
+        "Ark. Code 23-40-114"
        ],
        "verified": false
       },
@@ -349,10 +359,24 @@
      "Pre-need trust": "12300.00"
     },
     "warnings": [
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "reports": [
+    {
+     "days_late": 107,
+     "due": "2026-03-15",
+     "due_text": "Within 75 days after December 31 (March 16, or March 15 in a leap year). The trustee files it under oath with the State Board.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015)",
+     "rule": "ar-pc-report-trustee-annual-report-on-the-permanent-m@unknown",
+     "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/",
+     "status": "late",
+     "verified": true
+    },
     {
      "days_late": 107,
      "due": "2026-03-15",

@@ -1,9 +1,9 @@
 state: WA
 name: Washington
 last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries deposit 10% of the gross price of each grave, niche or crypt by the 20th of the
-  month after final payment, and a new cemetery deposits $25,000 first. Cemetery prearrangement contracts trust
-  50% of price or the wholesale or direct cost if higher, by the 20th of the next month.
+summary: Endowment care cemeteries deposit 10% of the gross price of each grave, niche or crypt by the 20th of the month
+  after final payment, and a new cemetery deposits $25,000 first. Cemetery prearrangement contracts trust 50% of price
+  or the wholesale or direct cost if higher, by the 20th of the next month.
 perpetual_care:
   status: required
   program_name: Endowment care fund
@@ -13,6 +13,9 @@ perpetual_care:
   statutes:
   - cite: RCW 68.40.010
     url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
+    verified: true
+  - cite: RCW 68.44.150 (annual report)
+    url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
     verified: true
   applies_to: Endowment care cemeteries.
   exemptions: []
@@ -49,8 +52,8 @@ perpetual_care:
   deposit_deadline:
     kind: days_after_month_paid_in_full
     days: 20
-    text: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the
-      normal rate.
+    text: By the 20th day of the month following final payment. Discounted or donated rights are endowed at the normal
+      rate.
     verified: true
     source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
     id: wa-pc-deposit-deadline
@@ -59,7 +62,23 @@ perpetual_care:
   income: null
   unitrust: null
   trustee: null
-  reports: []
+  reports:
+  - name: Annual endowment care trust fund report to the Funeral and Cemetery Board (RCW 68.44.150)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 90
+      date: null
+      text: Within 90 days after the end of the calendar or fiscal year, signed by an officer or trustee. Kept 7 years
+        and open to plot owners (RCW 68.40.040).
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
+    id: wa-pc-report-annual-endowment-care-trust-fund-report
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -112,6 +131,7 @@ preneed:
 sources_checked:
 - https://app.leg.wa.gov/RCW/default.aspx?cite=68.40.010
 - https://app.leg.wa.gov/RCW/default.aspx?cite=68.46.030
+- https://app.leg.wa.gov/RCW/default.aspx?cite=68.44.150
 unverified_items:
 - Funeral home pre-need trust rules under RCW 18.39.
 - Annual reports and penalties for both programs.

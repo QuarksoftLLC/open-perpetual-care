@@ -1,11 +1,11 @@
 state: IN
 name: Indiana
 last_reviewed: '2026-12-14'
-summary: Indiana cemeteries keep an irrevocable perpetual care fund. Earth burial plots pay the greater of 15% of
-  price or $0.80 per square foot, mausoleum crypts the greater of 8% or $100, and niches $20. New cemeteries start
-  with $100,000 (after 1997-06-30). Prepaid funeral and merchandise contracts are funded 100% in trust, escrow or
-  an assigned insurance policy within 30 days of signing. Text came from the State Board's 2020 law compilation,
-  since the legislature site and mirrors blocked automated reading.
+summary: Indiana cemeteries keep an irrevocable perpetual care fund. Earth burial plots pay the greater of 15% of price
+  or $0.80 per square foot, mausoleum crypts the greater of 8% or $100, and niches $20. New cemeteries start with $100,000
+  (after 1997-06-30). Prepaid funeral and merchandise contracts are funded 100% in trust, escrow or an assigned insurance
+  policy within 30 days of signing. Text came from the State Board's 2020 law compilation, since the legislature site
+  and mirrors blocked automated reading.
 perpetual_care:
   status: required
   program_name: Perpetual care fund
@@ -29,12 +29,12 @@ perpetual_care:
   exemptions:
   - Cemeteries owned by a municipal corporation or other governmental unit.
   - Religious cemeteries.
-  - Nonprofit mutual association cemeteries of 10 acres or less with burials before 1939-06-14, unless they expand
-    or sell structure interment rights.
+  - Nonprofit mutual association cemeteries of 10 acres or less with burials before 1939-06-14, unless they expand or
+    sell structure interment rights.
   minimum_fund:
     amount: 100000
-    text: Cemeteries organized after 1997-06-30 deposit $100,000 before the first sale or burial. Those organized
-      1953-03-07 to 1997-06-30 deposit $25,000.
+    text: Cemeteries organized after 1997-06-30 deposit $100,000 before the first sale or burial. Those organized 1953-03-07
+      to 1997-06-30 deposit $25,000.
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
   deposits:
@@ -81,7 +81,24 @@ perpetual_care:
     verified: false
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
   trustee: Financial institution designated by the owner for the initial deposit. Other trustee rules not captured.
-  reports: []
+  reports:
+  - name: Perpetual care fund accounting and report to the State Board (IC 23-14-48-7)
+    due:
+      kind: days_after_fiscal_year_end
+      days: 105
+      date: null
+      text: The trustee files with the State Board of Funeral and Cemetery Service within 105 days after fiscal year end
+        (and with the cemetery owner within 90 days).
+    form_url: null
+    cpa_audit: No routine CPA audit. The Board may order one, at the cemetery's cost, if the trustee doesn't comply.
+    verified: true
+    source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
+    id: in-pc-report-perpetual-care-fund-accounting-and-repor
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      the Board's statute and rule book, 9.10.20 edition.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties:
   - text: Knowing violation is a Class A misdemeanor. Misusing fund money is a Class C felony.
@@ -109,8 +126,7 @@ preneed:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: The whole of the cash or insurance policy paid as consideration goes into an authorized trust or
-      escrow.
+    description: The whole of the cash or insurance policy paid as consideration goes into an authorized trust or escrow.
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-all
@@ -118,8 +134,8 @@ preneed:
   deposit_deadline:
     kind: days_after_receipt
     days: 30
-    text: Within 30 days after the contract is signed. Cash of $500 or more goes to escrow within 5 days (older
-      contracts). Later installments within 30 days of receipt (board rule, unverified).
+    text: Within 30 days after the contract is signed. Cash of $500 or more goes to escrow within 5 days (older contracts).
+      Later installments within 30 days of receipt (board rule, unverified).
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-deposit-deadline
@@ -132,8 +148,8 @@ preneed:
   reports: []
   audit_thresholds: null
   penalties:
-  - text: Violations are uncured deceptive acts. Misusing trust or escrow funds is a Class C felony. Selling without
-      a certificate is a Class A misdemeanor.
+  - text: Violations are uncured deceptive acts. Misusing trust or escrow funds is a Class C felony. Selling without a
+      certificate is a Class A misdemeanor.
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-penalty-1

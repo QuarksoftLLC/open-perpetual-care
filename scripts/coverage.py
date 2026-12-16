@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Coverage report: for every state, which rule fields are filled, pending, not available or never researched.
 
-  filled          a value is on file and every rule in it is verified against the source
-  pending         a value is on file but at least one rule in it is not verified yet
+  filled          a value is on file and every rule in it is verified against the source, or we read the
+                  law and confirmed it sets nothing for that field (confirmed_none)
+  pending         a value is on file but at least one rule in it is not verified yet, or has no confirmed
+                  start date (effective_from: unknown)
   not available   we cited a source but it refused an automated request or had no text
   not researched  nothing on file and no note that it was looked for
 
@@ -74,6 +76,10 @@ def classify(state: dict, prog: str, field: str) -> str:
     v = p.get(field)
     items = _items(v)
     if not items:
+        # Researched and the law sets nothing: counts as done once that's verified.
+        none = (p.get("confirmed_none") or {}).get(field)
+        if none:
+            return "filled" if none.get("verified") else "pending"
         # An empty list on a program the state doesn't have is "filled" (nothing to fill).
         if p.get("status") == "none" and field != "statutes":
             return "filled"
@@ -85,6 +91,8 @@ def classify(state: dict, prog: str, field: str) -> str:
         flags = [any(isinstance(s, dict) and s.get("verified") for s in p.get("statutes") or [])]
     if flags and not all(flags):
         return "pending"
+    if any(isinstance(it, dict) and it.get("effective_from") == "unknown" for it in items):
+        return "pending"  # rule on file, but its start date isn't confirmed yet
     if not flags and isinstance(items[0], (str, bool, int, float)) and not p.get("verified"):
         # Plain text answer in a program that isn't fully checked yet.
         return "pending"

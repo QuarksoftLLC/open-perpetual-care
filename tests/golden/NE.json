@@ -72,6 +72,7 @@
     "Perpetual care (some rules unverified): regulator is the state regulator.",
     "Deposit: At least $100 for each cemetery lot sold.",
     "Deposit timing: No day count found. Lots sold on contract send 30% of each payment until the $100 is paid.",
+    "File: Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04), Audit as of June 30. The report is filed with the county clerk within 30 days after June 30. (for FYE 2025-12-31: 2026-07-30) CPA: CPA audit every year, unless section 12-531 provides otherwise.",
     "Penalty: Each day of violation of 12-512.01 to 12-512.08 is a separate offense.",
     "Pre-need: regulator is Director of Insurance (Nebraska Department of Insurance).",
     "Trust: Seller keeps the first 15% of the retail price; the rest of pre-need funeral and burial sales is trusted.",
@@ -113,7 +114,8 @@
        "statutes": [
         "Neb. Rev. Stat. 12-512.01",
         "Neb. Rev. Stat. 12-512.02",
-        "Neb. Rev. Stat. 12-509 to 12-511"
+        "Neb. Rev. Stat. 12-509 to 12-511",
+        "Neb. Rev. Stat. 12-512.04 (audit)"
        ],
        "verified": true
       },
@@ -287,6 +289,19 @@
     "warnings": []
    },
    "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-07-30",
+     "due_text": "Audit as of June 30. The report is filed with the county clerk within 30 days after June 30.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual CPA audit of the perpetual care trust fund, filed with the county clerk (12-512.04)",
+     "rule": "ne-pc-report-annual-cpa-audit-of-the-perpetual-care-t@unknown",
+     "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=12-512.04",
+     "status": "due_soon",
+     "verified": true
+    },
     {
      "days_late": 29,
      "due": "2026-06-01",

@@ -1,10 +1,10 @@
 state: WV
 name: West Virginia
 last_reviewed: '2026-12-14'
-summary: 'West Virginia perpetual care cemeteries keep a permanent endowment care fund: the greater of $10 or 10%
-  of each burial right or lot sale, and at least 5% of entombment and columbarium rights, within 30 days after the
-  month the full price is received. Preneed funeral funds are deposited within 30 days, less up to 10% the seller
-  may keep. The Attorney General''s Consumer Protection Division administers preneed.'
+summary: 'West Virginia perpetual care cemeteries keep a permanent endowment care fund: the greater of $10 or 10% of each
+  burial right or lot sale, and at least 5% of entombment and columbarium rights, within 30 days after the month the full
+  price is received. Preneed funeral funds are deposited within 30 days, less up to 10% the seller may keep. The Attorney
+  General''s Consumer Protection Division administers preneed.'
 perpetual_care:
   status: required
   program_name: Permanent endowment care fund
@@ -25,13 +25,13 @@ perpetual_care:
   applies_to: Perpetual care cemeteries in West Virginia.
   exemptions:
   - Private or family cemeteries not offering lots for public sale.
-  - Cemeteries owned and operated entirely by churches, religious societies, established fraternal organizations,
-    municipalities or other subdivisions of the state.
+  - Cemeteries owned and operated entirely by churches, religious societies, established fraternal organizations, municipalities
+    or other subdivisions of the state.
   - National cemeteries.
   minimum_fund:
     amount: 10000
-    text: Cemeteries organized after 1973-07-01 deposit $10,000 before selling. It may be withdrawn after another
-      $10,000 is added.
+    text: Cemeteries organized after 1973-07-01 deposit $10,000 before selling. It may be withdrawn after another $10,000
+      is added.
     verified: true
     source: https://code.wvlegislature.gov/35-5A-3/
   deposits:
@@ -82,6 +82,12 @@ perpetual_care:
     retrieved: '2026-12-14'
   verified: false
   notes: Article 35-5A names no state regulator or report. Section left unverified because no report rule was found.
+  confirmed_none:
+    reports:
+      text: No report in W. Va. Code 35-5A-4. Sections 3, 6 and 8 were not re-read.
+      source: https://code.wvlegislature.gov/35-5A-4/
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Preneed funeral contracts (W. Va. Code 47-14)
@@ -103,8 +109,8 @@ preneed:
   - line: all
     percent: 90
     wholesale_multiple: null
-    description: All funds collected, less up to 10% of the original contract amount the seller may keep for selling
-      costs and overhead.
+    description: All funds collected, less up to 10% of the original contract amount the seller may keep for selling costs
+      and overhead.
     verified: true
     source: https://code.wvlegislature.gov/47-14-5/
     id: wv-pn-all
@@ -118,8 +124,8 @@ preneed:
     id: wv-pn-deposit-deadline
     retrieved: '2026-12-14'
   seller_retention: Up to 10% of the total original contract amount, exempt from trust and refund.
-  holders: Insured bank, savings institution, building and loan or credit union in WV, or a WV bank or trust company
-    under a trust instrument.
+  holders: Insured bank, savings institution, building and loan or credit union in WV, or a WV bank or trust company under
+    a trust instrument.
   income: Covered by W. Va. Code 47-14-7 (not read).
   cancellation: Not captured.
   insurance_funding_allowed: true

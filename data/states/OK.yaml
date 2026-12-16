@@ -1,9 +1,9 @@
 state: OK
 name: Oklahoma
 last_reviewed: '2026-12-14'
-summary: For-profit perpetual care cemeteries trust at least 10% of each burial space price within 30 days after
-  the month of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid
-  funeral benefits are also permitted by the Department, but the trust percentage was not confirmed.
+summary: For-profit perpetual care cemeteries trust at least 10% of each burial space price within 30 days after the month
+  of final payment and file an annual report by March 15 with the Oklahoma Insurance Department. Prepaid funeral benefits
+  are also permitted by the Department, but the trust percentage was not confirmed.
 perpetual_care:
   status: required
   program_name: Perpetual Care Fund Act
@@ -79,12 +79,45 @@ preneed:
   - cite: OAC 365:25-9-1 to 365:25-9-8
     url: https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
     verified: true
+  - cite: 36 O.S. 6125 (trust deposits)
+    url: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+    verified: true
   applies_to: Sellers of prepaid funeral benefits.
-  trust_rules: []
-  deposit_deadline: null
+  trust_rules:
+  - id: ok-pn-all
+    line: all
+    percent: 100
+    description: 100% of funds collected on prepaid funeral contracts, except outer enclosures.
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  - id: ok-pn-outer-burial-container
+    line: outer_burial_container
+    percent: 65
+    description: 65% of the retail price of outer enclosures. The seller may keep the first 35%.
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+  deposit_deadline:
+    kind: days_after_receipt
+    days: 10
+    text: Within 10 days after collection.
+    verified: true
+    source: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
+    id: ok-pn-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
-  holders: Financial institution under a trust agreement. Cash bond, fidelity bond or letter of credit of $300,000
-    or 15% of funds collected, whichever is less.
+  holders: Financial institution under a trust agreement. Cash bond, fidelity bond or letter of credit of $300,000 or
+    15% of funds collected, whichever is less.
   income: null
   cancellation: null
   insurance_funding_allowed: true
@@ -102,11 +135,11 @@ preneed:
   audit_thresholds: null
   penalties: []
   verified: false
-  notes: Disposition of funds is in 36 O.S. 6125, not read yet. Some sources are pending re-verification (2026-12-15).
-    See unverified items.
+  notes: Some sources are pending re-verification (2026-12-15). See unverified items.
 sources_checked:
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/
 - https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/
+- https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=87386
 unverified_items:
 - Prepaid funeral trust percentage and deposit deadline (36 O.S. 6125).
 - Perpetual care minimum fund.

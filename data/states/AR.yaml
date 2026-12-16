@@ -17,6 +17,9 @@ perpetual_care:
   - cite: Ark. Code Ann. 20-17-1016
     url: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     verified: true
+  - cite: Ark. Code 20-17-1015 (annual report)
+    url: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/
+    verified: true
   applies_to: Cemetery companies under the Arkansas Cemetery Act.
   exemptions: []
   minimum_fund: null
@@ -48,8 +51,8 @@ perpetual_care:
   deposit_deadline:
     kind: days_after_receipt
     days: 45
-    text: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts
-      go to escrow first.
+    text: Within 45 days after final payment, or within 45 days of each installment received. Discounted contracts go
+      to escrow first.
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     id: ar-pc-deposit-deadline
@@ -58,9 +61,36 @@ perpetual_care:
   income: null
   unitrust: null
   trustee: null
-  reports: []
+  reports:
+  - name: Trustee annual report on the permanent maintenance fund (Ark. Code 20-17-1015)
+    due:
+      kind: fixed_date
+      days: null
+      date: 03-15
+      text: Within 75 days after December 31 (March 16, or March 15 in a leap year). The trustee files it under oath with
+        the State Board.
+    form_url: null
+    cpa_audit: null
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/
+    id: ar-pc-report-trustee-annual-report-on-the-permanent-m
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint (current as of 2024-03-28).
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - text: A trustee who files late may have to pay an added contribution to the fund of up to $50 a day until the report
+      is filed (20-17-1015(c)(3)).
+    per_day: null
+    verified: true
+    source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/
+    id: ar-pc-penalty-late-report
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   verified: false
   notes: FindLaw notes its copy may not be current.
 preneed:
@@ -73,6 +103,9 @@ preneed:
   - cite: Ark. Code Ann. 23-40-101 et seq.
     url: null
     verified: false
+  - cite: Ark. Code 23-40-114
+    url: https://codes.findlaw.com/ar/title-23-public-utilities-and-regulated-industries/ar-code-sect-23-40-114/
+    verified: true
   applies_to: Sellers of prepaid funeral benefits contracts.
   trust_rules:
   - line: all
@@ -82,7 +115,18 @@ preneed:
     source: null
     id: ar-pn-all
     retrieved: '2026-12-14'
-  deposit_deadline: null
+  deposit_deadline:
+    kind: business_days_after_receipt
+    days: 20
+    text: Deposit with the trustee within 20 business days after receipt.
+    verified: true
+    source: https://codes.findlaw.com/ar/title-23-public-utilities-and-regulated-industries/ar-code-sect-23-40-114/
+    id: ar-pn-deposit-deadline
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
+      FindLaw, an unofficial reprint.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   seller_retention: null
   holders: null
   income: null
@@ -107,15 +151,16 @@ preneed:
 sources_checked:
 - https://insurance.arkansas.gov/industry-regulation/funeral-services/prepaid-funeral-benefits/ (503)
 - https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
+- https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1015/
+- https://codes.findlaw.com/ar/title-23-public-utilities-and-regulated-industries/ar-code-sect-23-40-114/
 unverified_items:
 - Regulator name after board consolidation.
 - Principal withdrawal rule in 20-17-1013.
 - Perpetual care annual report.
 - Prepaid trust percentage and deposit deadline.
 - Prepaid annual report March 15 date.
-- 'Ark. Code Ann. 20-17-1013: source not available (the cited site refused an automated request or has no text),
+- 'Ark. Code Ann. 20-17-1013: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- 'Ark. Code Ann. 23-40-101 et seq.: source not available (the cited site refused an automated request or has no text),
   2026-12-15'
-- 'Ark. Code Ann. 23-40-101 et seq.: source not available (the cited site refused an automated request or has no
-  text), 2026-12-15'
-- 'ar-pn-report-prepaid-funeral-annual-report: source not available (the cited site refused an automated request
-  or has no text), 2026-12-15'
+- 'ar-pn-report-prepaid-funeral-annual-report: source not available (the cited site refused an automated request or has
+  no text), 2026-12-15'

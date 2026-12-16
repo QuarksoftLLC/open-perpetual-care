@@ -72,6 +72,8 @@
     "Perpetual care (some rules unverified): regulator is the state regulator.",
     "Deposit: At least 30% of the proceeds of crypt sales in a community mausoleum, paid in full or in installments.",
     "Deposit: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt is paid goes to the permanent care and improvement fund.",
+    "Deposit timing: No day count is set. Lot money left after land debt goes into the fund (c. 114 Sec. 43C). For crypts, at least 30% of proceeds as received, in full or in installments (Sec. 43J).",
+    "File: Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180 Sec. 26A), On or before November 1 each year. A cemetery corporation certifies that it holds perpetual care funds in trust and attaches the trust agreement. $15 fee. (for FYE 2025-12-31: 2026-11-01)",
     "Pre-need (some rules unverified): regulator is Board of Registration in Embalming and Funeral Directing.",
     "Trust: All funds made payable to a bank go into a Funeral Trust Account, or funds go to a pre-need insurance policy or annuity. Not usable for operating costs, loans or collateral.",
     "Deposit timing: Within 5 business days after the cooling-off period ends. Written confirmation to the buyer within 14 days.",
@@ -111,7 +113,8 @@
        "statutes": [
         "M.G.L. c. 114, Sec. 43C",
         "M.G.L. c. 114, Sec. 43J (community mausoleums)",
-        "M.G.L. c. 114, Sec. 25 (town cemeteries)"
+        "M.G.L. c. 114, Sec. 25 (town cemeteries)",
+        "M.G.L. c. 180 Sec. 26A (annual report)"
        ],
        "verified": true
       },
@@ -127,7 +130,8 @@
      "S1: no MA deposit rule in effect on 2026-05-10 for item 'ground'.",
      "S3: no MA deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no MA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MA: no per-interment deposit rule in the dataset."
+     "MA: no per-interment deposit rule in the dataset.",
+     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
     ]
    },
    "preneed": {
@@ -285,6 +289,19 @@
     "warnings": []
    },
    "reports": [
+    {
+     "days_late": 0,
+     "due": "2026-11-01",
+     "due_text": "On or before November 1 each year. A cemetery corporation certifies that it holds perpetual care funds in trust and attaches the trust agreement. $15 fee.",
+     "form_url": "https://www.sec.state.ma.us/divisions/corporations/download/180npcar.pdf",
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Nonprofit annual report to the Secretary of the Commonwealth, with perpetual care trust certification (c. 180 Sec. 26A)",
+     "rule": "ma-pc-report-nonprofit-annual-report-to-the-secretary@unknown",
+     "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter180/Section26A",
+     "status": "upcoming",
+     "verified": true
+    },
     {
      "days_late": 0,
      "due": null,

@@ -75,6 +75,7 @@
     "Deposit: At least 5% of gross sales price per niche.",
     "Deposit: At least 5% of gross sales price per crypt or private mausoleum.",
     "Deposit timing: Within 30 days from receipt of a payment. Installment sales deposit the same percent of each payment.",
+    "File: Annual endowment care fund statement to the DCBS director (ORS 97.810(4)), Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year) or $100. City and county cemeteries are exempt. (for FYE 2025-12-31: 2026-03-16) CPA: None required. The director may demand a sworn detailed report at any time.",
     "Pre-need (some rules unverified): regulator is Oregon Department of Consumer and Business Services, Division of Financial Regulation.",
     "Trust: Guaranteed contracts. Deposit 90%, provider keeps 10%.",
     "Deposit timing: Within five business days after the provider receives the funds.",
@@ -112,7 +113,8 @@
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
        "verified": true
       },
@@ -148,7 +150,8 @@
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
        "verified": true
       },
@@ -184,7 +187,8 @@
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
-        "ORS 97.820"
+        "ORS 97.820",
+        "ORS 97.810 (annual statement)"
        ],
        "verified": true
       },
@@ -355,7 +359,21 @@
     },
     "warnings": []
    },
-   "reports": []
+   "reports": [
+    {
+     "days_late": 106,
+     "due": "2026-03-16",
+     "due_text": "Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year) or $100. City and county cemeteries are exempt.",
+     "form_url": null,
+     "penalty_estimate": null,
+     "program": "perpetual_care",
+     "report": "Annual endowment care fund statement to the DCBS director (ORS 97.810(4))",
+     "rule": "or-pc-report-annual-endowment-care-fund-statement-to@unknown",
+     "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors097.html",
+     "status": "late",
+     "verified": true
+    }
+   ]
   }
  }
 ]

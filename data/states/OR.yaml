@@ -1,8 +1,8 @@
 state: OR
 name: Oregon
 last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries deposit 15% of each grave sale (minimum $5), 9% if sold with a grave liner, and
-  5% for niches, crypts and private mausoleums, within 30 days of each payment. Pre-need sellers trust 90% of guaranteed
+summary: Endowment care cemeteries deposit 15% of each grave sale (minimum $5), 9% if sold with a grave liner, and 5%
+  for niches, crypts and private mausoleums, within 30 days of each payment. Pre-need sellers trust 90% of guaranteed
   contracts and 100% of nonguaranteed contracts within five business days.
 perpetual_care:
   status: required
@@ -16,6 +16,9 @@ perpetual_care:
     verified: true
   - cite: ORS 97.820
     url: https://oregon.public.law/statutes/ors_97.820
+    verified: true
+  - cite: ORS 97.810 (annual statement)
+    url: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
     verified: true
   applies_to: Endowed care cemeteries.
   exemptions: []
@@ -66,7 +69,23 @@ perpetual_care:
   income: null
   unitrust: null
   trustee: All endowed care funds are held solely by a trustee or custodian.
-  reports: []
+  reports:
+  - name: Annual endowment care fund statement to the DCBS director (ORS 97.810(4))
+    due:
+      kind: days_after_fiscal_year_end
+      days: 75
+      date: null
+      text: Within 75 days after fiscal year end, verified by an owner or officer. Fee $40 (up to 100 interments a year)
+        or $100. City and county cemeteries are exempt.
+    form_url: null
+    cpa_audit: None required. The director may demand a sworn detailed report at any time.
+    verified: true
+    source: https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
+    id: or-pc-report-annual-endowment-care-fund-statement-to
+    retrieved: '2026-12-15'
+    change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -116,6 +135,7 @@ sources_checked:
 - https://oregon.public.law/statutes/ors_97.820
 - https://oregon.public.law/statutes/ors_97.941
 - https://oregon.public.law/statutes/ors_97.933
+- https://www.oregonlegislature.gov/bills_laws/ors/ors097.html
 unverified_items:
 - Regulator for pre-need trusts (DFR name is from memory, not confirmed on a page).
 - Endowed care reports and penalties.

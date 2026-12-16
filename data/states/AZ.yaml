@@ -1,9 +1,9 @@
 state: AZ
 name: Arizona
 last_reviewed: '2026-12-14'
-summary: Endowed-care cemeteries deposit $2.75 per square foot of grave, $36 per niche and $120 per crypt within
-  30 days after the contract is paid in full, and may add up to 15% voluntarily. Prearranged funeral money funded
-  by trust is deposited within five business days.
+summary: Endowed-care cemeteries deposit $2.75 per square foot of grave, $36 per niche and $120 per crypt within 30 days
+  after the contract is paid in full, and may add up to 15% voluntarily. Prearranged funeral money funded by trust is
+  deposited within five business days.
 perpetual_care:
   status: required
   program_name: Endowed-care fund
@@ -59,6 +59,13 @@ perpetual_care:
   penalties: []
   verified: false
   notes: A cemetery may voluntarily deposit up to 15% of gross price.
+  confirmed_none:
+    reports:
+      text: No annual endowed care fund report found in A.R.S. 32-2194.01, .25, .27, .29 or .30. The rules in A.A.C. Title
+        4, Ch. 28 were not read.
+      source: https://www.azleg.gov/ars/32/02194-27.htm
+      verified: false
+      retrieved: '2026-12-15'
 preneed:
   status: required
   program_name: Prearranged funeral agreements funded by trust
@@ -76,8 +83,7 @@ preneed:
   trust_rules:
   - line: all
     percent: 100
-    description: All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply
-      (unverified).
+    description: All money paid under a trust-funded agreement is deposited. A service fee of up to 15% may apply (unverified).
     verified: true
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-all
@@ -85,8 +91,8 @@ preneed:
   deposit_deadline:
     kind: business_days_after_receipt
     days: 5
-    text: Within five business days. Fixed-price agreements within 21 calendar days or 15 business days, whichever
-      is shorter.
+    text: Within five business days. Fixed-price agreements within 21 calendar days or 15 business days, whichever is
+      shorter.
     verified: true
     source: https://www.azleg.gov/ars/32/01391-05.htm
     id: az-pn-deposit-deadline
@@ -104,11 +110,14 @@ preneed:
 sources_checked:
 - https://www.azleg.gov/ars/32/02194-28.htm
 - https://www.azleg.gov/ars/32/01391-05.htm
+- https://www.azleg.gov/ars/32/02194-27.htm
 unverified_items:
 - Initial endowed-care fund deposit (A.R.S. 32-2194.26).
 - Pre-need 15% service fee (A.R.S. 32-1391.06).
 - Pre-need annual report (A.R.S. 32-1391.16).
 - Pre-need cemetery merchandise trust rules.
 - Reports and penalties for endowed care.
-- 'Arizona Department of Real Estate: source not available (the cited site refused an automated request or has no text), 2026-12-15'
-- 'Department of Insurance and Financial Institutions: source not available (the cited site refused an automated request or has no text), 2026-12-15'
+- 'Arizona Department of Real Estate: source not available (the cited site refused an automated request or has no text),
+  2026-12-15'
+- 'Department of Insurance and Financial Institutions: source not available (the cited site refused an automated request
+  or has no text), 2026-12-15'
