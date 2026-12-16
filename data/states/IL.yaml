@@ -41,7 +41,9 @@ perpetual_care:
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
+      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
+      our automated request).
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - id: il-entombment
@@ -58,7 +60,9 @@ perpetual_care:
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
+      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
+      our automated request).
     effective_from: unknown
     verified_as_of: '2026-12-15'
   - id: il-inurnment
@@ -75,7 +79,9 @@ perpetual_care:
     source: https://codes.findlaw.com/il/chapter-760-trusts-and-fiduciaries/il-st-sect-760-100-4/
     retrieved: '2026-12-15'
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it. Source is
-      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side.
+      FindLaw, an unofficial reprint (current as of 2025-01-01). ilga.gov failed TLS from our side. Rechecked against
+      Justia's 2025 text of 760 ILCS 100/4 (unofficial). Read in Dave's browser by Wendy on 2026-12-15 (the site refused
+      our automated request).
     effective_from: unknown
     verified_as_of: '2026-12-15'
   deposit_deadline:
@@ -223,4 +229,7 @@ unverified_items:
 - Pre-need cemetery trust percentage (50% per GAO 2011).
 - Cancellation and seller retention rules.
 - Funeral pre-need deposit deadline under 225 ILCS 45/2(a) (Funeral or Burial Funds Act).
-- Check the Cemetery Care Act deposit amounts against the official ilga.gov text.
+- 'Cemetery Care Act extras not modeled: $25 per recorded transfer of rights (outside immediate family), $25 on first
+  use of pre-1948 rights, 100% of special care payments (760 ILCS 100/4). Intentional failure to deposit is a Class 4
+  felony, and forfeits up to $5,000 per violation (s24).'
+- Official ilga.gov check of 760 ILCS 100 still pending (Justia and FindLaw are unofficial).

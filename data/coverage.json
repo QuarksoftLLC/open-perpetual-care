@@ -1,13 +1,14 @@
 {
  "totals": {
-  "filled": 660,
+  "filled": 665,
   "pending": 202,
-  "not available": 17,
-  "not researched": 323
+  "not available": 13,
+  "not researched": 322
  },
  "fields": 1202,
  "percent_filled": 55,
  "states_ready": [
+  "AK",
   "AL",
   "AZ",
   "CO",
@@ -46,12 +47,12 @@
   "AK": {
    "name": "Alaska",
    "fields": {
-    "perpetual_care.statutes": "not available",
-    "preneed.trust_rules": "not available",
-    "preneed.deposit_deadline": "not available",
+    "perpetual_care.statutes": "filled",
+    "preneed.trust_rules": "filled",
+    "preneed.deposit_deadline": "filled",
     "preneed.reports": "not researched",
-    "preneed.statutes": "not available",
-    "preneed.regulator": "pending",
+    "preneed.statutes": "filled",
+    "preneed.regulator": "filled",
     "preneed.cancellation": "pending",
     "preneed.seller_retention": "pending",
     "preneed.penalties": "not researched",
@@ -61,14 +62,14 @@
     "preneed.insurance_funding_allowed": "pending"
    },
    "counts": {
-    "filled": 0,
-    "pending": 6,
-    "not available": 4,
+    "filled": 5,
+    "pending": 5,
+    "not available": 0,
     "not researched": 3
    },
    "pc_status": "none",
    "pn_status": "required",
-   "open_points": 7,
+   "open_points": 2,
    "rules": 2,
    "start_known": 0
   },
@@ -134,22 +135,22 @@
     "preneed.regulator": "filled",
     "preneed.cancellation": "not researched",
     "preneed.seller_retention": "not researched",
-    "preneed.penalties": "not researched",
+    "preneed.penalties": "filled",
     "preneed.holders": "not researched",
     "preneed.income": "not researched",
     "preneed.audit_thresholds": "not researched",
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 7,
+    "filled": 8,
     "pending": 3,
     "not available": 3,
-    "not researched": 11
+    "not researched": 10
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 8,
-   "rules": 9,
+   "open_points": 9,
+   "rules": 11,
    "start_known": 0
   },
   "AZ": {
@@ -188,7 +189,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 7,
+   "open_points": 8,
    "rules": 6,
    "start_known": 0
   },
@@ -457,7 +458,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 8,
+   "open_points": 9,
    "rules": 12,
    "start_known": 0
   },
@@ -617,7 +618,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 6,
    "rules": 12,
    "start_known": 0
   },
@@ -937,7 +938,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 6,
    "rules": 12,
    "start_known": 0
   },
@@ -1297,7 +1298,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 6,
+   "open_points": 7,
    "rules": 10,
    "start_known": 0
   },
@@ -1337,7 +1338,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 7,
+   "open_points": 8,
    "rules": 8,
    "start_known": 0
   },
@@ -1417,7 +1418,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 5,
+   "open_points": 6,
    "rules": 10,
    "start_known": 0
   },
@@ -1497,7 +1498,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 3,
+   "open_points": 4,
    "rules": 8,
    "start_known": 0
   },
@@ -1897,7 +1898,7 @@
    },
    "pc_status": "required",
    "pn_status": "required",
-   "open_points": 4,
+   "open_points": 5,
    "rules": 8,
    "start_known": 0
   },
@@ -2024,7 +2025,7 @@
   "WY": {
    "name": "Wyoming",
    "fields": {
-    "perpetual_care.deposits": "filled",
+    "perpetual_care.deposits": "pending",
     "perpetual_care.deposit_deadline": "filled",
     "perpetual_care.reports": "filled",
     "perpetual_care.statutes": "pending",
@@ -2050,15 +2051,15 @@
     "preneed.insurance_funding_allowed": "not researched"
    },
    "counts": {
-    "filled": 7,
-    "pending": 12,
+    "filled": 6,
+    "pending": 13,
     "not available": 0,
     "not researched": 5
    },
    "pc_status": "required",
    "pn_status": "required",
    "open_points": 6,
-   "rules": 7,
+   "rules": 8,
    "start_known": 0
   }
  },
@@ -2078,22 +2079,6 @@
    "status": "not researched",
    "weight": 9,
    "score": 9.0
-  },
-  {
-   "state": "AK",
-   "field": "preneed.trust_rules",
-   "label": "Pre-need trust %",
-   "status": "not available",
-   "weight": 10,
-   "score": 8.0
-  },
-  {
-   "state": "AK",
-   "field": "preneed.deposit_deadline",
-   "label": "Pre-need deposit deadline",
-   "status": "not available",
-   "weight": 9,
-   "score": 7.2
   },
   {
    "state": "AK",
@@ -2560,22 +2545,6 @@
    "score": 6.0
   },
   {
-   "state": "AK",
-   "field": "perpetual_care.statutes",
-   "label": "Statute citations",
-   "status": "not available",
-   "weight": 7,
-   "score": 5.6
-  },
-  {
-   "state": "AK",
-   "field": "preneed.statutes",
-   "label": "Pre-need statutes",
-   "status": "not available",
-   "weight": 7,
-   "score": 5.6
-  },
-  {
    "state": "AR",
    "field": "perpetual_care.statutes",
    "label": "Statute citations",
@@ -2651,14 +2620,6 @@
    "state": "AR",
    "field": "perpetual_care.audit_thresholds",
    "label": "Audit thresholds",
-   "status": "not researched",
-   "weight": 5,
-   "score": 5.0
-  },
-  {
-   "state": "AR",
-   "field": "preneed.penalties",
-   "label": "Pre-need penalties",
    "status": "not researched",
    "weight": 5,
    "score": 5.0
@@ -3445,6 +3406,14 @@
    "label": "Audit thresholds",
    "status": "not researched",
    "weight": 5,
+   "score": 5.0
+  },
+  {
+   "state": "WY",
+   "field": "perpetual_care.deposits",
+   "label": "Deposit rates",
+   "status": "pending",
+   "weight": 10,
    "score": 5.0
   },
   {
@@ -4715,14 +4684,6 @@
    "state": "AK",
    "field": "preneed.cancellation",
    "label": "Cancellation and refunds",
-   "status": "pending",
-   "weight": 6,
-   "score": 3.0
-  },
-  {
-   "state": "AK",
-   "field": "preneed.regulator",
-   "label": "Pre-need regulator",
    "status": "pending",
    "weight": 6,
    "score": 3.0
@@ -5922,7 +5883,7 @@
   {
    "state": "AR",
    "field": "start_dates",
-   "label": "Rule start dates (9 of 9 unknown)",
+   "label": "Rule start dates (11 of 11 unknown)",
    "status": "not researched",
    "weight": 2,
    "score": 2.0
@@ -6682,7 +6643,7 @@
   {
    "state": "WY",
    "field": "start_dates",
-   "label": "Rule start dates (7 of 7 unknown)",
+   "label": "Rule start dates (8 of 8 unknown)",
    "status": "not researched",
    "weight": 2,
    "score": 2.0
@@ -6801,7 +6762,7 @@
   }
  ],
  "start_dates": {
-  "rules": 499,
+  "rules": 502,
   "known": 8,
   "percent_known": 2
  }

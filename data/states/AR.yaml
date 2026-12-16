@@ -99,6 +99,18 @@ perpetual_care:
     change_note: Added in coverage pass 1, 2026-12-15. The law existed before; our data had not captured it.
     effective_from: unknown
     verified_as_of: '2026-12-15'
+  - id: ar-pc-penalty-late-deposit
+    text: A late or missing deposit costs $10 a day as an added contribution to the fund, capped at the greater of $5,000
+      or the actual cost of the contract property or lots (20-17-1016(c)).
+    per_day: 10
+    report_id: null
+    verified: true
+    source: https://law.justia.com/codes/arkansas/2018/title-20/subtitle-2/chapter-17/subchapter-10/section-20-17-1016/
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from Justia's 2018 text of 20-17-1016 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
+      (the site refused our automated request).
   verified: false
   notes: FindLaw notes its copy may not be current.
 preneed:
@@ -147,17 +159,32 @@ preneed:
     due:
       kind: fixed_date
       date: 03-15
-      text: On or before March 15 each year (23-40-119).
+      text: On or before March 15 each year, to the Insurance Commissioner, with a fee from $200 to $6,000 based on outstanding
+        contracts (23-40-119).
     form_url: null
     cpa_audit: null
-    verified: false
-    source: null
+    verified: true
+    source: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
     id: ar-pn-report-prepaid-funeral-annual-report
-    retrieved: '2026-12-14'
+    retrieved: '2026-12-15'
     effective_from: unknown
-    verified_as_of: null
+    verified_as_of: '2026-12-15'
+    change_note: Checked against Justia's 2020 text of 23-40-119 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
+      (the site refused our automated request).
   audit_thresholds: null
-  penalties: []
+  penalties:
+  - id: ar-pn-penalty-late-fees
+    text: Up to $100 a day for each day the reports or fees are late, unless the Commissioner grants an extension (23-40-119(e)).
+      An officer who still has not filed 30 days after notice commits a violation (23-40-119(b)).
+    per_day: null
+    report_id: null
+    verified: true
+    source: https://law.justia.com/codes/arkansas/2020/title-23/subtitle-2/chapter-40/section-23-40-119/
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from Justia's 2020 text of 23-40-119 (unofficial). Read in Dave's browser by Wendy on 2026-12-15
+      (the site refused our automated request).
   verified: false
   notes: Insurance Department page returned 503 and Justia returned 403.
 sources_checked:
@@ -170,9 +197,12 @@ unverified_items:
 - Principal withdrawal rule in 20-17-1013.
 - Perpetual care annual report.
 - Prepaid trust percentage and deposit deadline.
-- Prepaid annual report March 15 date.
 - 'Ark. Code Ann. 20-17-1013: source not available (the cited site refused an automated request or has no text), 2026-12-15'
 - 'Ark. Code Ann. 23-40-101 et seq.: source not available (the cited site refused an automated request or has no text),
   2026-12-15'
 - 'ar-pn-report-prepaid-funeral-annual-report: source not available (the cited site refused an automated request or has
   no text), 2026-12-15'
+- 'Per-contract pre-need fee: at least $5 per contract, remitted quarterly within 45 days after each quarter (23-40-119(d)).
+  Not modeled yet.'
+- '20-17-1013 read only as the 2015 Justia version (Justia says newer exists): principal preserved, up to 50% of realized
+  gains as income. Check current text.'

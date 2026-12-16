@@ -41,6 +41,19 @@ perpetual_care:
     retrieved: '2026-12-15'
     effective_from: unknown
     verified_as_of: '2026-12-15'
+  - id: wy-crypt-20pct
+    item: crypt
+    fund: null
+    percent: 20
+    basis: gross_price
+    description: 'Mausoleum vaults or crypts: 20% of the purchase price to the perpetual care fund (W.S. 35-8-103).'
+    verified: false
+    source: https://law.counselstack.com/statute/wy/8/35-8-103
+    retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
+    change_note: Added from an unofficial reprint of W.S. 35-8-103 (counselstack, partly gated). Not yet checked against
+      wyoleg.gov. Read in Dave's browser by Wendy on 2026-12-15 (the site refused our automated request).
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -158,7 +171,7 @@ sources_checked:
 - https://wyoleg.gov/statutes/compress/title35.pdf
 - https://www.law.cornell.edu/regulations/wyoming/044-2-Wyo-Code-R-SSSS-2-3
 unverified_items:
-- Per-sale perpetual care deposit (90 cents per square foot, W.S. 35-8-103) and any crypt or mausoleum amount.
+- Check the WY 35-8-103 crypt 20% against wyoleg.gov (read only from an unofficial reprint).
 - W.S. 35-8-404 mausoleum trust terms.
 - Preneed trust percentage and deposit deadline (GAO 2011 says 100%).
 - W.S. 26-1-107 penalty text.
