@@ -26,6 +26,8 @@ perpetual_care:
     verified: true
     source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -34,6 +36,8 @@ perpetual_care:
     source: https://www.legislature.maine.gov/statutes/13/title13sec1306.html
     id: me-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   principal: null
   income: Fund income must be used for maintenance of the cemetery.
   unitrust: null
@@ -72,6 +76,8 @@ preneed:
     source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
     id: me-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 10
@@ -80,6 +86,8 @@ preneed:
     source: https://www.legislature.maine.gov/statutes/32/title32sec1401.html
     id: me-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Reasonable revocation fees as defined by board rule.
   holders: Payee as mortuary trustee in a separate account.
   income: null
@@ -94,6 +102,8 @@ preneed:
     source: https://www.legislature.maine.gov/statutes/32/title32sec1402.html
     id: me-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: No periodic report found in the statute. Records open to board inspectors.
 sources_checked:

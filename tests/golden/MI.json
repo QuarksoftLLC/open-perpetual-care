@@ -99,7 +99,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,14 +114,15 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-rights-15pct@base",
+       "rule": "mi-rights-15pct@unknown",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
         "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
         "MCL 456.530 (exemptions)",
         "MCL 456.538 and 456.541 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -136,7 +137,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,14 +152,15 @@
        },
        "math": "greater of (15% x $12,000.00 = $1,800.00, minimum $20.00 = $20.00) = $1,800.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-rights-15pct@base",
+       "rule": "mi-rights-15pct@unknown",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
         "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
         "MCL 456.530 (exemptions)",
         "MCL 456.538 and 456.541 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -173,7 +175,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -188,14 +190,15 @@
        },
        "math": "greater of (15% x $3,000.00 = $450.00, minimum $20.00 = $20.00) = $450.00, x 2 units = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-rights-15pct@base",
+       "rule": "mi-rights-15pct@unknown",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
         "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
         "MCL 456.530 (exemptions)",
         "MCL 456.538 and 456.541 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -210,7 +213,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -225,14 +228,15 @@
        },
        "math": "greater of (15% x $500.00 = $75.00, minimum $20.00 = $20.00) = $75.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-rights-15pct@base",
+       "rule": "mi-rights-15pct@unknown",
        "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
        "statutes": [
         "MCL 456.536 (Cemetery Regulation Act, 1968 PA 251, sec. 16)",
         "MCL 456.530 (exemptions)",
         "MCL 456.538 and 456.541 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -243,7 +247,8 @@
      "Endowment and perpetual care trust fund": "3525.00"
     },
     "warnings": [
-     "MI: no per-interment deposit rule in the dataset."
+     "MI: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -259,7 +264,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -274,14 +279,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-pn-all@base",
+       "rule": "mi-pn-all@unknown",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
         "MCL 328.222 (1986 PA 255, sec. 12)",
         "MCL 328.218 (annual CPA report)",
         "MCL 328.232 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -296,7 +302,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -311,14 +317,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-pn-all@base",
+       "rule": "mi-pn-all@unknown",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
         "MCL 328.222 (1986 PA 255, sec. 12)",
         "MCL 328.218 (annual CPA report)",
         "MCL 328.232 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -333,7 +340,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -348,14 +355,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-pn-all@base",
+       "rule": "mi-pn-all@unknown",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
         "MCL 328.222 (1986 PA 255, sec. 12)",
         "MCL 328.218 (annual CPA report)",
         "MCL 328.232 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -370,7 +378,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -385,14 +393,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "mi-pn-all@base",
+       "rule": "mi-pn-all@unknown",
        "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
        "statutes": [
         "MCL 328.222 (1986 PA 255, sec. 12)",
         "MCL 328.218 (annual CPA report)",
         "MCL 328.232 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -402,7 +411,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -413,7 +424,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowment and perpetual care trust fund report to LARA",
-     "rule": "mi-pc-report-annual-endowment-and-perpetual-care-trus@base",
+     "rule": "mi-pc-report-annual-endowment-and-perpetual-care-trus@unknown",
      "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-ACT-251-OF-1968.pdf",
      "status": "due_soon",
      "verified": true
@@ -426,7 +437,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual CPA report on escrowed funds",
-     "rule": "mi-pn-report-annual-cpa-report-on-escrowed-funds@base",
+     "rule": "mi-pn-report-annual-cpa-report-on-escrowed-funds@unknown",
      "source": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-255-of-1986.pdf",
      "status": "due_soon",
      "verified": true

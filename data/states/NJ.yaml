@@ -1,9 +1,9 @@
 state: NJ
 name: New Jersey
 last_reviewed: '2026-12-14'
-summary: Cemetery companies licensed by the NJ Cemetery Board put 15% of each grave sale and 10% of each crypt or
-  niche sale into an irrevocable Maintenance and Preservation Fund, monthly, and file an annual report within 120
-  days of fiscal year end. Pre-need funeral money goes 100% into a funeral trust or insurance within 30 days.
+summary: Cemetery companies licensed by the NJ Cemetery Board put 15% of each grave sale and 10% of each crypt or niche
+  sale into an irrevocable Maintenance and Preservation Fund, monthly, and file an annual report within 120 days of fiscal
+  year end. Pre-need funeral money goes 100% into a funeral trust or insurance within 30 days.
 perpetual_care:
   status: required
   program_name: Maintenance and Preservation Fund
@@ -29,8 +29,8 @@ perpetual_care:
   - Municipal cemeteries file no annual report under 45:27-15; other duties unverified.
   minimum_fund:
     amount: 75000
-    text: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate
-      of authority. Not required for certain managed cemeteries under P.L.2006, c.26.
+    text: A cemetery company established after December 1, 1971 must deposit $75,000 to the fund for its certificate of
+      authority. Not required for certain managed cemeteries under P.L.2006, c.26.
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
   deposits:
@@ -42,6 +42,8 @@ perpetual_care:
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: nj-crypt
     item: crypt
     description: 10% of the initial sales price of a crypt in a public mausoleum.
@@ -50,6 +52,8 @@ perpetual_care:
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: nj-niche
     item: niche
     description: 10% of the initial sales price of a niche in a public mausoleum or columbarium.
@@ -58,6 +62,8 @@ perpetual_care:
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: nj-interment
     item: interment
     description: Each interment or placement of cremated remains, 3% of the charge or $20, whichever is greater.
@@ -67,6 +73,8 @@ perpetual_care:
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: nj-foundation
     item: other
     description: Foundation, base or installation charge, 10% of the charge or $20, whichever is greater.
@@ -77,13 +85,15 @@ perpetual_care:
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     retrieved: '2026-12-15'
     variant: foundation
-    change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the
-      default other rule.
+    change_note: Fixed after independent review 2026-12-14. Variant 'foundation' so it no longer stacks with the default
+      other rule.
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   - id: nj-transfer
     item: other
-    description: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less
-      amounts already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price
-      of an equivalent space as the price. Amounts already deposited for that space are not subtracted by the calculator.
+    description: Transfer of a grave, crypt or niche, 15% of the current gross price of an equivalent space, less amounts
+      already paid in. Bulk sales pay on current retail price of comparable spaces. Enter the current price of an equivalent
+      space as the price. Amounts already deposited for that space are not subtracted by the calculator.
     percent: 15
     basis: gross_price
     verified: false
@@ -92,20 +102,24 @@ perpetual_care:
     variant: transfer
     change_note: Fixed after independent review 2026-12-14. Variant 'transfer' so it no longer stacks with the default
       other rule.
+    effective_from: unknown
+    verified_as_of: null
   deposit_deadline:
     kind: days_after_following_month_end
     days: 0
-    text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may
-      deposit when the deed issues or as payments come in.
+    text: Paid monthly, by the last day of the month after the month the money was received. Installment sales may deposit
+      when the deed issues or as payments come in.
     verified: true
     source: https://pub.njleg.gov/Bills/2006/PL06/26_.PDF
     id: nj-pc-deposit-deadline
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   principal: Irrevocable trust. Capital gains stay in principal unless Board rules say otherwise.
   income: Only income is spent, for maintenance and preservation of the cemetery.
   unitrust: null
-  trustee: A state or federally regulated financial institution with its principal place of business in New Jersey.
-    Invested under the Prudent Investor Act.
+  trustee: A state or federally regulated financial institution with its principal place of business in New Jersey. Invested
+    under the Prudent Investor Act.
   reports:
   - name: Annual Report of Maintenance and Preservation Fund and Other Funds
     due:
@@ -119,11 +133,13 @@ perpetual_care:
     source: https://pub.njleg.gov/bills/2002/PL03/261_.HTM
     id: nj-pc-report-annual-report-of-maintenance-and-preserv
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   audit_thresholds: None in statute.
   penalties: []
   verified: false
-  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C.
-    13:44J-5.3 remain unverified.
+  notes: Statute text re-read from enacted session laws on pub.njleg.gov (2026-12-15). nj-transfer and N.J.A.C. 13:44J-5.3
+    remain unverified.
 preneed:
   status: required
   program_name: Prepaid funeral agreements
@@ -137,18 +153,20 @@ preneed:
   - cite: N.J.S.A. 45:7-82 to 45:7-89
     url: null
     verified: false
-  applies_to: Funeral providers taking money for a prepaid funeral agreement. Cemetery companies may not sell vaults
-    or memorials or run a funeral home (N.J.S.A. 45:27-16).
+  applies_to: Funeral providers taking money for a prepaid funeral agreement. Cemetery companies may not sell vaults or
+    memorials or run a funeral home (N.J.S.A. 45:27-16).
   trust_rules:
   - line: all
     percent: 100
     wholesale_multiple: null
-    description: All money received goes into a funeral trust or an insurance company. No commingling with business
-      or personal accounts.
+    description: All money received goes into a funeral trust or an insurance company. No commingling with business or
+      personal accounts.
     verified: true
     source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
     id: nj-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -157,6 +175,8 @@ preneed:
     source: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-36-11-12
     id: nj-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: None found.
   holders: Funeral trust, pooled trust or insurance company.
   income: null
@@ -180,8 +200,8 @@ unverified_items:
 - Penalties for late fund deposits or reports.
 - Text of N.J.S.A. 45:7-82 to 45:7-89 (only the regulation was read).
 - Pre-need cancellation and irrevocability rules.
-- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments; excludes
-  sales to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified
-  because P.L.2015, c.61 later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
+- 'nj-transfer: re-sourced to P.L.2006, c.26 (15% of current price of equivalent space less prior payments; excludes sales
+  to the cemetery company or next of kin) at https://pub.njleg.gov/Bills/2006/PL06/26_.PDF. Not marked verified because
+  P.L.2015, c.61 later amended 45:27-13 transfer rules and its text was not read (2026-12-15).'
 - 'N.J.A.C. 13:44J-5.3: source not available (the cited site refused an automated request or has no text), 2026-12-15'
 notes: Sources re-verified from official NJ Legislature session laws on 2026-12-15; see unverified_items for gaps.

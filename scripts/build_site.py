@@ -44,9 +44,9 @@ def _coverage_summary() -> dict:
     """The banner numbers and per-state counts. Full gap list stays in data/coverage.json."""
     cov = coverage.build()
     return {"totals": cov["totals"], "fields": cov["fields"], "percent_filled": cov["percent_filled"],
-            "states_ready": cov["states_ready"],
+            "states_ready": cov["states_ready"], "start_dates": cov["start_dates"],
             "labels": {f"{p}.{f}": label for p, f, _w, label in coverage.FIELDS},
-            "states": {c: {"counts": s["counts"], "fields": s["fields"]} for c, s in cov["states"].items()}}
+            "states": {c: {"counts": s["counts"], "fields": s["fields"], "rules": s["rules"], "start_known": s["start_known"]} for c, s in cov["states"].items()}}
 
 
 def main() -> int:

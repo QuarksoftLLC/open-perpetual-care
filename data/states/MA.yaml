@@ -38,6 +38,8 @@ perpetual_care:
     verified: true
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ma-lot
     item: other
     description: No fixed percentage. Up to 50% of lot sale receipts may pay land debt. The residue after that debt is
@@ -45,6 +47,8 @@ perpetual_care:
     verified: true
     source: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43C
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -108,6 +112,8 @@ preneed:
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08
     id: ma-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -116,6 +122,8 @@ preneed:
     source: https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-09
     id: ma-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: None found. Surplus kept by the firm only for cost-protected categories.
   holders: A federal or state chartered bank with trust powers, or a trust company, in Massachusetts. Managed under M.G.L.
     c. 203C.
@@ -132,6 +140,8 @@ preneed:
     source: https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report
     id: ma-pn-report-massachusetts-state-board-pre-need-funer
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   audit_thresholds: null
   penalties: []
   verified: false

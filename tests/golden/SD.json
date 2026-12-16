@@ -99,7 +99,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,13 +114,14 @@
        },
        "math": "greater of (20% x $5,000.00 = $1,000.00, minimum $20.00 = $20.00) = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-adult@base",
+       "rule": "sd-adult@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -135,7 +136,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,13 +151,14 @@
        },
        "math": "greater of (20% x $12,000.00 = $2,400.00, minimum $100.00 = $100.00) = $2,400.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-crypt@base",
+       "rule": "sd-crypt@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +173,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,13 +188,14 @@
        },
        "math": "greater of (20% x $3,000.00 = $600.00, minimum $10.00 = $10.00) = $600.00, x 2 units = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-niche@base",
+       "rule": "sd-niche@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-12-4.html",
        "statutes": [
         "SDCL 55-12-1 to 55-12-24",
         "SDCL 55-12-4"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -205,7 +208,8 @@
     "warnings": [
      "S4: no SD deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "SD: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -221,7 +225,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -236,14 +240,15 @@
        },
        "math": "85% x $6,000.00 = $5,100.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-pn-all@base",
+       "rule": "sd-pn-all@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
         "SDCL 55-11-1",
         "SDCL 55-11-2",
         "SDCL 55-11-15"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -258,7 +263,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -273,14 +278,15 @@
        },
        "math": "85% x $4,000.00 = $3,400.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-pn-all@base",
+       "rule": "sd-pn-all@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
         "SDCL 55-11-1",
         "SDCL 55-11-2",
         "SDCL 55-11-15"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -295,7 +301,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -310,14 +316,15 @@
        },
        "math": "85% x $800.00 = $680.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-pn-all@base",
+       "rule": "sd-pn-all@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
         "SDCL 55-11-1",
         "SDCL 55-11-2",
         "SDCL 55-11-15"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -332,7 +339,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -347,14 +354,15 @@
        },
        "math": "85% x $1,500.00 = $1,275.00",
        "retrieved": "2026-12-14",
-       "rule": "sd-pn-all@base",
+       "rule": "sd-pn-all@unknown",
        "source": "https://sdlegislature.gov/api/Statutes/55-11-1.html",
        "statutes": [
         "SDCL 55-11-1",
         "SDCL 55-11-2",
         "SDCL 55-11-15"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -364,7 +372,9 @@
     "totals": {
      "Pre-need trust": "10455.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -375,7 +385,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual financial report to the Secretary of State",
-     "rule": "sd-pc-report-annual-financial-report-to-the-secretary@base",
+     "rule": "sd-pc-report-annual-financial-report-to-the-secretary@unknown",
      "source": "https://sdlegislature.gov/api/Statutes/55-12-17.html",
      "status": "upcoming",
      "verified": true

@@ -94,7 +94,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,13 +109,14 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "ok-burial-space@base",
+       "rule": "ok-burial-space@unknown",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
         "36 O.S. Sections 7101 to 7112",
         "36 O.S. Section 7103"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -130,7 +131,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -145,13 +146,14 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "ok-burial-space@base",
+       "rule": "ok-burial-space@unknown",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
         "36 O.S. Sections 7101 to 7112",
         "36 O.S. Section 7103"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -166,7 +168,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -181,13 +183,14 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ok-burial-space@base",
+       "rule": "ok-burial-space@unknown",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
         "36 O.S. Sections 7101 to 7112",
         "36 O.S. Section 7103"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -202,7 +205,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-01",
        "inputs": {
@@ -217,13 +220,14 @@
        },
        "math": "10% x $500.00 = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "ok-burial-space@base",
+       "rule": "ok-burial-space@unknown",
        "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
        "statutes": [
         "36 O.S. Sections 7101 to 7112",
         "36 O.S. Section 7103"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -234,7 +238,8 @@
      "Perpetual Care Fund Act": "2350.00"
     },
     "warnings": [
-     "OK: no per-interment deposit rule in the dataset."
+     "OK: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -272,7 +277,8 @@
         "OAC 365:25-9-1 to 365:25-9-8",
         "36 O.S. 6125 (trust deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -309,7 +315,8 @@
         "OAC 365:25-9-1 to 365:25-9-8",
         "36 O.S. 6125 (trust deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -346,7 +353,8 @@
         "OAC 365:25-9-1 to 365:25-9-8",
         "36 O.S. 6125 (trust deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      },
@@ -383,7 +391,8 @@
         "OAC 365:25-9-1 to 365:25-9-8",
         "36 O.S. 6125 (trust deposits)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -394,7 +403,7 @@
      "Pre-need trust": "11775.00"
     },
     "warnings": [
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -406,7 +415,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Perpetual care annual report",
-     "rule": "ok-pc-report-perpetual-care-annual-report@base",
+     "rule": "ok-pc-report-perpetual-care-annual-report@unknown",
      "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/perpetual-care-cemeteries/",
      "status": "late",
      "verified": true
@@ -419,7 +428,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid funeral annual report",
-     "rule": "ok-pn-report-prepaid-funeral-annual-report@base",
+     "rule": "ok-pn-report-prepaid-funeral-annual-report@unknown",
      "source": "https://www.oid.ok.gov/regulated-entities/regulated-industry-services/prepaid-funeral-benefits/",
      "status": "check",
      "verified": true

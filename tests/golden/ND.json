@@ -102,7 +102,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -117,12 +117,13 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $20.00 = $20.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "nd-adult@base",
+       "rule": "nd-adult@unknown",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 23-21.1"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -137,7 +138,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,12 +153,13 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "nd-crypt@base",
+       "rule": "nd-crypt@unknown",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 23-21.1"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -172,7 +174,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -187,12 +189,13 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $10.00 = $10.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "nd-niche@base",
+       "rule": "nd-niche@unknown",
        "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 23-21.1"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -205,7 +208,8 @@
     "warnings": [
      "S4: no ND deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "ND: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -221,7 +225,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -236,12 +240,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nd-pn-services@base",
+       "rule": "nd-pn-services@unknown",
        "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 43-10.1"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -256,7 +261,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -271,12 +276,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nd-pn-merchandise@base",
+       "rule": "nd-pn-merchandise@unknown",
        "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
        "statutes": [
         "N.D.C.C. chapter 43-10.1"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -288,7 +294,8 @@
     },
     "warnings": [
      "P3: no ND trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no ND trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no ND trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -300,7 +307,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "License renewal report to county recorder",
-     "rule": "nd-pc-report-license-renewal-report-to-county-recorde@base",
+     "rule": "nd-pc-report-license-renewal-report-to-county-recorde@unknown",
      "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
      "status": "check",
      "verified": true
@@ -313,7 +320,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual report to the district court",
-     "rule": "nd-pc-report-annual-report-to-the-district-court@base",
+     "rule": "nd-pc-report-annual-report-to-the-district-court@unknown",
      "source": "https://ndlegis.gov/cencode/t23c21-1.pdf",
      "status": "check",
      "verified": true
@@ -326,7 +333,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual pre-need report to the Insurance Commissioner",
-     "rule": "nd-pn-report-annual-pre-need-report-to-the-insurance-@base",
+     "rule": "nd-pn-report-annual-pre-need-report-to-the-insurance-@unknown",
      "source": "https://ndlegis.gov/cencode/t43c10-1.pdf",
      "status": "late",
      "verified": true

@@ -1,9 +1,9 @@
 state: VA
 name: Virginia
 last_reviewed: '2026-12-14'
-summary: Licensed cemetery companies put at least 10% of grave, crypt and niche receipts into a perpetual care trust
-  fund within 30 days after month end, after a $50,000 opening deposit. Cemetery preneed sales trust 40% of receipts.
-  Funeral preneed contracts trust 100% (90% if the price is guaranteed) within 30 days.
+summary: Licensed cemetery companies put at least 10% of grave, crypt and niche receipts into a perpetual care trust fund
+  within 30 days after month end, after a $50,000 opening deposit. Cemetery preneed sales trust 40% of receipts. Funeral
+  preneed contracts trust 100% (90% if the price is guaranteed) within 30 days.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund
@@ -23,8 +23,7 @@ perpetual_care:
   - cite: Code of Virginia 54.1-2324 (financial report and CPA report)
     url: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2324/
     verified: true
-  applies_to: Cemetery companies licensed by the Cemetery Board that sell graves or entombment rights with perpetual
-    care.
+  applies_to: Cemetery companies licensed by the Cemetery Board that sell graves or entombment rights with perpetual care.
   exemptions:
   - Cemeteries wholly owned and operated by the state, a county, city or town (54.1-2312).
   - Church cemeteries (54.1-2312).
@@ -32,20 +31,22 @@ perpetual_care:
   - Cemeteries chartered by the Commonwealth before 1857 (54.1-2312).
   minimum_fund:
     amount: 50000
-    text: Irrevocable trust of at least $50,000 before the first lot or right is sold. It can be recovered once
-      deposits reach twice that amount (54.1-2321).
+    text: Irrevocable trust of at least $50,000 before the first lot or right is sold. It can be recovered once deposits
+      reach twice that amount (54.1-2321).
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2316/
   deposits:
   - id: va-grave
     item: ground
-    description: At least 10% of receipts from the sale of graves. Below-ground vaults excluded. 10% of retail price
-      if given free.
+    description: At least 10% of receipts from the sale of graves. Below-ground vaults excluded. 10% of retail price if
+      given free.
     percent: 10
     basis: payment
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: va-crypt
     item: crypt
     description: At least 10% of receipts from the sale of above-ground crypts.
@@ -54,6 +55,8 @@ perpetual_care:
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: va-niche
     item: niche
     description: At least 10% of receipts from the sale of niches.
@@ -62,6 +65,8 @@ perpetual_care:
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -70,6 +75,8 @@ perpetual_care:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2319/
     id: va-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Principal is used only for investment unless the Board or a court approves otherwise.
   income: Income is used only for general care, maintenance, administration and embellishment of the cemetery.
   unitrust:
@@ -78,8 +85,8 @@ perpetual_care:
     text: Total return distribution of up to 5% of fair market value at the close of the prior fiscal year.
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2322/
-  trustee: Virginia trust company, trust subsidiary or federally insured bank or savings institution. Others need
-    Board approval and a fidelity bond (54.1-2317).
+  trustee: Virginia trust company, trust subsidiary or federally insured bank or savings institution. Others need Board
+    approval and a fidelity bond (54.1-2317).
   reports:
   - name: Perpetual care trust fund financial report to the Cemetery Board
     due:
@@ -92,6 +99,8 @@ perpetual_care:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2324/
     id: va-pc-report-perpetual-care-trust-fund-financial-repo
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true
@@ -115,8 +124,8 @@ preneed:
   - cite: Code of Virginia 54.1-2820 (funeral preneed contract requirements)
     url: https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2820/
     verified: true
-  applies_to: Cemetery companies selling property or services delivered more than 120 days after first payment,
-    and sellers of preneed funeral contracts.
+  applies_to: Cemetery companies selling property or services delivered more than 120 days after first payment, and sellers
+    of preneed funeral contracts.
   trust_rules:
   - line: cemetery_merchandise
     percent: 40
@@ -125,6 +134,8 @@ preneed:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2325/
     id: va-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_services
     percent: 40
     description: At least 40% of receipts for cemetery services delayed more than 120 days.
@@ -132,14 +143,18 @@ preneed:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2325/
     id: va-pn-cemetery-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: all
     percent: 90
-    description: Funeral preneed. 100% of payments if the price is not guaranteed, 90% if guaranteed. Not required
-      when funded by insurance or an annuity.
+    description: Funeral preneed. 100% of payments if the price is not guaranteed, 90% if guaranteed. Not required when
+      funded by insurance or an annuity.
     verified: true
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter28/section54.1-2822/
     id: va-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -148,13 +163,15 @@ preneed:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2325/
     id: va-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Cemetery seller keeps up to 60%. Funeral seller keeps 10% on guaranteed-price contracts.
-  holders: Virginia trust company or trust subsidiary or federally insured bank or savings institution (cemetery).
-    Bank or savings institution in Virginia (funeral).
-  income: Cemetery preneed income stays in trust and compounds. Excess over current cost can return to the seller
-    at fiscal year end on CPA assurance (54.1-2330).
-  cancellation: Funeral buyer gets a full refund within 30 days, then the trusted amount plus income. Cemetery buyer
-    may cancel within 3 days.
+  holders: Virginia trust company or trust subsidiary or federally insured bank or savings institution (cemetery). Bank
+    or savings institution in Virginia (funeral).
+  income: Cemetery preneed income stays in trust and compounds. Excess over current cost can return to the seller at fiscal
+    year end on CPA assurance (54.1-2330).
+  cancellation: Funeral buyer gets a full refund within 30 days, then the trusted amount plus income. Cemetery buyer may
+    cancel within 3 days.
   insurance_funding_allowed: true
   reports:
   - name: Preneed trust account financial report to the Cemetery Board
@@ -168,6 +185,8 @@ preneed:
     source: https://law.lis.virginia.gov/vacode/title54.1/chapter23.1/section54.1-2333/
     id: va-pn-report-preneed-trust-account-financial-report-t
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true

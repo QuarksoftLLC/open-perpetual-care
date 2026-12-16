@@ -98,7 +98,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -113,7 +113,7 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $20.00 = $20.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-grave@base",
+       "rule": "mo-grave@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
@@ -121,7 +121,8 @@
         "RSMo 214.330",
         "RSMo 214.340"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -136,7 +137,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,7 +152,7 @@
        },
        "math": "greater of (10% x $12,000.00 = $1,200.00, minimum $100.00 = $100.00) = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-crypt-community@base",
+       "rule": "mo-crypt-community@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
@@ -159,7 +160,8 @@
         "RSMo 214.330",
         "RSMo 214.340"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -174,7 +176,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -189,7 +191,7 @@
        },
        "math": "greater of (10% x $3,000.00 = $300.00, minimum $50.00 = $50.00) = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-niche-community@base",
+       "rule": "mo-niche-community@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.320",
        "statutes": [
         "RSMo 214.310",
@@ -197,7 +199,8 @@
         "RSMo 214.330",
         "RSMo 214.340"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -209,7 +212,8 @@
     },
     "warnings": [
      "S4: no MO deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MO: no per-interment deposit rule in the dataset."
+     "MO: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -225,7 +229,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -240,13 +244,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@base",
+       "rule": "mo-pn-all@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
         "RSMo 436.460"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -261,7 +266,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -276,13 +281,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@base",
+       "rule": "mo-pn-all@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
         "RSMo 436.460"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -297,7 +303,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -312,13 +318,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@base",
+       "rule": "mo-pn-all@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
         "RSMo 436.460"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -333,7 +340,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -348,13 +355,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "mo-pn-all@base",
+       "rule": "mo-pn-all@unknown",
        "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.430",
        "statutes": [
         "RSMo 436.430",
         "RSMo 436.460"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -364,7 +372,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -375,7 +385,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual endowed care trust fund report",
-     "rule": "mo-pc-report-annual-endowed-care-trust-fund-report@base",
+     "rule": "mo-pc-report-annual-endowed-care-trust-fund-report@unknown",
      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=214.340",
      "status": "late",
      "verified": true
@@ -388,7 +398,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Seller annual report to the board",
-     "rule": "mo-pn-report-seller-annual-report-to-the-board@base",
+     "rule": "mo-pn-report-seller-annual-report-to-the-board@unknown",
      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=436.460",
      "status": "check",
      "verified": true

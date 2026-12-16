@@ -1,10 +1,10 @@
 state: CO
 name: Colorado
 last_reviewed: '2026-12-14'
-summary: Endowment care cemeteries put 15% of each grave space sale and 10% of each crypt or niche sale into an
-  irrevocable endowment care fund held by a bank or trust company. No state agency is named to oversee the fund.
-  Preneed sellers are licensed by the Division of Insurance and must trust at least 75% of the contract price. The
-  preneed article repeals September 1, 2029.
+summary: Endowment care cemeteries put 15% of each grave space sale and 10% of each crypt or niche sale into an irrevocable
+  endowment care fund held by a bank or trust company. No state agency is named to oversee the fund. Preneed sellers are
+  licensed by the Division of Insurance and must trust at least 75% of the contract price. The preneed article repeals
+  September 1, 2029.
 perpetual_care:
   status: required
   program_name: Endowment care fund
@@ -19,8 +19,8 @@ perpetual_care:
   - cite: C.R.S. 6-24-111 (violations, penalties)
     url: https://colorado.public.law/statutes/crs_6-24-111
     verified: true
-  applies_to: Endowment care cemeteries. A cemetery within 20 miles of a city of 5,000 or more must be organized
-    as an endowment care cemetery (C.R.S. 6-24-102).
+  applies_to: Endowment care cemeteries. A cemetery within 20 miles of a city of 5,000 or more must be organized as an
+    endowment care cemetery (C.R.S. 6-24-102).
   exemptions: []
   minimum_fund:
     amount: 10000
@@ -37,6 +37,8 @@ perpetual_care:
     verified: true
     source: https://colorado.public.law/statutes/crs_6-24-106
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: co-crypt
     item: crypt
     description: At least 10% of the sales price of a crypt, or of payments received.
@@ -45,6 +47,8 @@ perpetual_care:
     verified: true
     source: https://colorado.public.law/statutes/crs_6-24-106
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: co-niche
     item: niche
     description: At least 10% of the sales price of a niche, or of payments received.
@@ -53,26 +57,30 @@ perpetual_care:
     verified: true
     source: https://colorado.public.law/statutes/crs_6-24-106
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
-    text: Plan A within 30 days after a sale is completed. Plan B within 30 days after the end of the fiscal year
-      the payments were received. Plan C (mausoleums) within 13 months after fiscal year end.
+    text: Plan A within 30 days after a sale is completed. Plan B within 30 days after the end of the fiscal year the
+      payments were received. Plan C (mausoleums) within 13 months after fiscal year end.
     verified: true
     source: https://colorado.public.law/statutes/crs_6-24-106
     id: co-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: The fiduciary may not distribute principal, except to the extent a unitrust election is in effect.
-  income: Cemetery elects all net income including net realized capital gains, or a unitrust amount. Paid monthly,
-    quarterly, semi-annually or annually. Default is monthly net income.
+  income: Cemetery elects all net income including net realized capital gains, or a unitrust amount. Paid monthly, quarterly,
+    semi-annually or annually. Default is monthly net income.
   unitrust:
     allowed: true
     max_percent: null
     text: Unitrust election allowed under part 3 of article 1.2 of title 15. Rate not captured.
     verified: true
     source: https://colorado.public.law/statutes/crs_6-24-106
-  trustee: State bank or trust company, national bank, or state or federal savings and loan authorized to act as
-    fiduciary. No investments in property of the cemetery authority.
+  trustee: State bank or trust company, national bank, or state or federal savings and loan authorized to act as fiduciary.
+    No investments in property of the cemetery authority.
   reports:
   - name: Annual endowment care fund report kept on file
     due:
@@ -85,6 +93,8 @@ perpetual_care:
     source: https://colorado.public.law/statutes/crs_6-24-107
     id: co-pc-report-annual-endowment-care-fund-report-kept-o
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Any violation of article 24 is a class 2 misdemeanor. Facts may be certified to the district attorney.
@@ -93,6 +103,8 @@ perpetual_care:
     source: https://colorado.public.law/statutes/crs_6-24-111
     id: co-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Plan B uses payments received, not sales price. The calculator fields show Plan A.
 preneed:
@@ -119,12 +131,14 @@ preneed:
   - line: all
     percent: 75
     wholesale_multiple: null
-    description: Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep
-      amounts up to 25% of the price.
+    description: Not less than 75% of the total preneed contract price deposited with a trustee. Seller may keep amounts
+      up to 25% of the price.
     verified: true
     source: https://colorado.public.law/statutes/crs_10-15-107
     id: co-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 45
@@ -133,6 +147,8 @@ preneed:
     source: https://colorado.public.law/statutes/crs_10-15-107
     id: co-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 25% of the total contract price.
   holders: A trustee under a trust instrument filed with the commissioner.
   income: null
@@ -150,6 +166,8 @@ preneed:
     source: https://colorado.public.law/statutes/crs_10-15-103
     id: co-pn-report-preneed-annual-report-to-the-commissione
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Late annual report may be charged a late fee of up to $100 per day.
@@ -158,6 +176,8 @@ preneed:
     source: https://colorado.public.law/statutes/crs_10-15-103
     id: co-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Insurance-funded contracts are covered by C.R.S. 10-15-111 (title only seen).
 sources_checked:

@@ -39,6 +39,8 @@ perpetual_care:
     verified: true
     source: https://wyoleg.gov/statutes/compress/title35.pdf
     retrieved: '2026-12-15'
+    effective_from: unknown
+    verified_as_of: '2026-12-15'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -47,6 +49,8 @@ perpetual_care:
     source: https://wyoleg.gov/arules/2012/rules/ARR23-010.PDF
     id: wy-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Seller strictly accountable for corpus. No withdrawals without commissioner approval.
   income: All income and interest used only for perpetual care.
   unitrust: null
@@ -63,6 +67,8 @@ perpetual_care:
     source: https://doi.wyo.gov/companies/cemeteries
     id: wy-pc-report-privately-owned-cemetery-annual-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: Fines and penalties under W.S. 26-1-107 (cited by the department, text not read).
@@ -71,6 +77,8 @@ perpetual_care:
     source: https://doi.wyo.gov/companies/cemeteries
     id: wy-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   verified: false
   notes: Surety bond of at least 5% of amounts received, minimum $10,000 (Chapter 28 Section 4).
 preneed:
@@ -135,6 +143,8 @@ preneed:
     source: https://doi.wyo.gov/companies/pre-need-funeral
     id: wy-pn-report-preneed-annual-trust-report-and-license-
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Department supervises and audits the funds.
   penalties: []
   verified: false

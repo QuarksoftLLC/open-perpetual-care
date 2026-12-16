@@ -67,4 +67,7 @@ def test_unknown_start_is_open_and_warned():
     assert in_effect({"effective_from": "unknown"}, date(1990, 1, 1))
     il = all_states()["IL"]
     res = perpetual_care(il, [Sale(item="ground", price=5000, sqft=200, received=date(2026, 12, 1))], as_of=date(2026, 12, 15))
-    assert any("no confirmed start date" in w for w in res.warnings)
+    assert any("before we confirmed" in w for w in res.warnings)
+    # After the date we read the rules in force, there's nothing to warn about.
+    later = perpetual_care(il, [Sale(item="ground", price=5000, sqft=200, received=date(2027, 1, 4))], as_of=date(2027, 1, 15))
+    assert not any("before we confirmed" in w for w in later.warnings)

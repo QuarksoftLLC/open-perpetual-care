@@ -93,7 +93,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -108,7 +108,7 @@
        },
        "math": "30% x $12,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-crypt@base",
+       "rule": "ma-crypt@unknown",
        "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter114/Section43J",
        "statutes": [
         "M.G.L. c. 114, Sec. 43C",
@@ -116,7 +116,8 @@
         "M.G.L. c. 114, Sec. 25 (town cemeteries)",
         "M.G.L. c. 180 Sec. 26A (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -131,7 +132,7 @@
      "S3: no MA deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no MA deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "MA: no per-interment deposit rule in the dataset.",
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -147,7 +148,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -162,13 +163,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "rule": "ma-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
         "M.G.L. c. 112, Sec. 84B"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -183,7 +185,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -198,13 +200,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "rule": "ma-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
         "M.G.L. c. 112, Sec. 84B"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -219,7 +222,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -234,13 +237,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "rule": "ma-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
         "M.G.L. c. 112, Sec. 84B"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -255,7 +259,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -270,13 +274,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ma-pn-all@base",
+       "rule": "ma-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/massachusetts/239-CMR-4-08",
        "statutes": [
         "239 CMR 4.08 and 4.09",
         "M.G.L. c. 112, Sec. 84B"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -286,7 +291,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -310,7 +317,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Massachusetts State Board Pre-Need Funeral Contract Report",
-     "rule": "ma-pn-report-massachusetts-state-board-pre-need-funer@base",
+     "rule": "ma-pn-report-massachusetts-state-board-pre-need-funer@unknown",
      "source": "https://www.mass.gov/forms/massachusetts-state-board-pre-need-funeral-contract-report",
      "status": "check",
      "verified": false

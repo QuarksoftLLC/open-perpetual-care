@@ -94,7 +94,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,14 +109,15 @@
        },
        "math": "$0.90/sq ft x 200 sq ft = $180.00",
        "retrieved": "2026-12-15",
-       "rule": "wy-lot-sqft@base",
+       "rule": "wy-lot-sqft@unknown",
        "source": "https://wyoleg.gov/statutes/compress/title35.pdf",
        "statutes": [
         "W.S. 35-8-103 (perpetual care fund)",
         "W.S. 35-8-404 (mausoleum and columbarium trust)",
         "Wyoming Insurance Department Rules, Chapter 28 (perpetual care trust funds for privately owned cemeteries)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-15"
       },
       "verified": true
      }
@@ -130,7 +131,8 @@
      "S2: no WY deposit rule in effect on 2026-05-10 for item 'crypt'.",
      "S3: no WY deposit rule in effect on 2026-06-15 for item 'niche'.",
      "S4: no WY deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WY: no per-interment deposit rule in the dataset."
+     "WY: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -168,7 +170,8 @@
         "W.S. 26-32-102 (funds held as a trust)",
         "Wyoming Insurance Department Rules, Chapter 2, Section 3"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
@@ -205,7 +208,8 @@
         "W.S. 26-32-102 (funds held as a trust)",
         "Wyoming Insurance Department Rules, Chapter 2, Section 3"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
@@ -242,7 +246,8 @@
         "W.S. 26-32-102 (funds held as a trust)",
         "Wyoming Insurance Department Rules, Chapter 2, Section 3"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      },
@@ -279,7 +284,8 @@
         "W.S. 26-32-102 (funds held as a trust)",
         "Wyoming Insurance Department Rules, Chapter 2, Section 3"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": "2026-12-15"
       },
       "verified": false
      }
@@ -292,7 +298,7 @@
     "warnings": [
      "Some amounts use rules not yet checked against the statute (verified: false).",
      "The deposit deadline for this state is not verified.",
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -304,7 +310,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Privately Owned Cemetery Annual Report",
-     "rule": "wy-pc-report-privately-owned-cemetery-annual-report@base",
+     "rule": "wy-pc-report-privately-owned-cemetery-annual-report@unknown",
      "source": "https://doi.wyo.gov/companies/cemeteries",
      "status": "late",
      "verified": true
@@ -317,7 +323,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Preneed annual trust report and license renewal",
-     "rule": "wy-pn-report-preneed-annual-trust-report-and-license-@base",
+     "rule": "wy-pn-report-preneed-annual-trust-report-and-license-@unknown",
      "source": "https://doi.wyo.gov/companies/pre-need-funeral",
      "status": "late",
      "verified": true

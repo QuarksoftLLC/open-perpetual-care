@@ -101,7 +101,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -116,12 +116,13 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.00/sq ft x 200 sq ft = $200.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-lot@base",
+       "rule": "pa-lot@unknown",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -136,7 +137,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -151,12 +152,13 @@
        },
        "math": "greater of (15% x $7,000.00 = $1,050.00, minimum $50.00 = $50.00) = $1,050.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-crypt@base",
+       "rule": "pa-crypt@unknown",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -171,7 +173,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,12 +188,13 @@
        },
        "math": "minimum $25.00 = $25.00, x 2 units = $50.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-niche@base",
+       "rule": "pa-niche@unknown",
        "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
        "statutes": [
         "9 Pa.C.S. Sections 301 to 312"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -204,7 +207,8 @@
     "warnings": [
      "pa-niche: construction cost missing, percent part skipped",
      "S4: no PA deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "PA: no per-interment deposit rule in the dataset."
+     "PA: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -220,7 +224,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,14 +239,15 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -257,7 +262,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -272,14 +277,15 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -294,7 +300,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -309,14 +315,15 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -331,7 +338,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -346,14 +353,15 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "pa-pn-all@base",
+       "rule": "pa-pn-all@unknown",
        "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
        "statutes": [
         "63 P.S. 479.13(c) (Funeral Director Law)",
         "63 P.S. 480.2 (Act of August 14, 1963, P.L.1059, No.459)",
         "49 Pa. Code 13.224"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -363,7 +371,9 @@
     "totals": {
      "Pre-need trust": "12300.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {
@@ -374,7 +384,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee account in the court of common pleas (institutional trustee)",
-     "rule": "pa-pc-report-trustee-account-in-the-court-of-common-p@base",
+     "rule": "pa-pc-report-trustee-account-in-the-court-of-common-p@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "check",
      "verified": true
@@ -387,7 +397,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Biennial account to court of common pleas, duplicate to the State Real Estate Commission (cemetery company as trustee)",
-     "rule": "pa-pc-report-biennial-account-to-court-of-common-plea@base",
+     "rule": "pa-pc-report-biennial-account-to-court-of-common-plea@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "late",
      "verified": true
@@ -400,7 +410,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Interim report to the State Real Estate Commission (cemetery company as trustee)",
-     "rule": "pa-pc-report-interim-report-to-the-state-real-estate-@base",
+     "rule": "pa-pc-report-interim-report-to-the-state-real-estate-@unknown",
      "source": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Burial%20Ground%20Act.pdf",
      "status": "late",
      "verified": true
@@ -413,7 +423,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid contract report to the State Board of Funeral Directors",
-     "rule": "pa-pn-report-prepaid-contract-report-to-the-state-boa@base",
+     "rule": "pa-pn-report-prepaid-contract-report-to-the-state-boa@unknown",
      "source": "https://www.law.cornell.edu/regulations/pennsylvania/49-Pa-Code-SS-13-224",
      "status": "check",
      "verified": true

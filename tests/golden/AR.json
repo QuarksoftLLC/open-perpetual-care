@@ -95,7 +95,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,14 +110,15 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-ground@base",
+       "rule": "ar-ground@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016",
         "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -132,7 +133,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -147,14 +148,15 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-crypt@base",
+       "rule": "ar-crypt@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016",
         "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -169,7 +171,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -184,14 +186,15 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-niche@base",
+       "rule": "ar-niche@unknown",
        "source": "https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/",
        "statutes": [
         "Ark. Code Ann. 20-17-1013",
         "Ark. Code Ann. 20-17-1016",
         "Ark. Code 20-17-1015 (annual report)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -203,7 +206,8 @@
     },
     "warnings": [
      "S4: no AR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "AR: no per-interment deposit rule in the dataset."
+     "AR: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -219,7 +223,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -234,13 +238,14 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
         "Ark. Code Ann. 23-40-101 et seq.",
         "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -255,7 +260,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -270,13 +275,14 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
         "Ark. Code Ann. 23-40-101 et seq.",
         "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -291,7 +297,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -306,13 +312,14 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
         "Ark. Code Ann. 23-40-101 et seq.",
         "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -327,7 +334,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -342,13 +349,14 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "ar-pn-all@base",
+       "rule": "ar-pn-all@unknown",
        "source": null,
        "statutes": [
         "Ark. Code Ann. 23-40-101 et seq.",
         "Ark. Code 23-40-114"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -360,7 +368,7 @@
     },
     "warnings": [
      "Some amounts use rules not yet checked against the statute (verified: false).",
-     "Some rules used here have no confirmed start date (effective_from: unknown). Answers for past dates may not match the law then."
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -385,7 +393,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid funeral annual report",
-     "rule": "ar-pn-report-prepaid-funeral-annual-report@base",
+     "rule": "ar-pn-report-prepaid-funeral-annual-report@unknown",
      "source": null,
      "status": "late",
      "verified": false

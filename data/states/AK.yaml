@@ -45,6 +45,8 @@ preneed:
     source: null
     id: ak-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   deposit_deadline:
     kind: days_after_receipt
     days: 5
@@ -53,6 +55,8 @@ preneed:
     source: null
     id: ak-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   seller_retention: None, but a separate disclosed fee for consultation or arrangement is allowed.
   holders: Federally insured financial institution as trustee.
   income: Interest accrues to the trust.
@@ -69,8 +73,8 @@ unverified_items:
 - Absence of any cemetery perpetual care law outside AS 10.30.
 - Enforcing agency for AS 45.50.471.
 - Penalties under the Unfair Trade Practices Act.
-- 'AS 10.30 (cemetery associations, no perpetual care deposit found): source not available (the cited site refused
-  an automated request or has no text), 2026-12-15'
+- 'AS 10.30 (cemetery associations, no perpetual care deposit found): source not available (the cited site refused an
+  automated request or has no text), 2026-12-15'
 - 'AS 45.50.471(b)(24): source not available (the cited site refused an automated request or has no text), 2026-12-15'
 - 'ak-pn-all: source not available (the cited site refused an automated request or has no text), 2026-12-15'
 - 'ak-pn-deposit-deadline: source not available (the cited site refused an automated request or has no text), 2026-12-15'

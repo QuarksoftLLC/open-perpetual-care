@@ -26,3 +26,13 @@ def test_committed_report_is_current():
     cov = coverage.build()
     assert json.loads((ROOT / "data" / "coverage.json").read_text()) == json.loads(json.dumps(cov))
     assert (ROOT / "docs" / "COVERAGE.md").read_text() == coverage.markdown(cov)
+
+
+def test_start_dates_scored_separately():
+    import coverage
+    cov = coverage.build()
+    sd = cov["start_dates"]
+    assert 0 <= sd["known"] <= sd["rules"] and sd["rules"] > 400
+    assert any(g["field"] == "start_dates" for g in cov["gaps"])
+    # Unknown start dates don't lower the filled count.
+    assert cov["totals"]["filled"] >= 640

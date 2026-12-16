@@ -99,7 +99,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,7 +114,7 @@
        },
        "math": "$5.00/sq ft x 200 sq ft = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-grave@base",
+       "rule": "nv-grave@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -122,7 +122,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -137,7 +138,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -152,7 +153,7 @@
        },
        "math": "$125.00 flat = $125.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-crypt@base",
+       "rule": "nv-crypt@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -160,7 +161,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -175,7 +177,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -190,7 +192,7 @@
        },
        "math": "$40.00 flat = $40.00, x 2 units = $80.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-niche@base",
+       "rule": "nv-niche@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
        "statutes": [
         "NRS 452.120",
@@ -198,7 +200,8 @@
         "NRS 452.160",
         "NRS 452.165"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -210,7 +213,8 @@
     },
     "warnings": [
      "S4: no NV deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NV: no per-interment deposit rule in the dataset."
+     "NV: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -226,7 +230,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -241,13 +245,14 @@
        },
        "math": "75% x $6,000.00 = $4,500.00",
        "retrieved": "2026-12-14",
-       "rule": "nv-pn-services@base",
+       "rule": "nv-pn-services@unknown",
        "source": "https://www.leg.state.nv.us/nrs/nrs-689.html",
        "statutes": [
         "NRS 689.305 to 689.325 (funeral)",
         "NRS 689.560 to 689.565 (cemetery)"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -261,7 +266,8 @@
      "P2: no NV trust rule in effect on 2026-05-10 for line 'merchandise'.",
      "P3: no NV trust rule in effect on 2026-06-25 for line 'cash_advance'.",
      "P4: no NV trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
-     "Some amounts use rules not yet checked against the statute (verified: false)."
+     "Some amounts use rules not yet checked against the statute (verified: false).",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -273,7 +279,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual financial statement to the Administrator",
-     "rule": "nv-pc-report-annual-financial-statement-to-the-admini@base",
+     "rule": "nv-pc-report-annual-financial-statement-to-the-admini@unknown",
      "source": "https://www.leg.state.nv.us/nrs/nrs-452.html",
      "status": "check",
      "verified": true
@@ -286,7 +292,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Quarterly trust financial statement",
-     "rule": "nv-pn-report-quarterly-trust-financial-statement@base",
+     "rule": "nv-pn-report-quarterly-trust-financial-statement@unknown",
      "source": "https://www.leg.state.nv.us/nrs/nrs-689.html",
      "status": "check",
      "verified": true

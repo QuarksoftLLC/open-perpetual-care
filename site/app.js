@@ -46,7 +46,9 @@ function renderBeta() {
   const t = c.totals;
   $("#beta-text").innerHTML = `${c.percent_filled}% of the rule fields we track are filled and checked against the statute (${t.filled} of ${c.fields}). `
     + `${c.states_ready.length} of 51 have the core numbers checked: deposit rates and deadlines for perpetual care and pre-need. `
-    + `${t["not researched"]} fields aren't researched yet.`;
+    + `${t["not researched"]} fields aren't researched yet. `
+    + (c.start_dates ? `Start dates: ${c.start_dates.percent_known}% of rules have a confirmed date the law took effect (${c.start_dates.known} of ${c.start_dates.rules}). `
+      + `The rest show the date we last read them in force.` : "");
 }
 
 function renderGrid() {
@@ -128,7 +130,7 @@ function itemHtml(i) {
   const head = i.kind === "regulator" || i.kind === "statute" ? `${esc(i.label)}: ${esc(i.text)}` : esc(i.label);
   return `<div class="mi${i.kind === "none" ? " none" : ""}"><div class="top"><span class="lab">${head}${i.fund ? `<span class="fund">to ${esc(i.fund)}</span>` : ""}</span>${right}</div>
     ${showText ? `<p>${esc(showText)}</p>` : ""}${i.example ? `<p class="ex">${esc(i.example)}</p>` : ""}${i.audit ? `<p>CPA audit: ${esc(i.audit)}</p>` : ""}
-    <div class="meta">${vpill(i.verified)} ${url}${i.form_url ? ` ${link(i.form_url, "form")}` : ""}${i.start_unknown ? ` <span class="pill mut" title="We have this rule but haven't confirmed when it took effect">in force as of ${esc(i.as_of || "")}, start date not confirmed</span>` : ""}</div></div>`;
+    <div class="meta">${vpill(i.verified)} ${url}${i.form_url ? ` ${link(i.form_url, "form")}` : ""}${i.start_unknown && i.as_of ? ` <span class="asof" title="We haven't confirmed when this rule took effect">in force as of ${esc(i.as_of)}</span>` : ""}</div></div>`;
 }
 
 // Statute citations collapse into one card so the list stays short.
@@ -167,7 +169,8 @@ function renderMine() {
   const total = n ? Object.values(n).reduce((a, b) => a + b, 0) : 0;
   const gl = c.gaps.map((g) => `<li>${esc(g.label)}: ${esc(STATUS_WORDS[g.status] || g.status)}</li>`).join("");
   $("#m-cov").innerHTML = n ? `<p class="covline">${esc(st.name)}: ${n.filled} of ${total} fields filled and checked.
-    ${c.gaps.length ? `${c.gaps.length} still open for this role. Don't rely on the list below being complete.` : "Nothing open for this role."}</p>
+    ${c.gaps.length ? `${c.gaps.length} still open for this role. Don't rely on the list below being complete.` : "Nothing open for this role."}
+    ${cov.rules ? ` Start dates confirmed for ${cov.start_known} of ${cov.rules} rules, so the dates shown are when we last read each rule in force.` : ""}</p>
     ${gl ? `<details><summary>What's still open for ${esc(st.name)}</summary><ul>${gl}</ul></details>` : ""}` : "";
   document.querySelectorAll("#mine .seg button[data-role]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.role === role)));
   document.querySelectorAll("#mine .seg button[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));

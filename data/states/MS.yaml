@@ -1,9 +1,9 @@
 state: MS
 name: Mississippi
 last_reviewed: '2026-12-14'
-summary: Perpetual care cemeteries trust 15% of ground sales (or 40 cents per sq ft), 5% of crypts (min $50) and
-  5% of niches (min $10) by the 5th of the next month, and file by March 31. Preneed sellers trust 85% of funeral
-  funds by the 5th of the next month. Both are regulated by the Secretary of State.
+summary: Perpetual care cemeteries trust 15% of ground sales (or 40 cents per sq ft), 5% of crypts (min $50) and 5% of
+  niches (min $10) by the 5th of the next month, and file by March 31. Preneed sellers trust 85% of funeral funds by the
+  5th of the next month. Both are regulated by the Secretary of State.
 perpetual_care:
   status: required
   program_name: Perpetual care trust fund
@@ -25,8 +25,8 @@ perpetual_care:
   - Family cemeteries and community cemeteries giving free lots.
   minimum_fund:
     amount: 25000
-    text: New cemeteries after July 1, 2009 deposit $25,000 before first sale or burial, refunded once deposits
-      reach $50,000.
+    text: New cemeteries after July 1, 2009 deposit $25,000 before first sale or burial, refunded once deposits reach
+      $50,000.
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
   deposits:
@@ -39,6 +39,8 @@ perpetual_care:
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ms-crypt
     item: crypt
     description: Community mausoleum crypt, 5% of sale price or $50, whichever is greater.
@@ -48,6 +50,8 @@ perpetual_care:
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ms-niche
     item: niche
     description: Community columbarium niche, 5% of sale price or $10, whichever is greater.
@@ -57,6 +61,8 @@ perpetual_care:
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ms-private-mausoleum
     item: crypt
     description: Private mausoleum, 5% of the mausoleum invoice price. Enter the ground under it as a separate ground
@@ -68,6 +74,8 @@ perpetual_care:
     percent: 5
     basis: gross_price
     change_note: Fixed after independent review 2026-12-14. Was text only and computed $0.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 5
@@ -76,6 +84,8 @@ perpetual_care:
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     id: ms-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Irrevocable. Principal stays intact, not pledged or subject to creditors.
   income: Only income is used for care and maintenance.
   unitrust: null
@@ -93,6 +103,8 @@ perpetual_care:
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     id: ms-pc-report-cemetery-annual-report-to-the-secretary-
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Trustee accounting of the perpetual care fund
     due:
       kind: fixed_date
@@ -104,6 +116,8 @@ perpetual_care:
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     id: ms-pc-report-trustee-accounting-of-the-perpetual-care
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Audit on sale or transfer, or by court order.
   penalties:
   - text: $10 per day late fee for late reports.
@@ -112,12 +126,16 @@ perpetual_care:
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     id: ms-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - text: Up to $1,000 per occurrence for any violation (41-43-7).
     per_day: null
     verified: true
     source: https://www.sos.ms.gov/content/documents/reg_enf/cemeteries/Perpetual%20Care%20Cemeteries.pdf
     id: ms-pc-penalty-2
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Source is the Secretary of State's compiled statute text (dated 2021).
 preneed:
@@ -142,6 +160,8 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: merchandise
     percent: 85
     description: At least 85% of funds received for funeral merchandise.
@@ -149,6 +169,8 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 5
@@ -157,6 +179,8 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Up to 15%.
   holders: Trust account at a financial institution, in the seller's name with per-beneficiary records.
   income: null
@@ -174,6 +198,8 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-report-preneed-establishment-annual-sales-repor
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Trust institution statement of trust activity
     due:
       kind: fixed_date
@@ -185,6 +211,8 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-report-trust-institution-statement-of-trust-act
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: $100 per day for a late establishment report.
@@ -193,18 +221,24 @@ preneed:
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - text: Trust institution late statement penalty up to $500 per year.
     per_day: null
     verified: true
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-penalty-2
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - text: Administrative penalty up to $1,000 per violation, $10,000 total per proceeding (75-63-69).
     per_day: null
     verified: true
     source: https://www.sos.ms.gov/Content/documents/reg_enf/funeral/Preneed%20Merchandise%20and%20Services%20Act.pdf
     id: ms-pn-penalty-3
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
   notes: Source is the Secretary of State's compiled act (dated 2021). Check for later amendments.
 sources_checked:

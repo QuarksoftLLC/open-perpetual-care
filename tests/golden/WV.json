@@ -96,7 +96,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,7 +111,7 @@
        },
        "math": "greater of (10% x $5,000.00 = $500.00, minimum $10.00 = $10.00) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-lot@base",
+       "rule": "wv-lot@unknown",
        "source": "https://code.wvlegislature.gov/35-5A-4/",
        "statutes": [
         "W. Va. Code 35-5A-4",
@@ -119,7 +119,8 @@
         "W. Va. Code 35-5A-6 (exemptions)",
         "W. Va. Code 35-5A-8 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -134,7 +135,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -149,7 +150,7 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-crypt@base",
+       "rule": "wv-crypt@unknown",
        "source": "https://code.wvlegislature.gov/35-5A-4/",
        "statutes": [
         "W. Va. Code 35-5A-4",
@@ -157,7 +158,8 @@
         "W. Va. Code 35-5A-6 (exemptions)",
         "W. Va. Code 35-5A-8 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -172,7 +174,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -187,7 +189,7 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-niche@base",
+       "rule": "wv-niche@unknown",
        "source": "https://code.wvlegislature.gov/35-5A-4/",
        "statutes": [
         "W. Va. Code 35-5A-4",
@@ -195,7 +197,8 @@
         "W. Va. Code 35-5A-6 (exemptions)",
         "W. Va. Code 35-5A-8 (penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -207,7 +210,8 @@
     },
     "warnings": [
      "S4: no WV deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "WV: no per-interment deposit rule in the dataset."
+     "WV: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -223,7 +227,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -238,14 +242,15 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-pn-all@base",
+       "rule": "wv-pn-all@unknown",
        "source": "https://code.wvlegislature.gov/47-14-5/",
        "statutes": [
         "W. Va. Code 47-14-5",
         "W. Va. Code 47-14-2 (definitions)",
         "W. Va. Code 47-14-13 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -260,7 +265,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -275,14 +280,15 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-pn-all@base",
+       "rule": "wv-pn-all@unknown",
        "source": "https://code.wvlegislature.gov/47-14-5/",
        "statutes": [
         "W. Va. Code 47-14-5",
         "W. Va. Code 47-14-2 (definitions)",
         "W. Va. Code 47-14-13 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -297,7 +303,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -312,14 +318,15 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-pn-all@base",
+       "rule": "wv-pn-all@unknown",
        "source": "https://code.wvlegislature.gov/47-14-5/",
        "statutes": [
         "W. Va. Code 47-14-5",
         "W. Va. Code 47-14-2 (definitions)",
         "W. Va. Code 47-14-13 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -334,7 +341,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -349,14 +356,15 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "wv-pn-all@base",
+       "rule": "wv-pn-all@unknown",
        "source": "https://code.wvlegislature.gov/47-14-5/",
        "statutes": [
         "W. Va. Code 47-14-5",
         "W. Va. Code 47-14-2 (definitions)",
         "W. Va. Code 47-14-13 (penalty)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -366,7 +374,9 @@
     "totals": {
      "Pre-need trust": "11070.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": []
   }

@@ -1,9 +1,9 @@
 state: CT
 name: Connecticut
 last_reviewed: '2026-12-14'
-summary: No general state rule found that sets a share of ordinary lot sales for perpetual care. Mausoleums and
-  columbaria must fund perpetual care with at least $100 per crypt and 10% of room and niche sales. Pre-need funeral
-  money goes into an escrow account within 15 days.
+summary: No general state rule found that sets a share of ordinary lot sales for perpetual care. Mausoleums and columbaria
+  must fund perpetual care with at least $100 per crypt and 10% of room and niche sales. Pre-need funeral money goes into
+  an escrow account within 15 days.
 perpetual_care:
   status: partial
   program_name: Mausoleum and columbarium perpetual care fund
@@ -26,6 +26,8 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ct-room
     item: other
     description: 10% of the proceeds of each mausoleum room sale.
@@ -34,6 +36,8 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ct-niche
     item: niche
     description: 10% of the sale price of each niche in a mausoleum or columbarium.
@@ -42,6 +46,8 @@ perpetual_care:
     verified: true
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -50,11 +56,13 @@ perpetual_care:
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Perpetual funds are invested under the statutes on investment of trust funds.
   income: Income of a cemetery association perpetual fund is spent on management, care and maintenance of the cemetery.
   unitrust: null
-  trustee: A committee of at least three persons elected by the association or society. The treasurer gives bond
-    with surety.
+  trustee: A committee of at least three persons elected by the association or society. The treasurer gives bond with
+    surety.
   reports:
   - name: Treasurer report on the perpetual fund, copy filed with the probate court
     due:
@@ -65,6 +73,8 @@ perpetual_care:
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-report-treasurer-report-on-the-perpetual-fund-c
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: Any interested party may petition the probate court for an accounting.
   penalties:
   - text: A treasurer who fails to file the report with the probate court is fined not more than $50.
@@ -73,9 +83,10 @@ perpetual_care:
     source: https://cga.ct.gov/current/pub/chap_368j.htm
     id: ct-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
-  notes: The ground lot rule is missing, so the section is not verified as complete. No state cemetery regulator
-    was found.
+  notes: The ground lot rule is missing, so the section is not verified as complete. No state cemetery regulator was found.
 preneed:
   status: required
   program_name: Funeral service contracts
@@ -97,17 +108,20 @@ preneed:
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 15
-    text: Not later than 15 days after receipt. Escrow agent notifies the purchaser within 10 days of the first
-      deposit.
+    text: Not later than 15 days after receipt. Escrow agent notifies the purchaser within 10 days of the first deposit.
     verified: true
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-deposit-deadline
     retrieved: '2026-12-14'
-  seller_retention: On default or non-use, the firm may keep an origination fee and costs, capped together at 5%
-    of the escrow balance.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
+  seller_retention: On default or non-use, the firm may keep an origination fee and costs, capped together at 5% of the
+    escrow balance.
   holders: Escrow agent that is a national bank, state bank and trust company, savings bank, savings and loan, licensed
     insurance company or registered broker-dealer.
   income: All income stays in the escrow account, less administration expenses, credited to each purchaser.
@@ -122,6 +136,8 @@ preneed:
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-report-annual-statement-to-each-contract-party
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties:
   - text: A violation of Secs. 42-200 to 42-205 is an unfair or deceptive trade practice under chapter 735a (CUTPA).
@@ -130,9 +146,10 @@ preneed:
     source: https://cga.ct.gov/current/pub/chap_743c.htm
     id: ct-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: true
-  notes: Transfer of escrow funds to an insurance contract needs disclosure of fees and the purchaser's written
-    consent.
+  notes: Transfer of escrow funds to an insurance contract needs disclosure of fees and the purchaser's written consent.
 sources_checked:
 - https://cga.ct.gov/current/pub/chap_368j.htm
 - https://cga.ct.gov/current/pub/chap_743c.htm

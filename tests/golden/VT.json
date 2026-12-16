@@ -94,7 +94,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,13 +109,14 @@
        },
        "math": "20% x $5,000.00 = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-lot@base",
+       "rule": "vt-lot@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05436",
        "statutes": [
         "18 V.S.A. Section 5436",
         "18 V.S.A. Section 5578"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -130,7 +131,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -145,13 +146,14 @@
        },
        "math": "minimum $100.00 = $100.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-crypt@base",
+       "rule": "vt-crypt@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
         "18 V.S.A. Section 5436",
         "18 V.S.A. Section 5578"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -166,7 +168,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -181,13 +183,14 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "vt-niche@base",
+       "rule": "vt-niche@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/18/121/05578",
        "statutes": [
         "18 V.S.A. Section 5436",
         "18 V.S.A. Section 5578"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -200,7 +203,8 @@
     "warnings": [
      "S4: no VT deposit rule in effect on 2026-06-01 for item 'scattering'.",
      "VT: no per-interment deposit rule in the dataset.",
-     "The deposit deadline for this state is not verified."
+     "The deposit deadline for this state is not verified.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -216,7 +220,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -231,12 +235,13 @@
        },
        "math": "",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
+       "rule": "vt-pn-all@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
         "26 V.S.A. Section 1272"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -251,7 +256,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -266,12 +271,13 @@
        },
        "math": "",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
+       "rule": "vt-pn-all@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
         "26 V.S.A. Section 1272"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -286,7 +292,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -301,12 +307,13 @@
        },
        "math": "",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
+       "rule": "vt-pn-all@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
         "26 V.S.A. Section 1272"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -321,7 +328,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -336,12 +343,13 @@
        },
        "math": "",
        "retrieved": "2026-12-14",
-       "rule": "vt-pn-all@base",
+       "rule": "vt-pn-all@unknown",
        "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
        "statutes": [
         "26 V.S.A. Section 1272"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -365,7 +373,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual account information to the buyer",
-     "rule": "vt-pn-report-annual-account-information-to-the-buyer@base",
+     "rule": "vt-pn-report-annual-account-information-to-the-buyer@unknown",
      "source": "https://legislature.vermont.gov/statutes/section/26/021/01272",
      "status": "check",
      "verified": true

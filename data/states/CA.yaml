@@ -132,6 +132,8 @@ perpetual_care:
     source: https://california.public.law/codes/ca_health_and_safety_code_section_8738
     id: ca-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: null
   income: null
   unitrust: null
@@ -188,6 +190,8 @@ preneed:
     source: https://california.public.law/codes/ca_bus_and_prof_code_section_7735
     id: ca-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -196,6 +200,8 @@ preneed:
     source: null
     id: ca-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   seller_retention: Revocation fee of up to 10% of corpus on cancellation. Principal not usable for commissions or expenses.
   holders: null
   income: Income may pay a reasonable annual administration fee and taxes on earnings. The rest accumulates in trust.

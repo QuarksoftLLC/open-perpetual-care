@@ -26,6 +26,8 @@ perpetual_care:
     verified: true
     source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ri-crypt
     item: crypt
     description: Not less than 20% of the sale price of a crypt sold with perpetual care.
@@ -34,6 +36,8 @@ perpetual_care:
     verified: true
     source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ri-niche
     item: niche
     description: Not less than 20% of the sale price of a niche sold with perpetual care.
@@ -42,6 +46,8 @@ perpetual_care:
     verified: true
     source: https://webserver.rilegislature.gov/Statutes/TITLE23/23-18/23-18-8.1.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -50,6 +56,8 @@ perpetual_care:
     source: null
     id: ri-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   principal: Principal kept intact (23-18-8.3, unverified).
   income: Only income used for upkeep (unverified).
   unitrust: null
@@ -88,6 +96,8 @@ preneed:
     source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
     id: ri-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 15
@@ -96,6 +106,8 @@ preneed:
     source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
     id: ri-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: On purchaser default, origination fee plus costs up to the greater of 5% of escrow or $200.
   holders: Escrow agent named by the establishment, in FDIC-insured deposits or other listed investments.
   income: null
@@ -112,6 +124,8 @@ preneed:
     source: https://webserver.rilegislature.gov/Statutes/TITLE5/5-33.1/5-33.1-4.htm
     id: ri-pn-report-annual-statement-from-the-financial-inst
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

@@ -1,9 +1,9 @@
 state: LA
 name: Louisiana
 last_reviewed: '2026-12-14'
-summary: Perpetual or endowed care cemeteries need a $50,000 trust fund and deposit at least 10% of each interment
-  space price. The cemetery reports within 90 days of business year end. Cemetery pre-need sales trust 70% of services
-  and merchandise within 20 days after month end. Funeral pre-need money is trusted or sent to an insurer.
+summary: Perpetual or endowed care cemeteries need a $50,000 trust fund and deposit at least 10% of each interment space
+  price. The cemetery reports within 90 days of business year end. Cemetery pre-need sales trust 70% of services and merchandise
+  within 20 days after month end. Funeral pre-need money is trusted or sent to an insurer.
 perpetual_care:
   status: required
   program_name: Cemetery care fund
@@ -33,13 +33,15 @@ perpetual_care:
   deposits:
   - id: la-space
     item: any_sale
-    description: At least 10% of the gross sales price of each interment space. Free spaces deposit 10% of fair
-      market value.
+    description: At least 10% of the gross sales price of each interment space. Free spaces deposit 10% of fair market
+      value.
     percent: 10
     basis: gross_price
     verified: true
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -48,6 +50,8 @@ perpetual_care:
     source: null
     id: la-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   principal: Principal is preserved. The fund or its income is never used for development.
   income: Net income, or a board-approved total return method.
   unitrust:
@@ -69,6 +73,8 @@ perpetual_care:
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-report-cemetery-annual-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - name: Trustee annual report
     due:
       kind: other
@@ -79,6 +85,8 @@ perpetual_care:
     source: https://lcb.la.gov/wp-content/uploads/2025/01/CHAPTER-7-Cemetery-Care-Fund.pdf
     id: la-pc-report-trustee-annual-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false
@@ -106,6 +114,8 @@ preneed:
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-cemetery-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cemetery_services
     percent: 70
     description: 70% of the price charged for each service.
@@ -113,15 +123,19 @@ preneed:
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-cemetery-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 20
-    text: Cemetery pre-need within 20 days after the close of the month of receipt. Funeral funds within 5 business
-      days after the 10-day cancellation period.
+    text: Cemetery pre-need within 20 days after the close of the month of receipt. Funeral funds within 5 business days
+      after the 10-day cancellation period.
     verified: true
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=106406
     id: la-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: null
   holders: Funeral funds in individual accounts or CDs naming the establishment and recipient.
   income: Funeral trust interest stays for the recipient's benefit.
@@ -138,6 +152,8 @@ preneed:
     source: https://legis.la.gov/Legis/LawPrint.aspx?d=631302
     id: la-pn-report-funeral-trust-accounts-annual-report-swo
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: false

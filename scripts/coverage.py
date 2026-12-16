@@ -3,8 +3,11 @@
 
   filled          a value is on file and every rule in it is verified against the source, or we read the
                   law and confirmed it sets nothing for that field (confirmed_none)
-  pending         a value is on file but at least one rule in it is not verified yet, or has no confirmed
-                  start date (effective_from: unknown)
+  pending         a value is on file but at least one rule in it is not verified yet
+
+Start dates are scored separately ("start date known"): the share of versioned rules whose
+effective_from is a real date rather than "unknown". It's its own line in the research plan
+(one gap row per state with unknown start dates), and doesn't change the filled numbers.
   not available   we cited a source but it refused an automated request or had no text
   not researched  nothing on file and no note that it was looked for
 
@@ -21,6 +24,8 @@ import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -91,12 +96,20 @@ def classify(state: dict, prog: str, field: str) -> str:
         flags = [any(isinstance(s, dict) and s.get("verified") for s in p.get("statutes") or [])]
     if flags and not all(flags):
         return "pending"
-    if any(isinstance(it, dict) and it.get("effective_from") == "unknown" for it in items):
-        return "pending"  # rule on file, but its start date isn't confirmed yet
     if not flags and isinstance(items[0], (str, bool, int, float)) and not p.get("verified"):
         # Plain text answer in a program that isn't fully checked yet.
         return "pending"
     return "filled"
+
+
+START_WEIGHT = 2  # start dates matter for past-date answers, less than the numbers themselves
+
+
+def _start_dates(s: dict) -> tuple[int, int]:
+    """(rules, rules with a known start date) over every versioned rule in a state."""
+    from open_perpetual_care.versions import iter_versions
+    rules = [r for _, r, kind in iter_versions(s) if kind != "meta"]
+    return len(rules), sum(1 for r in rules if r.get("effective_from") not in (None, "unknown"))
 
 
 def build() -> dict:
@@ -111,7 +124,8 @@ def build() -> dict:
         counts = {k: sum(1 for x in rows.values() if x == k) for k in STATUSES}
         states[s["state"]] = {"name": s["name"], "fields": rows, "counts": counts,
                               "pc_status": s["perpetual_care"]["status"], "pn_status": s["preneed"]["status"],
-                              "open_points": len(s.get("unverified_items") or [])}
+                              "open_points": len(s.get("unverified_items") or []),
+                              "rules": _start_dates(s)[0], "start_known": _start_dates(s)[1]}
     tot = {k: sum(st["counts"][k] for st in states.values()) for k in STATUSES}
     n = sum(tot.values())
     weights = {f"{p}.{f}": (w, label) for p, f, w, label in FIELDS}
@@ -123,13 +137,23 @@ def build() -> dict:
             w, label = weights[key]
             gaps.append({"state": code, "field": key, "label": label, "status": status,
                          "weight": w, "score": round(w * GAP[status], 2)})
+    for code, st in states.items():
+        unknown = st["rules"] - st["start_known"]
+        if unknown:
+            gaps.append({"state": code, "field": "start_dates",
+                         "label": f"Rule start dates ({unknown} of {st['rules']} unknown)",
+                         "status": "not researched", "weight": START_WEIGHT,
+                         "score": round(START_WEIGHT * unknown / st["rules"], 2)})
     gaps.sort(key=lambda g: (-g["score"], g["state"], g["field"]))
     # "Ready" = the four fields an operator acts on first are all filled.
     core = ["perpetual_care.deposits", "perpetual_care.deposit_deadline", "preneed.trust_rules", "preneed.deposit_deadline"]
     ready = sorted(c for c, st in states.items()
                    if all(st["fields"].get(k, "filled") == "filled" for k in core))
+    rules = sum(st["rules"] for st in states.values())
+    known = sum(st["start_known"] for st in states.values())
     return {"totals": tot, "fields": n, "percent_filled": round(100 * tot["filled"] / n),
-            "states_ready": ready, "states": states, "gaps": gaps}
+            "states_ready": ready, "states": states, "gaps": gaps,
+            "start_dates": {"rules": rules, "known": known, "percent_known": round(100 * known / rules) if rules else 0}}
 
 
 def markdown(cov: dict) -> str:
@@ -142,12 +166,15 @@ def markdown(cov: dict) -> str:
            f"{len(cov['states_ready'])} of 51 have every core operator field filled and verified "
            "(perpetual care deposit rates and deadline, pre-need trust % and deadline): "
            + (", ".join(cov["states_ready"]) or "none") + ".", "",
-           "## By state", "", "| State | Filled | Pending | Not available | Not researched | Open points |",
-           "|---|---:|---:|---:|---:|---:|"]
+           f"Start dates, scored separately: {cov['start_dates']['known']} of {cov['start_dates']['rules']} rules "
+           f"({cov['start_dates']['percent_known']}%) have a confirmed effective_from. The rest carry "
+           "effective_from: unknown plus verified_as_of, the date we last read them in force.", "",
+           "## By state", "", "| State | Filled | Pending | Not available | Not researched | Open points | Start dates known |",
+           "|---|---:|---:|---:|---:|---:|---:|"]
     for code, st in sorted(cov["states"].items(), key=lambda kv: (-kv[1]["counts"]["filled"], kv[0])):
         c = st["counts"]
         out.append(f"| {code} {st['name']} | {c['filled']} | {c['pending']} | {c['not available']} | "
-                   f"{c['not researched']} | {st['open_points']} |")
+                   f"{c['not researched']} | {st['open_points']} | {st['start_known']} of {st['rules']} |")
     out += ["", "## Gaps ranked by what matters to an operator", "",
             "Score = field weight (10 = deposit rates, the thing an operator needs most) times distance from done "
             "(not researched 1.0, not available 0.8, pending 0.5). Top 60 shown, full list in `data/coverage.json`.", "",

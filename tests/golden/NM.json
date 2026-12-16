@@ -95,7 +95,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -110,14 +110,15 @@
        },
        "math": "25% x $5,000.00 = $1,250.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-grave@base",
+       "rule": "nm-grave@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
         "NMSA 58-17-10 (annual registration)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -132,7 +133,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -147,14 +148,15 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-crypt@base",
+       "rule": "nm-crypt@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
         "NMSA 58-17-10 (annual registration)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -169,7 +171,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -184,14 +186,15 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-niche@base",
+       "rule": "nm-niche@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-58-financial-institutions-and-regulations/nm-st-sect-58-17-6/",
        "statutes": [
         "NMSA 1978 Section 58-17-6",
         "NMSA 1978 Section 58-17-11",
         "NMSA 58-17-10 (annual registration)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -203,7 +206,8 @@
     },
     "warnings": [
      "S4: no NM deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "NM: no per-interment deposit rule in the dataset."
+     "NM: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -219,7 +223,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -234,12 +238,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-pn-all@base",
+       "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -254,7 +259,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -269,12 +274,13 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-pn-all@base",
+       "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -289,7 +295,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -304,12 +310,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-pn-all@base",
+       "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -324,7 +331,7 @@
       "status": "n/a",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -339,12 +346,13 @@
        },
        "math": "100% x $1,500.00 = $1,500.00",
        "retrieved": "2026-12-14",
-       "rule": "nm-pn-all@base",
+       "rule": "nm-pn-all@unknown",
        "source": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-49-6/",
        "statutes": [
         "NMSA 1978 Section 59A-49-6"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }

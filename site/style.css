@@ -120,3 +120,5 @@ h4.tm{margin:var(--space-4) 0 6px;font-size:14px;color:var(--ink-muted);border-b
 .te .tl{font-size:15px}
 .kindtag{font-size:12px;color:var(--ink-muted);border:1px solid var(--rule);border-radius:var(--radius-pill);padding:0 7px;white-space:nowrap}
 @media (max-width:600px){.seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}.te{grid-template-columns:6em minmax(0,1fr)}}
+
+.asof{font-size:12px;color:var(--mut,#666)}

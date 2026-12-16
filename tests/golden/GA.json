@@ -99,7 +99,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -114,13 +114,14 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $50.00 = $50.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-burial-right@base",
+       "rule": "ga-burial-right@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
         "O.C.G.A. 10-14-6",
         "Ga. Comp. R. & Regs. r. 590-3-3-.05"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -135,7 +136,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -150,13 +151,14 @@
        },
        "math": "7.5% x $12,000.00 = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-crypt@base",
+       "rule": "ga-crypt@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
         "O.C.G.A. 10-14-6",
         "Ga. Comp. R. & Regs. r. 590-3-3-.05"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -171,7 +173,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -186,13 +188,14 @@
        },
        "math": "7.5% x $3,000.00 = $225.00, x 2 units = $450.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-niche@base",
+       "rule": "ga-niche@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
        "statutes": [
         "O.C.G.A. 10-14-6",
         "Ga. Comp. R. & Regs. r. 590-3-3-.05"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -222,7 +225,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -237,12 +240,13 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-pn-services@base",
+       "rule": "ga-pn-services@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [
         "O.C.G.A. 10-14-7"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -257,7 +261,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -272,12 +276,13 @@
        },
        "math": "greater of (100% x $4,000.00 = $4,000.00, 1.1 x wholesale $1,500.00 = $1,650.00) = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-pn-merchandise@base",
+       "rule": "ga-pn-merchandise@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [
         "O.C.G.A. 10-14-7"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      },
@@ -292,7 +297,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -307,12 +312,13 @@
        },
        "math": "100% x $800.00 = $800.00",
        "retrieved": "2026-12-14",
-       "rule": "ga-pn-cash-advance@base",
+       "rule": "ga-pn-cash-advance@unknown",
        "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
        "statutes": [
         "O.C.G.A. 10-14-7"
        ],
-       "verified": false
+       "verified": false,
+       "verified_as_of": null
       },
       "verified": false
      }
@@ -337,7 +343,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Trustee annual financial report to the Secretary of State",
-     "rule": "ga-pc-report-trustee-annual-financial-report-to-the-s@base",
+     "rule": "ga-pc-report-trustee-annual-financial-report-to-the-s@unknown",
      "source": "https://law.onecle.com/georgia/title-10/10-14-6.html",
      "status": "check",
      "verified": false
@@ -350,7 +356,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Trustee annual financial report to the Secretary of State",
-     "rule": "ga-pn-report-trustee-annual-financial-report-to-the-s@base",
+     "rule": "ga-pn-report-trustee-annual-financial-report-to-the-s@unknown",
      "source": "https://law.onecle.com/georgia/title-10/10-14-7.html",
      "status": "check",
      "verified": false

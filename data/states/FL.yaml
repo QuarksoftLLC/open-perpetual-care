@@ -39,6 +39,8 @@ perpetual_care:
     retrieved: '2026-12-14'
     change_note: Fixed after independent review 2026-12-14. Floor applies once per burial right, so the calculator works
       on the full price, not each payment.
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: fl-general-endowment
     item: other
     fund: null
@@ -52,6 +54,8 @@ perpetual_care:
     verified: true
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -60,6 +64,8 @@ perpetual_care:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.268
     id: fl-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Held in trust. Converting exempt cemeteries make an initial deposit of the greater of $25 per sold space
     or $50,000.
   income: Income may pay trustee, custodian, adviser and allocation fees and taxes. The cemetery pays any shortfall.
@@ -107,6 +113,8 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
     id: fl-pn-services
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: cash_advance
     percent: 100
     wholesale_multiple: null
@@ -115,6 +123,8 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
     id: fl-pn-cash-advance
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - line: merchandise
     percent: 30
     wholesale_multiple: 1.1
@@ -123,6 +133,8 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
     id: fl-pn-merchandise
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_month_end
     days: 30
@@ -131,6 +143,8 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
     id: fl-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Seller keeps the untrusted share of the price. A 10% distribution under rule 69K-7.017 is not confirmed.
   holders: Revocable trust with a trust company, bank or S&L holding trust powers. Trust agreement approved by the licensing
     authority before use.
@@ -150,6 +164,8 @@ preneed:
     source: https://www.flsenate.gov/Laws/Statutes/2025/497.458
     id: fl-pn-report-trustee-annual-report-to-the-department
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   audit_thresholds: null
   penalties: []
   verified: true

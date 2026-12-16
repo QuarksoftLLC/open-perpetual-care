@@ -96,7 +96,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -111,14 +111,15 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, $1.75/sq ft x 200 sq ft = $350.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-ground@base",
+       "rule": "tx-ground@unknown",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
         "Health and Safety Code Section 712.029"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -133,7 +134,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -148,14 +149,15 @@
        },
        "math": "greater of (7% x $12,000.00 = $840.00, minimum $105.00 = $105.00) = $840.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-crypt@base",
+       "rule": "tx-crypt@unknown",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
         "Health and Safety Code Section 712.029"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -170,7 +172,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -185,14 +187,15 @@
        },
        "math": "greater of (15% x $3,000.00 = $450.00, minimum $35.00 = $35.00) = $450.00, x 2 units = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-niche@base",
+       "rule": "tx-niche@unknown",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
         "Health and Safety Code Section 712.029"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -204,7 +207,8 @@
     },
     "warnings": [
      "S4: no TX deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "TX: no per-interment deposit rule in the dataset."
+     "TX: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -220,7 +224,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -235,14 +239,15 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -257,7 +262,7 @@
       "status": "on_time",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -272,14 +277,15 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -294,7 +300,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -309,14 +315,15 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -331,7 +338,7 @@
       "status": "pending",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -346,14 +353,15 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -367,7 +375,8 @@
      "P1: contract price missing, used the 90% approximation instead of the seller-retention rule",
      "P2: contract price missing, used the 90% approximation instead of the seller-retention rule",
      "P3: contract price missing, used the 90% approximation instead of the seller-retention rule",
-     "P4: contract price missing, used the 90% approximation instead of the seller-retention rule"
+     "P4: contract price missing, used the 90% approximation instead of the seller-retention rule",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -379,7 +388,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual Statement of Perpetual Care Fund Activity",
-     "rule": "tx-pc-report-annual-statement-of-perpetual-care-fund-@base",
+     "rule": "tx-pc-report-annual-statement-of-perpetual-care-fund-@unknown",
      "source": "https://www.dob.texas.gov/sites/default/files/files/Applications-Forms-Publications/Applications-Forms/pccar.pdf",
      "status": "check",
      "verified": false
@@ -392,7 +401,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Prepaid funeral annual report",
-     "rule": "tx-pn-report-prepaid-funeral-annual-report@base",
+     "rule": "tx-pn-report-prepaid-funeral-annual-report@unknown",
      "source": "https://statutes.capitol.texas.gov/Docs/FI/htm/FI.154.htm",
      "status": "late",
      "verified": false
@@ -429,7 +438,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -444,14 +453,15 @@
        },
        "math": "greater of (15% x $1,000.00 = $150.00, $1.75/sq ft x 400 sq ft = $700.00) = $700.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-ground@base",
+       "rule": "tx-ground@unknown",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
         "Health and Safety Code Section 712.029"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -461,14 +471,18 @@
     "totals": {
      "Perpetual care trust fund": "700.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "preneed": {
     "lines": [],
     "state": "TX",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    }
   }
  },
@@ -515,7 +529,9 @@
     "state": "TX",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "preneed": {
     "lines": [
@@ -530,7 +546,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
        "inputs": {
@@ -545,14 +561,15 @@
        },
        "math": "$1,000.00 paid - $500.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -567,7 +584,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
        "inputs": {
@@ -582,14 +599,15 @@
        },
        "math": "$1,000.00 paid - $300.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $700.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -604,7 +622,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
        "inputs": {
@@ -619,14 +637,15 @@
        },
        "math": "$1,000.00 paid - $0.00 kept by seller (50% of each payment until 10% of the $8,000.00 contract) = $1,000.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -641,7 +660,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Retention modeled per payment (half of each payment, capped at 10% of the contract).",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
        "inputs": {
@@ -656,14 +675,15 @@
        },
        "math": "90% x $1,000.00 = $900.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-pn-all@base",
+       "rule": "tx-pn-all@unknown",
        "source": "https://texas.public.law/statutes/tex._fin._code_section_154.252",
        "statutes": [
         "Finance Code Chapter 154",
         "Finance Code Section 154.252",
         "Finance Code Section 154.253"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -674,7 +694,8 @@
      "Pre-need trust": "3100.00"
     },
     "warnings": [
-     "no-price: contract price missing, used the 90% approximation instead of the seller-retention rule"
+     "no-price: contract price missing, used the 90% approximation instead of the seller-retention rule",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    }
   }
@@ -707,7 +728,7 @@
       "status": "overdue",
       "trace": {
        "change_note": "Fixed after independent review 2026-12-14. Inner-crypt minimum was folded into tx-crypt.",
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-01",
        "inputs": {
@@ -722,14 +743,15 @@
        },
        "math": "greater of (7% x $500.00 = $35.00, minimum $60.00 = $60.00) = $60.00",
        "retrieved": "2026-12-14",
-       "rule": "tx-crypt-inner@base",
+       "rule": "tx-crypt-inner@unknown",
        "source": "https://texas.public.law/statutes/tex._health_and_safety_code_section_712.028",
        "statutes": [
         "Health and Safety Code Chapter 712",
         "Health and Safety Code Section 712.028",
         "Health and Safety Code Section 712.029"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -739,14 +761,18 @@
     "totals": {
      "Perpetual care trust fund": "60.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "preneed": {
     "lines": [],
     "state": "TX",
     "total": "0.00",
     "totals": {},
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    }
   }
  }

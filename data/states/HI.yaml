@@ -31,6 +31,8 @@ perpetual_care:
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: hi-crypt
     item: crypt
     description: Not less than $50 per mausoleum crypt.
@@ -38,6 +40,8 @@ perpetual_care:
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: hi-niche
     item: niche
     description: Not less than $15 per niche.
@@ -45,6 +49,8 @@ perpetual_care:
     verified: true
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_paid_in_full
     days: 30
@@ -53,6 +59,8 @@ perpetual_care:
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     id: hi-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Principal invested and never reduced.
   income: Paid to the cemetery on vouchers for reasonable care costs; reserves allowed; surplus becomes principal.
   unitrust: null
@@ -100,6 +108,8 @@ preneed:
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     id: hi-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -108,6 +118,8 @@ preneed:
     source: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0441/HRS_0441-0038.htm
     id: hi-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: Lesser of 30% of contract price or contract price minus cost of services.
   holders: Bank or trust company in Hawaii, or a qualified board of trustees.
   income: null

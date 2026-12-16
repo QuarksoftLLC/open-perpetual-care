@@ -47,6 +47,8 @@ perpetual_care:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: in-crypt
     item: crypt
     description: Community or public mausoleum or garden crypt, greater of 8% of sale price or $100 per crypt.
@@ -56,6 +58,8 @@ perpetual_care:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: in-niche
     item: niche
     description: Community columbarium, at least $20 per niche sold or transferred.
@@ -63,6 +67,8 @@ perpetual_care:
     verified: true
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: other
     days: null
@@ -71,6 +77,8 @@ perpetual_care:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   principal: Irrevocable fund. Income and appreciation withdrawals go to perpetual care, including immediate maintenance
     needs.
   income: Withdrawals of income or appreciation are devoted to perpetual care of the cemetery.
@@ -106,6 +114,8 @@ perpetual_care:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pc-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: A consumer protection fund for cemetery maintenance exists under IC 23-14-48.5 (up to $50,000 per application).
 preneed:
@@ -131,6 +141,8 @@ preneed:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 30
@@ -140,6 +152,8 @@ preneed:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   seller_retention: None found in the statute text read.
   holders: Trust or escrow under IC 30-2-10 or IC 23-14-49-1. Insurance policies assigned irrevocably to a trustee.
   income: Not captured.
@@ -154,6 +168,8 @@ preneed:
     source: https://www.in.gov/pla/files/SBFCS-9.10.20-Edition.pdf
     id: in-pn-penalty-1
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   verified: false
   notes: Annual reporting duties not captured this pass.
 sources_checked:

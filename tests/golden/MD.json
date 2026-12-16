@@ -102,7 +102,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -117,7 +117,7 @@
        },
        "math": "10% x $5,000.00 = $500.00",
        "retrieved": "2026-12-14",
-       "rule": "md-lot@base",
+       "rule": "md-lot@unknown",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
         "Business Regulation 5-602 (exemptions)",
@@ -125,7 +125,8 @@
         "Business Regulation 5-606 (records and annual report)",
         "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -140,7 +141,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -155,7 +156,7 @@
        },
        "math": "10% x $12,000.00 = $1,200.00",
        "retrieved": "2026-12-14",
-       "rule": "md-crypt@base",
+       "rule": "md-crypt@unknown",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
         "Business Regulation 5-602 (exemptions)",
@@ -163,7 +164,8 @@
         "Business Regulation 5-606 (records and annual report)",
         "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -178,7 +180,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -193,7 +195,7 @@
        },
        "math": "10% x $3,000.00 = $300.00, x 2 units = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "md-niche@base",
+       "rule": "md-niche@unknown",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-603",
        "statutes": [
         "Business Regulation 5-602 (exemptions)",
@@ -201,7 +203,8 @@
         "Business Regulation 5-606 (records and annual report)",
         "Business Regulation 5-607 and 5-610 (enforcement and penalties)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -213,7 +216,8 @@
     },
     "warnings": [
      "S4: no MD deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "MD: no per-interment deposit rule in the dataset."
+     "MD: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -229,7 +233,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -244,7 +248,7 @@
        },
        "math": "100% x $6,000.00 = $6,000.00",
        "retrieved": "2026-12-14",
-       "rule": "md-pn-services@base",
+       "rule": "md-pn-services@unknown",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
        "statutes": [
         "Business Regulation 5-705 (cemetery preneed trust amounts)",
@@ -252,7 +256,8 @@
         "Business Regulation 5-712 (failure to deposit)",
         "Health Occupations 7-405 (funeral pre-need contracts)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -267,7 +272,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -282,7 +287,7 @@
        },
        "math": "100% x $4,000.00 = $4,000.00",
        "retrieved": "2026-12-14",
-       "rule": "md-pn-merchandise@base",
+       "rule": "md-pn-merchandise@unknown",
        "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gho&enactments=false&section=7-405",
        "statutes": [
         "Business Regulation 5-705 (cemetery preneed trust amounts)",
@@ -290,7 +295,8 @@
         "Business Regulation 5-712 (failure to deposit)",
         "Health Occupations 7-405 (funeral pre-need contracts)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -302,7 +308,8 @@
     },
     "warnings": [
      "P3: no MD trust rule in effect on 2026-06-25 for line 'cash_advance'.",
-     "P4: no MD trust rule in effect on 2026-06-20 for line 'outer_burial_container'."
+     "P4: no MD trust rule in effect on 2026-06-20 for line 'outer_burial_container'.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "reports": [
@@ -314,7 +321,7 @@
      "penalty_estimate": null,
      "program": "perpetual_care",
      "report": "Annual perpetual care trust report to the Director",
-     "rule": "md-pc-report-annual-perpetual-care-trust-report-to-th@base",
+     "rule": "md-pc-report-annual-perpetual-care-trust-report-to-th@unknown",
      "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-606",
      "status": "late",
      "verified": true
@@ -327,7 +334,7 @@
      "penalty_estimate": null,
      "program": "preneed",
      "report": "Annual preneed trust report to the Director",
-     "rule": "md-pn-report-annual-preneed-trust-report-to-the-direc@base",
+     "rule": "md-pn-report-annual-preneed-trust-report-to-the-direc@unknown",
      "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbr&enactments=false&section=5-710",
      "status": "late",
      "verified": true

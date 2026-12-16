@@ -94,7 +94,7 @@
       "status": "late",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -109,14 +109,15 @@
        },
        "math": "greater of (15% x $5,000.00 = $750.00, minimum $5.00 = $5.00) = $750.00",
        "retrieved": "2026-12-14",
-       "rule": "or-grave@base",
+       "rule": "or-grave@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
         "ORS 97.820",
         "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -131,7 +132,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -146,14 +147,15 @@
        },
        "math": "5% x $12,000.00 = $600.00",
        "retrieved": "2026-12-14",
-       "rule": "or-crypt@base",
+       "rule": "or-crypt@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
         "ORS 97.820",
         "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -168,7 +170,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-15",
        "inputs": {
@@ -183,14 +185,15 @@
        },
        "math": "5% x $3,000.00 = $150.00, x 2 units = $300.00",
        "retrieved": "2026-12-14",
-       "rule": "or-niche@base",
+       "rule": "or-niche@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.810",
        "statutes": [
         "ORS 97.810",
         "ORS 97.820",
         "ORS 97.810 (annual statement)"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -202,7 +205,8 @@
     },
     "warnings": [
      "S4: no OR deposit rule in effect on 2026-06-01 for item 'scattering'.",
-     "OR: no per-interment deposit rule in the dataset."
+     "OR: no per-interment deposit rule in the dataset.",
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
     ]
    },
    "preneed": {
@@ -218,7 +222,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -233,13 +237,14 @@
        },
        "math": "90% x $6,000.00 = $5,400.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -254,7 +259,7 @@
       "status": "on_time",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-05-10",
        "inputs": {
@@ -269,13 +274,14 @@
        },
        "math": "90% x $4,000.00 = $3,600.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -290,7 +296,7 @@
       "status": "pending",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-25",
        "inputs": {
@@ -305,13 +311,14 @@
        },
        "math": "90% x $800.00 = $720.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      },
@@ -326,7 +333,7 @@
       "status": "overdue",
       "trace": {
        "change_note": null,
-       "effective_from": null,
+       "effective_from": "unknown",
        "effective_to": null,
        "evaluated_on": "2026-06-20",
        "inputs": {
@@ -341,13 +348,14 @@
        },
        "math": "90% x $1,500.00 = $1,350.00",
        "retrieved": "2026-12-14",
-       "rule": "or-pn-all@base",
+       "rule": "or-pn-all@unknown",
        "source": "https://oregon.public.law/statutes/ors_97.941",
        "statutes": [
         "ORS 97.941",
         "ORS 97.933"
        ],
-       "verified": true
+       "verified": true,
+       "verified_as_of": "2026-12-14"
       },
       "verified": true
      }
@@ -357,7 +365,9 @@
     "totals": {
      "Pre-need trust": "11070.00"
     },
-    "warnings": []
+    "warnings": [
+     "This date is before we confirmed some of these rules in force, and their start dates aren't known yet (effective_from: unknown). The law may have been different then."
+    ]
    },
    "reports": [
     {

@@ -32,6 +32,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ar-crypt
     item: crypt
     description: 5% of gross proceeds of each mausoleum crypt, lawn crypt or similar entombment sale.
@@ -40,6 +42,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   - id: ar-niche
     item: niche
     description: 5% of gross proceeds of each niche sale.
@@ -48,6 +52,8 @@ perpetual_care:
     verified: true
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   deposit_deadline:
     kind: days_after_receipt
     days: 45
@@ -57,6 +63,8 @@ perpetual_care:
     source: https://codes.findlaw.com/ar/title-20-public-health-and-welfare/ar-code-sect-20-17-1016/
     id: ar-pc-deposit-deadline
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: '2026-12-14'
   principal: Preserved. Withdrawal for infrastructure no more than once every 10 years with board approval (unverified).
   income: null
   unitrust: null
@@ -115,6 +123,8 @@ preneed:
     source: null
     id: ar-pn-all
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   deposit_deadline:
     kind: business_days_after_receipt
     days: 20
@@ -144,6 +154,8 @@ preneed:
     source: null
     id: ar-pn-report-prepaid-funeral-annual-report
     retrieved: '2026-12-14'
+    effective_from: unknown
+    verified_as_of: null
   audit_thresholds: null
   penalties: []
   verified: false
