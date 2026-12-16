@@ -19,20 +19,47 @@
   <h1 class="title">Open Perpetual Care</h1>
   <p class="sub">Cemetery perpetual care and pre-need trust rules for every US state, as open data, with a free calculator.</p>
   <nav class="tabs">
-    <a href="#states">Rules by state</a><a href="#calc">Calculator</a><a href="#history">Rule history</a>
-    <a href="#about">About the data</a><a href="#help">Compliance help</a>
+    <a href="#mine">Your state</a><a href="#calc">Deposit math</a><a href="#states">All rules and sources</a>
+    <a href="#history">Rule history</a><a href="#about">About the data</a><a href="#help">Compliance help</a>
   </nav>
 </header>
 
 <div class="callout beta" id="beta" role="note"><b>Beta, coverage in progress.</b> <span id="beta-text">Some states are still missing rules.</span>
   <a href="https://github.com/QuarksoftLLC/open-perpetual-care/blob/main/docs/COVERAGE.md" target="_blank" rel="noopener">See the coverage report</a>.</div>
 
+<section id="mine" aria-labelledby="mine-h">
+  <h2 id="mine-h">What does your state require?</h2>
+  <div class="pick">
+    <div><label for="m-state">State</label><select id="m-state"></select></div>
+    <div><span class="lbl" id="m-role-l">You run a</span>
+      <div class="seg" role="group" aria-labelledby="m-role-l">
+        <button type="button" data-role="cemetery" aria-pressed="true">Cemetery</button>
+        <button type="button" data-role="funeral" aria-pressed="false">Funeral home</button>
+        <button type="button" data-role="cpa" aria-pressed="false">CPA</button>
+      </div></div>
+    <div><label for="m-fye">Fiscal year ends</label><select id="m-fye"></select></div>
+    <div><span class="lbl" id="m-view-l">Show as</span>
+      <div class="seg two" role="group" aria-labelledby="m-view-l">
+        <button type="button" data-view="list" aria-pressed="true">Checklist</button>
+        <button type="button" data-view="timeline" aria-pressed="false">Timeline</button>
+      </div></div>
+  </div>
+  <div id="m-cov"></div>
+  <div class="acts">
+    <button class="btn" type="button" id="m-math">Run my deposit math</button>
+    <button class="btn ghost" type="button" id="m-print">Print or save this checklist</button>
+    <span id="m-msg" role="status"></span>
+  </div>
+  <div id="m-card" aria-live="polite"></div>
+</section>
+
 <div class="callout warn"><b>Reference only, not legal advice.</b> Built from public statutes and regulator pages. Laws change and we make mistakes.
 Every rule links its source and says whether we've checked it against the statute (<span class="pill ok">✓ verified</span> or <span class="pill warn">unverified</span>).
 Check the statute and your regulator before you rely on a number, and <a href="#about">tell us</a> when we're wrong.</div>
 
 <section id="states">
-  <h2>Rules by state</h2>
+  <h2>All rules and sources</h2>
+  <p class="muted">Every rule we have for each state, with its source and whether we've checked it against the statute.</p>
   <div class="tiles" id="tiles"></div>
   <div class="legend"><span><span class="dot v"></span>every point checked against the statute</span><span><span class="dot p"></span>one program fully checked</span><span><span class="dot n"></span>open points in each program</span></div>
   <div class="grid" id="grid"></div>
@@ -127,6 +154,7 @@ Check the statute and your regulator before you rely on a number, and <a href="#
 </footer>
 </div>
 <script src="engine.js"></script>
+<script src="checklist.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
